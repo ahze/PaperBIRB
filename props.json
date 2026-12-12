@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "branch-twig",
+    "name": "Leafy Perch Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural"]
+  },
+  {
+    "slug": "branch-berries",
+    "name": "Winter Berries Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural", "cold"]
+  },
+  {
+    "slug": "branch-acorn",
+    "name": "Oak Acorn Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural", "autumn"]
+  },
+  {
+    "slug": "branch-blossom",
+    "name": "Spring Blossom Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural", "spring"]
+  },
+  {
+    "slug": "branch-pinecone",
+    "name": "Pinecone & Needles Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural", "cold", "winter"]
+  },
+  {
+    "slug": "branch-autumn",
+    "name": "Autumn Maple Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural", "autumn"]
+  },
+  {
+    "slug": "branch-sunflower",
+    "name": "Sunflower Perch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural", "summer", "hot"]
+  },
+  {
+    "slug": "branch-snow",
+    "name": "Snow-Dusted Branch",
+    "layer": "back",
+    "category": "weather",
+    "anchor": "feet",
+    "triggers": ["snow", "cold"]
+  },
+  {
+    "slug": "branch-mushroom",
+    "name": "Forest Toadstool Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": ["natural", "rain"]
+  },
+  {
+    "slug": "branch-lights",
+    "name": "Fairy Lights Branch",
+    "layer": "back",
+    "category": "fun",
+    "anchor": "feet",
+    "triggers": ["night", "evening", "fun"]
+  },
+  {
+    "slug": "music-notes",
+    "name": "Singing Notes",
+    "layer": "front",
+    "category": "natural",
+    "anchor": "none",
+    "triggers": ["natural"]
+  },
+  {
+    "slug": "sparkles",
+    "name": "Golden Paper Sparkles",
+    "layer": "front",
+    "category": "natural",
+    "anchor": "none",
+    "triggers": ["natural", "fun"]
+  },
+  {
+    "slug": "snowflakes",
+    "name": "Paper Snowflakes",
+    "layer": "front",
+    "category": "weather",
+    "anchor": "none",
+    "triggers": ["snow", "cold"]
+  },
+  {
+    "slug": "raindrops",
+    "name": "Paper Raindrops",
+    "layer": "front",
+    "category": "weather",
+    "anchor": "none",
+    "triggers": ["rain", "storm"]
+  },
+  {
+    "slug": "butterfly",
+    "name": "Fluttering Butterfly",
+    "layer": "front",
+    "category": "natural",
+    "anchor": "none",
+    "triggers": ["natural", "spring", "summer"]
+  },
+  {
+    "slug": "scarf",
+    "name": "Striped Paper Scarf",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "neck",
+    "triggers": ["cold", "snow", "fun"]
+  },
+  {
+    "slug": "bowtie",
+    "name": "Emerald Bowtie",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "neck",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "bandana",
+    "name": "Cowboy Bandana",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "neck",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "necktie",
+    "name": "Striped Necktie",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "neck",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "beanie",
+    "name": "Pom-Pom Beanie",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["cold", "snow", "fun"]
+  },
+  {
+    "slug": "beret",
+    "name": "Artist Beret",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "umbrella",
+    "name": "Rain Umbrella",
+    "layer": "front",
+    "category": "weather",
+    "anchor": "crown",
+    "triggers": ["rain", "storm"]
+  },
+  {
+    "slug": "top-hat",
+    "name": "Dapper Top Hat",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "crown",
+    "name": "Royal Gold Crown",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "sun-hat",
+    "name": "Straw Sun Hat",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["hot", "clear", "summer", "fun"]
+  },
+  {
+    "slug": "santa-hat",
+    "name": "Festive Winter Hat",
+    "layer": "front",
+    "category": "seasonal",
+    "anchor": "crown",
+    "triggers": ["snow", "cold", "december"]
+  },
+  {
+    "slug": "party-hat",
+    "name": "Polka-Dot Party Hat",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "wizard-hat",
+    "name": "Starry Wizard Hat",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["night", "fun"]
+  },
+  {
+    "slug": "baseball-cap",
+    "name": "Forest Baseball Cap",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "flower-crown",
+    "name": "Blossom Flower Crown",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["spring", "summer", "fun"]
+  },
+  {
+    "slug": "chef-hat",
+    "name": "Baker Chef Toque",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "detective-cap",
+    "name": "Tweed Detective Cap",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "crown",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "sunglasses",
+    "name": "Paper Shades",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "eye",
+    "triggers": ["hot", "clear", "fun"]
+  },
+  {
+    "slug": "monocle",
+    "name": "Brass Monocle",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "eye",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "round-glasses",
+    "name": "Scholar Round Specs",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "eye",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "coffee",
+    "name": "Morning Coffee Mug",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "feet",
+    "triggers": ["morning", "fun"]
+  },
+  {
+    "slug": "book",
+    "name": "Field Guide Book",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "feet",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "lantern",
+    "name": "Warm Brass Lantern",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "feet",
+    "triggers": ["night", "evening", "fun"]
+  },
+  {
+    "slug": "binoculars",
+    "name": "Birdwatcher Binoculars",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "feet",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "pumpkin",
+    "name": "Autumn Pumpkin",
+    "layer": "front",
+    "category": "seasonal",
+    "anchor": "feet",
+    "triggers": ["autumn", "october"]
+  }
+]

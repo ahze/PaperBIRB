@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-sparkles" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g fill="#FACC15" filter="url(#prop-sparkles)">
+    <path d="M 134 152 L 138 164 L 150 168 L 138 172 L 134 184 L 130 172 L 118 168 L 130 164 Z"/>
+    <path d="M 382 184 L 385 193 L 394 196 L 385 199 L 382 208 L 379 199 L 370 196 L 379 193 Z"/>
+    <path d="M 114 256 L 116 263 L 123 265 L 116 267 L 114 274 L 112 267 L 105 265 L 112 263 Z" fill="#FDE68A"/>
+  </g>
+</svg>

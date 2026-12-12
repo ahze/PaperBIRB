@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-butterfly" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(114 182) rotate(-14)" filter="url(#prop-butterfly)">
+    <ellipse cx="-10" cy="-6" rx="13" ry="10" fill="#F59E0B"/>
+    <ellipse cx="10" cy="-6" rx="13" ry="10" fill="#FBBF24"/>
+    <ellipse cx="-8" cy="8" rx="9" ry="7" fill="#EA580C"/>
+    <ellipse cx="8" cy="8" rx="9" ry="7" fill="#F97316"/>
+    <rect x="-2" y="-12" width="4" height="26" rx="2" fill="#24201E"/>
+  </g>
+</svg>

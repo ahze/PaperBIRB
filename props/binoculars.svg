@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-binoculars" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(116 378)" filter="url(#prop-binoculars)">
+    <rect x="4" y="6" width="16" height="28" rx="5" fill="#2A2E33"/>
+    <rect x="26" y="6" width="16" height="28" rx="5" fill="#2A2E33"/>
+    <rect x="18" y="14" width="10" height="8" fill="#475569"/>
+    <circle cx="12" cy="30" r="6" fill="#38BDF8" opacity="0.7"/>
+    <circle cx="34" cy="30" r="6" fill="#38BDF8" opacity="0.7"/>
+  </g>
+</svg>

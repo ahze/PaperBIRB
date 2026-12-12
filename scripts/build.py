@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """PaperPlume stacked construction-paper SVG builder.
 
-Reads species.json and writes:
+Reads species.json and props.json and writes:
   - birds/<slug>.svg        (borderless transparent 512x512 stacked cardstock SVG)
-  - catalog.json            (machine-readable species index with ebird_code + relative_scale)
-  - preview/index.html      (interactive gallery with Dark Charcoal / Cream Paper toggle)
+  - props/<slug>.svg        (borderless transparent 512x512 composable prop SVG)
+  - catalog.json            (machine-readable species + anchors + props index)
+  - preview/index.html      (interactive gallery with Charcoal/Cream & Props toggles)
   - preview/collage.html    (1280x800 multi-bird shadowbox collage preview)
 """
 
@@ -17,8 +18,444 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 SPECIES_FILE = ROOT / "species.json"
+PROPS_FILE = ROOT / "props.json"
 BIRDS_DIR = ROOT / "birds"
+PROPS_DIR = ROOT / "props"
 PREVIEW_DIR = ROOT / "preview"
+
+CANONICAL_ANCHORS: dict[str, list[int]] = {
+    "crown": [254, 168],
+    "eye": [228, 232],
+    "neck": [246, 276],
+    "feet": [265, 416],
+}
+
+ARCHETYPE_ANCHORS: dict[str, dict[str, list[int]]] = {
+    "songbird": CANONICAL_ANCHORS,
+    "crested": {
+        "crown": [256, 138],
+        "eye": [228, 232],
+        "neck": [248, 278],
+        "feet": [265, 416],
+    },
+    "wren": {
+        "crown": [252, 188],
+        "eye": [228, 232],
+        "neck": [244, 278],
+        "feet": [265, 416],
+    },
+    "woodpecker": {
+        "crown": [248, 148],
+        "eye": [232, 208],
+        "neck": [246, 258],
+        "feet": [265, 416],
+    },
+    "crow": {
+        "crown": [242, 162],
+        "eye": [228, 232],
+        "neck": [246, 276],
+        "feet": [265, 416],
+    },
+    "dove": {
+        "crown": [236, 176],
+        "eye": [228, 232],
+        "neck": [240, 278],
+        "feet": [265, 416],
+    },
+    "owl": {
+        "crown": [256, 138],
+        "eye": [254, 210],
+        "neck": [254, 272],
+        "feet": [256, 424],
+    },
+}
+
+
+def resolve_anchors(sp: dict[str, Any]) -> dict[str, list[int]]:
+    base = ARCHETYPE_ANCHORS.get(sp.get("archetype", "songbird"), CANONICAL_ANCHORS)
+    merged = {k: list(v) for k, v in base.items()}
+    for k, v in (sp.get("anchors") or {}).items():
+        if isinstance(v, list) and len(v) == 2:
+            merged[k] = [int(v[0]), int(v[1])]
+    return merged
+
+
+def _branch_base(fid: str) -> str:
+    return (
+        f'<path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#{fid})"/>\n'
+        f'  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#{fid})"/>\n'
+        f'  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#{fid})"/>'
+    )
+
+
+def render_prop_svg(prop: dict[str, Any]) -> str:
+    slug = prop["slug"]
+    fid = f"prop-{slug}"
+    if slug == "branch-twig":
+        body = _branch_base(fid)
+    elif slug == "branch-berries":
+        body = (
+            f"{_branch_base(fid)}\n"
+            f'  <circle cx="134" cy="406" r="8" fill="#D9382E" filter="url(#{fid})"/>\n'
+            f'  <circle cx="148" cy="414" r="7" fill="#B82920" filter="url(#{fid})"/>\n'
+            f'  <circle cx="122" cy="416" r="6.5" fill="#E03C31" filter="url(#{fid})"/>'
+        )
+    elif slug == "branch-acorn":
+        body = (
+            f"{_branch_base(fid)}\n"
+            f'  <g transform="translate(342 384)" filter="url(#{fid})">\n'
+            f'    <ellipse cx="14" cy="22" rx="11" ry="13" fill="#B87A44"/>\n'
+            f'    <path d="M 2 14 Q 14 4 26 14 L 24 20 Q 14 15 4 20 Z" fill="#6E4726"/>\n'
+            f'    <line x1="14" y1="7" x2="17" y2="1" stroke="#5A391E" stroke-width="3" stroke-linecap="round"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-blossom":
+        body = (
+            f"{_branch_base(fid)}\n"
+            f'  <g transform="translate(128 398)" filter="url(#{fid})">\n'
+            f'    <circle cx="0" cy="-9" r="7" fill="#F9A8D4"/>\n'
+            f'    <circle cx="9" cy="-2" r="7" fill="#F472B6"/>\n'
+            f'    <circle cx="5" cy="8" r="7" fill="#F9A8D4"/>\n'
+            f'    <circle cx="-5" cy="8" r="7" fill="#F472B6"/>\n'
+            f'    <circle cx="-9" cy="-2" r="7" fill="#F9A8D4"/>\n'
+            f'    <circle cx="0" cy="1" r="5" fill="#FACC15"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-pinecone":
+        body = (
+            f'<path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5D4635" filter="url(#{fid})"/>\n'
+            f'  <g stroke="#2F5D46" stroke-width="5" stroke-linecap="round" filter="url(#{fid})">\n'
+            f'    <line x1="126" y1="422" x2="96" y2="394"/><line x1="126" y1="422" x2="112" y2="386"/><line x1="126" y1="422" x2="136" y2="388"/>\n'
+            f'    <line x1="386" y1="418" x2="414" y2="390"/><line x1="386" y1="418" x2="404" y2="382"/><line x1="386" y1="418" x2="424" y2="406"/>\n'
+            f"  </g>\n"
+            f'  <g transform="translate(346 376)" filter="url(#{fid})">\n'
+            f'    <ellipse cx="14" cy="24" rx="14" ry="19" fill="#7C5435"/>\n'
+            f'    <path d="M 4 18 Q 14 24 24 18 M 3 26 Q 14 33 25 26 M 6 34 Q 14 39 22 34" stroke="#4F331E" stroke-width="3.5" fill="none" stroke-linecap="round"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-autumn":
+        body = (
+            f'<path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#{fid})"/>\n'
+            f'  <path d="M 118 424 Q 78 394 104 372 Q 134 392 126 422 Z" fill="#D97724" filter="url(#{fid})"/>\n'
+            f'  <path d="M 148 418 Q 132 384 156 374 Q 176 392 158 418 Z" fill="#C93B2B" filter="url(#{fid})"/>\n'
+            f'  <path d="M 380 418 Q 416 386 436 404 Q 414 430 384 424 Z" fill="#E5A93B" filter="url(#{fid})"/>'
+        )
+    elif slug == "branch-sunflower":
+        body = (
+            f"{_branch_base(fid)}\n"
+            f'  <g transform="translate(378 378)" filter="url(#{fid})">\n'
+            f'    <line x1="0" y1="18" x2="0" y2="46" stroke="#3D6B4A" stroke-width="6" stroke-linecap="round"/>\n'
+            f'    <circle cx="0" cy="-16" r="8" fill="#FACC15"/><circle cx="14" cy="-8" r="8" fill="#EAB308"/>\n'
+            f'    <circle cx="14" cy="8" r="8" fill="#FACC15"/><circle cx="0" cy="16" r="8" fill="#EAB308"/>\n'
+            f'    <circle cx="-14" cy="8" r="8" fill="#FACC15"/><circle cx="-14" cy="-8" r="8" fill="#EAB308"/>\n'
+            f'    <circle cx="0" cy="0" r="11" fill="#5A391E"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-snow":
+        body = (
+            f'<path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#635144" filter="url(#{fid})"/>\n'
+            f'  <path d="M 94 424 Q 158 410 218 414 Q 162 424 94 430 Z" fill="#F4F7FA" filter="url(#{fid})"/>\n'
+            f'  <path d="M 318 413 Q 374 410 424 419 Q 374 425 316 420 Z" fill="#E8F0F7" filter="url(#{fid})"/>'
+        )
+    elif slug == "branch-mushroom":
+        body = (
+            f"{_branch_base(fid)}\n"
+            f'  <g transform="translate(348 374)" filter="url(#{fid})">\n'
+            f'    <rect x="8" y="22" width="14" height="22" rx="5" fill="#EFE6D5"/>\n'
+            f'    <path d="M -6 24 C -4 0, 34 0, 36 24 Z" fill="#D9382E"/>\n'
+            f'    <circle cx="8" cy="12" r="3.5" fill="#F4EFE6"/>\n'
+            f'    <circle cx="22" cy="15" r="3" fill="#F4EFE6"/>\n'
+            f'    <circle cx="16" cy="7" r="2.5" fill="#F4EFE6"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-lights":
+        body = (
+            f"{_branch_base(fid)}\n"
+            f'  <path d="M 94 436 Q 152 464 214 432 Q 282 466 346 432 Q 388 456 422 434" stroke="#2D3338" stroke-width="3" fill="none"/>\n'
+            f'  <g filter="url(#{fid})">\n'
+            f'    <circle cx="148" cy="450" r="6.5" fill="#FDE047"/>\n'
+            f'    <circle cx="212" cy="436" r="6.5" fill="#F87171"/>\n'
+            f'    <circle cx="278" cy="450" r="6.5" fill="#60A5FA"/>\n'
+            f'    <circle cx="344" cy="436" r="6.5" fill="#4ADE80"/>\n'
+            f'    <circle cx="394" cy="444" r="6.5" fill="#FDBA74"/>\n'
+            f"  </g>"
+        )
+    elif slug == "music-notes":
+        body = (
+            f'<g fill="#4ADE80" filter="url(#{fid})" opacity="0.95">\n'
+            f'    <circle cx="136" cy="206" r="7"/>\n'
+            f'    <rect x="141" y="176" width="4" height="30" rx="2"/>\n'
+            f'    <path d="M 141 176 L 164 170 L 164 177 L 141 183 Z"/>\n'
+            f'    <circle cx="159" cy="198" r="6.5"/>\n'
+            f'    <rect x="161" y="170" width="4" height="28" rx="2"/>\n'
+            f'    <circle cx="106" cy="240" r="5.5"/>\n'
+            f'    <rect x="110" y="218" width="3.5" height="22" rx="1.5"/>\n'
+            f'    <path d="M 110 218 L 122 214 L 122 220 L 110 224 Z"/>\n'
+            f"  </g>"
+        )
+    elif slug == "sparkles":
+        body = (
+            f'<g fill="#FACC15" filter="url(#{fid})">\n'
+            f'    <path d="M 134 152 L 138 164 L 150 168 L 138 172 L 134 184 L 130 172 L 118 168 L 130 164 Z"/>\n'
+            f'    <path d="M 382 184 L 385 193 L 394 196 L 385 199 L 382 208 L 379 199 L 370 196 L 379 193 Z"/>\n'
+            f'    <path d="M 114 256 L 116 263 L 123 265 L 116 267 L 114 274 L 112 267 L 105 265 L 112 263 Z" fill="#FDE68A"/>\n'
+            f"  </g>"
+        )
+    elif slug == "snowflakes":
+        body = (
+            f'<g stroke="#E2EFFA" stroke-width="3.5" stroke-linecap="round" filter="url(#{fid})">\n'
+            f'    <g transform="translate(132 162)"><line x1="-12" y1="0" x2="12" y2="0"/><line x1="0" y1="-12" x2="0" y2="12"/><line x1="-8" y1="-8" x2="8" y2="8"/><line x1="-8" y1="8" x2="8" y2="-8"/></g>\n'
+            f'    <g transform="translate(384 182)"><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-7" y1="-7" x2="7" y2="7"/><line x1="-7" y1="7" x2="7" y2="-7"/></g>\n'
+            f'    <g transform="translate(114 274)"><line x1="-8" y1="0" x2="8" y2="0"/><line x1="0" y1="-8" x2="0" y2="8"/></g>\n'
+            f"  </g>"
+        )
+    elif slug == "raindrops":
+        body = (
+            f'<g fill="#60A5FA" filter="url(#{fid})">\n'
+            f'    <path d="M 128 148 Q 138 164 128 172 Q 118 164 128 148 Z"/>\n'
+            f'    <path d="M 382 166 Q 391 180 382 188 Q 373 180 382 166 Z"/>\n'
+            f'    <path d="M 110 236 Q 118 248 110 255 Q 102 248 110 236 Z"/>\n'
+            f'    <path d="M 398 248 Q 406 260 398 267 Q 390 260 398 248 Z"/>\n'
+            f"  </g>"
+        )
+    elif slug == "butterfly":
+        body = (
+            f'<g transform="translate(114 182) rotate(-14)" filter="url(#{fid})">\n'
+            f'    <ellipse cx="-10" cy="-6" rx="13" ry="10" fill="#F59E0B"/>\n'
+            f'    <ellipse cx="10" cy="-6" rx="13" ry="10" fill="#FBBF24"/>\n'
+            f'    <ellipse cx="-8" cy="8" rx="9" ry="7" fill="#EA580C"/>\n'
+            f'    <ellipse cx="8" cy="8" rx="9" ry="7" fill="#F97316"/>\n'
+            f'    <rect x="-2" y="-12" width="4" height="26" rx="2" fill="#24201E"/>\n'
+            f"  </g>"
+        )
+    elif slug == "scarf":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 192 268 Q 244 290 302 266 L 296 286 Q 244 308 190 286 Z" fill="#D9382E"/>\n'
+            f'    <path d="M 212 276 L 222 278 L 220 293 L 210 291 Z" fill="#F5C451"/>\n'
+            f'    <path d="M 248 282 L 258 282 L 258 297 L 248 297 Z" fill="#F5C451"/>\n'
+            f'    <path d="M 196 282 L 178 334 L 200 338 L 214 288 Z" fill="#B82920"/>\n'
+            f"  </g>"
+        )
+    elif slug == "bowtie":
+        body = (
+            f'<g transform="translate(206 276)" filter="url(#{fid})">\n'
+            f'    <polygon points="0,0 -22,-13 -22,13" fill="#2E7D52"/>\n'
+            f'    <polygon points="0,0 22,-13 22,13" fill="#3B9B67"/>\n'
+            f'    <rect x="-6" y="-7" width="12" height="14" rx="4" fill="#1F5C3B"/>\n'
+            f"  </g>"
+        )
+    elif slug == "bandana":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 192 268 Q 238 286 284 268 L 224 328 Z" fill="#C9342B"/>\n'
+            f'    <circle cx="222" cy="292" r="3" fill="#F4EFE6"/>\n'
+            f'    <circle cx="236" cy="286" r="2.5" fill="#F4EFE6"/>\n'
+            f'    <circle cx="212" cy="282" r="2.5" fill="#F4EFE6"/>\n'
+            f"  </g>"
+        )
+    elif slug == "necktie":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <polygon points="204,274 220,274 216,288 208,288" fill="#1E3A5F"/>\n'
+            f'    <polygon points="208,286 216,286 222,342 212,354 202,342" fill="#264C7C"/>\n'
+            f'    <path d="M 206 306 L 218 302 M 204 324 L 220 320" stroke="#EAB308" stroke-width="4"/>\n'
+            f"  </g>"
+        )
+    elif slug == "beanie":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="256" cy="138" r="10" fill="#F4EFE6"/>\n'
+            f'    <path d="M 208 186 C 212 146, 292 142, 300 184 Z" fill="#2563EB"/>\n'
+            f'    <rect x="204" y="178" width="100" height="17" rx="8" fill="#EAB308"/>\n'
+            f"  </g>"
+        )
+    elif slug == "beret":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 198 176 C 204 142, 286 136, 306 168 C 312 178, 294 186, 250 184 C 218 184, 196 184, 198 176 Z" fill="#8B2635"/>\n'
+            f'    <path d="M 250 144 L 256 132" stroke="#5E1722" stroke-width="5" stroke-linecap="round"/>\n'
+            f"  </g>"
+        )
+    elif slug == "umbrella":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <line x1="262" y1="112" x2="262" y2="262" stroke="#5A4636" stroke-width="5" stroke-linecap="round"/>\n'
+            f'    <path d="M 164 134 C 174 74, 350 74, 360 134 Q 312 118 262 134 Q 212 118 164 134 Z" fill="#E03C31"/>\n'
+            f'    <path d="M 224 128 C 232 82, 292 82, 300 128 Q 262 118 224 128 Z" fill="#F4EFE6"/>\n'
+            f'    <circle cx="136" cy="170" r="4" fill="#60A5FA"/>\n'
+            f'    <circle cx="384" cy="186" r="4" fill="#60A5FA"/>\n'
+            f'    <circle cx="150" cy="212" r="3.5" fill="#60A5FA"/>\n'
+            f"  </g>"
+        )
+    elif slug == "top-hat":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <rect x="218" y="106" width="72" height="68" rx="6" fill="#23262A"/>\n'
+            f'    <rect x="218" y="156" width="72" height="12" fill="#C9342B"/>\n'
+            f'    <rect x="196" y="168" width="116" height="12" rx="6" fill="#1A1D21"/>\n'
+            f"  </g>"
+        )
+    elif slug == "crown":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <polygon points="214,178 218,134 238,154 254,126 270,154 290,134 294,178" fill="#EAB308"/>\n'
+            f'    <rect x="214" y="170" width="80" height="12" rx="4" fill="#CA8A04"/>\n'
+            f'    <circle cx="254" cy="162" r="5.5" fill="#D9382E"/>\n'
+            f'    <circle cx="232" cy="164" r="4" fill="#2563EB"/>\n'
+            f'    <circle cx="276" cy="164" r="4" fill="#2563EB"/>\n'
+            f"  </g>"
+        )
+    elif slug == "sun-hat":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="254" cy="176" rx="74" ry="13" fill="#E6C98C"/>\n'
+            f'    <path d="M 212 174 C 216 138, 292 138, 296 174 Z" fill="#D9B773"/>\n'
+            f'    <rect x="213" y="162" width="82" height="10" rx="3" fill="#2A8C82"/>\n'
+            f"  </g>"
+        )
+    elif slug == "santa-hat":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 206 180 C 216 128, 286 122, 326 164 L 298 180 Z" fill="#D9382E"/>\n'
+            f'    <rect x="200" y="172" width="106" height="18" rx="9" fill="#F4EFE6"/>\n'
+            f'    <circle cx="328" cy="168" r="11" fill="#F4EFE6"/>\n'
+            f"  </g>"
+        )
+    elif slug == "party-hat":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <polygon points="218,180 254,104 290,180" fill="#7C3AED"/>\n'
+            f'    <circle cx="254" cy="136" r="5" fill="#FACC15"/>\n'
+            f'    <circle cx="240" cy="160" r="5" fill="#F472B6"/>\n'
+            f'    <circle cx="268" cy="162" r="5" fill="#4ADE80"/>\n'
+            f'    <circle cx="254" cy="102" r="9" fill="#FACC15"/>\n'
+            f"  </g>"
+        )
+    elif slug == "wizard-hat":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="254" cy="178" rx="68" ry="12" fill="#1E2952"/>\n'
+            f'    <path d="M 214 176 L 264 94 L 294 176 Z" fill="#2A3970"/>\n'
+            f'    <path d="M 254 134 L 257 142 L 265 144 L 257 146 L 254 154 L 251 146 L 243 144 L 251 142 Z" fill="#FACC15"/>\n'
+            f'    <circle cx="236" cy="162" r="3.5" fill="#FDE68A"/>\n'
+            f"  </g>"
+        )
+    elif slug == "baseball-cap":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 210 182 C 214 140, 294 140, 298 182 Z" fill="#2E6F4E"/>\n'
+            f'    <path d="M 214 176 Q 174 174 166 188 Q 196 190 236 184 Z" fill="#1E4D35"/>\n'
+            f'    <circle cx="254" cy="144" r="5" fill="#EAB308"/>\n'
+            f"  </g>"
+        )
+    elif slug == "flower-crown":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 206 180 Q 254 166 302 180" stroke="#3D6B4A" stroke-width="8" stroke-linecap="round" fill="none"/>\n'
+            f'    <circle cx="220" cy="174" r="9" fill="#F9A8D4"/><circle cx="220" cy="174" r="4" fill="#FACC15"/>\n'
+            f'    <circle cx="254" cy="168" r="10" fill="#F4EFE6"/><circle cx="254" cy="168" r="4.5" fill="#F59E0B"/>\n'
+            f'    <circle cx="288" cy="174" r="9" fill="#C4B5FD"/><circle cx="288" cy="174" r="4" fill="#FACC15"/>\n'
+            f"  </g>"
+        )
+    elif slug == "chef-hat":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="226" cy="134" r="22" fill="#F4EFE6"/>\n'
+            f'    <circle cx="254" cy="124" r="24" fill="#FAF7F0"/>\n'
+            f'    <circle cx="282" cy="134" r="22" fill="#F4EFE6"/>\n'
+            f'    <rect x="216" y="148" width="76" height="32" rx="6" fill="#EAE2D3"/>\n'
+            f"  </g>"
+        )
+    elif slug == "detective-cap":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 212 180 C 216 142, 292 142, 296 180 Z" fill="#8B7355"/>\n'
+            f'    <path d="M 216 176 L 178 186 L 218 186 Z" fill="#6E5A42"/>\n'
+            f'    <path d="M 292 176 L 328 186 L 290 186 Z" fill="#6E5A42"/>\n'
+            f'    <circle cx="254" cy="146" r="5" fill="#4F3F2E"/>\n'
+            f"  </g>"
+        )
+    elif slug == "sunglasses":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <rect x="210" y="222" width="34" height="20" rx="6" fill="#18181B"/>\n'
+            f'    <path d="M 216 226 L 226 226 L 220 238 L 214 238 Z" fill="#38BDF8" opacity="0.45"/>\n'
+            f'    <line x1="244" y1="229" x2="274" y2="225" stroke="#18181B" stroke-width="4" stroke-linecap="round"/>\n'
+            f"  </g>"
+        )
+    elif slug == "monocle":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="228" cy="232" r="15" fill="#38BDF8" fill-opacity="0.18" stroke="#D4A024" stroke-width="4"/>\n'
+            f'    <path d="M 241 241 Q 252 266 244 294" stroke="#D4A024" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/>\n'
+            f"  </g>"
+        )
+    elif slug == "round-glasses":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="228" cy="232" r="15" fill="#F4EFE6" fill-opacity="0.16" stroke="#5A391E" stroke-width="4.5"/>\n'
+            f'    <line x1="243" y1="230" x2="274" y2="226" stroke="#5A391E" stroke-width="4" stroke-linecap="round"/>\n'
+            f"  </g>"
+        )
+    elif slug == "coffee":
+        body = (
+            f'<g transform="translate(132 368)" filter="url(#{fid})">\n'
+            f'    <path d="M 10 -6 Q 6 -16 12 -24" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>\n'
+            f'    <path d="M 22 -8 Q 18 -18 24 -26" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>\n'
+            f'    <rect x="0" y="0" width="32" height="36" rx="6" fill="#F4EFE6"/>\n'
+            f'    <path d="M 32 7 C 44 7, 44 26, 32 26" stroke="#F4EFE6" stroke-width="5" fill="none"/>\n'
+            f'    <rect x="4" y="10" width="24" height="10" rx="2" fill="#D97736"/>\n'
+            f"  </g>"
+        )
+    elif slug == "book":
+        body = (
+            f'<g transform="translate(116 376)" filter="url(#{fid})">\n'
+            f'    <path d="M 0 12 Q 16 4 30 12 L 30 34 Q 16 26 0 34 Z" fill="#F4EFE6"/>\n'
+            f'    <path d="M 30 12 Q 44 4 60 12 L 60 34 Q 44 26 30 34 Z" fill="#EAE2D3"/>\n'
+            f'    <path d="M -3 14 L 30 36 L 63 14 L 63 38 L 30 40 L -3 38 Z" fill="#2E6F4E" opacity="0.9"/>\n'
+            f"  </g>"
+        )
+    elif slug == "lantern":
+        body = (
+            f'<g transform="translate(118 352)" filter="url(#{fid})">\n'
+            f'    <path d="M 14 0 C 14 -10, 30 -10, 30 0" stroke="#B8862B" stroke-width="3.5" fill="none"/>\n'
+            f'    <rect x="10" y="0" width="24" height="8" rx="3" fill="#B8862B"/>\n'
+            f'    <rect x="12" y="8" width="20" height="32" rx="4" fill="#FDE047" opacity="0.9"/>\n'
+            f'    <rect x="8" y="40" width="28" height="8" rx="3" fill="#9A6E1F"/>\n'
+            f"  </g>"
+        )
+    elif slug == "binoculars":
+        body = (
+            f'<g transform="translate(116 378)" filter="url(#{fid})">\n'
+            f'    <rect x="4" y="6" width="16" height="28" rx="5" fill="#2A2E33"/>\n'
+            f'    <rect x="26" y="6" width="16" height="28" rx="5" fill="#2A2E33"/>\n'
+            f'    <rect x="18" y="14" width="10" height="8" fill="#475569"/>\n'
+            f'    <circle cx="12" cy="30" r="6" fill="#38BDF8" opacity="0.7"/>\n'
+            f'    <circle cx="34" cy="30" r="6" fill="#38BDF8" opacity="0.7"/>\n'
+            f"  </g>"
+        )
+    elif slug == "pumpkin":
+        body = (
+            f'<g transform="translate(116 372)" filter="url(#{fid})">\n'
+            f'    <path d="M 24 6 Q 26 -4 32 -2" stroke="#3D6B4A" stroke-width="5" stroke-linecap="round" fill="none"/>\n'
+            f'    <ellipse cx="14" cy="24" rx="12" ry="18" fill="#D95F18"/>\n'
+            f'    <ellipse cx="34" cy="24" rx="12" ry="18" fill="#D95F18"/>\n'
+            f'    <ellipse cx="24" cy="24" rx="13" ry="19" fill="#EA721C"/>\n'
+            f"  </g>"
+        )
+    else:
+        raise ValueError(f"Unknown prop slug: {slug}")
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="{fid}" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  {body}
+</svg>
+"""
 
 
 def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
@@ -279,18 +716,45 @@ def render_bird_svg(sp: dict[str, Any]) -> str:
 
 def main() -> None:
     species_list: list[dict[str, Any]] = json.loads(SPECIES_FILE.read_text(encoding="utf-8"))
+    props_list: list[dict[str, Any]] = json.loads(PROPS_FILE.read_text(encoding="utf-8")) if PROPS_FILE.exists() else []
     BIRDS_DIR.mkdir(parents=True, exist_ok=True)
+    PROPS_DIR.mkdir(parents=True, exist_ok=True)
     PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
 
     catalog = []
+    props_catalog = []
+    prop_svgs: dict[str, str] = {}
     cards = []
 
-    for sp in species_list:
+    for prop in props_list:
+        psvg = render_prop_svg(prop)
+        ET.fromstring(psvg)
+        out_prop = PROPS_DIR / f"{prop['slug']}.svg"
+        out_prop.write_text(psvg, encoding="utf-8")
+        prop_svgs[prop["slug"]] = psvg
+        props_catalog.append(
+            {
+                "slug": prop["slug"],
+                "name": prop["name"],
+                "layer": prop["layer"],
+                "category": prop["category"],
+                "anchor": prop["anchor"],
+                "triggers": prop.get("triggers", []),
+                "file": f"props/{prop['slug']}.svg",
+                "license": "MIT",
+            }
+        )
+
+    back_props = [p for p in props_catalog if p["layer"] == "back"]
+    fun_props = [p for p in props_catalog if p["layer"] == "front" and p["category"] in ("fun", "weather")]
+
+    for idx, sp in enumerate(species_list):
         svg = render_bird_svg(sp)
         # Validate well-formed XML immediately
         ET.fromstring(svg)
         out_file = BIRDS_DIR / f"{sp['slug']}.svg"
         out_file.write_text(svg, encoding="utf-8")
+        anchors = resolve_anchors(sp)
 
         catalog.append(
             {
@@ -300,55 +764,141 @@ def main() -> None:
                 "ebird_code": sp["ebird_code"],
                 "archetype": sp["archetype"],
                 "relative_scale": sp["relative_scale"],
+                "anchors": anchors,
                 "file": f"birds/{sp['slug']}.svg",
                 "license": "MIT",
             }
         )
+
+        # Pick deterministic demo props for the preview gallery toggle
+        back_layer = ""
+        front_layer = ""
+        if back_props:
+            bp = back_props[idx % len(back_props)]
+            dx = anchors["feet"][0] - CANONICAL_ANCHORS["feet"][0]
+            dy = anchors["feet"][1] - CANONICAL_ANCHORS["feet"][1]
+            tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
+            back_layer = f'<div class="prop-layer prop-back"{tf}>{prop_svgs[bp["slug"]]}</div>'
+        if fun_props:
+            fp = fun_props[idx % len(fun_props)]
+            anc = fp["anchor"]
+            dx = dy = 0
+            if anc in anchors and anc in CANONICAL_ANCHORS:
+                dx = anchors[anc][0] - CANONICAL_ANCHORS[anc][0]
+                dy = anchors[anc][1] - CANONICAL_ANCHORS[anc][1]
+            tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
+            front_layer = f'<div class="prop-layer prop-front"{tf}>{prop_svgs[fp["slug"]]}</div>'
+
         cards.append(
             f'<div class="card">'
-            f'<div class="stage">{svg}</div>'
+            f'<div class="stage">{back_layer}<div class="bird-layer">{svg}</div>{front_layer}</div>'
             f'<div class="meta"><strong>{sp["common_name"]}</strong>'
             f'<span>{sp["scientific_name"]} · {sp["archetype"]} · scale {sp["relative_scale"]}</span></div>'
             f"</div>"
         )
 
-    (ROOT / "catalog.json").write_text(json.dumps({"license": "MIT", "species": catalog}, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "catalog.json").write_text(
+        json.dumps(
+            {
+                "license": "MIT",
+                "canonical_anchors": CANONICAL_ANCHORS,
+                "species": catalog,
+                "props": props_catalog,
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+    # Build a Props Showcase grid showing every prop layered on a canonical songbird
+    demo_bird_sp = next((s for s in species_list if s["slug"] == "dark-eyed-junco"), species_list[0])
+    prop_cards = []
+    for p in props_catalog:
+        slug = p["slug"]
+        demo_inner, demo_bpath = _bird_layers(demo_bird_sp, f"demo-{slug}")
+        demo_svg = (
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">'
+            f'<defs>'
+            f'<filter id="drop-demo-{slug}" x="-15%" y="-15%" width="135%" height="135%">'
+            f'<feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter>'
+            f'<filter id="lift-demo-{slug}" x="-15%" y="-15%" width="135%" height="135%">'
+            f'<feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter>'
+            f'<clipPath id="bodyclip-demo-{slug}"><path d="{demo_bpath}"/></clipPath>'
+            f'</defs>{demo_inner}</svg>'
+        )
+        p_svg = prop_svgs[slug].replace(f"prop-{slug}", f"show-prop-{slug}")
+        if p["layer"] == "back":
+            stage_inner = f'<div class="show-layer back">{p_svg}</div><div class="bird-layer">{demo_svg}</div>'
+        else:
+            stage_inner = f'<div class="bird-layer">{demo_svg}</div><div class="show-layer front">{p_svg}</div>'
+        trig = ", ".join(p.get("triggers", []))
+        prop_cards.append(
+            f'<div class="card">'
+            f'<div class="stage">{stage_inner}</div>'
+            f'<div class="meta"><strong>{p["name"]}</strong>'
+            f'<span>{p["layer"]} · {p["anchor"]} · {trig}</span></div>'
+            f"</div>"
+        )
 
     index_html = f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>PaperPlume — Stacked Paper Bird Catalog ({len(catalog)} Species)</title>
+<title>PaperPlume — Stacked Paper Bird Catalog ({len(catalog)} Species · {len(props_catalog)} Props)</title>
 <style>
   :root {{ --bg: #171d1b; --card: #212926; --stage: #262f2b; --text: #f3efe6; --muted: #9aa5a0; }}
   body.cream {{ --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }}
   body {{ margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }}
   header {{ display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }}
   h1 {{ margin: 0; font-family: Georgia, serif; font-size: 34px; }}
+  h2 {{ margin: 40px 0 16px; font-family: Georgia, serif; font-size: 26px; }}
   p {{ margin: 4px 0 0; color: var(--muted); }}
-  .btns {{ display: flex; gap: 10px; }}
+  .btns {{ display: flex; gap: 10px; flex-wrap: wrap; }}
   button, a.btn {{ background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 15px; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: none; }}
   .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 20px; }}
   .card {{ background: var(--card); border: 1px solid rgba(128,128,128,0.16); border-radius: 18px; padding: 14px; }}
-  .stage {{ background: var(--stage); border-radius: 14px; padding: 8px; }}
-  .stage svg {{ width: 100%; height: auto; display: block; }}
+  .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
+  .bird-layer, .prop-layer, .show-layer {{ position: absolute; inset: 8px; }}
+  .bird-layer {{ z-index: 2; }}
+  .prop-back, .show-layer.back {{ z-index: 1; }}
+  .prop-front, .show-layer.front {{ z-index: 3; }}
+  .prop-back, .prop-front {{ display: none; }}
+  body.props-natural .prop-back {{ display: block; }}
+  body.props-fun .prop-back, body.props-fun .prop-front {{ display: block; }}
+  .stage svg {{ width: 100%; height: 100%; display: block; }}
   .meta {{ margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }}
   .meta strong {{ font-family: Georgia, serif; font-size: 18px; }}
   .meta span {{ font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }}
 </style>
 </head>
-<body>
+<body class="props-fun">
   <header>
     <div>
       <h1>PaperPlume</h1>
-      <p>{len(catalog)} borderless stacked-paper SVG birds · MIT License · ~2–4 KB each</p>
+      <p>{len(catalog)} borderless stacked-paper SVG birds · {len(props_catalog)} composable props · MIT License</p>
     </div>
     <div class="btns">
       <button onclick="document.body.classList.toggle('cream')">Toggle Charcoal / Cream Paper</button>
+      <button id="props-btn" onclick="cycleProps()">Props: Fun</button>
+      <a class="btn" href="#props-showcase">Jump to {len(props_catalog)} Props ↓</a>
       <a class="btn" href="collage.html">View 1280×800 Shadowbox Collage →</a>
     </div>
   </header>
   <div class="grid">{''.join(cards)}</div>
+  <h2 id="props-showcase">Composable Cut-Paper Props ({len(props_catalog)})</h2>
+  <div class="grid">{''.join(prop_cards)}</div>
+  <script>
+    const modes = ['fun', 'natural', 'off'];
+    let mi = 0;
+    function cycleProps() {{
+      mi = (mi + 1) % modes.length;
+      const m = modes[mi];
+      document.body.classList.remove('props-fun', 'props-natural');
+      if (m !== 'off') document.body.classList.add('props-' + m);
+      document.getElementById('props-btn').textContent = 'Props: ' + m.charAt(0).toUpperCase() + m.slice(1);
+    }}
+  </script>
 </body>
 </html>
 """
@@ -424,7 +974,7 @@ def main() -> None:
 </html>
 """
     (PREVIEW_DIR / "collage.html").write_text(collage_html, encoding="utf-8")
-    print(f"Built & XML-validated {len(catalog)} PaperPlume birds in {BIRDS_DIR}")
+    print(f"Built & XML-validated {len(catalog)} birds in {BIRDS_DIR} and {len(props_catalog)} props in {PROPS_DIR}")
 
 
 if __name__ == "__main__":

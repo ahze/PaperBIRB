@@ -2,37 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>PaperPlume — Stacked Paper Bird Catalog (16 Species)</title>
+<title>PaperPlume — Stacked Paper Bird Catalog (16 Species · 40 Props)</title>
 <style>
   :root { --bg: #171d1b; --card: #212926; --stage: #262f2b; --text: #f3efe6; --muted: #9aa5a0; }
   body.cream { --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }
   body { margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }
   header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
   h1 { margin: 0; font-family: Georgia, serif; font-size: 34px; }
+  h2 { margin: 40px 0 16px; font-family: Georgia, serif; font-size: 26px; }
   p { margin: 4px 0 0; color: var(--muted); }
-  .btns { display: flex; gap: 10px; }
+  .btns { display: flex; gap: 10px; flex-wrap: wrap; }
   button, a.btn { background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 15px; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: none; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 20px; }
   .card { background: var(--card); border: 1px solid rgba(128,128,128,0.16); border-radius: 18px; padding: 14px; }
-  .stage { background: var(--stage); border-radius: 14px; padding: 8px; }
-  .stage svg { width: 100%; height: auto; display: block; }
+  .stage { position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }
+  .bird-layer, .prop-layer, .show-layer { position: absolute; inset: 8px; }
+  .bird-layer { z-index: 2; }
+  .prop-back, .show-layer.back { z-index: 1; }
+  .prop-front, .show-layer.front { z-index: 3; }
+  .prop-back, .prop-front { display: none; }
+  body.props-natural .prop-back { display: block; }
+  body.props-fun .prop-back, body.props-fun .prop-front { display: block; }
+  .stage svg { width: 100%; height: 100%; display: block; }
   .meta { margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }
   .meta strong { font-family: Georgia, serif; font-size: 18px; }
   .meta span { font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }
 </style>
 </head>
-<body>
+<body class="props-fun">
   <header>
     <div>
       <h1>PaperPlume</h1>
-      <p>16 borderless stacked-paper SVG birds · MIT License · ~2–4 KB each</p>
+      <p>16 borderless stacked-paper SVG birds · 40 composable props · MIT License</p>
     </div>
     <div class="btns">
       <button onclick="document.body.classList.toggle('cream')">Toggle Charcoal / Cream Paper</button>
+      <button id="props-btn" onclick="cycleProps()">Props: Fun</button>
+      <a class="btn" href="#props-showcase">Jump to 40 Props ↓</a>
       <a class="btn" href="collage.html">View 1280×800 Shadowbox Collage →</a>
     </div>
   </header>
-  <div class="grid"><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <div class="grid"><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-twig" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-twig)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-twig)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-twig)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-northern-cardinal" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -52,7 +72,32 @@
   <g filter="url(#lift-northern-cardinal)"><polygon points="202,226 164,240 202,254" fill="#F29E0B"/><polygon points="202,226 164,240 202,240" fill="#FDE047" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Northern Cardinal</strong><span>Cardinalis cardinalis · crested · scale 0.62</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-snowflakes" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g stroke="#E2EFFA" stroke-width="3.5" stroke-linecap="round" filter="url(#prop-snowflakes)">
+    <g transform="translate(132 162)"><line x1="-12" y1="0" x2="12" y2="0"/><line x1="0" y1="-12" x2="0" y2="12"/><line x1="-8" y1="-8" x2="8" y2="8"/><line x1="-8" y1="8" x2="8" y2="-8"/></g>
+    <g transform="translate(384 182)"><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-7" y1="-7" x2="7" y2="7"/><line x1="-7" y1="7" x2="7" y2="-7"/></g>
+    <g transform="translate(114 274)"><line x1="-8" y1="0" x2="8" y2="0"/><line x1="0" y1="-8" x2="0" y2="8"/></g>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Northern Cardinal</strong><span>Cardinalis cardinalis · crested · scale 0.62</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-berries" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-berries)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-berries)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-berries)"/>
+  <circle cx="134" cy="406" r="8" fill="#D9382E" filter="url(#prop-branch-berries)"/>
+  <circle cx="148" cy="414" r="7" fill="#B82920" filter="url(#prop-branch-berries)"/>
+  <circle cx="122" cy="416" r="6.5" fill="#E03C31" filter="url(#prop-branch-berries)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-american-robin" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -74,7 +119,35 @@
   <circle cx="228" cy="232" r="11" fill="#F5EFE4"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>American Robin</strong><span>Turdus migratorius · songbird · scale 0.64</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-raindrops" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g fill="#60A5FA" filter="url(#prop-raindrops)">
+    <path d="M 128 148 Q 138 164 128 172 Q 118 164 128 148 Z"/>
+    <path d="M 382 166 Q 391 180 382 188 Q 373 180 382 166 Z"/>
+    <path d="M 110 236 Q 118 248 110 255 Q 102 248 110 236 Z"/>
+    <path d="M 398 248 Q 406 260 398 267 Q 390 260 398 248 Z"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>American Robin</strong><span>Turdus migratorius · songbird · scale 0.64</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-acorn" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-acorn)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-acorn)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-acorn)"/>
+  <g transform="translate(342 384)" filter="url(#prop-branch-acorn)">
+    <ellipse cx="14" cy="22" rx="11" ry="13" fill="#B87A44"/>
+    <path d="M 2 14 Q 14 4 26 14 L 24 20 Q 14 15 4 20 Z" fill="#6E4726"/>
+    <line x1="14" y1="7" x2="17" y2="1" stroke="#5A391E" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-blue-jay" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -96,7 +169,38 @@
   <g filter="url(#lift-blue-jay)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Blue Jay</strong><span>Cyanocitta cristata · crested · scale 0.68</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front" style="transform:translate(0.39%,0.39%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-scarf" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-scarf)">
+    <path d="M 192 268 Q 244 290 302 266 L 296 286 Q 244 308 190 286 Z" fill="#D9382E"/>
+    <path d="M 212 276 L 222 278 L 220 293 L 210 291 Z" fill="#F5C451"/>
+    <path d="M 248 282 L 258 282 L 258 297 L 248 297 Z" fill="#F5C451"/>
+    <path d="M 196 282 L 178 334 L 200 338 L 214 288 Z" fill="#B82920"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Blue Jay</strong><span>Cyanocitta cristata · crested · scale 0.68</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-blossom" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-blossom)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-blossom)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-blossom)"/>
+  <g transform="translate(128 398)" filter="url(#prop-branch-blossom)">
+    <circle cx="0" cy="-9" r="7" fill="#F9A8D4"/>
+    <circle cx="9" cy="-2" r="7" fill="#F472B6"/>
+    <circle cx="5" cy="8" r="7" fill="#F9A8D4"/>
+    <circle cx="-5" cy="8" r="7" fill="#F472B6"/>
+    <circle cx="-9" cy="-2" r="7" fill="#F9A8D4"/>
+    <circle cx="0" cy="1" r="5" fill="#FACC15"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-dark-eyed-junco" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -117,7 +221,35 @@
   <g filter="url(#lift-dark-eyed-junco)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Dark-eyed Junco</strong><span>Junco hyemalis · songbird · scale 0.48</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-bowtie" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(206 276)" filter="url(#prop-bowtie)">
+    <polygon points="0,0 -22,-13 -22,13" fill="#2E7D52"/>
+    <polygon points="0,0 22,-13 22,13" fill="#3B9B67"/>
+    <rect x="-6" y="-7" width="12" height="14" rx="4" fill="#1F5C3B"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Dark-eyed Junco</strong><span>Junco hyemalis · songbird · scale 0.48</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-pinecone" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5D4635" filter="url(#prop-branch-pinecone)"/>
+  <g stroke="#2F5D46" stroke-width="5" stroke-linecap="round" filter="url(#prop-branch-pinecone)">
+    <line x1="126" y1="422" x2="96" y2="394"/><line x1="126" y1="422" x2="112" y2="386"/><line x1="126" y1="422" x2="136" y2="388"/>
+    <line x1="386" y1="418" x2="414" y2="390"/><line x1="386" y1="418" x2="404" y2="382"/><line x1="386" y1="418" x2="424" y2="406"/>
+  </g>
+  <g transform="translate(346 376)" filter="url(#prop-branch-pinecone)">
+    <ellipse cx="14" cy="24" rx="14" ry="19" fill="#7C5435"/>
+    <path d="M 4 18 Q 14 24 24 18 M 3 26 Q 14 33 25 26 M 6 34 Q 14 39 22 34" stroke="#4F331E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-house-finch" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -138,7 +270,31 @@
   <g filter="url(#lift-house-finch)"><polygon points="202,226 164,240 202,254" fill="#736860"/><polygon points="202,226 164,240 202,240" fill="#A89F96" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>House Finch</strong><span>Haemorhous mexicanus · songbird · scale 0.48</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-bandana" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-bandana)">
+    <path d="M 192 268 Q 238 286 284 268 L 224 328 Z" fill="#C9342B"/>
+    <circle cx="222" cy="292" r="3" fill="#F4EFE6"/>
+    <circle cx="236" cy="286" r="2.5" fill="#F4EFE6"/>
+    <circle cx="212" cy="282" r="2.5" fill="#F4EFE6"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>House Finch</strong><span>Haemorhous mexicanus · songbird · scale 0.48</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-autumn" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-autumn)"/>
+  <path d="M 118 424 Q 78 394 104 372 Q 134 392 126 422 Z" fill="#D97724" filter="url(#prop-branch-autumn)"/>
+  <path d="M 148 418 Q 132 384 156 374 Q 176 392 158 418 Z" fill="#C93B2B" filter="url(#prop-branch-autumn)"/>
+  <path d="M 380 418 Q 416 386 436 404 Q 414 430 384 424 Z" fill="#E5A93B" filter="url(#prop-branch-autumn)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-carolina-wren" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -159,7 +315,36 @@
   <g filter="url(#lift-carolina-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#85756B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Carolina Wren</strong><span>Thryothorus ludovicianus · wren · scale 0.44</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front" style="transform:translate(-0.39%,0.39%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-necktie" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-necktie)">
+    <polygon points="204,274 220,274 216,288 208,288" fill="#1E3A5F"/>
+    <polygon points="208,286 216,286 222,342 212,354 202,342" fill="#264C7C"/>
+    <path d="M 206 306 L 218 302 M 204 324 L 220 320" stroke="#EAB308" stroke-width="4"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Carolina Wren</strong><span>Thryothorus ludovicianus · wren · scale 0.44</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-sunflower" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-sunflower)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-sunflower)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-sunflower)"/>
+  <g transform="translate(378 378)" filter="url(#prop-branch-sunflower)">
+    <line x1="0" y1="18" x2="0" y2="46" stroke="#3D6B4A" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="-16" r="8" fill="#FACC15"/><circle cx="14" cy="-8" r="8" fill="#EAB308"/>
+    <circle cx="14" cy="8" r="8" fill="#FACC15"/><circle cx="0" cy="16" r="8" fill="#EAB308"/>
+    <circle cx="-14" cy="8" r="8" fill="#FACC15"/><circle cx="-14" cy="-8" r="8" fill="#EAB308"/>
+    <circle cx="0" cy="0" r="11" fill="#5A391E"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-tufted-titmouse" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -179,7 +364,29 @@
   <g filter="url(#lift-tufted-titmouse)"><polygon points="202,226 164,240 202,254" fill="#2E3236"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Tufted Titmouse</strong><span>Baeolophus bicolor · crested · scale 0.48</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front" style="transform:translate(0.39%,-5.86%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-beanie" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-beanie)">
+    <circle cx="256" cy="138" r="10" fill="#F4EFE6"/>
+    <path d="M 208 186 C 212 146, 292 142, 300 184 Z" fill="#2563EB"/>
+    <rect x="204" y="178" width="100" height="17" rx="8" fill="#EAB308"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Tufted Titmouse</strong><span>Baeolophus bicolor · crested · scale 0.48</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-snow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#635144" filter="url(#prop-branch-snow)"/>
+  <path d="M 94 424 Q 158 410 218 414 Q 162 424 94 430 Z" fill="#F4F7FA" filter="url(#prop-branch-snow)"/>
+  <path d="M 318 413 Q 374 410 424 419 Q 374 425 316 420 Z" fill="#E8F0F7" filter="url(#prop-branch-snow)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-american-crow" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -198,7 +405,35 @@
   <g filter="url(#lift-american-crow)"><polygon points="198,224 144,238 198,252" fill="#181B1F"/><polygon points="198,224 144,238 198,238" fill="#475569" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>American Crow</strong><span>Corvus brachyrhynchos · crow · scale 0.78</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front" style="transform:translate(-2.34%,-1.17%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-beret" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-beret)">
+    <path d="M 198 176 C 204 142, 286 136, 306 168 C 312 178, 294 186, 250 184 C 218 184, 196 184, 198 176 Z" fill="#8B2635"/>
+    <path d="M 250 144 L 256 132" stroke="#5E1722" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>American Crow</strong><span>Corvus brachyrhynchos · crow · scale 0.78</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-mushroom" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-mushroom)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-mushroom)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-mushroom)"/>
+  <g transform="translate(348 374)" filter="url(#prop-branch-mushroom)">
+    <rect x="8" y="22" width="14" height="22" rx="5" fill="#EFE6D5"/>
+    <path d="M -6 24 C -4 0, 34 0, 36 24 Z" fill="#D9382E"/>
+    <circle cx="8" cy="12" r="3.5" fill="#F4EFE6"/>
+    <circle cx="22" cy="15" r="3" fill="#F4EFE6"/>
+    <circle cx="16" cy="7" r="2.5" fill="#F4EFE6"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-carolina-chickadee" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -220,7 +455,40 @@
   <g filter="url(#lift-carolina-chickadee)"><polygon points="202,226 164,240 202,254" fill="#252729"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Carolina Chickadee</strong><span>Poecile carolinensis · songbird · scale 0.42</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-umbrella" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-umbrella)">
+    <line x1="262" y1="112" x2="262" y2="262" stroke="#5A4636" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 164 134 C 174 74, 350 74, 360 134 Q 312 118 262 134 Q 212 118 164 134 Z" fill="#E03C31"/>
+    <path d="M 224 128 C 232 82, 292 82, 300 128 Q 262 118 224 128 Z" fill="#F4EFE6"/>
+    <circle cx="136" cy="170" r="4" fill="#60A5FA"/>
+    <circle cx="384" cy="186" r="4" fill="#60A5FA"/>
+    <circle cx="150" cy="212" r="3.5" fill="#60A5FA"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Carolina Chickadee</strong><span>Poecile carolinensis · songbird · scale 0.42</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-lights" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-lights)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-lights)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-lights)"/>
+  <path d="M 94 436 Q 152 464 214 432 Q 282 466 346 432 Q 388 456 422 434" stroke="#2D3338" stroke-width="3" fill="none"/>
+  <g filter="url(#prop-branch-lights)">
+    <circle cx="148" cy="450" r="6.5" fill="#FDE047"/>
+    <circle cx="212" cy="436" r="6.5" fill="#F87171"/>
+    <circle cx="278" cy="450" r="6.5" fill="#60A5FA"/>
+    <circle cx="344" cy="436" r="6.5" fill="#4ADE80"/>
+    <circle cx="394" cy="444" r="6.5" fill="#FDBA74"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-eastern-bluebird" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -240,7 +508,29 @@
   <g filter="url(#lift-eastern-bluebird)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Eastern Bluebird</strong><span>Sialia sialis · songbird · scale 0.52</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-top-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-top-hat)">
+    <rect x="218" y="106" width="72" height="68" rx="6" fill="#23262A"/>
+    <rect x="218" y="156" width="72" height="12" fill="#C9342B"/>
+    <rect x="196" y="168" width="116" height="12" rx="6" fill="#1A1D21"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Eastern Bluebird</strong><span>Sialia sialis · songbird · scale 0.52</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-twig" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-twig)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-twig)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-twig)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-american-goldfinch" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -261,7 +551,34 @@
   <g filter="url(#lift-american-goldfinch)"><polygon points="202,226 164,240 202,254" fill="#F59E0B"/><polygon points="202,226 164,240 202,240" fill="#FDE68A" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>American Goldfinch</strong><span>Spinus tristis · songbird · scale 0.44</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-crown" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-crown)">
+    <polygon points="214,178 218,134 238,154 254,126 270,154 290,134 294,178" fill="#EAB308"/>
+    <rect x="214" y="170" width="80" height="12" rx="4" fill="#CA8A04"/>
+    <circle cx="254" cy="162" r="5.5" fill="#D9382E"/>
+    <circle cx="232" cy="164" r="4" fill="#2563EB"/>
+    <circle cx="276" cy="164" r="4" fill="#2563EB"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>American Goldfinch</strong><span>Spinus tristis · songbird · scale 0.44</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-berries" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-berries)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-berries)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-berries)"/>
+  <circle cx="134" cy="406" r="8" fill="#D9382E" filter="url(#prop-branch-berries)"/>
+  <circle cx="148" cy="414" r="7" fill="#B82920" filter="url(#prop-branch-berries)"/>
+  <circle cx="122" cy="416" r="6.5" fill="#E03C31" filter="url(#prop-branch-berries)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-downy-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -283,7 +600,34 @@
   <g filter="url(#lift-downy-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#3B4046"/><polygon points="204,202 146,214 204,213" fill="#94A3B8" opacity="0.55"/></g>
   <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Downy Woodpecker</strong><span>Dryobates pubescens · woodpecker · scale 0.5</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front" style="transform:translate(-1.17%,-3.91%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-sun-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-sun-hat)">
+    <ellipse cx="254" cy="176" rx="74" ry="13" fill="#E6C98C"/>
+    <path d="M 212 174 C 216 138, 292 138, 296 174 Z" fill="#D9B773"/>
+    <rect x="213" y="162" width="82" height="10" rx="3" fill="#2A8C82"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Downy Woodpecker</strong><span>Dryobates pubescens · woodpecker · scale 0.5</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-acorn" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-acorn)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-acorn)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-acorn)"/>
+  <g transform="translate(342 384)" filter="url(#prop-branch-acorn)">
+    <ellipse cx="14" cy="22" rx="11" ry="13" fill="#B87A44"/>
+    <path d="M 2 14 Q 14 4 26 14 L 24 20 Q 14 15 4 20 Z" fill="#6E4726"/>
+    <line x1="14" y1="7" x2="17" y2="1" stroke="#5A391E" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-red-bellied-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -305,7 +649,39 @@
   <g filter="url(#lift-red-bellied-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#2D3136"/><polygon points="204,202 146,214 204,213" fill="#64748B" opacity="0.55"/></g>
   <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Red-bellied Woodpecker</strong><span>Melanerpes carolinus · woodpecker · scale 0.6</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front" style="transform:translate(-1.17%,-3.91%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-party-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-party-hat)">
+    <polygon points="218,180 254,104 290,180" fill="#7C3AED"/>
+    <circle cx="254" cy="136" r="5" fill="#FACC15"/>
+    <circle cx="240" cy="160" r="5" fill="#F472B6"/>
+    <circle cx="268" cy="162" r="5" fill="#4ADE80"/>
+    <circle cx="254" cy="102" r="9" fill="#FACC15"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Red-bellied Woodpecker</strong><span>Melanerpes carolinus · woodpecker · scale 0.6</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-blossom" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-blossom)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-blossom)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-blossom)"/>
+  <g transform="translate(128 398)" filter="url(#prop-branch-blossom)">
+    <circle cx="0" cy="-9" r="7" fill="#F9A8D4"/>
+    <circle cx="9" cy="-2" r="7" fill="#F472B6"/>
+    <circle cx="5" cy="8" r="7" fill="#F9A8D4"/>
+    <circle cx="-5" cy="8" r="7" fill="#F472B6"/>
+    <circle cx="-9" cy="-2" r="7" fill="#F9A8D4"/>
+    <circle cx="0" cy="1" r="5" fill="#FACC15"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-mourning-dove" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -326,7 +702,36 @@
   <circle cx="228" cy="232" r="11" fill="#88B5D3"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Mourning Dove</strong><span>Zenaida macroura · dove · scale 0.64</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front" style="transform:translate(-3.52%,1.56%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-wizard-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-wizard-hat)">
+    <ellipse cx="254" cy="178" rx="68" ry="12" fill="#1E2952"/>
+    <path d="M 214 176 L 264 94 L 294 176 Z" fill="#2A3970"/>
+    <path d="M 254 134 L 257 142 L 265 144 L 257 146 L 254 154 L 251 146 L 243 144 L 251 142 Z" fill="#FACC15"/>
+    <circle cx="236" cy="162" r="3.5" fill="#FDE68A"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Mourning Dove</strong><span>Zenaida macroura · dove · scale 0.64</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-pinecone" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5D4635" filter="url(#prop-branch-pinecone)"/>
+  <g stroke="#2F5D46" stroke-width="5" stroke-linecap="round" filter="url(#prop-branch-pinecone)">
+    <line x1="126" y1="422" x2="96" y2="394"/><line x1="126" y1="422" x2="112" y2="386"/><line x1="126" y1="422" x2="136" y2="388"/>
+    <line x1="386" y1="418" x2="414" y2="390"/><line x1="386" y1="418" x2="404" y2="382"/><line x1="386" y1="418" x2="424" y2="406"/>
+  </g>
+  <g transform="translate(346 376)" filter="url(#prop-branch-pinecone)">
+    <ellipse cx="14" cy="24" rx="14" ry="19" fill="#7C5435"/>
+    <path d="M 4 18 Q 14 24 24 18 M 3 26 Q 14 33 25 26 M 6 34 Q 14 39 22 34" stroke="#4F331E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-white-breasted-nuthatch" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -348,7 +753,30 @@
   <g filter="url(#lift-white-breasted-nuthatch)"><polygon points="202,226 164,240 202,254" fill="#363B40"/><polygon points="202,226 164,240 202,240" fill="#94A3B8" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>White-breasted Nuthatch</strong><span>Sitta carolinensis · songbird · scale 0.46</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+</div><div class="prop-layer prop-front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-baseball-cap" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-baseball-cap)">
+    <path d="M 210 182 C 214 140, 294 140, 298 182 Z" fill="#2E6F4E"/>
+    <path d="M 214 176 Q 174 174 166 188 Q 196 190 236 184 Z" fill="#1E4D35"/>
+    <circle cx="254" cy="144" r="5" fill="#EAB308"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>White-breasted Nuthatch</strong><span>Sitta carolinensis · songbird · scale 0.46</span></div></div><div class="card"><div class="stage"><div class="prop-layer prop-back" style="transform:translate(-1.76%,1.56%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-autumn" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-autumn)"/>
+  <path d="M 118 424 Q 78 394 104 372 Q 134 392 126 422 Z" fill="#D97724" filter="url(#prop-branch-autumn)"/>
+  <path d="M 148 418 Q 132 384 156 374 Q 176 392 158 418 Z" fill="#C93B2B" filter="url(#prop-branch-autumn)"/>
+  <path d="M 380 418 Q 416 386 436 404 Q 414 430 384 424 Z" fill="#E5A93B" filter="url(#prop-branch-autumn)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-barred-owl" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -369,6 +797,841 @@
   <polygon points="244,218 264,218 254,244" fill="#E5B84B" filter="url(#lift-barred-owl)"/>
   <circle cx="226" cy="210" r="14" fill="#181512"/><circle cx="222" cy="206" r="4" fill="#FFFFFF"/><circle cx="282" cy="210" r="14" fill="#181512"/><circle cx="278" cy="206" r="4" fill="#FFFFFF"/>
 </svg>
-</div><div class="meta"><strong>Barred Owl</strong><span>Strix varia · owl · scale 0.8</span></div></div></div>
+</div><div class="prop-layer prop-front" style="transform:translate(0.39%,-5.86%)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-flower-crown" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-flower-crown)">
+    <path d="M 206 180 Q 254 166 302 180" stroke="#3D6B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <circle cx="220" cy="174" r="9" fill="#F9A8D4"/><circle cx="220" cy="174" r="4" fill="#FACC15"/>
+    <circle cx="254" cy="168" r="10" fill="#F4EFE6"/><circle cx="254" cy="168" r="4.5" fill="#F59E0B"/>
+    <circle cx="288" cy="174" r="9" fill="#C4B5FD"/><circle cx="288" cy="174" r="4" fill="#FACC15"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Barred Owl</strong><span>Strix varia · owl · scale 0.8</span></div></div></div>
+  <h2 id="props-showcase">Composable Cut-Paper Props (40)</h2>
+  <div class="grid"><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-twig" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-twig)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#show-prop-branch-twig)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#show-prop-branch-twig)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-twig" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-twig" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-twig"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-twig)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-twig)"/>
+  <g clip-path="url(#bodyclip-demo-branch-twig)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-twig)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-twig)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-twig)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-twig)"/>
+  <g filter="url(#lift-demo-branch-twig)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Leafy Perch Branch</strong><span>back · feet · natural</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-berries" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-berries)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#show-prop-branch-berries)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#show-prop-branch-berries)"/>
+  <circle cx="134" cy="406" r="8" fill="#D9382E" filter="url(#show-prop-branch-berries)"/>
+  <circle cx="148" cy="414" r="7" fill="#B82920" filter="url(#show-prop-branch-berries)"/>
+  <circle cx="122" cy="416" r="6.5" fill="#E03C31" filter="url(#show-prop-branch-berries)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-berries" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-berries" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-berries"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-berries)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-berries)"/>
+  <g clip-path="url(#bodyclip-demo-branch-berries)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-berries)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-berries)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-berries)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-berries)"/>
+  <g filter="url(#lift-demo-branch-berries)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Winter Berries Branch</strong><span>back · feet · natural, cold</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-acorn" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-acorn)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#show-prop-branch-acorn)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#show-prop-branch-acorn)"/>
+  <g transform="translate(342 384)" filter="url(#show-prop-branch-acorn)">
+    <ellipse cx="14" cy="22" rx="11" ry="13" fill="#B87A44"/>
+    <path d="M 2 14 Q 14 4 26 14 L 24 20 Q 14 15 4 20 Z" fill="#6E4726"/>
+    <line x1="14" y1="7" x2="17" y2="1" stroke="#5A391E" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-acorn" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-acorn" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-acorn"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-acorn)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-acorn)"/>
+  <g clip-path="url(#bodyclip-demo-branch-acorn)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-acorn)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-acorn)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-acorn)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-acorn)"/>
+  <g filter="url(#lift-demo-branch-acorn)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Oak Acorn Branch</strong><span>back · feet · natural, autumn</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-blossom" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-blossom)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#show-prop-branch-blossom)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#show-prop-branch-blossom)"/>
+  <g transform="translate(128 398)" filter="url(#show-prop-branch-blossom)">
+    <circle cx="0" cy="-9" r="7" fill="#F9A8D4"/>
+    <circle cx="9" cy="-2" r="7" fill="#F472B6"/>
+    <circle cx="5" cy="8" r="7" fill="#F9A8D4"/>
+    <circle cx="-5" cy="8" r="7" fill="#F472B6"/>
+    <circle cx="-9" cy="-2" r="7" fill="#F9A8D4"/>
+    <circle cx="0" cy="1" r="5" fill="#FACC15"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-blossom" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-blossom" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-blossom"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-blossom)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-blossom)"/>
+  <g clip-path="url(#bodyclip-demo-branch-blossom)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-blossom)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-blossom)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-blossom)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-blossom)"/>
+  <g filter="url(#lift-demo-branch-blossom)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Spring Blossom Branch</strong><span>back · feet · natural, spring</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-pinecone" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5D4635" filter="url(#show-prop-branch-pinecone)"/>
+  <g stroke="#2F5D46" stroke-width="5" stroke-linecap="round" filter="url(#show-prop-branch-pinecone)">
+    <line x1="126" y1="422" x2="96" y2="394"/><line x1="126" y1="422" x2="112" y2="386"/><line x1="126" y1="422" x2="136" y2="388"/>
+    <line x1="386" y1="418" x2="414" y2="390"/><line x1="386" y1="418" x2="404" y2="382"/><line x1="386" y1="418" x2="424" y2="406"/>
+  </g>
+  <g transform="translate(346 376)" filter="url(#show-prop-branch-pinecone)">
+    <ellipse cx="14" cy="24" rx="14" ry="19" fill="#7C5435"/>
+    <path d="M 4 18 Q 14 24 24 18 M 3 26 Q 14 33 25 26 M 6 34 Q 14 39 22 34" stroke="#4F331E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-pinecone" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-pinecone" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-pinecone"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-pinecone)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-pinecone)"/>
+  <g clip-path="url(#bodyclip-demo-branch-pinecone)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-pinecone)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-pinecone)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-pinecone)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-pinecone)"/>
+  <g filter="url(#lift-demo-branch-pinecone)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Pinecone & Needles Branch</strong><span>back · feet · natural, cold, winter</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-autumn" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-autumn)"/>
+  <path d="M 118 424 Q 78 394 104 372 Q 134 392 126 422 Z" fill="#D97724" filter="url(#show-prop-branch-autumn)"/>
+  <path d="M 148 418 Q 132 384 156 374 Q 176 392 158 418 Z" fill="#C93B2B" filter="url(#show-prop-branch-autumn)"/>
+  <path d="M 380 418 Q 416 386 436 404 Q 414 430 384 424 Z" fill="#E5A93B" filter="url(#show-prop-branch-autumn)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-autumn" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-autumn" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-autumn"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-autumn)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-autumn)"/>
+  <g clip-path="url(#bodyclip-demo-branch-autumn)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-autumn)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-autumn)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-autumn)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-autumn)"/>
+  <g filter="url(#lift-demo-branch-autumn)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Autumn Maple Branch</strong><span>back · feet · natural, autumn</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-sunflower" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-sunflower)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#show-prop-branch-sunflower)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#show-prop-branch-sunflower)"/>
+  <g transform="translate(378 378)" filter="url(#show-prop-branch-sunflower)">
+    <line x1="0" y1="18" x2="0" y2="46" stroke="#3D6B4A" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="-16" r="8" fill="#FACC15"/><circle cx="14" cy="-8" r="8" fill="#EAB308"/>
+    <circle cx="14" cy="8" r="8" fill="#FACC15"/><circle cx="0" cy="16" r="8" fill="#EAB308"/>
+    <circle cx="-14" cy="8" r="8" fill="#FACC15"/><circle cx="-14" cy="-8" r="8" fill="#EAB308"/>
+    <circle cx="0" cy="0" r="11" fill="#5A391E"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-sunflower" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-sunflower" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-sunflower"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-sunflower)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-sunflower)"/>
+  <g clip-path="url(#bodyclip-demo-branch-sunflower)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-sunflower)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-sunflower)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-sunflower)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-sunflower)"/>
+  <g filter="url(#lift-demo-branch-sunflower)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Sunflower Perch</strong><span>back · feet · natural, summer, hot</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-snow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#635144" filter="url(#show-prop-branch-snow)"/>
+  <path d="M 94 424 Q 158 410 218 414 Q 162 424 94 430 Z" fill="#F4F7FA" filter="url(#show-prop-branch-snow)"/>
+  <path d="M 318 413 Q 374 410 424 419 Q 374 425 316 420 Z" fill="#E8F0F7" filter="url(#show-prop-branch-snow)"/>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-snow" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-snow" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-snow"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-snow)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-snow)"/>
+  <g clip-path="url(#bodyclip-demo-branch-snow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-snow)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-snow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-snow)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-snow)"/>
+  <g filter="url(#lift-demo-branch-snow)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Snow-Dusted Branch</strong><span>back · feet · snow, cold</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-mushroom" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-mushroom)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#show-prop-branch-mushroom)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#show-prop-branch-mushroom)"/>
+  <g transform="translate(348 374)" filter="url(#show-prop-branch-mushroom)">
+    <rect x="8" y="22" width="14" height="22" rx="5" fill="#EFE6D5"/>
+    <path d="M -6 24 C -4 0, 34 0, 36 24 Z" fill="#D9382E"/>
+    <circle cx="8" cy="12" r="3.5" fill="#F4EFE6"/>
+    <circle cx="22" cy="15" r="3" fill="#F4EFE6"/>
+    <circle cx="16" cy="7" r="2.5" fill="#F4EFE6"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-mushroom" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-mushroom" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-mushroom"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-mushroom)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-mushroom)"/>
+  <g clip-path="url(#bodyclip-demo-branch-mushroom)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-mushroom)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-mushroom)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-mushroom)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-mushroom)"/>
+  <g filter="url(#lift-demo-branch-mushroom)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Forest Toadstool Branch</strong><span>back · feet · natural, rain</span></div></div><div class="card"><div class="stage"><div class="show-layer back"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-branch-lights" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#show-prop-branch-lights)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#show-prop-branch-lights)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#show-prop-branch-lights)"/>
+  <path d="M 94 436 Q 152 464 214 432 Q 282 466 346 432 Q 388 456 422 434" stroke="#2D3338" stroke-width="3" fill="none"/>
+  <g filter="url(#show-prop-branch-lights)">
+    <circle cx="148" cy="450" r="6.5" fill="#FDE047"/>
+    <circle cx="212" cy="436" r="6.5" fill="#F87171"/>
+    <circle cx="278" cy="450" r="6.5" fill="#60A5FA"/>
+    <circle cx="344" cy="436" r="6.5" fill="#4ADE80"/>
+    <circle cx="394" cy="444" r="6.5" fill="#FDBA74"/>
+  </g>
+</svg>
+</div><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-branch-lights" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-branch-lights" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-branch-lights"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-branch-lights)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-branch-lights)"/>
+  <g clip-path="url(#bodyclip-demo-branch-lights)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-branch-lights)"/></g>
+  <g clip-path="url(#bodyclip-demo-branch-lights)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-branch-lights)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-branch-lights)"/>
+  <g filter="url(#lift-demo-branch-lights)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div></div><div class="meta"><strong>Fairy Lights Branch</strong><span>back · feet · night, evening, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-music-notes" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-music-notes" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-music-notes"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-music-notes)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-music-notes)"/>
+  <g clip-path="url(#bodyclip-demo-music-notes)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-music-notes)"/></g>
+  <g clip-path="url(#bodyclip-demo-music-notes)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-music-notes)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-music-notes)"/>
+  <g filter="url(#lift-demo-music-notes)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-music-notes" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g fill="#4ADE80" filter="url(#show-prop-music-notes)" opacity="0.95">
+    <circle cx="136" cy="206" r="7"/>
+    <rect x="141" y="176" width="4" height="30" rx="2"/>
+    <path d="M 141 176 L 164 170 L 164 177 L 141 183 Z"/>
+    <circle cx="159" cy="198" r="6.5"/>
+    <rect x="161" y="170" width="4" height="28" rx="2"/>
+    <circle cx="106" cy="240" r="5.5"/>
+    <rect x="110" y="218" width="3.5" height="22" rx="1.5"/>
+    <path d="M 110 218 L 122 214 L 122 220 L 110 224 Z"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Singing Notes</strong><span>front · none · natural</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-sparkles" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-sparkles" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-sparkles"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-sparkles)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-sparkles)"/>
+  <g clip-path="url(#bodyclip-demo-sparkles)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-sparkles)"/></g>
+  <g clip-path="url(#bodyclip-demo-sparkles)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-sparkles)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-sparkles)"/>
+  <g filter="url(#lift-demo-sparkles)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-sparkles" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g fill="#FACC15" filter="url(#show-prop-sparkles)">
+    <path d="M 134 152 L 138 164 L 150 168 L 138 172 L 134 184 L 130 172 L 118 168 L 130 164 Z"/>
+    <path d="M 382 184 L 385 193 L 394 196 L 385 199 L 382 208 L 379 199 L 370 196 L 379 193 Z"/>
+    <path d="M 114 256 L 116 263 L 123 265 L 116 267 L 114 274 L 112 267 L 105 265 L 112 263 Z" fill="#FDE68A"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Golden Paper Sparkles</strong><span>front · none · natural, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-snowflakes" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-snowflakes" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-snowflakes"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-snowflakes)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-snowflakes)"/>
+  <g clip-path="url(#bodyclip-demo-snowflakes)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-snowflakes)"/></g>
+  <g clip-path="url(#bodyclip-demo-snowflakes)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-snowflakes)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-snowflakes)"/>
+  <g filter="url(#lift-demo-snowflakes)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-snowflakes" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g stroke="#E2EFFA" stroke-width="3.5" stroke-linecap="round" filter="url(#show-prop-snowflakes)">
+    <g transform="translate(132 162)"><line x1="-12" y1="0" x2="12" y2="0"/><line x1="0" y1="-12" x2="0" y2="12"/><line x1="-8" y1="-8" x2="8" y2="8"/><line x1="-8" y1="8" x2="8" y2="-8"/></g>
+    <g transform="translate(384 182)"><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/><line x1="-7" y1="-7" x2="7" y2="7"/><line x1="-7" y1="7" x2="7" y2="-7"/></g>
+    <g transform="translate(114 274)"><line x1="-8" y1="0" x2="8" y2="0"/><line x1="0" y1="-8" x2="0" y2="8"/></g>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Paper Snowflakes</strong><span>front · none · snow, cold</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-raindrops" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-raindrops" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-raindrops"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-raindrops)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-raindrops)"/>
+  <g clip-path="url(#bodyclip-demo-raindrops)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-raindrops)"/></g>
+  <g clip-path="url(#bodyclip-demo-raindrops)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-raindrops)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-raindrops)"/>
+  <g filter="url(#lift-demo-raindrops)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-raindrops" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g fill="#60A5FA" filter="url(#show-prop-raindrops)">
+    <path d="M 128 148 Q 138 164 128 172 Q 118 164 128 148 Z"/>
+    <path d="M 382 166 Q 391 180 382 188 Q 373 180 382 166 Z"/>
+    <path d="M 110 236 Q 118 248 110 255 Q 102 248 110 236 Z"/>
+    <path d="M 398 248 Q 406 260 398 267 Q 390 260 398 248 Z"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Paper Raindrops</strong><span>front · none · rain, storm</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-butterfly" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-butterfly" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-butterfly"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-butterfly)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-butterfly)"/>
+  <g clip-path="url(#bodyclip-demo-butterfly)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-butterfly)"/></g>
+  <g clip-path="url(#bodyclip-demo-butterfly)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-butterfly)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-butterfly)"/>
+  <g filter="url(#lift-demo-butterfly)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-butterfly" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(114 182) rotate(-14)" filter="url(#show-prop-butterfly)">
+    <ellipse cx="-10" cy="-6" rx="13" ry="10" fill="#F59E0B"/>
+    <ellipse cx="10" cy="-6" rx="13" ry="10" fill="#FBBF24"/>
+    <ellipse cx="-8" cy="8" rx="9" ry="7" fill="#EA580C"/>
+    <ellipse cx="8" cy="8" rx="9" ry="7" fill="#F97316"/>
+    <rect x="-2" y="-12" width="4" height="26" rx="2" fill="#24201E"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Fluttering Butterfly</strong><span>front · none · natural, spring, summer</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-scarf" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-scarf" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-scarf"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-scarf)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-scarf)"/>
+  <g clip-path="url(#bodyclip-demo-scarf)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-scarf)"/></g>
+  <g clip-path="url(#bodyclip-demo-scarf)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-scarf)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-scarf)"/>
+  <g filter="url(#lift-demo-scarf)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-scarf" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-scarf)">
+    <path d="M 192 268 Q 244 290 302 266 L 296 286 Q 244 308 190 286 Z" fill="#D9382E"/>
+    <path d="M 212 276 L 222 278 L 220 293 L 210 291 Z" fill="#F5C451"/>
+    <path d="M 248 282 L 258 282 L 258 297 L 248 297 Z" fill="#F5C451"/>
+    <path d="M 196 282 L 178 334 L 200 338 L 214 288 Z" fill="#B82920"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Striped Paper Scarf</strong><span>front · neck · cold, snow, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-bowtie" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-bowtie" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-bowtie"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-bowtie)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-bowtie)"/>
+  <g clip-path="url(#bodyclip-demo-bowtie)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-bowtie)"/></g>
+  <g clip-path="url(#bodyclip-demo-bowtie)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-bowtie)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-bowtie)"/>
+  <g filter="url(#lift-demo-bowtie)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-bowtie" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(206 276)" filter="url(#show-prop-bowtie)">
+    <polygon points="0,0 -22,-13 -22,13" fill="#2E7D52"/>
+    <polygon points="0,0 22,-13 22,13" fill="#3B9B67"/>
+    <rect x="-6" y="-7" width="12" height="14" rx="4" fill="#1F5C3B"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Emerald Bowtie</strong><span>front · neck · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-bandana" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-bandana" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-bandana"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-bandana)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-bandana)"/>
+  <g clip-path="url(#bodyclip-demo-bandana)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-bandana)"/></g>
+  <g clip-path="url(#bodyclip-demo-bandana)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-bandana)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-bandana)"/>
+  <g filter="url(#lift-demo-bandana)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-bandana" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-bandana)">
+    <path d="M 192 268 Q 238 286 284 268 L 224 328 Z" fill="#C9342B"/>
+    <circle cx="222" cy="292" r="3" fill="#F4EFE6"/>
+    <circle cx="236" cy="286" r="2.5" fill="#F4EFE6"/>
+    <circle cx="212" cy="282" r="2.5" fill="#F4EFE6"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Cowboy Bandana</strong><span>front · neck · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-necktie" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-necktie" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-necktie"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-necktie)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-necktie)"/>
+  <g clip-path="url(#bodyclip-demo-necktie)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-necktie)"/></g>
+  <g clip-path="url(#bodyclip-demo-necktie)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-necktie)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-necktie)"/>
+  <g filter="url(#lift-demo-necktie)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-necktie" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-necktie)">
+    <polygon points="204,274 220,274 216,288 208,288" fill="#1E3A5F"/>
+    <polygon points="208,286 216,286 222,342 212,354 202,342" fill="#264C7C"/>
+    <path d="M 206 306 L 218 302 M 204 324 L 220 320" stroke="#EAB308" stroke-width="4"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Striped Necktie</strong><span>front · neck · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-beanie" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-beanie" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-beanie"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-beanie)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-beanie)"/>
+  <g clip-path="url(#bodyclip-demo-beanie)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-beanie)"/></g>
+  <g clip-path="url(#bodyclip-demo-beanie)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-beanie)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-beanie)"/>
+  <g filter="url(#lift-demo-beanie)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-beanie" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-beanie)">
+    <circle cx="256" cy="138" r="10" fill="#F4EFE6"/>
+    <path d="M 208 186 C 212 146, 292 142, 300 184 Z" fill="#2563EB"/>
+    <rect x="204" y="178" width="100" height="17" rx="8" fill="#EAB308"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Pom-Pom Beanie</strong><span>front · crown · cold, snow, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-beret" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-beret" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-beret"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-beret)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-beret)"/>
+  <g clip-path="url(#bodyclip-demo-beret)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-beret)"/></g>
+  <g clip-path="url(#bodyclip-demo-beret)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-beret)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-beret)"/>
+  <g filter="url(#lift-demo-beret)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-beret" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-beret)">
+    <path d="M 198 176 C 204 142, 286 136, 306 168 C 312 178, 294 186, 250 184 C 218 184, 196 184, 198 176 Z" fill="#8B2635"/>
+    <path d="M 250 144 L 256 132" stroke="#5E1722" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Artist Beret</strong><span>front · crown · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-umbrella" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-umbrella" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-umbrella"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-umbrella)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-umbrella)"/>
+  <g clip-path="url(#bodyclip-demo-umbrella)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-umbrella)"/></g>
+  <g clip-path="url(#bodyclip-demo-umbrella)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-umbrella)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-umbrella)"/>
+  <g filter="url(#lift-demo-umbrella)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-umbrella" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-umbrella)">
+    <line x1="262" y1="112" x2="262" y2="262" stroke="#5A4636" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 164 134 C 174 74, 350 74, 360 134 Q 312 118 262 134 Q 212 118 164 134 Z" fill="#E03C31"/>
+    <path d="M 224 128 C 232 82, 292 82, 300 128 Q 262 118 224 128 Z" fill="#F4EFE6"/>
+    <circle cx="136" cy="170" r="4" fill="#60A5FA"/>
+    <circle cx="384" cy="186" r="4" fill="#60A5FA"/>
+    <circle cx="150" cy="212" r="3.5" fill="#60A5FA"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Rain Umbrella</strong><span>front · crown · rain, storm</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-top-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-top-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-top-hat"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-top-hat)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-top-hat)"/>
+  <g clip-path="url(#bodyclip-demo-top-hat)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-top-hat)"/></g>
+  <g clip-path="url(#bodyclip-demo-top-hat)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-top-hat)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-top-hat)"/>
+  <g filter="url(#lift-demo-top-hat)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-top-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-top-hat)">
+    <rect x="218" y="106" width="72" height="68" rx="6" fill="#23262A"/>
+    <rect x="218" y="156" width="72" height="12" fill="#C9342B"/>
+    <rect x="196" y="168" width="116" height="12" rx="6" fill="#1A1D21"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Dapper Top Hat</strong><span>front · crown · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-crown" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-crown" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-crown"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-crown)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-crown)"/>
+  <g clip-path="url(#bodyclip-demo-crown)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-crown)"/></g>
+  <g clip-path="url(#bodyclip-demo-crown)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-crown)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-crown)"/>
+  <g filter="url(#lift-demo-crown)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-crown" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-crown)">
+    <polygon points="214,178 218,134 238,154 254,126 270,154 290,134 294,178" fill="#EAB308"/>
+    <rect x="214" y="170" width="80" height="12" rx="4" fill="#CA8A04"/>
+    <circle cx="254" cy="162" r="5.5" fill="#D9382E"/>
+    <circle cx="232" cy="164" r="4" fill="#2563EB"/>
+    <circle cx="276" cy="164" r="4" fill="#2563EB"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Royal Gold Crown</strong><span>front · crown · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-sun-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-sun-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-sun-hat"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-sun-hat)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-sun-hat)"/>
+  <g clip-path="url(#bodyclip-demo-sun-hat)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-sun-hat)"/></g>
+  <g clip-path="url(#bodyclip-demo-sun-hat)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-sun-hat)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-sun-hat)"/>
+  <g filter="url(#lift-demo-sun-hat)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-sun-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-sun-hat)">
+    <ellipse cx="254" cy="176" rx="74" ry="13" fill="#E6C98C"/>
+    <path d="M 212 174 C 216 138, 292 138, 296 174 Z" fill="#D9B773"/>
+    <rect x="213" y="162" width="82" height="10" rx="3" fill="#2A8C82"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Straw Sun Hat</strong><span>front · crown · hot, clear, summer, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-santa-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-santa-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-santa-hat"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-santa-hat)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-santa-hat)"/>
+  <g clip-path="url(#bodyclip-demo-santa-hat)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-santa-hat)"/></g>
+  <g clip-path="url(#bodyclip-demo-santa-hat)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-santa-hat)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-santa-hat)"/>
+  <g filter="url(#lift-demo-santa-hat)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-santa-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-santa-hat)">
+    <path d="M 206 180 C 216 128, 286 122, 326 164 L 298 180 Z" fill="#D9382E"/>
+    <rect x="200" y="172" width="106" height="18" rx="9" fill="#F4EFE6"/>
+    <circle cx="328" cy="168" r="11" fill="#F4EFE6"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Festive Winter Hat</strong><span>front · crown · snow, cold, december</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-party-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-party-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-party-hat"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-party-hat)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-party-hat)"/>
+  <g clip-path="url(#bodyclip-demo-party-hat)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-party-hat)"/></g>
+  <g clip-path="url(#bodyclip-demo-party-hat)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-party-hat)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-party-hat)"/>
+  <g filter="url(#lift-demo-party-hat)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-party-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-party-hat)">
+    <polygon points="218,180 254,104 290,180" fill="#7C3AED"/>
+    <circle cx="254" cy="136" r="5" fill="#FACC15"/>
+    <circle cx="240" cy="160" r="5" fill="#F472B6"/>
+    <circle cx="268" cy="162" r="5" fill="#4ADE80"/>
+    <circle cx="254" cy="102" r="9" fill="#FACC15"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Polka-Dot Party Hat</strong><span>front · crown · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-wizard-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-wizard-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-wizard-hat"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-wizard-hat)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-wizard-hat)"/>
+  <g clip-path="url(#bodyclip-demo-wizard-hat)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-wizard-hat)"/></g>
+  <g clip-path="url(#bodyclip-demo-wizard-hat)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-wizard-hat)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-wizard-hat)"/>
+  <g filter="url(#lift-demo-wizard-hat)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-wizard-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-wizard-hat)">
+    <ellipse cx="254" cy="178" rx="68" ry="12" fill="#1E2952"/>
+    <path d="M 214 176 L 264 94 L 294 176 Z" fill="#2A3970"/>
+    <path d="M 254 134 L 257 142 L 265 144 L 257 146 L 254 154 L 251 146 L 243 144 L 251 142 Z" fill="#FACC15"/>
+    <circle cx="236" cy="162" r="3.5" fill="#FDE68A"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Starry Wizard Hat</strong><span>front · crown · night, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-baseball-cap" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-baseball-cap" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-baseball-cap"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-baseball-cap)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-baseball-cap)"/>
+  <g clip-path="url(#bodyclip-demo-baseball-cap)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-baseball-cap)"/></g>
+  <g clip-path="url(#bodyclip-demo-baseball-cap)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-baseball-cap)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-baseball-cap)"/>
+  <g filter="url(#lift-demo-baseball-cap)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-baseball-cap" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-baseball-cap)">
+    <path d="M 210 182 C 214 140, 294 140, 298 182 Z" fill="#2E6F4E"/>
+    <path d="M 214 176 Q 174 174 166 188 Q 196 190 236 184 Z" fill="#1E4D35"/>
+    <circle cx="254" cy="144" r="5" fill="#EAB308"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Forest Baseball Cap</strong><span>front · crown · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-flower-crown" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-flower-crown" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-flower-crown"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-flower-crown)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-flower-crown)"/>
+  <g clip-path="url(#bodyclip-demo-flower-crown)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-flower-crown)"/></g>
+  <g clip-path="url(#bodyclip-demo-flower-crown)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-flower-crown)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-flower-crown)"/>
+  <g filter="url(#lift-demo-flower-crown)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-flower-crown" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-flower-crown)">
+    <path d="M 206 180 Q 254 166 302 180" stroke="#3D6B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <circle cx="220" cy="174" r="9" fill="#F9A8D4"/><circle cx="220" cy="174" r="4" fill="#FACC15"/>
+    <circle cx="254" cy="168" r="10" fill="#F4EFE6"/><circle cx="254" cy="168" r="4.5" fill="#F59E0B"/>
+    <circle cx="288" cy="174" r="9" fill="#C4B5FD"/><circle cx="288" cy="174" r="4" fill="#FACC15"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Blossom Flower Crown</strong><span>front · crown · spring, summer, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-chef-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-chef-hat" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-chef-hat"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-chef-hat)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-chef-hat)"/>
+  <g clip-path="url(#bodyclip-demo-chef-hat)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-chef-hat)"/></g>
+  <g clip-path="url(#bodyclip-demo-chef-hat)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-chef-hat)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-chef-hat)"/>
+  <g filter="url(#lift-demo-chef-hat)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-chef-hat" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-chef-hat)">
+    <circle cx="226" cy="134" r="22" fill="#F4EFE6"/>
+    <circle cx="254" cy="124" r="24" fill="#FAF7F0"/>
+    <circle cx="282" cy="134" r="22" fill="#F4EFE6"/>
+    <rect x="216" y="148" width="76" height="32" rx="6" fill="#EAE2D3"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Baker Chef Toque</strong><span>front · crown · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-detective-cap" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-detective-cap" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-detective-cap"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-detective-cap)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-detective-cap)"/>
+  <g clip-path="url(#bodyclip-demo-detective-cap)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-detective-cap)"/></g>
+  <g clip-path="url(#bodyclip-demo-detective-cap)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-detective-cap)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-detective-cap)"/>
+  <g filter="url(#lift-demo-detective-cap)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-detective-cap" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-detective-cap)">
+    <path d="M 212 180 C 216 142, 292 142, 296 180 Z" fill="#8B7355"/>
+    <path d="M 216 176 L 178 186 L 218 186 Z" fill="#6E5A42"/>
+    <path d="M 292 176 L 328 186 L 290 186 Z" fill="#6E5A42"/>
+    <circle cx="254" cy="146" r="5" fill="#4F3F2E"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Tweed Detective Cap</strong><span>front · crown · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-sunglasses" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-sunglasses" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-sunglasses"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-sunglasses)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-sunglasses)"/>
+  <g clip-path="url(#bodyclip-demo-sunglasses)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-sunglasses)"/></g>
+  <g clip-path="url(#bodyclip-demo-sunglasses)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-sunglasses)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-sunglasses)"/>
+  <g filter="url(#lift-demo-sunglasses)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-sunglasses" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-sunglasses)">
+    <rect x="210" y="222" width="34" height="20" rx="6" fill="#18181B"/>
+    <path d="M 216 226 L 226 226 L 220 238 L 214 238 Z" fill="#38BDF8" opacity="0.45"/>
+    <line x1="244" y1="229" x2="274" y2="225" stroke="#18181B" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Paper Shades</strong><span>front · eye · hot, clear, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-monocle" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-monocle" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-monocle"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-monocle)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-monocle)"/>
+  <g clip-path="url(#bodyclip-demo-monocle)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-monocle)"/></g>
+  <g clip-path="url(#bodyclip-demo-monocle)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-monocle)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-monocle)"/>
+  <g filter="url(#lift-demo-monocle)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-monocle" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-monocle)">
+    <circle cx="228" cy="232" r="15" fill="#38BDF8" fill-opacity="0.18" stroke="#D4A024" stroke-width="4"/>
+    <path d="M 241 241 Q 252 266 244 294" stroke="#D4A024" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Brass Monocle</strong><span>front · eye · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-round-glasses" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-round-glasses" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-round-glasses"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-round-glasses)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-round-glasses)"/>
+  <g clip-path="url(#bodyclip-demo-round-glasses)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-round-glasses)"/></g>
+  <g clip-path="url(#bodyclip-demo-round-glasses)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-round-glasses)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-round-glasses)"/>
+  <g filter="url(#lift-demo-round-glasses)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-round-glasses" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#show-prop-round-glasses)">
+    <circle cx="228" cy="232" r="15" fill="#F4EFE6" fill-opacity="0.16" stroke="#5A391E" stroke-width="4.5"/>
+    <line x1="243" y1="230" x2="274" y2="226" stroke="#5A391E" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Scholar Round Specs</strong><span>front · eye · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-coffee" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-coffee" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-coffee"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-coffee)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-coffee)"/>
+  <g clip-path="url(#bodyclip-demo-coffee)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-coffee)"/></g>
+  <g clip-path="url(#bodyclip-demo-coffee)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-coffee)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-coffee)"/>
+  <g filter="url(#lift-demo-coffee)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-coffee" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(132 368)" filter="url(#show-prop-coffee)">
+    <path d="M 10 -6 Q 6 -16 12 -24" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 22 -8 Q 18 -18 24 -26" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <rect x="0" y="0" width="32" height="36" rx="6" fill="#F4EFE6"/>
+    <path d="M 32 7 C 44 7, 44 26, 32 26" stroke="#F4EFE6" stroke-width="5" fill="none"/>
+    <rect x="4" y="10" width="24" height="10" rx="2" fill="#D97736"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Morning Coffee Mug</strong><span>front · feet · morning, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-book" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-book" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-book"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-book)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-book)"/>
+  <g clip-path="url(#bodyclip-demo-book)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-book)"/></g>
+  <g clip-path="url(#bodyclip-demo-book)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-book)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-book)"/>
+  <g filter="url(#lift-demo-book)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-book" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(116 376)" filter="url(#show-prop-book)">
+    <path d="M 0 12 Q 16 4 30 12 L 30 34 Q 16 26 0 34 Z" fill="#F4EFE6"/>
+    <path d="M 30 12 Q 44 4 60 12 L 60 34 Q 44 26 30 34 Z" fill="#EAE2D3"/>
+    <path d="M -3 14 L 30 36 L 63 14 L 63 38 L 30 40 L -3 38 Z" fill="#2E6F4E" opacity="0.9"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Field Guide Book</strong><span>front · feet · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-lantern" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-lantern" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-lantern"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-lantern)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-lantern)"/>
+  <g clip-path="url(#bodyclip-demo-lantern)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-lantern)"/></g>
+  <g clip-path="url(#bodyclip-demo-lantern)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-lantern)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-lantern)"/>
+  <g filter="url(#lift-demo-lantern)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-lantern" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(118 352)" filter="url(#show-prop-lantern)">
+    <path d="M 14 0 C 14 -10, 30 -10, 30 0" stroke="#B8862B" stroke-width="3.5" fill="none"/>
+    <rect x="10" y="0" width="24" height="8" rx="3" fill="#B8862B"/>
+    <rect x="12" y="8" width="20" height="32" rx="4" fill="#FDE047" opacity="0.9"/>
+    <rect x="8" y="40" width="28" height="8" rx="3" fill="#9A6E1F"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Warm Brass Lantern</strong><span>front · feet · night, evening, fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-binoculars" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-binoculars" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-binoculars"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-binoculars)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-binoculars)"/>
+  <g clip-path="url(#bodyclip-demo-binoculars)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-binoculars)"/></g>
+  <g clip-path="url(#bodyclip-demo-binoculars)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-binoculars)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-binoculars)"/>
+  <g filter="url(#lift-demo-binoculars)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-binoculars" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(116 378)" filter="url(#show-prop-binoculars)">
+    <rect x="4" y="6" width="16" height="28" rx="5" fill="#2A2E33"/>
+    <rect x="26" y="6" width="16" height="28" rx="5" fill="#2A2E33"/>
+    <rect x="18" y="14" width="10" height="8" fill="#475569"/>
+    <circle cx="12" cy="30" r="6" fill="#38BDF8" opacity="0.7"/>
+    <circle cx="34" cy="30" r="6" fill="#38BDF8" opacity="0.7"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Birdwatcher Binoculars</strong><span>front · feet · fun</span></div></div><div class="card"><div class="stage"><div class="bird-layer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><filter id="drop-demo-pumpkin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-demo-pumpkin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.26"/></filter><clipPath id="bodyclip-demo-pumpkin"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath></defs><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-demo-pumpkin)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-demo-pumpkin)"/>
+  <g clip-path="url(#bodyclip-demo-pumpkin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-demo-pumpkin)"/></g>
+  <g clip-path="url(#bodyclip-demo-pumpkin)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-demo-pumpkin)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-demo-pumpkin)"/>
+  <g filter="url(#lift-demo-pumpkin)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/></svg></div><div class="show-layer front"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="show-prop-pumpkin" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g transform="translate(116 372)" filter="url(#show-prop-pumpkin)">
+    <path d="M 24 6 Q 26 -4 32 -2" stroke="#3D6B4A" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <ellipse cx="14" cy="24" rx="12" ry="18" fill="#D95F18"/>
+    <ellipse cx="34" cy="24" rx="12" ry="18" fill="#D95F18"/>
+    <ellipse cx="24" cy="24" rx="13" ry="19" fill="#EA721C"/>
+  </g>
+</svg>
+</div></div><div class="meta"><strong>Autumn Pumpkin</strong><span>front · feet · autumn, october</span></div></div></div>
+  <script>
+    const modes = ['fun', 'natural', 'off'];
+    let mi = 0;
+    function cycleProps() {
+      mi = (mi + 1) % modes.length;
+      const m = modes[mi];
+      document.body.classList.remove('props-fun', 'props-natural');
+      if (m !== 'off') document.body.classList.add('props-' + m);
+      document.getElementById('props-btn').textContent = 'Props: ' + m.charAt(0).toUpperCase() + m.slice(1);
+    }
+  </script>
 </body>
 </html>

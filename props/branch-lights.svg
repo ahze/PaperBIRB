@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-lights" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-lights)"/>
+  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-lights)"/>
+  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-lights)"/>
+  <path d="M 94 436 Q 152 464 214 432 Q 282 466 346 432 Q 388 456 422 434" stroke="#2D3338" stroke-width="3" fill="none"/>
+  <g filter="url(#prop-branch-lights)">
+    <circle cx="148" cy="450" r="6.5" fill="#FDE047"/>
+    <circle cx="212" cy="436" r="6.5" fill="#F87171"/>
+    <circle cx="278" cy="450" r="6.5" fill="#60A5FA"/>
+    <circle cx="344" cy="436" r="6.5" fill="#4ADE80"/>
+    <circle cx="394" cy="444" r="6.5" fill="#FDBA74"/>
+  </g>
+</svg>

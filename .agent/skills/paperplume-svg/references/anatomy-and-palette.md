@@ -1,4 +1,4 @@
-# PaperPlume Species Archetypes & Dyed-Cardstock Palettes
+# PaperPlume Species Archetypes, Anchor Grid & Dyed-Cardstock Palettes
 
 ## Canonical Body Archetypes (`512x512` viewBox, facing left)
 
@@ -13,9 +13,24 @@
 | `owl` | Broad rounded nocturnal torso, prominent facial disc, large amber eyes, hooked bill | Barred Owl, Eastern Screech-Owl | `0.76` – `0.84` |
 | `hummingbird` | Compact upright jewel body, swept wing, long needle bill | Ruby-throated Hummingbird | `0.36` – `0.40` |
 
+## Canonical Prop Anchor Grid (`512x512` coordinates)
+
+Props in `props/<slug>.svg` are drawn relative to the canonical `songbird` anchors below. Consuming apps translate each prop by `species.anchors[anchor] - canonical_anchors[anchor]`.
+
+| Archetype | `crown` | `eye` | `neck` | `feet` | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Canonical (`songbird`)** | `[254, 168]` | `[228, 232]` | `[246, 276]` | `[265, 416]` | Baseline prop reference |
+| `crested` | `[256, 138]` | `[228, 232]` | `[248, 278]` | `[265, 416]` | Raised crown clears pointed crest |
+| `wren` | `[252, 188]` | `[228, 232]` | `[244, 278]` | `[265, 416]` | Compact lower crown |
+| `woodpecker` | `[248, 148]` | `[232, 208]` | `[246, 258]` | `[265, 416]` | Upright head & higher eye |
+| `crow` | `[242, 162]` | `[228, 232]` | `[246, 276]` | `[265, 416]` | Slightly forward crown |
+| `dove` | `[236, 176]` | `[228, 232]` | `[240, 278]` | `[265, 416]` | Smaller forward head |
+| `owl` | `[256, 138]` | `[254, 210]` | `[254, 272]` | `[256, 424]` | Broad head, lower feet |
+
 ## Dyed-Cardstock Color Rules
 - **Reds / Rusts:** `#E03C31` (cardinal), `#B82920` (deep crimson), `#D96636` (robin brick), `#D4423C` (finch rose)
 - **Blues / Slates:** `#3B7DD8` (jay blue), `#2563EB` (bluebird), `#4E565E` (junco slate), `#8C98A3` (titmouse gray)
 - **Yellows / Golds:** `#EAB308` (goldfinch), `#F29E0B` (cardinal beak), `#E8B778` (warm buff)
 - **Browns / Taupes:** `#B35D2E` (wren cinnamon), `#A68F7B` (dove fawn), `#8C6239` (owl umber)
+- **Prop Accents:** `#6D5543` (branch bark), `#4D7C5A` / `#3D6B4A` (foliage), `#4ADE80` (music notes), `#8B2635` (beret burgundy), `#F472B6` (blossom)
 - **Neutrals (never pure black/white):** `#1D1A18` / `#25292E` (charcoal cardstock), `#F4EFE6` / `#EFE6D5` (warm cream cardstock)

@@ -1,5 +1,23 @@
 {
   "license": "MIT",
+  "canonical_anchors": {
+    "crown": [
+      254,
+      168
+    ],
+    "eye": [
+      228,
+      232
+    ],
+    "neck": [
+      246,
+      276
+    ],
+    "feet": [
+      265,
+      416
+    ]
+  },
   "species": [
     {
       "slug": "northern-cardinal",
@@ -8,6 +26,24 @@
       "ebird_code": "norcar",
       "archetype": "crested",
       "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          248,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/northern-cardinal.svg",
       "license": "MIT"
     },
@@ -18,6 +54,24 @@
       "ebird_code": "amerob",
       "archetype": "songbird",
       "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/american-robin.svg",
       "license": "MIT"
     },
@@ -28,6 +82,24 @@
       "ebird_code": "blujay",
       "archetype": "crested",
       "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          248,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/blue-jay.svg",
       "license": "MIT"
     },
@@ -38,6 +110,24 @@
       "ebird_code": "daejun",
       "archetype": "songbird",
       "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/dark-eyed-junco.svg",
       "license": "MIT"
     },
@@ -48,6 +138,24 @@
       "ebird_code": "houfin",
       "archetype": "songbird",
       "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/house-finch.svg",
       "license": "MIT"
     },
@@ -58,6 +166,24 @@
       "ebird_code": "carwre",
       "archetype": "wren",
       "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          252,
+          188
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          244,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/carolina-wren.svg",
       "license": "MIT"
     },
@@ -68,6 +194,24 @@
       "ebird_code": "tuftit",
       "archetype": "crested",
       "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          248,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/tufted-titmouse.svg",
       "license": "MIT"
     },
@@ -78,6 +222,24 @@
       "ebird_code": "amecro",
       "archetype": "crow",
       "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          242,
+          162
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/american-crow.svg",
       "license": "MIT"
     },
@@ -88,6 +250,24 @@
       "ebird_code": "carchi",
       "archetype": "songbird",
       "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/carolina-chickadee.svg",
       "license": "MIT"
     },
@@ -98,6 +278,24 @@
       "ebird_code": "easblu",
       "archetype": "songbird",
       "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/eastern-bluebird.svg",
       "license": "MIT"
     },
@@ -108,6 +306,24 @@
       "ebird_code": "amegfi",
       "archetype": "songbird",
       "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/american-goldfinch.svg",
       "license": "MIT"
     },
@@ -118,6 +334,24 @@
       "ebird_code": "dowwoo",
       "archetype": "woodpecker",
       "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/downy-woodpecker.svg",
       "license": "MIT"
     },
@@ -128,6 +362,24 @@
       "ebird_code": "rebwoo",
       "archetype": "woodpecker",
       "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/red-bellied-woodpecker.svg",
       "license": "MIT"
     },
@@ -138,6 +390,24 @@
       "ebird_code": "moudov",
       "archetype": "dove",
       "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/mourning-dove.svg",
       "license": "MIT"
     },
@@ -148,6 +418,24 @@
       "ebird_code": "whbnut",
       "archetype": "songbird",
       "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
       "file": "birds/white-breasted-nuthatch.svg",
       "license": "MIT"
     },
@@ -158,7 +446,543 @@
       "ebird_code": "brdowl",
       "archetype": "owl",
       "relative_scale": 0.8,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          254,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
       "file": "birds/barred-owl.svg",
+      "license": "MIT"
+    }
+  ],
+  "props": [
+    {
+      "slug": "branch-twig",
+      "name": "Leafy Perch Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural"
+      ],
+      "file": "props/branch-twig.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-berries",
+      "name": "Winter Berries Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "cold"
+      ],
+      "file": "props/branch-berries.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-acorn",
+      "name": "Oak Acorn Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "autumn"
+      ],
+      "file": "props/branch-acorn.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-blossom",
+      "name": "Spring Blossom Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "spring"
+      ],
+      "file": "props/branch-blossom.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-pinecone",
+      "name": "Pinecone & Needles Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "cold",
+        "winter"
+      ],
+      "file": "props/branch-pinecone.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-autumn",
+      "name": "Autumn Maple Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "autumn"
+      ],
+      "file": "props/branch-autumn.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-sunflower",
+      "name": "Sunflower Perch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "summer",
+        "hot"
+      ],
+      "file": "props/branch-sunflower.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-snow",
+      "name": "Snow-Dusted Branch",
+      "layer": "back",
+      "category": "weather",
+      "anchor": "feet",
+      "triggers": [
+        "snow",
+        "cold"
+      ],
+      "file": "props/branch-snow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-mushroom",
+      "name": "Forest Toadstool Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "rain"
+      ],
+      "file": "props/branch-mushroom.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-lights",
+      "name": "Fairy Lights Branch",
+      "layer": "back",
+      "category": "fun",
+      "anchor": "feet",
+      "triggers": [
+        "night",
+        "evening",
+        "fun"
+      ],
+      "file": "props/branch-lights.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "music-notes",
+      "name": "Singing Notes",
+      "layer": "front",
+      "category": "natural",
+      "anchor": "none",
+      "triggers": [
+        "natural"
+      ],
+      "file": "props/music-notes.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sparkles",
+      "name": "Golden Paper Sparkles",
+      "layer": "front",
+      "category": "natural",
+      "anchor": "none",
+      "triggers": [
+        "natural",
+        "fun"
+      ],
+      "file": "props/sparkles.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "snowflakes",
+      "name": "Paper Snowflakes",
+      "layer": "front",
+      "category": "weather",
+      "anchor": "none",
+      "triggers": [
+        "snow",
+        "cold"
+      ],
+      "file": "props/snowflakes.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "raindrops",
+      "name": "Paper Raindrops",
+      "layer": "front",
+      "category": "weather",
+      "anchor": "none",
+      "triggers": [
+        "rain",
+        "storm"
+      ],
+      "file": "props/raindrops.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "butterfly",
+      "name": "Fluttering Butterfly",
+      "layer": "front",
+      "category": "natural",
+      "anchor": "none",
+      "triggers": [
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/butterfly.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scarf",
+      "name": "Striped Paper Scarf",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "neck",
+      "triggers": [
+        "cold",
+        "snow",
+        "fun"
+      ],
+      "file": "props/scarf.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bowtie",
+      "name": "Emerald Bowtie",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "neck",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/bowtie.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bandana",
+      "name": "Cowboy Bandana",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "neck",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/bandana.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "necktie",
+      "name": "Striped Necktie",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "neck",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/necktie.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "beanie",
+      "name": "Pom-Pom Beanie",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "cold",
+        "snow",
+        "fun"
+      ],
+      "file": "props/beanie.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "beret",
+      "name": "Artist Beret",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/beret.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "umbrella",
+      "name": "Rain Umbrella",
+      "layer": "front",
+      "category": "weather",
+      "anchor": "crown",
+      "triggers": [
+        "rain",
+        "storm"
+      ],
+      "file": "props/umbrella.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "top-hat",
+      "name": "Dapper Top Hat",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/top-hat.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "crown",
+      "name": "Royal Gold Crown",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/crown.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sun-hat",
+      "name": "Straw Sun Hat",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "hot",
+        "clear",
+        "summer",
+        "fun"
+      ],
+      "file": "props/sun-hat.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "santa-hat",
+      "name": "Festive Winter Hat",
+      "layer": "front",
+      "category": "seasonal",
+      "anchor": "crown",
+      "triggers": [
+        "snow",
+        "cold",
+        "december"
+      ],
+      "file": "props/santa-hat.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "party-hat",
+      "name": "Polka-Dot Party Hat",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/party-hat.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wizard-hat",
+      "name": "Starry Wizard Hat",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "night",
+        "fun"
+      ],
+      "file": "props/wizard-hat.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "baseball-cap",
+      "name": "Forest Baseball Cap",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/baseball-cap.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "flower-crown",
+      "name": "Blossom Flower Crown",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "spring",
+        "summer",
+        "fun"
+      ],
+      "file": "props/flower-crown.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "chef-hat",
+      "name": "Baker Chef Toque",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/chef-hat.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "detective-cap",
+      "name": "Tweed Detective Cap",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "crown",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/detective-cap.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sunglasses",
+      "name": "Paper Shades",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "eye",
+      "triggers": [
+        "hot",
+        "clear",
+        "fun"
+      ],
+      "file": "props/sunglasses.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "monocle",
+      "name": "Brass Monocle",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "eye",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/monocle.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "round-glasses",
+      "name": "Scholar Round Specs",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "eye",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/round-glasses.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "coffee",
+      "name": "Morning Coffee Mug",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "feet",
+      "triggers": [
+        "morning",
+        "fun"
+      ],
+      "file": "props/coffee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "book",
+      "name": "Field Guide Book",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "feet",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/book.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lantern",
+      "name": "Warm Brass Lantern",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "feet",
+      "triggers": [
+        "night",
+        "evening",
+        "fun"
+      ],
+      "file": "props/lantern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "binoculars",
+      "name": "Birdwatcher Binoculars",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "feet",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/binoculars.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pumpkin",
+      "name": "Autumn Pumpkin",
+      "layer": "front",
+      "category": "seasonal",
+      "anchor": "feet",
+      "triggers": [
+        "autumn",
+        "october"
+      ],
+      "file": "props/pumpkin.svg",
       "license": "MIT"
     }
   ]

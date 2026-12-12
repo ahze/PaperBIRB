@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-necktie" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-necktie)">
+    <polygon points="204,274 220,274 216,288 208,288" fill="#1E3A5F"/>
+    <polygon points="208,286 216,286 222,342 212,354 202,342" fill="#264C7C"/>
+    <path d="M 206 306 L 218 302 M 204 324 L 220 320" stroke="#EAB308" stroke-width="4"/>
+  </g>
+</svg>
