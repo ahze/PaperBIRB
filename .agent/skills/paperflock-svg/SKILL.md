@@ -1,12 +1,12 @@
 ---
-name: paperplume-svg
-description: Generates borderless, stacked construction-paper SVG bird illustrations and composable cut-paper props for PaperPlume on a 512x512 canvas. Use when adding new bird species, adding cut-paper props, refining body archetypes, or batch-generating backyard bird sets.
+name: paperflock-svg
+description: Generates borderless, stacked construction-paper SVG bird illustrations and composable cut-paper props for PaperFlock on a 512x512 canvas. Use when adding new bird species, adding cut-paper props, refining body archetypes, or batch-generating backyard bird sets.
 ---
 
-# PaperPlume Stacked-Paper SVG Skill
+# PaperFlock Stacked-Paper SVG Skill
 
 ## When to Use
-Use this skill whenever adding, refining, or batch-generating bird illustrations or cut-paper props in `paperplume`.
+Use this skill whenever adding, refining, or batch-generating bird illustrations or cut-paper props in `paperflock`.
 
 ## Adding Birds
 1. **Read References First:** Load `references/anatomy-and-palette.md` to pick the matching body archetype, canonical anchor coordinates, relative scale, beak/tail proportions, and dyed-cardstock palette.

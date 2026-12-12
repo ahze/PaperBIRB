@@ -1,7 +1,7 @@
-# PaperPlume — Agent & Asset Generation Rules
+# PaperFlock — Agent & Asset Generation Rules
 
 ## Goal
-Generate clean, deterministic, valid SVG (`512x512`, `viewBox="0 0 512 512"`) bird illustrations and composable cut-paper props for **PaperPlume** using the established stacked construction-paper aesthetic.
+Generate clean, deterministic, valid SVG (`512x512`, `viewBox="0 0 512 512"`) bird illustrations and composable cut-paper props for **PaperFlock** using the established stacked construction-paper aesthetic.
 
 ## Core House Style Invariants
 1. **Borderless & Transparent Canonical Canvas:**
@@ -34,4 +34,4 @@ Generate clean, deterministic, valid SVG (`512x512`, `viewBox="0 0 512 512"`) bi
    - Keep files clean and inspectable (target 2–6 KB per species, 0.5–2 KB per prop).
    - Register every bird in `species.json` and every prop in `props.json`, then run `python3 scripts/build.py` to regenerate `birds/*.svg`, `props/*.svg`, `catalog.json`, and `preview/`.
    - **Exact BirdNET-Go / eBird Taxonomy:** Every `common_name`, `scientific_name`, and 6-letter `ebird_code` MUST match BirdNET-Go / eBird Clements taxonomy verbatim (never guess codes or use informal names; e.g., `Dark-eyed Junco` / `Junco hyemalis` / `daejun`).
-   - Before adding new birds or props, read `.agent/skills/paperplume-svg/SKILL.md` and `.agent/skills/paperplume-svg/references/anatomy-and-palette.md`.
+   - Before adding new birds or props, read `.agent/skills/paperflock-svg/SKILL.md` and `.agent/skills/paperflock-svg/references/anatomy-and-palette.md`.

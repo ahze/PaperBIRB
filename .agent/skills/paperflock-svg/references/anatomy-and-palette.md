@@ -1,4 +1,4 @@
-# PaperPlume Species Archetypes, Anchor Grid & Dyed-Cardstock Palettes
+# PaperFlock Species Archetypes, Anchor Grid & Dyed-Cardstock Palettes
 
 ## Canonical Body Archetypes (`512x512` viewBox, facing left)
 

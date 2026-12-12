@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PaperPlume stacked construction-paper SVG builder.
+"""PaperFlock stacked construction-paper SVG builder.
 
 Reads species.json and props.json and writes:
   - birds/<slug>.svg        (borderless transparent 512x512 stacked cardstock SVG)
@@ -845,7 +845,7 @@ def main() -> None:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>PaperPlume — Stacked Paper Bird Catalog ({len(catalog)} Species · {len(props_catalog)} Props)</title>
+<title>PaperFlock — Stacked Paper Bird Catalog ({len(catalog)} Species · {len(props_catalog)} Props)</title>
 <style>
   :root {{ --bg: #171d1b; --card: #212926; --stage: #262f2b; --text: #f3efe6; --muted: #9aa5a0; }}
   body.cream {{ --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }}
@@ -875,7 +875,7 @@ def main() -> None:
 <body class="props-fun">
   <header>
     <div>
-      <h1>PaperPlume</h1>
+      <h1>PaperFlock</h1>
       <p>{len(catalog)} borderless stacked-paper SVG birds · {len(props_catalog)} composable props · MIT License</p>
     </div>
     <div class="btns">
@@ -951,7 +951,7 @@ def main() -> None:
   <path d="M -10 385 Q 340 355 760 415 Q 1040 445 1290 360 L 1290 388 Q 1040 472 755 442 Q 340 382 -10 412 Z" fill="#3a2f27" filter="url(#branch-drop)"/>
   <path d="M -10 618 Q 420 578 860 638 Q 1120 662 1290 612 L 1290 640 Q 1120 688 855 664 Q 420 604 -10 644 Z" fill="#47382e" filter="url(#branch-drop)"/>
   {''.join(placed)}
-  <text x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="26" font-weight="700">PaperPlume — Backyard Shadowbox</text>
+  <text x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="26" font-weight="700">PaperFlock — Backyard Shadowbox</text>
   <text x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="18">10 species · borderless stacked-paper SVGs</text>
 </svg>
 """
@@ -959,7 +959,7 @@ def main() -> None:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>PaperPlume — 1280×800 Shadowbox Collage</title>
+<title>PaperFlock — 1280×800 Shadowbox Collage</title>
 <style>
   body {{ margin: 0; padding: 24px; background: #0d1110; color: #f3efe6; font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; gap: 14px; }}
   .frame {{ max-width: 1280px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 28px 80px rgba(0,0,0,0.7); border: 10px solid #1b1e1d; }}
@@ -968,7 +968,7 @@ def main() -> None:
 </style>
 </head>
 <body>
-  <div><strong>PaperPlume — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to 16-Bird Catalog</a></div>
+  <div><strong>PaperFlock — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to 16-Bird Catalog</a></div>
   <div class="frame">{collage_svg}</div>
 </body>
 </html>
