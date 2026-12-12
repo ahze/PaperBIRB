@@ -1,0 +1,21 @@
+# PaperPlume Species Archetypes & Dyed-Cardstock Palettes
+
+## Canonical Body Archetypes (`512x512` viewBox, facing left)
+
+| Archetype | Silhouette Character | Example Species | Typical `relative_scale` |
+| :--- | :--- | :--- | :--- |
+| `crested` | Plump breast, distinct pointed head crest, angled tail | Northern Cardinal, Blue Jay, Tufted Titmouse | `0.48` – `0.66` |
+| `songbird` | Classic rounded crown and breast, balanced tail | American Robin, Dark-eyed Junco, House Finch, Eastern Bluebird, Goldfinch, Chickadee | `0.44` – `0.62` |
+| `wren` | Compact plump body, **cocked-up tail**, slender slightly curved bill | Carolina Wren, House Wren | `0.42` – `0.45` |
+| `woodpecker` | Upright clinging torso, stiff braced tail, straight **chisel bill**, nape patch | Downy Woodpecker, Red-bellied Woodpecker | `0.48` – `0.60` |
+| `crow` | Sleeker corvid profile, sloped forehead, stout heavy bill, broad tail | American Crow, Fish Crow | `0.72` – `0.80` |
+| `dove` | Small rounded head, plump low-slung breast, long tapered tail | Mourning Dove | `0.62` – `0.66` |
+| `owl` | Broad rounded nocturnal torso, prominent facial disc, large amber eyes, hooked bill | Barred Owl, Eastern Screech-Owl | `0.76` – `0.84` |
+| `hummingbird` | Compact upright jewel body, swept wing, long needle bill | Ruby-throated Hummingbird | `0.36` – `0.40` |
+
+## Dyed-Cardstock Color Rules
+- **Reds / Rusts:** `#E03C31` (cardinal), `#B82920` (deep crimson), `#D96636` (robin brick), `#D4423C` (finch rose)
+- **Blues / Slates:** `#3B7DD8` (jay blue), `#2563EB` (bluebird), `#4E565E` (junco slate), `#8C98A3` (titmouse gray)
+- **Yellows / Golds:** `#EAB308` (goldfinch), `#F29E0B` (cardinal beak), `#E8B778` (warm buff)
+- **Browns / Taupes:** `#B35D2E` (wren cinnamon), `#A68F7B` (dove fawn), `#8C6239` (owl umber)
+- **Neutrals (never pure black/white):** `#1D1A18` / `#25292E` (charcoal cardstock), `#F4EFE6` / `#EFE6D5` (warm cream cardstock)

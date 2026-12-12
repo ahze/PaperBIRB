@@ -1,0 +1,165 @@
+{
+  "license": "MIT",
+  "species": [
+    {
+      "slug": "northern-cardinal",
+      "common_name": "Northern Cardinal",
+      "scientific_name": "Cardinalis cardinalis",
+      "ebird_code": "norcar",
+      "archetype": "crested",
+      "relative_scale": 0.62,
+      "file": "birds/northern-cardinal.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-robin",
+      "common_name": "American Robin",
+      "scientific_name": "Turdus migratorius",
+      "ebird_code": "amerob",
+      "archetype": "songbird",
+      "relative_scale": 0.64,
+      "file": "birds/american-robin.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "blue-jay",
+      "common_name": "Blue Jay",
+      "scientific_name": "Cyanocitta cristata",
+      "ebird_code": "blujay",
+      "archetype": "crested",
+      "relative_scale": 0.68,
+      "file": "birds/blue-jay.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "dark-eyed-junco",
+      "common_name": "Dark-eyed Junco",
+      "scientific_name": "Junco hyemalis",
+      "ebird_code": "daejun",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "file": "birds/dark-eyed-junco.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "house-finch",
+      "common_name": "House Finch",
+      "scientific_name": "Haemorhous mexicanus",
+      "ebird_code": "houfin",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "file": "birds/house-finch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "carolina-wren",
+      "common_name": "Carolina Wren",
+      "scientific_name": "Thryothorus ludovicianus",
+      "ebird_code": "carwre",
+      "archetype": "wren",
+      "relative_scale": 0.44,
+      "file": "birds/carolina-wren.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "tufted-titmouse",
+      "common_name": "Tufted Titmouse",
+      "scientific_name": "Baeolophus bicolor",
+      "ebird_code": "tuftit",
+      "archetype": "crested",
+      "relative_scale": 0.48,
+      "file": "birds/tufted-titmouse.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-crow",
+      "common_name": "American Crow",
+      "scientific_name": "Corvus brachyrhynchos",
+      "ebird_code": "amecro",
+      "archetype": "crow",
+      "relative_scale": 0.78,
+      "file": "birds/american-crow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "carolina-chickadee",
+      "common_name": "Carolina Chickadee",
+      "scientific_name": "Poecile carolinensis",
+      "ebird_code": "carchi",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "file": "birds/carolina-chickadee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "eastern-bluebird",
+      "common_name": "Eastern Bluebird",
+      "scientific_name": "Sialia sialis",
+      "ebird_code": "easblu",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "file": "birds/eastern-bluebird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-goldfinch",
+      "common_name": "American Goldfinch",
+      "scientific_name": "Spinus tristis",
+      "ebird_code": "amegfi",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "file": "birds/american-goldfinch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "downy-woodpecker",
+      "common_name": "Downy Woodpecker",
+      "scientific_name": "Dryobates pubescens",
+      "ebird_code": "dowwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.5,
+      "file": "birds/downy-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-bellied-woodpecker",
+      "common_name": "Red-bellied Woodpecker",
+      "scientific_name": "Melanerpes carolinus",
+      "ebird_code": "rebwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.6,
+      "file": "birds/red-bellied-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "mourning-dove",
+      "common_name": "Mourning Dove",
+      "scientific_name": "Zenaida macroura",
+      "ebird_code": "moudov",
+      "archetype": "dove",
+      "relative_scale": 0.64,
+      "file": "birds/mourning-dove.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-breasted-nuthatch",
+      "common_name": "White-breasted Nuthatch",
+      "scientific_name": "Sitta carolinensis",
+      "ebird_code": "whbnut",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "file": "birds/white-breasted-nuthatch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "barred-owl",
+      "common_name": "Barred Owl",
+      "scientific_name": "Strix varia",
+      "ebird_code": "brdowl",
+      "archetype": "owl",
+      "relative_scale": 0.8,
+      "file": "birds/barred-owl.svg",
+      "license": "MIT"
+    }
+  ]
+}

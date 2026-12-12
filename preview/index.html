@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PaperPlume — Stacked Paper Bird Catalog (16 Species)</title>
+<style>
+  :root { --bg: #171d1b; --card: #212926; --stage: #262f2b; --text: #f3efe6; --muted: #9aa5a0; }
+  body.cream { --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }
+  body { margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }
+  h1 { margin: 0; font-family: Georgia, serif; font-size: 34px; }
+  p { margin: 4px 0 0; color: var(--muted); }
+  .btns { display: flex; gap: 10px; }
+  button, a.btn { background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 15px; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: none; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid rgba(128,128,128,0.16); border-radius: 18px; padding: 14px; }
+  .stage { background: var(--stage); border-radius: 14px; padding: 8px; }
+  .stage svg { width: 100%; height: auto; display: block; }
+  .meta { margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }
+  .meta strong { font-family: Georgia, serif; font-size: 18px; }
+  .meta span { font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>PaperPlume</h1>
+      <p>16 borderless stacked-paper SVG birds · MIT License · ~2–4 KB each</p>
+    </div>
+    <div class="btns">
+      <button onclick="document.body.classList.toggle('cream')">Toggle Charcoal / Cream Paper</button>
+      <a class="btn" href="collage.html">View 1280×800 Shadowbox Collage →</a>
+    </div>
+  </header>
+  <div class="grid"><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-northern-cardinal" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-northern-cardinal" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-northern-cardinal">
+      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#C63127" filter="url(#drop-northern-cardinal)"/>
+  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#E03C31" filter="url(#drop-northern-cardinal)"/>
+  <g clip-path="url(#bodyclip-northern-cardinal)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#1D1A18" filter="url(#lift-northern-cardinal)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#B82920" filter="url(#lift-northern-cardinal)"/>
+  <g filter="url(#lift-northern-cardinal)"><polygon points="202,226 164,240 202,254" fill="#F29E0B"/><polygon points="202,226 164,240 202,240" fill="#FDE047" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Northern Cardinal</strong><span>Cardinalis cardinalis · crested · scale 0.62</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-american-robin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-american-robin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-american-robin">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3C4448" filter="url(#drop-american-robin)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#5A656B" filter="url(#drop-american-robin)"/>
+  <g clip-path="url(#bodyclip-american-robin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D96636" filter="url(#lift-american-robin)"/></g>
+  <g clip-path="url(#bodyclip-american-robin)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#2A2E30" filter="url(#lift-american-robin)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#464F54" filter="url(#lift-american-robin)"/>
+  <g filter="url(#lift-american-robin)"><polygon points="202,226 164,240 202,254" fill="#F5B82E"/><polygon points="202,226 164,240 202,240" fill="#FEF08A" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#F5EFE4"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>American Robin</strong><span>Turdus migratorius · songbird · scale 0.64</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-blue-jay" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-blue-jay" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-blue-jay">
+      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#234F8C" filter="url(#drop-blue-jay)"/>
+  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#3B7DD8" filter="url(#drop-blue-jay)"/>
+  <g clip-path="url(#bodyclip-blue-jay)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#ECE8E1" filter="url(#lift-blue-jay)"/></g>
+  <g clip-path="url(#bodyclip-blue-jay)"><ellipse cx="222" cy="242" rx="34" ry="30" fill="#F5EFE4"/><path d="M 206 270 Q 256 286 286 234" stroke="#1B1F24" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#265EA8" filter="url(#lift-blue-jay)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-blue-jay)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Blue Jay</strong><span>Cyanocitta cristata · crested · scale 0.68</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-dark-eyed-junco" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-dark-eyed-junco" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-dark-eyed-junco">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-dark-eyed-junco)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#4E565E" filter="url(#drop-dark-eyed-junco)"/>
+  <g clip-path="url(#bodyclip-dark-eyed-junco)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-dark-eyed-junco)"/></g>
+  <g clip-path="url(#bodyclip-dark-eyed-junco)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-dark-eyed-junco)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3F474F" filter="url(#lift-dark-eyed-junco)"/>
+  <g filter="url(#lift-dark-eyed-junco)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Dark-eyed Junco</strong><span>Junco hyemalis · songbird · scale 0.48</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-house-finch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-house-finch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-house-finch">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#6E5748" filter="url(#drop-house-finch)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E8470" filter="url(#drop-house-finch)"/>
+  <g clip-path="url(#bodyclip-house-finch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DFD5C5" filter="url(#lift-house-finch)"/></g>
+  <g clip-path="url(#bodyclip-house-finch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#D4423C" filter="url(#lift-house-finch)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7A6252" filter="url(#lift-house-finch)"/>
+  <g filter="url(#lift-house-finch)"><polygon points="202,226 164,240 202,254" fill="#736860"/><polygon points="202,226 164,240 202,240" fill="#A89F96" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>House Finch</strong><span>Haemorhous mexicanus · songbird · scale 0.48</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-carolina-wren" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-carolina-wren" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-carolina-wren">
+      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#9C4E24" filter="url(#drop-carolina-wren)"/>
+  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#B35D2E" filter="url(#drop-carolina-wren)"/>
+  <g clip-path="url(#bodyclip-carolina-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8B778" filter="url(#lift-carolina-wren)"/></g>
+  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-carolina-wren)"/>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F4720" filter="url(#lift-carolina-wren)"/>
+  <g filter="url(#lift-carolina-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#85756B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Carolina Wren</strong><span>Thryothorus ludovicianus · wren · scale 0.44</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-tufted-titmouse" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-tufted-titmouse" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-tufted-titmouse">
+      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#687480" filter="url(#drop-tufted-titmouse)"/>
+  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#8C98A3" filter="url(#drop-tufted-titmouse)"/>
+  <g clip-path="url(#bodyclip-tufted-titmouse)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFEAE0" filter="url(#lift-tufted-titmouse)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#717E8A" filter="url(#lift-tufted-titmouse)"/>
+  <g filter="url(#lift-tufted-titmouse)"><polygon points="202,226 164,240 202,254" fill="#2E3236"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Tufted Titmouse</strong><span>Baeolophus bicolor · crested · scale 0.48</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-american-crow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-american-crow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-american-crow">
+      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#171A1E" filter="url(#drop-american-crow)"/>
+  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#25292E" filter="url(#drop-american-crow)"/>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1B1E22" filter="url(#lift-american-crow)"/>
+  <g filter="url(#lift-american-crow)"><polygon points="198,224 144,238 198,252" fill="#181B1F"/><polygon points="198,224 144,238 198,238" fill="#475569" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>American Crow</strong><span>Corvus brachyrhynchos · crow · scale 0.78</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-carolina-chickadee" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-carolina-chickadee" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-carolina-chickadee">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#5D6468" filter="url(#drop-carolina-chickadee)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8B9396" filter="url(#drop-carolina-chickadee)"/>
+  <g clip-path="url(#bodyclip-carolina-chickadee)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFEAE0" filter="url(#lift-carolina-chickadee)"/></g>
+  <g clip-path="url(#bodyclip-carolina-chickadee)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2022" filter="url(#lift-carolina-chickadee)"/></g>
+  <g clip-path="url(#bodyclip-carolina-chickadee)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-carolina-chickadee)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#6D7578" filter="url(#lift-carolina-chickadee)"/>
+  <g filter="url(#lift-carolina-chickadee)"><polygon points="202,226 164,240 202,254" fill="#252729"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Carolina Chickadee</strong><span>Poecile carolinensis · songbird · scale 0.42</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-eastern-bluebird" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-eastern-bluebird" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-eastern-bluebird">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1B4378" filter="url(#drop-eastern-bluebird)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#2B6CB0" filter="url(#drop-eastern-bluebird)"/>
+  <g clip-path="url(#bodyclip-eastern-bluebird)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D97736" filter="url(#lift-eastern-bluebird)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1E4E8C" filter="url(#lift-eastern-bluebird)"/>
+  <g filter="url(#lift-eastern-bluebird)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Eastern Bluebird</strong><span>Sialia sialis · songbird · scale 0.52</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-american-goldfinch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-american-goldfinch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-american-goldfinch">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1D1A18" filter="url(#drop-american-goldfinch)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#EAB308" filter="url(#drop-american-goldfinch)"/>
+  <g clip-path="url(#bodyclip-american-goldfinch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1D1A18" filter="url(#lift-american-goldfinch)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#211E1C" filter="url(#lift-american-goldfinch)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#FEF08A" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-american-goldfinch)"><polygon points="202,226 164,240 202,254" fill="#F59E0B"/><polygon points="202,226 164,240 202,240" fill="#FDE68A" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>American Goldfinch</strong><span>Spinus tristis · songbird · scale 0.44</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-downy-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-downy-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-downy-woodpecker">
+      <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#1B1E22" filter="url(#drop-downy-woodpecker)"/>
+  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#F2EDE4" filter="url(#drop-downy-woodpecker)"/>
+  <g clip-path="url(#bodyclip-downy-woodpecker)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2022" filter="url(#lift-downy-woodpecker)"/></g>
+  <g clip-path="url(#bodyclip-downy-woodpecker)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#D9382E" filter="url(#lift-downy-woodpecker)"/></g>
+  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#22252A" filter="url(#lift-downy-woodpecker)"/>
+  <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#F2EDE4" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
+  <g filter="url(#lift-downy-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#3B4046"/><polygon points="204,202 146,214 204,213" fill="#94A3B8" opacity="0.55"/></g>
+  <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Downy Woodpecker</strong><span>Dryobates pubescens · woodpecker · scale 0.5</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-red-bellied-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-red-bellied-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-red-bellied-woodpecker">
+      <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#1F2328" filter="url(#drop-red-bellied-woodpecker)"/>
+  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#E3DACB" filter="url(#drop-red-bellied-woodpecker)"/>
+  <g clip-path="url(#bodyclip-red-bellied-woodpecker)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#D9382E" filter="url(#lift-red-bellied-woodpecker)"/></g>
+  <g clip-path="url(#bodyclip-red-bellied-woodpecker)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#C53027" filter="url(#lift-red-bellied-woodpecker)"/></g>
+  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#25292E" filter="url(#lift-red-bellied-woodpecker)"/>
+  <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#EFEAE0" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
+  <g filter="url(#lift-red-bellied-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#2D3136"/><polygon points="204,202 146,214 204,213" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Red-bellied Woodpecker</strong><span>Melanerpes carolinus · woodpecker · scale 0.6</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-mourning-dove" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-mourning-dove" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-mourning-dove">
+      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C96A6A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#7D6A5A" filter="url(#drop-mourning-dove)"/>
+  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#B8A390" filter="url(#drop-mourning-dove)"/>
+  <g clip-path="url(#bodyclip-mourning-dove)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D6C4B2" filter="url(#lift-mourning-dove)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F7B6A" filter="url(#lift-mourning-dove)"/>
+  <g filter="url(#lift-mourning-dove)"><polygon points="202,226 164,240 202,254" fill="#383430"/><polygon points="202,226 164,240 202,240" fill="#78716C" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#88B5D3"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Mourning Dove</strong><span>Zenaida macroura · dove · scale 0.64</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-white-breasted-nuthatch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-white-breasted-nuthatch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-white-breasted-nuthatch">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4A5C6B" filter="url(#drop-white-breasted-nuthatch)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#6C8396" filter="url(#drop-white-breasted-nuthatch)"/>
+  <g clip-path="url(#bodyclip-white-breasted-nuthatch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-white-breasted-nuthatch)"/></g>
+  <g clip-path="url(#bodyclip-white-breasted-nuthatch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2226" filter="url(#lift-white-breasted-nuthatch)"/></g>
+  <g clip-path="url(#bodyclip-white-breasted-nuthatch)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-white-breasted-nuthatch)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#566B7D" filter="url(#lift-white-breasted-nuthatch)"/>
+  <g filter="url(#lift-white-breasted-nuthatch)"><polygon points="202,226 164,240 202,254" fill="#363B40"/><polygon points="202,226 164,240 202,240" fill="#94A3B8" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>White-breasted Nuthatch</strong><span>Sitta carolinensis · songbird · scale 0.46</span></div></div><div class="card"><div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-barred-owl" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-barred-owl" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-barred-owl">
+      <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
+  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#5E422B" filter="url(#drop-barred-owl)"/>
+  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#8C6849" filter="url(#drop-barred-owl)"/>
+  <g clip-path="url(#bodyclip-barred-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#E6D9C3" filter="url(#lift-barred-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#8C6849" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <g filter="url(#lift-barred-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#EFE6D5"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#EFE6D5"/></g>
+  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#6E4F35" filter="url(#lift-barred-owl)"/>
+  <polygon points="244,218 264,218 254,244" fill="#E5B84B" filter="url(#lift-barred-owl)"/>
+  <circle cx="226" cy="210" r="14" fill="#181512"/><circle cx="222" cy="206" r="4" fill="#FFFFFF"/><circle cx="282" cy="210" r="14" fill="#181512"/><circle cx="278" cy="206" r="4" fill="#FFFFFF"/>
+</svg>
+</div><div class="meta"><strong>Barred Owl</strong><span>Strix varia · owl · scale 0.8</span></div></div></div>
+</body>
+</html>
