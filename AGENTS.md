@@ -28,4 +28,5 @@ Generate clean, deterministic, valid SVG (`512x512`, `viewBox="0 0 512 512"`) bi
    - Every `<defs>` ID (`drop-<slug>`, `lift-<slug>`, `bodyclip-<slug>`, `grain-<slug>`) MUST be prefixed or suffixed with the unique species `<slug>` so multiple SVGs can be inlined together in one DOM or shadowbox collage with zero ID collisions.
    - Keep files clean and inspectable (target 2–6 KB per species).
    - Register every bird in `species.json` and run `python3 scripts/build.py` to regenerate `birds/*.svg`, `catalog.json`, and `preview/`.
+   - **Exact BirdNET-Go / eBird Taxonomy:** Every `common_name`, `scientific_name`, and 6-letter `ebird_code` MUST match BirdNET-Go / eBird Clements taxonomy verbatim (never guess codes or use informal names; e.g., `Dark-eyed Junco` / `Junco hyemalis` / `daejun`).
    - Before adding new birds, read `.agent/skills/paperplume-svg/SKILL.md` and `.agent/skills/paperplume-svg/references/anatomy-and-palette.md`.

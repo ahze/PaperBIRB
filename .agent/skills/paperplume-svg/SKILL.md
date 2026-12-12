@@ -15,6 +15,7 @@ Use this skill whenever adding, refining, or batch-generating bird illustrations
    - Only introduce a new archetype when a bird's silhouette genuinely requires it (e.g., heron, duck, hawk).
 3. **Add Species Recipe to `species.json`:**
    - Include `slug`, `common_name`, `scientific_name`, `ebird_code`, `archetype`, `relative_scale` (`0.40` tiny wren/chickadee to `0.85` crow/owl), and matte cardstock hex colors (`body`, `wing`, `tail`, `beak`, `beak_hi`, plus optional `belly`, `cap`, `mask`, `wing_bar`, `eye_ring`, `nape`).
+   - **Verify Taxonomy:** Confirm `common_name`, `scientific_name`, and the 6-letter `ebird_code` match BirdNET-Go / eBird Clements taxonomy verbatim (for example, `norcar`, `amerob`, `daejun`). Never guess an eBird code.
 4. **Build & Validate:**
    - Run `python3 scripts/build.py` to generate `birds/<slug>.svg`, `catalog.json`, and the visual preview sheets (`preview/index.html` and `preview/collage.html`).
    - Verify every generated SVG is well-formed XML with unique `<defs>` IDs.
