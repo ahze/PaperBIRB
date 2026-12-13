@@ -12,7 +12,7 @@
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
   <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#191D26" filter="url(#drop-fish-crow)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#282E3A" filter="url(#drop-fish-crow)"/>
+  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#384152" filter="url(#drop-fish-crow)"/>
   <g clip-path="url(#bodyclip-fish-crow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#222938" filter="url(#lift-fish-crow)"/></g>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1D222D" filter="url(#lift-fish-crow)"/>
   <g filter="url(#lift-fish-crow)"><polygon points="198,224 144,238 198,252" fill="#1A1E24"/><polygon points="198,224 144,238 198,238" fill="#5A6575" opacity="0.55"/></g>

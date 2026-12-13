@@ -12,7 +12,7 @@
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
   <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1A1D21" filter="url(#drop-red-winged-blackbird)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#22262B" filter="url(#drop-red-winged-blackbird)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#343A42" filter="url(#drop-red-winged-blackbird)"/>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#181B1F" filter="url(#lift-red-winged-blackbird)"/>
   <g filter="url(#lift-red-winged-blackbird)"><path d="M 272 252 C 296 244, 326 256, 336 278 C 312 288, 284 286, 268 272 Z" fill="#E03C31"/><path d="M 274 274 Q 306 286 336 278" stroke="#F2C14E" stroke-width="8" stroke-linecap="round" fill="none"/></g>
   <g filter="url(#lift-red-winged-blackbird)"><polygon points="202,226 164,240 202,254" fill="#2D3136"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
