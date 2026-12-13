@@ -11,7 +11,7 @@ Use this skill whenever adding, refining, or batch-generating bird illustrations
 ## Adding Birds
 1. **Read References First:** Load `references/anatomy-and-palette.md` to choose the matching body archetype, `beak_style`, `mask` preset, relative scale, and matte dyed-cardstock palette.
 2. **Choose or Extend an Archetype:**
-   - Reuse one of the canonical silhouettes in `scripts/build.py` (`songbird`, `crested`, `wren`, `woodpecker`, `crow`, `dove`, `owl`, `hummingbird`, `hawk`, `heron`, `duck`, `shorebird`, `gamebird`).
+   - Reuse one of the canonical silhouettes in `scripts/build.py` (`songbird`, `crested`, `wren`, `woodpecker`, `crow`, `dove`, `owl`, `hummingbird`, `hawk`, `heron`, `duck`, `shorebird`, `gamebird`, `gull`).
    - Only introduce a new archetype when a bird's silhouette genuinely requires it, and define its `ARCHETYPE_ANCHORS` entry (`crown`, `eye`, `neck`, `feet`) in `scripts/build.py` (the single source of truth).
 3. **Add Species Recipe to `species.json`:**
    - **Required fields:** `slug`, `common_name`, `scientific_name`, `ebird_code`, `archetype`, `relative_scale` (`0.36` tiny hummingbird to `0.90` heron/eagle), `body`, `wing`, `beak`.
@@ -29,10 +29,12 @@ Use this skill whenever adding, refining, or batch-generating bird illustrations
    - Never bake props into `birds/<slug>.svg`; keep birds and props strictly decoupled.
 
 ## Build, Validate & Definition of Done
-1. Run `python3 scripts/build.py` to generate `birds/*.svg`, `props/*.svg`, `catalog.json`, and `preview/`.
-2. Run `python3 scripts/validate.py` — it must exit `0` with zero errors (schema, eBird code format, matte palette rules, unique `<defs>` IDs, anchor bounds, size budgets, and zero orphaned SVGs).
-3. Visually inspect every new or modified bird/prop in `preview/index.html`:
+1. Changes land via a fresh PR branch from `origin/main` (the repo owner runs all git commit, push, and `gh pr create` commands; merging to `main` triggers `.github/workflows/pages.yml` and auto-deploys `https://paperbirb.perchframe.org/`).
+2. Maintain clear cut-paper contrast (~12–15% lightness separation, minimum `ΔL ≥ 10%` on dark charcoal/black birds such as `#343A42`–`#384152` body over `#171A1E`–`#1D222D` wing so edges remain legible on dark backdrops and 6-color e-ink).
+3. Run `python3 scripts/build.py` to generate `birds/*.svg`, `props/*.svg`, `catalog.json`, and `preview/`.
+4. Run `python3 scripts/validate.py` — it must exit `0` with zero errors (schema, eBird code format, archetype-key compatibility, matte palette rules, unique `<defs>` IDs, anchor bounds, size budgets, and zero orphaned SVGs).
+5. Visually inspect every new or modified bird/prop in `preview/index.html`:
    - Check both **Charcoal** and **Cream** paper backdrops (dark plumage must remain clearly legible).
    - Toggle **Size: Full / 128px / 64px** to verify silhouette and field-mark readability at thumbnail scale.
-   - Toggle **Anchors: On** and **Props: Fun / Natural** to verify hats, eyewear, neckwear, and habitat perches align cleanly.
-4. Never declare a bird or prop done solely because its XML parses cleanly.
+   - Toggle **Anchors: On** and **Props: Fun / Natural** (and test the **Props Showcase** bird picker) to verify hats, eyewear, neckwear, and habitat perches align cleanly.
+6. Never declare a bird or prop done solely because its XML parses cleanly.

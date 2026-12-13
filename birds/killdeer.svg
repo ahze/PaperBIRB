@@ -15,7 +15,7 @@
   <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#9A7D5E" filter="url(#drop-killdeer)"/>
   <g clip-path="url(#bodyclip-killdeer)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-killdeer)"/></g>
   <g clip-path="url(#bodyclip-killdeer)"><path d="M 184 276 Q 238 294 296 276" stroke="#1E2022" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M 182 304 Q 238 322 298 304" stroke="#1E2022" stroke-width="11" fill="none" stroke-linecap="round"/></g>
-  <path d="M 218 206 Q 254 190 292 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-killdeer)"/>
+  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-killdeer)"/>
   <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#7A6046" filter="url(#lift-killdeer)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
   <g filter="url(#lift-killdeer)"><polygon points="202,212 156,222 202,230" fill="#24272B"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>

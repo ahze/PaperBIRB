@@ -14,7 +14,7 @@
   <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#5E432D" filter="url(#drop-brown-creeper)"/>
   <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#8C6849" filter="url(#drop-brown-creeper)"/>
   <g clip-path="url(#bodyclip-brown-creeper)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-brown-creeper)"/></g>
-  <path d="M 218 200 Q 254 184 292 198" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-brown-creeper)"/>
+  <path d="M 222 200 Q 258 184 296 198" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-brown-creeper)"/>
   <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#694C34" filter="url(#lift-brown-creeper)"/>
   <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#DFC8A6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
   <g filter="url(#lift-brown-creeper)"><polygon points="204,206 154,216 204,222" fill="#4A3F38"/><polygon points="204,206 154,216 204,214" fill="#85756B" opacity="0.55"/></g>

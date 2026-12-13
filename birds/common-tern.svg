@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-common-tern" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-common-tern" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-common-tern">
+      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D9442E" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
+  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#E6E2DA" filter="url(#drop-common-tern)"/>
+  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-common-tern)"/>
+  <g clip-path="url(#bodyclip-common-tern)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-common-tern)"/></g>
+  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#9AA8B5" filter="url(#lift-common-tern)"/>
+  <g filter="url(#lift-common-tern)"><polygon points="198,198 138,210 198,218" fill="#E04A28"/><polygon points="198,198 138,210 198,208" fill="#1E2022" opacity="0.55"/></g>
+  <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
+</svg>

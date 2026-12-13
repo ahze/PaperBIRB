@@ -16,7 +16,7 @@
   <g clip-path="url(#bodyclip-yellow-bellied-sapsucker)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EDE4B4" filter="url(#lift-yellow-bellied-sapsucker)"/></g>
   <g clip-path="url(#bodyclip-yellow-bellied-sapsucker)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#D93228" filter="url(#lift-yellow-bellied-sapsucker)"/></g>
   <g clip-path="url(#bodyclip-yellow-bellied-sapsucker)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#D93228" filter="url(#lift-yellow-bellied-sapsucker)"/></g>
-  <g clip-path="url(#bodyclip-yellow-bellied-sapsucker)"><path d="M 196 196 Q 242 180 292 196" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-yellow-bellied-sapsucker)"/><path d="M 194 210 Q 240 202 290 212" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <g clip-path="url(#bodyclip-yellow-bellied-sapsucker)"><path d="M 200 196 Q 246 180 296 196" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-yellow-bellied-sapsucker)"/><path d="M 198 210 Q 244 202 294 212" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
   <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#22252A" filter="url(#lift-yellow-bellied-sapsucker)"/>
   <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
   <g filter="url(#lift-yellow-bellied-sapsucker)"><polygon points="204,202 146,214 204,224" fill="#383D42"/><polygon points="204,202 146,214 204,213" fill="#94A3B8" opacity="0.55"/></g>
