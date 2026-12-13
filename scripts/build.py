@@ -114,6 +114,7 @@ VALID_MASKS = frozenset(
         "barn_owl_heart",
         "jay_collar",
         "chickadee_cheek",
+        "nuthatch_stripe",
     }
 )
 
@@ -993,6 +994,13 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'<g clip-path="url(#bodyclip-{sid})">'
                 f'<ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-{sid})"/>'
                 f'<ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/>'
+                f"</g>"
+            )
+        elif mask == "nuthatch_stripe":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 196 220 Q 242 204 292 220" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-{sid})"/>'
+                f'<path d="M 194 234 Q 240 226 290 236" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/>'
                 f"</g>"
             )
         elif arch == "owl":
