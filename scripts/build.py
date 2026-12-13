@@ -106,6 +106,12 @@ ARCHETYPE_ANCHORS: dict[str, dict[str, list[int]]] = {
         "neck": [218, 250],
         "feet": [262, 422],
     },
+    "gull": {
+        "crown": [236, 160],
+        "eye": [218, 200],
+        "neck": [236, 250],
+        "feet": [264, 418],
+    },
 }
 
 VALID_MASKS = frozenset(
@@ -659,6 +665,15 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f'<line x1="282" y1="364" x2="284" y2="422"/>'
             f"</g>"
         )
+    elif arch == "gull":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="9" stroke-linecap="round">'
+            f'<line x1="250" y1="354" x2="244" y2="418"/>'
+            f'<line x1="284" y1="354" x2="286" y2="418"/>'
+            f'<line x1="232" y1="418" x2="254" y2="418"/>'
+            f'<line x1="274" y1="418" x2="296" y2="418"/>'
+            f"</g>"
+        )
     else:
         parts.append(
             f'<g stroke="{legs}" stroke-width="10" stroke-linecap="round">'
@@ -703,6 +718,10 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'<path d="M 378 206 C 430 212, 464 252, 464 304 C 462 340, 434 366, 398 372 '
                 f'C 424 346, 438 318, 436 286 C 434 248, 412 220, 378 206 Z" fill="{tail_tip}"/>'
             )
+    elif arch == "gull":
+        parts.append(f'<path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+        if tail_tip:
+            parts.append(f'<path d="M 424 338 L 456 348 L 442 374 L 410 364 Z" fill="{tail_tip}"/>')
     elif tail_style == "forked":
         parts.append(
             f'<path d="M 326 328 L 464 386 L 394 388 L 446 436 L 304 358 Z" fill="{tail}" filter="url(#drop-{sid})"/>'
@@ -813,6 +832,12 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 "
             "C 180 186, 184 162, 212 162 Z"
         )
+    elif arch == "gull":
+        body_path = (
+            "M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 "
+            "C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 "
+            "C 198 236, 196 160, 232 160 Z"
+        )
     else:
         body_path = (
             "M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 "
@@ -889,6 +914,13 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'fill="{hood}" filter="url(#lift-{sid})"/>'
                 f"</g>"
             )
+        elif arch == "gull":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 168 136 L 306 136 L 296 226 C 256 240, 212 240, 174 226 Z" '
+                f'fill="{hood}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
         else:
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
@@ -907,9 +939,10 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f"</g>"
             )
         elif bb_style == "collar":
+            cy = 268 if arch == "dove" else 242
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
-                f'<path d="M 190 242 Q 234 256 278 242" stroke="{bb_color}" stroke-width="11" fill="none" stroke-linecap="round"/>'
+                f'<path d="M 190 {cy} Q 234 {cy + 14} 278 {cy}" stroke="{bb_color}" stroke-width="11" fill="none" stroke-linecap="round"/>'
                 f"</g>"
             )
         else:
@@ -964,24 +997,32 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             )
 
     if nape:
-        parts.append(
-            f'<g clip-path="url(#bodyclip-{sid})">'
-            f'<ellipse cx="288" cy="186" rx="26" ry="20" fill="{nape}" filter="url(#lift-{sid})"/>'
-            f"</g>"
-        )
+        if arch == "duck":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="244" cy="184" rx="28" ry="22" fill="{nape}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        else:
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="288" cy="186" rx="26" ry="20" fill="{nape}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
 
     if mask:
+        dx = ARCHETYPE_ANCHORS.get(arch, CANONICAL_ANCHORS)["eye"][0] - CANONICAL_ANCHORS["eye"][0]
         dy = ARCHETYPE_ANCHORS.get(arch, CANONICAL_ANCHORS)["eye"][1] - CANONICAL_ANCHORS["eye"][1]
         if mask == "eyebrow":
             parts.append(
-                f'<path d="M 218 {224 + dy} Q 254 {208 + dy} 292 {222 + dy}" stroke="#F5EFE4" stroke-width="11" '
+                f'<path d="M {218 + dx} {224 + dy} Q {254 + dx} {208 + dy} {292 + dx} {222 + dy}" stroke="#F5EFE4" stroke-width="11" '
                 f'stroke-linecap="round" fill="none" filter="url(#lift-{sid})"/>'
             )
         elif mask == "waxwing_mask":
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
-                f'<path d="M 192 224 Q 234 212 276 228 L 270 246 Q 230 236 190 248 Z" fill="#1A1918" filter="url(#lift-{sid})"/>'
-                f'<path d="M 198 222 Q 236 210 274 224" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/>'
+                f'<path d="M {192 + dx} {224 + dy} Q {234 + dx} {212 + dy} {276 + dx} {228 + dy} L {270 + dx} {246 + dy} Q {230 + dx} {236 + dy} {190 + dx} {248 + dy} Z" fill="#1A1918" filter="url(#lift-{sid})"/>'
+                f'<path d="M {198 + dx} {222 + dy} Q {236 + dx} {210 + dy} {274 + dx} {224 + dy}" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/>'
                 f"</g>"
             )
         elif mask == "pileated_stripe":
@@ -1041,8 +1082,8 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         elif mask == "nuthatch_stripe":
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
-                f'<path d="M 196 {220 + dy} Q 242 {204 + dy} 292 {220 + dy}" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-{sid})"/>'
-                f'<path d="M 194 {234 + dy} Q 240 {226 + dy} 290 {236 + dy}" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/>'
+                f'<path d="M {196 + dx} {220 + dy} Q {242 + dx} {204 + dy} {292 + dx} {220 + dy}" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-{sid})"/>'
+                f'<path d="M {194 + dx} {234 + dy} Q {240 + dx} {226 + dy} {290 + dx} {236 + dy}" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/>'
                 f"</g>"
             )
         elif arch == "owl":
@@ -1110,6 +1151,11 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "M 260 272 C 312 264, 364 286, 380 332 C 384 350, 368 366, 338 370 "
             "C 292 376, 246 356, 238 320 C 232 294, 242 276, 260 272 Z"
         )
+    elif arch == "gull":
+        wing_path = (
+            "M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 "
+            "C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z"
+        )
     else:
         wing_path = (
             "M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 "
@@ -1142,6 +1188,11 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             parts.append(
                 f'<path d="M 284 326 Q 326 318 362 328" stroke="{wing_bar}" stroke-width="13" '
                 f'stroke-linecap="round" fill="none" opacity="0.95"/>'
+            )
+        elif arch == "gull":
+            parts.append(
+                f'<path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" '
+                f'fill="{wing_bar}" opacity="0.95"/>'
             )
         else:
             parts.append(
@@ -1211,6 +1262,9 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         elif arch == "gamebird":
             beak_pts = "188,196 154,206 188,214"
             beak_hi_pts = "188,196 154,206 188,205"
+        elif arch == "gull":
+            beak_pts = "198,198 138,210 198,218"
+            beak_hi_pts = "198,198 138,210 198,208"
         else:
             beak_pts = "202,226 164,240 202,254"
             beak_hi_pts = "202,226 164,240 202,240"
@@ -1256,6 +1310,8 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             ex, ey = 226, 214
         elif arch == "gamebird":
             ex, ey = 208, 196
+        elif arch == "gull":
+            ex, ey = 218, 200
         else:
             ex, ey = 228, 232
         if eye_ring:

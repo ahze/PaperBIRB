@@ -14,9 +14,10 @@
 | `hummingbird` | Compact upright jewel body, swept wing, long needle bill | Ruby-throated Hummingbird | `0.36` – `0.40` |
 | `hawk` | Upright proud raptor torso, broad fanned tail, hooked raptor bill, strong brow | Red-tailed Hawk, Bald Eagle, American Kestrel | `0.60` – `0.88` |
 | `heron` | Long stilt legs, graceful S-curved neck, swept occipital plume, long dagger bill | Great Blue Heron | `0.86` – `0.92` |
-| `duck` | Buoyant horizontal waterfowl body, arched neck, flat spatulate bill, compact tail | Mallard, Wood Duck, Canada Goose | `0.68` – `0.86` |
-| `shorebird` | Sleek horizontal plover body, longer slender legs, tapered tail, straight shorebird bill | Killdeer | `0.54` – `0.62` |
-| `gamebird` | Plump ground-bird torso, slender neck, fanned display tail, optional wattle | Wild Turkey, Indian Peafowl | `0.82` – `0.92` |
+| `duck` | Buoyant horizontal waterfowl body, arched neck, flat spatulate bill, compact tail | Mallard, Wood Duck, Canada Goose, Mute Swan | `0.60` – `0.92` |
+| `shorebird` | Sleek horizontal plover body, longer slender legs, tapered tail, straight shorebird bill | Killdeer | `0.44` – `0.72` |
+| `gamebird` | Plump ground-bird torso, slender neck, fanned display tail, optional wattle | Wild Turkey, Indian Peafowl | `0.60` – `0.92` |
+| `gull` | Coastal seabird torso, long tapered wing, stout seabird bill, webbed feet | Ring-billed Gull, Royal Tern, Black Skimmer | `0.64` – `0.88` |
 
 ## Optional Beak Styles (`beak_style`)
 - `grosbeak`: Stout seed-cracking conical bill (Northern Cardinal, Rose-breasted Grosbeak)
@@ -42,6 +43,7 @@ Props in `props/<slug>.svg` are drawn relative to the canonical `songbird` ancho
 | `duck` | `[228, 150]` | `[212, 198]` | `[232, 248]` | `[264, 414]` | Forward arched waterfowl head |
 | `shorebird` | `[244, 168]` | `[226, 214]` | `[242, 260]` | `[264, 430]` | Longer slender shorebird legs |
 | `gamebird` | `[212, 162]` | `[208, 196]` | `[218, 250]` | `[262, 422]` | Tall neck, fanned display tail |
+| `gull` | `[236, 160]` | `[218, 200]` | `[236, 250]` | `[264, 418]` | Sleek seabird head, webbed feet |
 
 *(Authoritative values live in `ARCHETYPE_ANCHORS` in `scripts/build.py` and are exported to `catalog.json`.)*
 

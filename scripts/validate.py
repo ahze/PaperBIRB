@@ -103,7 +103,7 @@ def validate() -> list[str]:
         if bs is not None and bs not in VALID_BEAK_STYLES:
             errors.append(f"species[{slug}]: unknown beak_style {bs!r}")
 
-        if sp.get("tail_tip") and arch not in ("songbird", "crested", "hawk", "dove", "gamebird"):
+        if sp.get("tail_tip") and arch not in ("songbird", "crested", "hawk", "dove", "gamebird", "gull"):
             errors.append(f"species[{slug}]: tail_tip is ignored by archetype {arch!r}")
         if sp.get("tail_style") == "forked" and arch not in ("songbird", "crested"):
             errors.append(f"species[{slug}]: tail_style='forked' is ignored by archetype {arch!r}")

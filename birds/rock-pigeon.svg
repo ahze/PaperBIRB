@@ -15,7 +15,7 @@
   <path d="M 432 392 L 468 416 L 448 438 L 412 414 Z" fill="#1E2124"/>
   <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#99A4B0" filter="url(#drop-rock-pigeon)"/>
   <g clip-path="url(#bodyclip-rock-pigeon)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#4A5966" filter="url(#lift-rock-pigeon)"/></g>
-  <g clip-path="url(#bodyclip-rock-pigeon)"><path d="M 190 242 Q 234 256 278 242" stroke="#3D7A5E" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-rock-pigeon)"><path d="M 190 268 Q 234 282 278 268" stroke="#3D7A5E" stroke-width="11" fill="none" stroke-linecap="round"/></g>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#677480" filter="url(#lift-rock-pigeon)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#1E2124" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
   <g filter="url(#lift-rock-pigeon)"><polygon points="202,226 164,240 202,254" fill="#2D3136"/><polygon points="202,226 164,240 202,240" fill="#E6E0D6" opacity="0.55"/></g>
