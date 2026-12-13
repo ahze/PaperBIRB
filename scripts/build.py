@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PaperFlock stacked construction-paper SVG builder.
+"""PaperBIRB stacked construction-paper SVG builder.
 
 Reads species.json and props.json and writes:
   - birds/<slug>.svg        (borderless transparent 512x512 stacked cardstock SVG)
@@ -67,6 +67,12 @@ ARCHETYPE_ANCHORS: dict[str, dict[str, list[int]]] = {
         "eye": [254, 210],
         "neck": [254, 272],
         "feet": [256, 424],
+    },
+    "hummingbird": {
+        "crown": [246, 178],
+        "eye": [228, 224],
+        "neck": [242, 268],
+        "feet": [256, 404],
     },
 }
 
@@ -464,12 +470,22 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
     body = sp["body"]
     wing = sp["wing"]
     tail = sp.get("tail", wing)
+    tail_tip = sp.get("tail_tip")
     belly = sp.get("belly")
+    flank = sp.get("flank")
+    undertail = sp.get("undertail")
+    hood = sp.get("hood")
+    throat = sp.get("throat")
+    crest = sp.get("crest")
     mask = sp.get("mask")
     cap = sp.get("cap")
     nape = sp.get("nape")
     wing_bar = sp.get("wing_bar")
+    epaulet = sp.get("epaulet")
+    breast_streaks = sp.get("breast_streaks")
+    speckles = sp.get("speckles")
     eye_ring = sp.get("eye_ring")
+    eye_color = sp.get("eye_color", "#141414")
     beak = sp["beak"]
     beak_hi = sp.get("beak_hi", beak)
     legs = sp.get("legs", "#24201E")
@@ -482,6 +498,13 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f'<g stroke="{legs}" stroke-width="11" stroke-linecap="round">'
             f'<line x1="234" y1="382" x2="228" y2="424"/>'
             f'<line x1="278" y1="382" x2="284" y2="424"/>'
+            f"</g>"
+        )
+    elif arch == "hummingbird":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="6" stroke-linecap="round">'
+            f'<line x1="248" y1="362" x2="244" y2="404"/>'
+            f'<line x1="268" y1="362" x2="270" y2="404"/>'
             f"</g>"
         )
     else:
@@ -503,8 +526,21 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         parts.append(f'<path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
     elif arch == "crow":
         parts.append(f'<path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+    elif arch == "hummingbird":
+        parts.append(
+            f'<path d="M 306 324 L 392 384 L 368 390 L 382 414 L 292 352 Z" fill="{tail}" filter="url(#drop-{sid})"/>'
+        )
     else:
         parts.append(f'<path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+        if tail_tip:
+            parts.append(f'<path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="{tail_tip}"/>')
+
+    # 2b. Optional swept-back crest cutout (e.g. Pileated Woodpecker)
+    if crest:
+        parts.append(
+            f'<path d="M 218 164 C 242 122, 286 108, 326 120 C 304 148, 294 172, 282 188 Z" '
+            f'fill="{crest}" filter="url(#drop-{sid})"/>'
+        )
 
     # 3. Main body & head silhouette
     if arch == "crested":
@@ -542,6 +578,12 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 "
             "C 198 248, 206 168, 236 162 Z"
         )
+    elif arch == "hummingbird":
+        body_path = (
+            "M 244 178 C 278 178, 298 202, 306 236 C 328 268, 334 316, 314 350 "
+            "C 296 380, 254 384, 228 364 C 204 344, 198 304, 202 260 "
+            "C 206 220, 212 178, 244 178 Z"
+        )
     else:
         body_path = (
             "M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 "
@@ -551,7 +593,7 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
 
     parts.append(f'<path d="{body_path}" fill="{body}" filter="url(#drop-{sid})"/>')
 
-    # 4. Clipped color-field patches (belly, cap, nape, markings)
+    # 4. Clipped color-field patches (belly, flank, undertail, cap, hood, throat, nape, markings)
     if belly:
         if arch == "owl":
             parts.append(
@@ -561,12 +603,49 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'stroke="{body}" stroke-width="6" stroke-linecap="round" opacity="0.55"/>'
                 f"</g>"
             )
+        elif arch == "hummingbird":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="230" cy="322" rx="46" ry="58" fill="{belly}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
         else:
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
                 f'<ellipse cx="236" cy="336" rx="74" ry="76" fill="{belly}" filter="url(#lift-{sid})"/>'
                 f"</g>"
             )
+
+    if flank:
+        parts.append(
+            f'<g clip-path="url(#bodyclip-{sid})">'
+            f'<ellipse cx="272" cy="340" rx="56" ry="52" fill="{flank}" filter="url(#lift-{sid})"/>'
+            f"</g>"
+        )
+
+    if undertail:
+        parts.append(
+            f'<g clip-path="url(#bodyclip-{sid})">'
+            f'<ellipse cx="326" cy="368" rx="42" ry="28" fill="{undertail}" filter="url(#lift-{sid})"/>'
+            f"</g>"
+        )
+
+    if breast_streaks:
+        parts.append(
+            f'<g clip-path="url(#bodyclip-{sid})">'
+            f'<path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" '
+            f'stroke="{breast_streaks}" stroke-width="7" stroke-linecap="round" opacity="0.72"/>'
+            f'<ellipse cx="228" cy="316" rx="14" ry="11" fill="{breast_streaks}" opacity="0.88"/>'
+            f"</g>"
+        )
+
+    if hood:
+        parts.append(
+            f'<g clip-path="url(#bodyclip-{sid})">'
+            f'<path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" '
+            f'fill="{hood}" filter="url(#lift-{sid})"/>'
+            f"</g>"
+        )
 
     if cap:
         parts.append(
@@ -575,6 +654,20 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f'fill="{cap}" filter="url(#lift-{sid})"/>'
             f"</g>"
         )
+
+    if throat:
+        if arch == "hummingbird":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="216" cy="264" rx="30" ry="22" fill="{throat}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        else:
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="218" cy="268" rx="36" ry="26" fill="{throat}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
 
     if nape:
         parts.append(
@@ -588,6 +681,20 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             parts.append(
                 f'<path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" '
                 f'stroke-linecap="round" fill="none" filter="url(#lift-{sid})"/>'
+            )
+        elif mask == "waxwing_mask":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 192 224 Q 234 212 276 228 L 270 246 Q 230 236 190 248 Z" fill="#1A1918" filter="url(#lift-{sid})"/>'
+                f'<path d="M 198 222 Q 236 210 274 224" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/>'
+                f"</g>"
+            )
+        elif mask == "pileated_stripe":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 198 226 Q 246 232 292 276 L 280 296 Q 238 256 194 252 Z" fill="#F4EFE6" filter="url(#lift-{sid})"/>'
+                f'<path d="M 200 242 Q 234 248 256 266" stroke="#D9382E" stroke-width="8" stroke-linecap="round" fill="none"/>'
+                f"</g>"
             )
         elif mask == "jay_collar":
             parts.append(
@@ -617,6 +724,16 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f"</g>"
             )
 
+    if speckles:
+        parts.append(
+            f'<g clip-path="url(#bodyclip-{sid})" fill="{speckles}" opacity="0.82">'
+            f'<circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/>'
+            f'<circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/>'
+            f'<circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/>'
+            f'<circle cx="228" cy="364" r="3.5"/>'
+            f"</g>"
+        )
+
     # 5. Wing cutout
     if arch == "owl":
         wing_path = (
@@ -628,12 +745,26 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 "
             "C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z"
         )
+    elif arch == "hummingbird":
+        wing_path = (
+            "M 264 252 C 316 218, 392 214, 424 256 C 430 270, 412 292, 378 310 "
+            "C 332 334, 278 334, 258 302 C 248 282, 250 262, 264 252 Z"
+        )
     else:
         wing_path = (
             "M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 "
             "C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z"
         )
     parts.append(f'<path d="{wing_path}" fill="{wing}" filter="url(#lift-{sid})"/>')
+
+    if epaulet:
+        ep_main, ep_trim = epaulet
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 272 252 C 296 244, 326 256, 336 278 C 312 288, 284 286, 268 272 Z" fill="{ep_main}"/>'
+            f'<path d="M 274 274 Q 306 286 336 278" stroke="{ep_trim}" stroke-width="8" stroke-linecap="round" fill="none"/>'
+            f"</g>"
+        )
 
     if wing_bar:
         if arch == "woodpecker":
@@ -646,6 +777,14 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'<path d="M 284 294 Q 328 286 364 304" stroke="{wing_bar}" stroke-width="10" '
                 f'stroke-linecap="round" fill="none" opacity="0.92"/>'
             )
+
+    if speckles:
+        parts.append(
+            f'<g fill="{speckles}" opacity="0.78">'
+            f'<circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/>'
+            f'<circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/>'
+            f"</g>"
+        )
 
     # 6. Beak cutout
     if arch == "owl":
@@ -662,6 +801,9 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         elif arch == "wren":
             beak_pts = "198,230 156,240 198,248"
             beak_hi_pts = "198,230 156,240 198,239"
+        elif arch == "hummingbird":
+            beak_pts = "208,224 106,232 208,236"
+            beak_hi_pts = "208,224 106,232 208,230"
         else:
             beak_pts = "202,226 164,240 202,254"
             beak_hi_pts = "202,226 164,240 202,240"
@@ -682,12 +824,16 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             '<circle cx="278" cy="206" r="4" fill="#FFFFFF"/>'
         )
     else:
-        ey = 208 if arch == "woodpecker" else 232
-        ex = 232 if arch == "woodpecker" else 228
+        if arch == "woodpecker":
+            ex, ey = 232, 208
+        elif arch == "hummingbird":
+            ex, ey = 228, 224
+        else:
+            ex, ey = 228, 232
         if eye_ring:
             parts.append(f'<circle cx="{ex}" cy="{ey}" r="11" fill="{eye_ring}"/>')
         parts.append(
-            f'<circle cx="{ex}" cy="{ey}" r="7.5" fill="#141414"/>'
+            f'<circle cx="{ex}" cy="{ey}" r="7.5" fill="{eye_color}"/>'
             f'<circle cx="{ex - 2.5}" cy="{ey - 2.5}" r="2.6" fill="#FFFFFF"/>'
         )
 
@@ -845,9 +991,9 @@ def main() -> None:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>PaperFlock — Stacked Paper Bird Catalog ({len(catalog)} Species · {len(props_catalog)} Props)</title>
+<title>PaperBIRB — Stacked Paper Bird Catalog ({len(catalog)} Species · {len(props_catalog)} Props)</title>
 <style>
-  :root {{ --bg: #171d1b; --card: #212926; --stage: #262f2b; --text: #f3efe6; --muted: #9aa5a0; }}
+  :root {{ --bg: #171d1b; --card: #212926; --stage: #333e39; --text: #f3efe6; --muted: #9aa5a0; }}
   body.cream {{ --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }}
   body {{ margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }}
   header {{ display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }}
@@ -875,7 +1021,7 @@ def main() -> None:
 <body class="props-fun">
   <header>
     <div>
-      <h1>PaperFlock</h1>
+      <h1>PaperBIRB</h1>
       <p>{len(catalog)} borderless stacked-paper SVG birds · {len(props_catalog)} composable props · MIT License</p>
     </div>
     <div class="btns">
@@ -951,7 +1097,7 @@ def main() -> None:
   <path d="M -10 385 Q 340 355 760 415 Q 1040 445 1290 360 L 1290 388 Q 1040 472 755 442 Q 340 382 -10 412 Z" fill="#3a2f27" filter="url(#branch-drop)"/>
   <path d="M -10 618 Q 420 578 860 638 Q 1120 662 1290 612 L 1290 640 Q 1120 688 855 664 Q 420 604 -10 644 Z" fill="#47382e" filter="url(#branch-drop)"/>
   {''.join(placed)}
-  <text x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="26" font-weight="700">PaperFlock — Backyard Shadowbox</text>
+  <text x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="26" font-weight="700">PaperBIRB — Backyard Shadowbox</text>
   <text x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="18">10 species · borderless stacked-paper SVGs</text>
 </svg>
 """
@@ -959,7 +1105,7 @@ def main() -> None:
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>PaperFlock — 1280×800 Shadowbox Collage</title>
+<title>PaperBIRB — 1280×800 Shadowbox Collage</title>
 <style>
   body {{ margin: 0; padding: 24px; background: #0d1110; color: #f3efe6; font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; gap: 14px; }}
   .frame {{ max-width: 1280px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 28px 80px rgba(0,0,0,0.7); border: 10px solid #1b1e1d; }}
@@ -968,7 +1114,7 @@ def main() -> None:
 </style>
 </head>
 <body>
-  <div><strong>PaperFlock — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to 16-Bird Catalog</a></div>
+  <div><strong>PaperBIRB — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to {len(catalog)}-Bird Catalog</a></div>
   <div class="frame">{collage_svg}</div>
 </body>
 </html>

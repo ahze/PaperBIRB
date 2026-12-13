@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-cedar-waxwing" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-cedar-waxwing" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-cedar-waxwing">
+      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#6E6D6B" filter="url(#drop-cedar-waxwing)"/>
+  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#EAB308"/>
+  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#B89974" filter="url(#drop-cedar-waxwing)"/>
+  <g clip-path="url(#bodyclip-cedar-waxwing)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6DA9A" filter="url(#lift-cedar-waxwing)"/></g>
+  <g clip-path="url(#bodyclip-cedar-waxwing)"><path d="M 192 224 Q 234 212 276 228 L 270 246 Q 230 236 190 248 Z" fill="#1A1918" filter="url(#lift-cedar-waxwing)"/><path d="M 198 222 Q 236 210 274 224" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7D7B78" filter="url(#lift-cedar-waxwing)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#D9382E" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-cedar-waxwing)"><polygon points="202,226 164,240 202,254" fill="#2A2C2E"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+</svg>

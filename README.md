@@ -1,4 +1,6 @@
-# PaperFlock
+# PaperBIRB
+
+*Paper Botanical & Illustrated Repository of Birds*
 
 Open-source, MIT-licensed **stacked construction-paper SVG bird illustrations and composable cut-paper props** designed for digital bird frames (**BirdFrame**), e-ink displays, and natural-history shadowbox collages.
 

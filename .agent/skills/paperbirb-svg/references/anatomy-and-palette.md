@@ -1,4 +1,4 @@
-# PaperFlock Species Archetypes, Anchor Grid & Dyed-Cardstock Palettes
+# PaperBIRB Species Archetypes, Anchor Grid & Dyed-Cardstock Palettes
 
 ## Canonical Body Archetypes (`512x512` viewBox, facing left)
 
@@ -26,6 +26,7 @@ Props in `props/<slug>.svg` are drawn relative to the canonical `songbird` ancho
 | `crow` | `[242, 162]` | `[228, 232]` | `[246, 276]` | `[265, 416]` | Slightly forward crown |
 | `dove` | `[236, 176]` | `[228, 232]` | `[240, 278]` | `[265, 416]` | Smaller forward head |
 | `owl` | `[256, 138]` | `[254, 210]` | `[254, 272]` | `[256, 424]` | Broad head, lower feet |
+| `hummingbird` | `[246, 178]` | `[228, 224]` | `[242, 268]` | `[256, 404]` | Compact jewel body, needle bill |
 
 ## Dyed-Cardstock Color Rules
 - **Reds / Rusts:** `#E03C31` (cardinal), `#B82920` (deep crimson), `#D96636` (robin brick), `#D4423C` (finch rose)

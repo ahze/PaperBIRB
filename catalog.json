@@ -466,6 +466,286 @@
       },
       "file": "birds/barred-owl.svg",
       "license": "MIT"
+    },
+    {
+      "slug": "ruby-throated-hummingbird",
+      "common_name": "Ruby-throated Hummingbird",
+      "scientific_name": "Archilochus colubris",
+      "ebird_code": "rthhum",
+      "archetype": "hummingbird",
+      "relative_scale": 0.38,
+      "anchors": {
+        "crown": [
+          246,
+          178
+        ],
+        "eye": [
+          228,
+          224
+        ],
+        "neck": [
+          242,
+          268
+        ],
+        "feet": [
+          256,
+          404
+        ]
+      },
+      "file": "birds/ruby-throated-hummingbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-mockingbird",
+      "common_name": "Northern Mockingbird",
+      "scientific_name": "Mimus polyglottos",
+      "ebird_code": "normoc",
+      "archetype": "songbird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/northern-mockingbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-winged-blackbird",
+      "common_name": "Red-winged Blackbird",
+      "scientific_name": "Agelaius phoeniceus",
+      "ebird_code": "rewbla",
+      "archetype": "songbird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/red-winged-blackbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "cedar-waxwing",
+      "common_name": "Cedar Waxwing",
+      "scientific_name": "Bombycilla cedrorum",
+      "ebird_code": "cedwax",
+      "archetype": "crested",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          248,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/cedar-waxwing.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "baltimore-oriole",
+      "common_name": "Baltimore Oriole",
+      "scientific_name": "Icterus galbula",
+      "ebird_code": "balori",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/baltimore-oriole.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pileated-woodpecker",
+      "common_name": "Pileated Woodpecker",
+      "scientific_name": "Dryocopus pileatus",
+      "ebird_code": "pilwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          258,
+          114
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/pileated-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "eastern-towhee",
+      "common_name": "Eastern Towhee",
+      "scientific_name": "Pipilo erythrophthalmus",
+      "ebird_code": "eastow",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/eastern-towhee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "song-sparrow",
+      "common_name": "Song Sparrow",
+      "scientific_name": "Melospiza melodia",
+      "ebird_code": "sonspa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/song-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "gray-catbird",
+      "common_name": "Gray Catbird",
+      "scientific_name": "Dumetella carolinensis",
+      "ebird_code": "grycat",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/gray-catbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "european-starling",
+      "common_name": "European Starling",
+      "scientific_name": "Sturnus vulgaris",
+      "ebird_code": "eursta",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/european-starling.svg",
+      "license": "MIT"
     }
   ],
   "props": [
