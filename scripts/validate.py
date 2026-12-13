@@ -103,6 +103,15 @@ def validate() -> list[str]:
         if bs is not None and bs not in VALID_BEAK_STYLES:
             errors.append(f"species[{slug}]: unknown beak_style {bs!r}")
 
+        if sp.get("tail_tip") and arch not in ("songbird", "crested", "hawk", "dove", "gamebird"):
+            errors.append(f"species[{slug}]: tail_tip is ignored by archetype {arch!r}")
+        if sp.get("tail_style") == "forked" and arch not in ("songbird", "crested"):
+            errors.append(f"species[{slug}]: tail_style='forked' is ignored by archetype {arch!r}")
+        if sp.get("ear_tufts") and arch != "owl":
+            errors.append(f"species[{slug}]: ear_tufts is only supported on 'owl' (got {arch!r})")
+        if sp.get("wattle") and arch != "gamebird":
+            errors.append(f"species[{slug}]: wattle is only supported on 'gamebird' (got {arch!r})")
+
         mask = sp.get("mask")
         if mask is not None and mask not in VALID_MASKS:
             _check_hex(mask, f"species[{slug}].mask", errors)
