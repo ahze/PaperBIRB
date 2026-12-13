@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-rock-pigeon" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-rock-pigeon" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-rock-pigeon">
+      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C95D63" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#5C6670" filter="url(#drop-rock-pigeon)"/>
+  <path d="M 432 392 L 468 416 L 448 438 L 412 414 Z" fill="#1E2124"/>
+  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#99A4B0" filter="url(#drop-rock-pigeon)"/>
+  <g clip-path="url(#bodyclip-rock-pigeon)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#4A5966" filter="url(#lift-rock-pigeon)"/></g>
+  <g clip-path="url(#bodyclip-rock-pigeon)"><path d="M 190 242 Q 234 256 278 242" stroke="#3D7A5E" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#677480" filter="url(#lift-rock-pigeon)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#1E2124" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-rock-pigeon)"><polygon points="202,226 164,240 202,254" fill="#2D3136"/><polygon points="202,226 164,240 202,240" fill="#E6E0D6" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#E59838"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>
