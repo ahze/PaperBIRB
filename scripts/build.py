@@ -971,7 +971,7 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         )
 
     if mask:
-        dy = -24 if arch == "woodpecker" else 0
+        dy = ARCHETYPE_ANCHORS.get(arch, CANONICAL_ANCHORS)["eye"][1] - CANONICAL_ANCHORS["eye"][1]
         if mask == "eyebrow":
             parts.append(
                 f'<path d="M 218 {224 + dy} Q 254 {208 + dy} 292 {222 + dy}" stroke="#F5EFE4" stroke-width="11" '
