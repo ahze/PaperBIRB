@@ -2,15 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PaperBIRB — Paper Botanical &amp; Illustrated Repository of Birds. 46 open-source stacked construction-paper SVG birds and 45 composable cut-paper props for PerchFrame, BirdNET-Go, and e-ink displays.">
+<link rel="icon" type="image/svg+xml" href="../assets/icon-dark.svg" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="../assets/icon-light.svg" media="(prefers-color-scheme: light)">
 <title>PaperBIRB — Stacked Paper Bird Catalog (46 Species · 45 Props)</title>
 <style>
   :root { --bg: #171d1b; --card: #212926; --stage: #333e39; --text: #f3efe6; --muted: #9aa5a0; }
   body.cream { --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }
   body { margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }
-  header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }
-  h1 { margin: 0; font-family: Georgia, serif; font-size: 34px; }
+  header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand img { width: 56px; height: 56px; border-radius: 13px; display: block; box-shadow: 0 6px 18px rgba(0,0,0,0.28); }
+  .logo-light { display: none !important; }
+  body.cream .logo-dark { display: none !important; }
+  body.cream .logo-light { display: block !important; }
+  h1 { margin: 0; font-family: Georgia, serif; font-size: 32px; line-height: 1.1; }
   h2 { margin: 40px 0 16px; font-family: Georgia, serif; font-size: 26px; }
-  p { margin: 4px 0 0; color: var(--muted); }
+  p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
   .btns, .qc-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
   .qc-bar { margin-bottom: 20px; }
   button, a.btn, input, select { background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 14px; font-weight: 600; font-size: 13px; text-decoration: none; }
@@ -38,21 +47,29 @@
   .meta strong { font-family: Georgia, serif; font-size: 18px; }
   .meta span { font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }
   .count-note { font-size: 13px; color: var(--muted); margin-left: auto; }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid rgba(128,128,128,0.18); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--text); text-decoration: none; font-weight: 600; }
 </style>
 </head>
 <body class="props-fun">
   <header>
-    <div>
-      <h1>PaperBIRB</h1>
-      <p>46 borderless stacked-paper SVG birds · 45 composable props · MIT License</p>
+    <div class="brand">
+      <img class="logo-dark" src="../assets/icon-dark.svg" alt="PaperBIRB">
+      <img class="logo-light" src="../assets/icon-light.svg" alt="PaperBIRB">
+      <div>
+        <h1>PaperBIRB</h1>
+        <p>Paper Botanical &amp; Illustrated Repository of Birds · 46 species · 45 props · MIT</p>
+      </div>
     </div>
     <div class="btns">
       <button onclick="document.body.classList.toggle('cream')">Toggle Charcoal / Cream Paper</button>
       <button id="props-btn" onclick="cycleProps()">Props: Fun</button>
       <button id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
       <button id="size-btn" onclick="cycleSize()">Size: Full</button>
-      <a class="btn" href="#props-showcase">Jump to 45 Props ↓</a>
-      <a class="btn" href="collage.html">View 1280×800 Shadowbox Collage →</a>
+      <a class="btn" href="#props-showcase">Props (45) ↓</a>
+      <a class="btn" href="collage.html">Shadowbox →</a>
+      <a class="btn" href="../catalog.json">catalog.json</a>
+      <a class="btn" href="https://github.com/ahze/PaperBIRB" target="_blank" rel="noopener">GitHub</a>
     </div>
   </header>
   <div class="qc-bar">
@@ -3216,6 +3233,10 @@
   </g>
 </svg>
 </div></div><div class="meta"><strong>Festive Candy Cane</strong><span>front · feet · snow, cold, december, fun</span></div></div></div>
+  <footer>
+    <span>PaperBIRB · Built for PerchFrame, BirdNET-Go &amp; e-ink displays</span>
+    <span><a href="../catalog.json">catalog.json</a> · <a href="collage.html">1280×800 Shadowbox</a> · <a href="https://github.com/ahze/PaperBIRB" target="_blank" rel="noopener">github.com/ahze/PaperBIRB</a></span>
+  </footer>
   <script>
     const modes = ['fun', 'natural', 'off'];
     let mi = 0;
