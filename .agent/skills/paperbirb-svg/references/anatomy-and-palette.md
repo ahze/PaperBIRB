@@ -16,6 +16,7 @@
 | `heron` | Long stilt legs, graceful S-curved neck, swept occipital plume, long dagger bill | Great Blue Heron | `0.86` – `0.92` |
 | `duck` | Buoyant horizontal waterfowl body, arched neck, flat spatulate bill, compact tail | Mallard, Wood Duck, Canada Goose | `0.68` – `0.86` |
 | `shorebird` | Sleek horizontal plover body, longer slender legs, tapered tail, straight shorebird bill | Killdeer | `0.54` – `0.62` |
+| `gamebird` | Plump ground-bird torso, slender neck, fanned display tail, optional wattle | Wild Turkey, Indian Peafowl | `0.82` – `0.92` |
 
 ## Optional Beak Styles (`beak_style`)
 - `grosbeak`: Stout seed-cracking conical bill (Northern Cardinal, Rose-breasted Grosbeak)
@@ -32,7 +33,7 @@ Props in `props/<slug>.svg` are drawn relative to the canonical `songbird` ancho
 | `crested` | `[256, 138]` | `[228, 232]` | `[248, 278]` | `[265, 416]` | Raised crown clears pointed crest |
 | `wren` | `[252, 188]` | `[228, 232]` | `[244, 278]` | `[265, 416]` | Compact lower crown |
 | `woodpecker` | `[248, 148]` | `[232, 208]` | `[246, 258]` | `[265, 416]` | Upright head & higher eye |
-| `crow` | `[242, 162]` | `[228, 232]` | `[246, 276]` | `[265, 416]` | Slightly forward crown |
+| `crow` | `[254, 166]` | `[228, 232]` | `[246, 276]` | `[265, 416]` | Centered over sloped forehead |
 | `dove` | `[236, 176]` | `[228, 232]` | `[240, 278]` | `[265, 416]` | Smaller forward head |
 | `owl` | `[256, 138]` | `[226, 210]` | `[254, 272]` | `[256, 424]` | Broad head, left-eye anchor, lower feet |
 | `hummingbird` | `[246, 178]` | `[228, 224]` | `[242, 268]` | `[256, 404]` | Compact jewel body, needle bill |
@@ -40,6 +41,7 @@ Props in `props/<slug>.svg` are drawn relative to the canonical `songbird` ancho
 | `heron` | `[236, 128]` | `[222, 166]` | `[252, 232]` | `[268, 434]` | Tall S-neck, dagger bill, stilt legs |
 | `duck` | `[228, 150]` | `[212, 198]` | `[232, 248]` | `[264, 414]` | Forward arched waterfowl head |
 | `shorebird` | `[244, 168]` | `[226, 214]` | `[242, 260]` | `[264, 430]` | Longer slender shorebird legs |
+| `gamebird` | `[212, 162]` | `[208, 196]` | `[218, 250]` | `[262, 422]` | Tall neck, fanned display tail |
 
 *(Authoritative values live in `ARCHETYPE_ANCHORS` in `scripts/build.py` and are exported to `catalog.json`.)*
 

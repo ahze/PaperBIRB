@@ -224,8 +224,8 @@
       "relative_scale": 0.78,
       "anchors": {
         "crown": [
-          242,
-          162
+          254,
+          166
         ],
         "eye": [
           228,
@@ -1484,8 +1484,8 @@
       "relative_scale": 0.66,
       "anchors": {
         "crown": [
-          242,
-          162
+          254,
+          166
         ],
         "eye": [
           228,
@@ -1596,8 +1596,8 @@
       "relative_scale": 0.72,
       "anchors": {
         "crown": [
-          242,
-          162
+          254,
+          166
         ],
         "eye": [
           228,
@@ -1613,6 +1613,426 @@
         ]
       },
       "file": "birds/fish-crow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "house-sparrow",
+      "common_name": "House Sparrow",
+      "scientific_name": "Passer domesticus",
+      "ebird_code": "houspa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/house-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "rock-pigeon",
+      "common_name": "Rock Pigeon",
+      "scientific_name": "Columba livia",
+      "ebird_code": "rocpig",
+      "archetype": "dove",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/rock-pigeon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pine-siskin",
+      "common_name": "Pine Siskin",
+      "scientific_name": "Spinus pinus",
+      "ebird_code": "pinsis",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/pine-siskin.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "hairy-woodpecker",
+      "common_name": "Hairy Woodpecker",
+      "scientific_name": "Dryobates villosus",
+      "ebird_code": "haiwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/hairy-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-headed-woodpecker",
+      "common_name": "Red-headed Woodpecker",
+      "scientific_name": "Melanerpes erythrocephalus",
+      "ebird_code": "rehwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/red-headed-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellow-bellied-sapsucker",
+      "common_name": "Yellow-bellied Sapsucker",
+      "scientific_name": "Sphyrapicus varius",
+      "ebird_code": "yebsap",
+      "archetype": "woodpecker",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/yellow-bellied-sapsucker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brown-headed-nuthatch",
+      "common_name": "Brown-headed Nuthatch",
+      "scientific_name": "Sitta pusilla",
+      "ebird_code": "bnhnut",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/brown-headed-nuthatch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brown-creeper",
+      "common_name": "Brown Creeper",
+      "scientific_name": "Certhia americana",
+      "ebird_code": "brncre",
+      "archetype": "woodpecker",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/brown-creeper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "golden-crowned-kinglet",
+      "common_name": "Golden-crowned Kinglet",
+      "scientific_name": "Regulus satrapa",
+      "ebird_code": "gockin",
+      "archetype": "songbird",
+      "relative_scale": 0.38,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/golden-crowned-kinglet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "ruby-crowned-kinglet",
+      "common_name": "Ruby-crowned Kinglet",
+      "scientific_name": "Corthylio calendula",
+      "ebird_code": "ruckin",
+      "archetype": "songbird",
+      "relative_scale": 0.38,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/ruby-crowned-kinglet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "blue-gray-gnatcatcher",
+      "common_name": "Blue-gray Gnatcatcher",
+      "scientific_name": "Polioptila caerulea",
+      "ebird_code": "buggna",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/blue-gray-gnatcatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wood-thrush",
+      "common_name": "Wood Thrush",
+      "scientific_name": "Hylocichla mustelina",
+      "ebird_code": "woothr",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/wood-thrush.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "hermit-thrush",
+      "common_name": "Hermit Thrush",
+      "scientific_name": "Catharus guttatus",
+      "ebird_code": "herthr",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/hermit-thrush.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "eastern-meadowlark",
+      "common_name": "Eastern Meadowlark",
+      "scientific_name": "Sturnella magna",
+      "ebird_code": "easmea",
+      "archetype": "songbird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/eastern-meadowlark.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wild-turkey",
+      "common_name": "Wild Turkey",
+      "scientific_name": "Meleagris gallopavo",
+      "ebird_code": "wiltur",
+      "archetype": "gamebird",
+      "relative_scale": 0.9,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/wild-turkey.svg",
       "license": "MIT"
     }
   ],
