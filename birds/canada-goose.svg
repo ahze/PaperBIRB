@@ -18,5 +18,5 @@
   <g clip-path="url(#bodyclip-canada-goose)"><ellipse cx="222" cy="208" rx="18" ry="26" transform="rotate(-18 222 208)" fill="#F4EFE6" filter="url(#lift-canada-goose)"/></g>
   <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#6E5C4B" filter="url(#lift-canada-goose)"/>
   <g filter="url(#lift-canada-goose)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#1E2022"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#475569" opacity="0.55"/></g>
-  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

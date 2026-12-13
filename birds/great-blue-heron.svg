@@ -18,5 +18,5 @@
   <g clip-path="url(#bodyclip-great-blue-heron)"><path d="M 186 116 L 296 116 L 288 158 C 254 166, 214 164, 186 154 Z" fill="#1E2226" filter="url(#lift-great-blue-heron)"/></g>
   <path d="M 278 246 C 326 244, 376 266, 392 308 C 396 324, 380 338, 354 342 C 308 348, 266 328, 258 294 C 254 270, 262 248, 278 246 Z" fill="#4E6275" filter="url(#lift-great-blue-heron)"/>
   <g filter="url(#lift-great-blue-heron)"><polygon points="206,158 108,172 206,180" fill="#E0A83B"/><polygon points="206,158 108,172 206,169" fill="#FDE68A" opacity="0.55"/></g>
-  <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
 </svg>

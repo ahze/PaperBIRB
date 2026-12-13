@@ -1060,24 +1060,24 @@
       "common_name": "Killdeer",
       "scientific_name": "Charadrius vociferus",
       "ebird_code": "killde",
-      "archetype": "songbird",
+      "archetype": "shorebird",
       "relative_scale": 0.58,
       "anchors": {
         "crown": [
-          254,
+          244,
           168
         ],
         "eye": [
-          228,
-          232
+          226,
+          214
         ],
         "neck": [
-          246,
-          276
+          242,
+          260
         ],
         "feet": [
-          265,
-          416
+          264,
+          430
         ]
       },
       "file": "birds/killdeer.svg",
@@ -1440,6 +1440,63 @@
       ],
       "file": "props/branch-lights.svg",
       "license": "MIT"
+    },
+    {
+      "slug": "water-ripples",
+      "name": "Pond Water Ripples",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "water"
+      ],
+      "file": "props/water-ripples.svg",
+      "license": "MIT",
+      "compatible_archetypes": [
+        "duck",
+        "heron",
+        "shorebird"
+      ]
+    },
+    {
+      "slug": "water-lilypad",
+      "name": "Pond Lilypad & Blossom",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "spring",
+        "summer",
+        "water"
+      ],
+      "file": "props/water-lilypad.svg",
+      "license": "MIT",
+      "compatible_archetypes": [
+        "duck",
+        "heron",
+        "shorebird"
+      ]
+    },
+    {
+      "slug": "marsh-reeds",
+      "name": "Marsh Reeds & Cattails",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "triggers": [
+        "natural",
+        "autumn",
+        "water"
+      ],
+      "file": "props/marsh-reeds.svg",
+      "license": "MIT",
+      "compatible_archetypes": [
+        "duck",
+        "heron",
+        "shorebird"
+      ]
     },
     {
       "slug": "music-notes",
@@ -1823,6 +1880,33 @@
         "october"
       ],
       "file": "props/pumpkin.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "cane",
+      "name": "Dapper Walking Cane",
+      "layer": "front",
+      "category": "fun",
+      "anchor": "feet",
+      "triggers": [
+        "fun"
+      ],
+      "file": "props/cane.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "candy-cane",
+      "name": "Festive Candy Cane",
+      "layer": "front",
+      "category": "seasonal",
+      "anchor": "feet",
+      "triggers": [
+        "snow",
+        "cold",
+        "december",
+        "fun"
+      ],
+      "file": "props/candy-cane.svg",
       "license": "MIT"
     }
   ]

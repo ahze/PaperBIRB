@@ -2,22 +2,39 @@
 
 *Paper Botanical & Illustrated Repository of Birds*
 
-Open-source, MIT-licensed **stacked construction-paper SVG bird illustrations and composable cut-paper props** designed for digital bird frames (**BirdFrame**), e-ink displays, and natural-history shadowbox collages.
+Open-source, MIT-licensed **stacked construction-paper SVG bird illustrations and composable cut-paper props** designed for digital bird frames (**BirdFrame**), BirdNET-Go dashboards, e-ink displays, and natural-history shadowbox collages.
 
 ## Design Philosophy
 
 - **Borderless & Transparent (`512×512`):** Every bird in `birds/<slug>.svg` is a clean transparent cutout facing left — drop it onto dark charcoal cardstock, warm archival cream paper, or compose multiple species onto layered branches.
-- **Composable Props (`props/<slug>.svg`):** Perch branches, foliage, musical notes, and playful weather/seasonal accessories live as separate `back` and `front` `512×512` SVGs so canonical birds stay pure while apps can layer props cleanly using each species' `anchors` (`crown`, `eye`, `neck`, `feet`) in `catalog.json`.
+- **Composable Props (`props/<slug>.svg`):** Perch branches, water/marsh habitats, musical notes, and playful weather/seasonal accessories live as separate `back` and `front` `512×512` SVGs so canonical birds stay pure while apps layer props cleanly using each species' `anchors` (`crown`, `eye`, `neck`, `feet`) in `catalog.json`.
 - **Tactile Layered Cardstock:** Built from 5–9 overlapping paper shapes with tight cut-edge drop shadows (`drop` / `lift`) and matte dyed-paper palettes.
-- **Tiny & Composable:** ~2–5 KB per bird and ~0.5–2 KB per prop with unique `<defs>` IDs (safe to inline multiple SVGs on one page with zero ID collisions).
+- **Tiny & Composable:** ~1.5–3 KB per bird and ~0.5–2 KB per prop with unique `<defs>` IDs (safe to inline multiple SVGs on one page with zero ID collisions).
 
-## Usage
+## Consuming `catalog.json` (Mirroring, Scale & Anchors)
 
-Regenerate all bird SVGs, prop SVGs, `catalog.json`, and the local preview gallery from `species.json` and `props.json`:
+All birds and props share a canonical `512×512` coordinate space. Place the `back` prop, bird, and `front` prop inside one shared container (so mirroring `scaleX(-1)` and `relative_scale` apply together automatically), and offset each prop by its species anchor delta:
+
+```js
+// Inside a shared 512x512 stage container (apply mirror + relative_scale to the container):
+const dx = species.anchors[prop.anchor][0] - catalog.canonical_anchors[prop.anchor][0];
+const dy = species.anchors[prop.anchor][1] - catalog.canonical_anchors[prop.anchor][1];
+propEl.style.transform = `translate(${(dx / 5.12).toFixed(2)}%, ${(dy / 5.12).toFixed(2)}%)`;
+
+// Optional horizontal flip (birds face left by default) + relative species sizing:
+stageEl.style.transform = `scale(${faceRight ? -species.relative_scale : species.relative_scale}, ${species.relative_scale})`;
+```
+
+For `back` props, check `prop.compatible_archetypes` (when present, match `species.archetype`, e.g. `duck`, `heron`, `shorebird` for water/marsh habitats; otherwise use general branch props).
+
+## Usage & Validation
+
+Regenerate all bird SVGs, prop SVGs, `catalog.json`, and the local QC preview gallery from `species.json` and `props.json`, then run the automated validator:
 
 ```sh
 python3 scripts/build.py
-python3 -m http.server 8092 --directory preview
+python3 scripts/validate.py
+python3 -m http.server 8099 --directory preview
 ```
 
 ## License

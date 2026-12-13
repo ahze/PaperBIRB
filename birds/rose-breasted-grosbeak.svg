@@ -18,6 +18,6 @@
   <g clip-path="url(#bodyclip-rose-breasted-grosbeak)"><path d="M 192 266 L 266 266 L 228 338 Z" fill="#E03850" filter="url(#lift-rose-breasted-grosbeak)"/></g>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1A1D21" filter="url(#lift-rose-breasted-grosbeak)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-rose-breasted-grosbeak)"><polygon points="202,226 164,240 202,254" fill="#E6DAC6"/><polygon points="202,226 164,240 202,240" fill="#FAF7F0" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <g filter="url(#lift-rose-breasted-grosbeak)"><polygon points="204,220 158,240 204,260" fill="#E6DAC6"/><polygon points="204,220 158,240 204,240" fill="#FAF7F0" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

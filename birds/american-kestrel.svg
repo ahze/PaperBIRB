@@ -19,5 +19,5 @@
   <g clip-path="url(#bodyclip-american-kestrel)"><ellipse cx="234" cy="216" rx="40" ry="30" fill="#F4EFE6" filter="url(#lift-american-kestrel)"/><path d="M 222 206 L 216 244 M 252 204 L 250 242" stroke="#1E2022" stroke-width="8" stroke-linecap="round"/></g>
   <path d="M 268 228 C 318 228, 362 276, 372 346 C 374 368, 358 378, 332 374 C 288 368, 254 328, 250 278 C 248 250, 254 228, 268 228 Z" fill="#4B7399" filter="url(#lift-american-kestrel)"/>
   <g filter="url(#lift-american-kestrel)"><path d="M 204 196 C 176 194, 154 206, 150 230 C 166 220, 184 222, 204 222 Z" fill="#3A3F45"/><path d="M 204 196 C 180 194, 162 204, 154 218 C 172 212, 188 212, 204 210 Z" fill="#EAB308" opacity="0.55"/></g>
-  <circle cx="228" cy="202" r="7.5" fill="#141414"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="202" r="7.5" fill="#141414"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FAF7F0"/>
 </svg>

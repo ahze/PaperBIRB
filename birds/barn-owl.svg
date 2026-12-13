@@ -17,5 +17,5 @@
   <path d="M 254 248 C 214 244, 192 214, 198 186 C 204 164, 236 164, 254 186 C 272 164, 304 164, 310 186 C 316 214, 294 244, 254 248 Z" fill="#F4EFE6" stroke="#B58B5A" stroke-width="6" filter="url(#lift-barn-owl)"/>
   <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#A87B43" filter="url(#lift-barn-owl)"/>
   <polygon points="244,218 264,218 254,244" fill="#E8DEC8" filter="url(#lift-barn-owl)"/>
-  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FFFFFF"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FFFFFF"/>
+  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
 </svg>

@@ -15,6 +15,6 @@
   <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#E03C31" filter="url(#drop-northern-cardinal)"/>
   <g clip-path="url(#bodyclip-northern-cardinal)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#1D1A18" filter="url(#lift-northern-cardinal)"/></g>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#B82920" filter="url(#lift-northern-cardinal)"/>
-  <g filter="url(#lift-northern-cardinal)"><polygon points="202,226 164,240 202,254" fill="#F29E0B"/><polygon points="202,226 164,240 202,240" fill="#FDE047" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <g filter="url(#lift-northern-cardinal)"><polygon points="204,220 158,240 204,260" fill="#F29E0B"/><polygon points="204,220 158,240 204,240" fill="#FDE047" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

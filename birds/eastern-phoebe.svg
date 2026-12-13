@@ -17,6 +17,6 @@
   <g clip-path="url(#bodyclip-eastern-phoebe)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#4A4E48" filter="url(#lift-eastern-phoebe)"/></g>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#585C54" filter="url(#lift-eastern-phoebe)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#CFCBB8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-eastern-phoebe)"><polygon points="202,226 164,240 202,254" fill="#222528"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <g filter="url(#lift-eastern-phoebe)"><polygon points="200,230 158,239 200,247" fill="#222528"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

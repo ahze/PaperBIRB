@@ -16,5 +16,5 @@
   <g clip-path="url(#bodyclip-indigo-bunting)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#1B3F9E" filter="url(#lift-indigo-bunting)"/></g>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1D3E8A" filter="url(#lift-indigo-bunting)"/>
   <g filter="url(#lift-indigo-bunting)"><polygon points="202,226 164,240 202,254" fill="#8C9AA8"/><polygon points="202,226 164,240 202,240" fill="#CBD5E1" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -14,7 +14,13 @@
 | `hummingbird` | Compact upright jewel body, swept wing, long needle bill | Ruby-throated Hummingbird | `0.36` – `0.40` |
 | `hawk` | Upright proud raptor torso, broad fanned tail, hooked raptor bill, strong brow | Red-tailed Hawk, Bald Eagle, American Kestrel | `0.60` – `0.88` |
 | `heron` | Long stilt legs, graceful S-curved neck, swept occipital plume, long dagger bill | Great Blue Heron | `0.86` – `0.92` |
-| `duck` | Buoyant horizontal waterfowl body, arched neck, flat spatulate bill, compact tail | Mallard, Wood Duck, Canada Goose | `0.68` – `0.84` |
+| `duck` | Buoyant horizontal waterfowl body, arched neck, flat spatulate bill, compact tail | Mallard, Wood Duck, Canada Goose | `0.68` – `0.86` |
+| `shorebird` | Sleek horizontal plover body, longer slender legs, tapered tail, straight shorebird bill | Killdeer | `0.54` – `0.62` |
+
+## Optional Beak Styles (`beak_style`)
+- `grosbeak`: Stout seed-cracking conical bill (Northern Cardinal, Rose-breasted Grosbeak)
+- `spear`: Long heavy diving spear bill (Belted Kingfisher)
+- `slender`: Fine insectivore/warbler bill (Yellow Warbler, Northern Mockingbird, Gray Catbird, Eastern Phoebe)
 
 ## Canonical Prop Anchor Grid (`512x512` coordinates)
 
@@ -33,6 +39,9 @@ Props in `props/<slug>.svg` are drawn relative to the canonical `songbird` ancho
 | `hawk` | `[246, 140]` | `[228, 202]` | `[244, 254]` | `[264, 418]` | Upright raptor head, hooked bill |
 | `heron` | `[236, 128]` | `[222, 166]` | `[252, 232]` | `[268, 434]` | Tall S-neck, dagger bill, stilt legs |
 | `duck` | `[228, 150]` | `[212, 198]` | `[232, 248]` | `[264, 414]` | Forward arched waterfowl head |
+| `shorebird` | `[244, 168]` | `[226, 214]` | `[242, 260]` | `[264, 430]` | Longer slender shorebird legs |
+
+*(Authoritative values live in `ARCHETYPE_ANCHORS` in `scripts/build.py` and are exported to `catalog.json`.)*
 
 ## Dyed-Cardstock Color Rules
 - **Reds / Rusts:** `#E03C31` (cardinal), `#B82920` (deep crimson), `#D96636` (robin brick), `#D4423C` (finch rose)

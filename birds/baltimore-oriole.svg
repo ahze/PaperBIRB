@@ -19,5 +19,5 @@
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1D1F22" filter="url(#lift-baltimore-oriole)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
   <g filter="url(#lift-baltimore-oriole)"><polygon points="202,226 164,240 202,254" fill="#5B646E"/><polygon points="202,226 164,240 202,240" fill="#94A3B8" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

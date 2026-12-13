@@ -9,24 +9,30 @@ description: Generates borderless, stacked construction-paper SVG bird illustrat
 Use this skill whenever adding, refining, or batch-generating bird illustrations or cut-paper props in `paperbirb`.
 
 ## Adding Birds
-1. **Read References First:** Load `references/anatomy-and-palette.md` to pick the matching body archetype, canonical anchor coordinates, relative scale, beak/tail proportions, and dyed-cardstock palette.
+1. **Read References First:** Load `references/anatomy-and-palette.md` to choose the matching body archetype, `beak_style`, `mask` preset, relative scale, and matte dyed-cardstock palette.
 2. **Choose or Extend an Archetype:**
-   - Reuse one of the canonical silhouettes (`crested`, `songbird`, `wren`, `woodpecker`, `crow`, `dove`, `owl`, `hummingbird`) in `scripts/build.py`.
-   - Only introduce a new archetype when a bird's silhouette genuinely requires it (e.g., heron, duck, hawk), and define its `ARCHETYPE_ANCHORS` entry (`crown`, `eye`, `neck`, `feet`) in `scripts/build.py`.
+   - Reuse one of the canonical silhouettes in `scripts/build.py` (`songbird`, `crested`, `wren`, `woodpecker`, `crow`, `dove`, `owl`, `hummingbird`, `hawk`, `heron`, `duck`, `shorebird`).
+   - Only introduce a new archetype when a bird's silhouette genuinely requires it, and define its `ARCHETYPE_ANCHORS` entry (`crown`, `eye`, `neck`, `feet`) in `scripts/build.py` (the single source of truth).
 3. **Add Species Recipe to `species.json`:**
-   - Include `slug`, `common_name`, `scientific_name`, `ebird_code`, `archetype`, `relative_scale` (`0.40` tiny wren/chickadee to `0.85` crow/owl), and matte cardstock hex colors (`body`, `wing`, `tail`, `beak`, `beak_hi`, plus optional `belly`, `cap`, `mask`, `wing_bar`, `eye_ring`, `nape`).
-   - Add an optional `anchors` override (e.g. `{"crown": [256, 134]}`) only if the species deviates from its archetype defaults.
-   - **Verify Taxonomy:** Confirm `common_name`, `scientific_name`, and the 6-letter `ebird_code` match BirdNET-Go / eBird Clements taxonomy verbatim (for example, `norcar`, `amerob`, `daejun`). Never guess an eBird code.
+   - **Required fields:** `slug`, `common_name`, `scientific_name`, `ebird_code`, `archetype`, `relative_scale` (`0.36` tiny hummingbird to `0.90` heron/eagle), `body`, `wing`, `beak`.
+   - **Optional palette & anatomy fields:** `tail`, `tail_tip`, `tail_style` (`"forked"`), `beak_style` (`"grosbeak"`, `"spear"`, `"slender"`), `beak_hi`, `belly`, `flank`, `undertail`, `hood`, `cap`, `throat`, `nape`, `crest`, `ear_tufts`, `wing_bar`, `epaulet` (`[main_hex, trim_hex]`), `breast_band` (`[hex, "single"|"double"|"collar"]`), `breast_patch`, `breast_streaks`, `speckles`, `eye_ring`, `eye_color`, `legs`.
+   - **`mask` field:** Either a hex color (e.g. cardinal face mask or owl facial disc) or one of the built-in presets in `VALID_MASKS` (`eyebrow`, `waxwing_mask`, `pileated_stripe`, `kestrel_face`, `goose_cheek`, `wood_duck_face`, `whtspa_face`, `barn_owl_heart`, `jay_collar`, `chickadee_cheek`). Adding a new unique facial pattern requires adding a branch in `_bird_layers` and registering the name in `VALID_MASKS` in `scripts/build.py`.
+   - **Optional `anchors` override:** Only add `anchors` (e.g. `{"crown": [258, 114]}`) when a species' crest or ear tufts deviate from its archetype defaults.
+   - **Verify Taxonomy:** Confirm `common_name`, `scientific_name`, and the 6-letter `ebird_code` match BirdNET-Go / eBird Clements taxonomy verbatim (for example, `norcar`, `daejun`, `grbher3`). Never guess an eBird code.
 
 ## Adding Props
 1. **Draw on the Canonical `512x512` Anchor Grid:**
-   - Align prop geometry to the canonical `songbird` anchors: `crown: [254, 168]`, `eye: [228, 232]`, `neck: [246, 276]`, `feet: [265, 416]`.
+   - Align prop geometry to `CANONICAL_ANCHORS` in `scripts/build.py` (`songbird` baseline).
    - Use the same stacked matte-cardstock aesthetic and unique filter ID (`prop-<slug>`) so props compose cleanly with any bird without ID collisions.
 2. **Register in `props.json` and `scripts/build.py`:**
-   - Set `slug`, `name`, `layer` (`"back"` behind the bird or `"front"` in front of the bird), `category` (`"natural"`, `"weather"`, `"seasonal"`, or `"fun"`), `anchor` (`"crown"`, `"eye"`, `"neck"`, `"feet"`, or `"none"`), and `triggers`.
+   - Set `slug`, `name`, `layer` (`"back"` or `"front"`), `category` (`"natural"`, `"weather"`, `"seasonal"`, or `"fun"`), `anchor` (`"crown"`, `"eye"`, `"neck"`, `"feet"`, or `"none"`), `triggers`, and optional `compatible_archetypes` (for habitat-specific back props such as water/marsh).
    - Never bake props into `birds/<slug>.svg`; keep birds and props strictly decoupled.
 
-## Build & Validate
-1. Run `python3 scripts/build.py` to generate `birds/<slug>.svg`, `props/<slug>.svg`, `catalog.json`, and the visual preview sheets (`preview/index.html` and `preview/collage.html`).
-2. Verify every generated bird and prop SVG is well-formed XML with unique `<defs>` IDs.
-3. Visually inspect each new batch (5–10 birds or props at a time) on both dark charcoal and warm cream paper backgrounds, and toggle **Props: Natural / Fun** in `preview/index.html` to verify anchor alignment across crested, small, and upright archetypes.
+## Build, Validate & Definition of Done
+1. Run `python3 scripts/build.py` to generate `birds/*.svg`, `props/*.svg`, `catalog.json`, and `preview/`.
+2. Run `python3 scripts/validate.py` — it must exit `0` with zero errors (schema, eBird code format, matte palette rules, unique `<defs>` IDs, anchor bounds, size budgets, and zero orphaned SVGs).
+3. Visually inspect every new or modified bird/prop in `preview/index.html`:
+   - Check both **Charcoal** and **Cream** paper backdrops (dark plumage must remain clearly legible).
+   - Toggle **Size: Full / 128px / 64px** to verify silhouette and field-mark readability at thumbnail scale.
+   - Toggle **Anchors: On** and **Props: Fun / Natural** to verify hats, eyewear, neckwear, and habitat perches align cleanly.
+4. Never declare a bird or prop done solely because its XML parses cleanly.

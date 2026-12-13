@@ -16,5 +16,5 @@
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#181B1F" filter="url(#lift-red-winged-blackbird)"/>
   <g filter="url(#lift-red-winged-blackbird)"><path d="M 272 252 C 296 244, 326 256, 336 278 C 312 288, 284 286, 268 272 Z" fill="#E03C31"/><path d="M 274 274 Q 306 286 336 278" stroke="#F2C14E" stroke-width="8" stroke-linecap="round" fill="none"/></g>
   <g filter="url(#lift-red-winged-blackbird)"><polygon points="202,226 164,240 202,254" fill="#2D3136"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

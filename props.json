@@ -80,6 +80,33 @@
     "triggers": ["night", "evening", "fun"]
   },
   {
+    "slug": "water-ripples",
+    "name": "Pond Water Ripples",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "compatible_archetypes": ["duck", "heron", "shorebird"],
+    "triggers": ["natural", "water"]
+  },
+  {
+    "slug": "water-lilypad",
+    "name": "Pond Lilypad & Blossom",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "compatible_archetypes": ["duck", "heron", "shorebird"],
+    "triggers": ["natural", "spring", "summer", "water"]
+  },
+  {
+    "slug": "marsh-reeds",
+    "name": "Marsh Reeds & Cattails",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "compatible_archetypes": ["duck", "heron", "shorebird"],
+    "triggers": ["natural", "autumn", "water"]
+  },
+  {
     "slug": "music-notes",
     "name": "Singing Notes",
     "layer": "front",
@@ -318,5 +345,21 @@
     "category": "seasonal",
     "anchor": "feet",
     "triggers": ["autumn", "october"]
+  },
+  {
+    "slug": "cane",
+    "name": "Dapper Walking Cane",
+    "layer": "front",
+    "category": "fun",
+    "anchor": "feet",
+    "triggers": ["fun"]
+  },
+  {
+    "slug": "candy-cane",
+    "name": "Festive Candy Cane",
+    "layer": "front",
+    "category": "seasonal",
+    "anchor": "feet",
+    "triggers": ["snow", "cold", "december", "fun"]
   }
 ]

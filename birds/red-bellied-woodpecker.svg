@@ -18,5 +18,5 @@
   <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#25292E" filter="url(#lift-red-bellied-woodpecker)"/>
   <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#EFEAE0" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
   <g filter="url(#lift-red-bellied-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#2D3136"/><polygon points="204,202 146,214 204,213" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FAF7F0"/>
 </svg>

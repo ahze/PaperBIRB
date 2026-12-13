@@ -17,5 +17,5 @@
   <path d="M 268 228 C 318 228, 362 276, 372 346 C 374 368, 358 378, 332 374 C 288 368, 254 328, 250 278 C 248 250, 254 228, 268 228 Z" fill="#2B1F18" filter="url(#lift-bald-eagle)"/>
   <g filter="url(#lift-bald-eagle)"><path d="M 204 196 C 176 194, 154 206, 150 230 C 166 220, 184 222, 204 222 Z" fill="#F2B82B"/><path d="M 204 196 C 180 194, 162 204, 154 218 C 172 212, 188 212, 204 210 Z" fill="#FEF08A" opacity="0.55"/></g>
   <circle cx="228" cy="202" r="11" fill="#F2C94C"/>
-  <circle cx="228" cy="202" r="7.5" fill="#141414"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="202" r="7.5" fill="#141414"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FAF7F0"/>
 </svg>

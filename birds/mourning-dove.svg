@@ -17,5 +17,5 @@
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F7B6A" filter="url(#lift-mourning-dove)"/>
   <g filter="url(#lift-mourning-dove)"><polygon points="202,226 164,240 202,254" fill="#383430"/><polygon points="202,226 164,240 202,240" fill="#78716C" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#88B5D3"/>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -15,5 +15,5 @@
   <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#E0342A" filter="url(#drop-scarlet-tanager)"/>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1B1E22" filter="url(#lift-scarlet-tanager)"/>
   <g filter="url(#lift-scarlet-tanager)"><polygon points="202,226 164,240 202,254" fill="#D9CFA8"/><polygon points="202,226 164,240 202,240" fill="#F4EFE6" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

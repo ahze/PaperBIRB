@@ -17,5 +17,5 @@
   <g clip-path="url(#bodyclip-barn-swallow)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#B54026" filter="url(#lift-barn-swallow)"/></g>
   <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1B3463" filter="url(#lift-barn-swallow)"/>
   <g filter="url(#lift-barn-swallow)"><polygon points="202,226 164,240 202,254" fill="#22252A"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

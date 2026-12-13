@@ -92,15 +92,50 @@ ARCHETYPE_ANCHORS: dict[str, dict[str, list[int]]] = {
         "neck": [232, 248],
         "feet": [264, 414],
     },
+    "shorebird": {
+        "crown": [244, 168],
+        "eye": [226, 214],
+        "neck": [242, 260],
+        "feet": [264, 430],
+    },
 }
+
+VALID_MASKS = frozenset(
+    {
+        "eyebrow",
+        "waxwing_mask",
+        "pileated_stripe",
+        "kestrel_face",
+        "goose_cheek",
+        "wood_duck_face",
+        "whtspa_face",
+        "barn_owl_heart",
+        "jay_collar",
+        "chickadee_cheek",
+    }
+)
+
+VALID_BEAK_STYLES = frozenset({"grosbeak", "spear", "slender"})
 
 
 def resolve_anchors(sp: dict[str, Any]) -> dict[str, list[int]]:
-    base = ARCHETYPE_ANCHORS.get(sp.get("archetype", "songbird"), CANONICAL_ANCHORS)
+    arch = sp.get("archetype", "songbird")
+    if arch not in ARCHETYPE_ANCHORS:
+        raise ValueError(f"Unknown archetype {arch!r} for species {sp.get('slug')!r}")
+    base = ARCHETYPE_ANCHORS[arch]
     merged = {k: list(v) for k, v in base.items()}
-    for k, v in (sp.get("anchors") or {}).items():
-        if isinstance(v, list) and len(v) == 2:
-            merged[k] = [int(v[0]), int(v[1])]
+    overrides = sp.get("anchors") or {}
+    if not isinstance(overrides, dict):
+        raise ValueError(f"Malformed anchors for {sp.get('slug')!r}: expected object")
+    for k, v in overrides.items():
+        if k not in CANONICAL_ANCHORS:
+            raise ValueError(f"Unknown anchor key {k!r} for {sp.get('slug')!r}")
+        if not (isinstance(v, list) and len(v) == 2 and all(isinstance(n, (int, float)) for n in v)):
+            raise ValueError(f"Malformed anchor {k!r} for {sp.get('slug')!r}: {v!r}")
+        x, y = int(v[0]), int(v[1])
+        if not (0 <= x <= 512 and 0 <= y <= 512):
+            raise ValueError(f"Out-of-bounds anchor {k!r} for {sp.get('slug')!r}: [{x}, {y}]")
+        merged[k] = [x, y]
     return merged
 
 
@@ -202,6 +237,33 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'    <circle cx="278" cy="450" r="6.5" fill="#60A5FA"/>\n'
             f'    <circle cx="344" cy="436" r="6.5" fill="#4ADE80"/>\n'
             f'    <circle cx="394" cy="444" r="6.5" fill="#FDBA74"/>\n'
+            f"  </g>"
+        )
+    elif slug == "water-ripples":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="264" cy="422" rx="164" ry="20" fill="#3B6E8C"/>\n'
+            f'    <ellipse cx="264" cy="420" rx="124" ry="13" fill="#528CAE"/>\n'
+            f'    <path d="M 146 422 Q 206 414 264 422 Q 322 430 382 420" stroke="#D9E8F2" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.72"/>\n'
+            f"  </g>"
+        )
+    elif slug == "water-lilypad":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="264" cy="422" rx="162" ry="19" fill="#3B6E8C"/>\n'
+            f'    <path d="M 326 420 C 326 404, 396 404, 396 420 C 396 436, 326 436, 326 420 M 360 420 L 398 414 L 398 426 Z" fill="#4A8058"/>\n'
+            f'    <path d="M 122 418 C 122 406, 174 406, 174 418 C 174 430, 122 430, 122 418 Z" fill="#3D6B4A"/>\n'
+            f'    <circle cx="358" cy="410" r="8" fill="#F472B6"/>\n'
+            f'    <circle cx="358" cy="410" r="4" fill="#FACC15"/>\n'
+            f"  </g>"
+        )
+    elif slug == "marsh-reeds":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="264" cy="424" rx="164" ry="18" fill="#4B748A"/>\n'
+            f'    <path d="M 126 422 Q 114 364 102 324 M 142 422 Q 140 370 148 332 M 384 422 Q 396 362 408 322 M 368 422 Q 372 372 364 336" stroke="#3D6B4A" stroke-width="5.5" stroke-linecap="round" fill="none"/>\n'
+            f'    <rect x="97" y="330" width="11" height="32" rx="5.5" transform="rotate(-12 102 346)" fill="#6D472B"/>\n'
+            f'    <rect x="401" y="328" width="11" height="32" rx="5.5" transform="rotate(12 406 344)" fill="#6D472B"/>\n'
             f"  </g>"
         )
     elif slug == "music-notes":
@@ -468,6 +530,24 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'    <ellipse cx="24" cy="24" rx="13" ry="19" fill="#EA721C"/>\n'
             f"  </g>"
         )
+    elif slug == "cane":
+        body = (
+            f'<g transform="translate(190 318) rotate(-10 12 96)" filter="url(#{fid})">\n'
+            f'    <path d="M 14 96 L 14 26 C 14 6, 38 6, 38 24" stroke="#6D4024" stroke-width="9" stroke-linecap="round" fill="none"/>\n'
+            f'    <path d="M 14 26 C 14 6, 38 6, 38 24" stroke="#D9A738" stroke-width="9" stroke-linecap="round" fill="none"/>\n'
+            f'    <line x1="14" y1="88" x2="14" y2="98" stroke="#D9A738" stroke-width="9" stroke-linecap="round"/>\n'
+            f"  </g>"
+        )
+    elif slug == "candy-cane":
+        body = (
+            f'<g transform="translate(188 316) rotate(-10 14 98)" filter="url(#{fid})">\n'
+            f'    <path d="M 14 98 L 14 26 C 14 4, 42 4, 42 26" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none"/>\n'
+            f'    <path d="M 14 98 L 14 26 C 14 4, 42 4, 42 26" stroke="#D9382E" stroke-width="11" stroke-dasharray="9 11" stroke-linecap="butt" fill="none"/>\n'
+            f'    <circle cx="14" cy="48" r="6" fill="#3D6B4A"/>\n'
+            f'    <circle cx="22" cy="52" r="5" fill="#2E593B"/>\n'
+            f'    <circle cx="17" cy="48" r="3.5" fill="#D9382E"/>\n'
+            f"  </g>"
+        )
     else:
         raise ValueError(f"Unknown prop slug: {slug}")
 
@@ -508,6 +588,7 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
     speckles = sp.get("speckles")
     eye_ring = sp.get("eye_ring")
     eye_color = sp.get("eye_color", "#141414")
+    beak_style = sp.get("beak_style")
     beak = sp["beak"]
     beak_hi = sp.get("beak_hi", beak)
     legs = sp.get("legs", "#24201E")
@@ -552,6 +633,13 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f'<line x1="272" y1="414" x2="298" y2="414"/>'
             f"</g>"
         )
+    elif arch == "shorebird":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="7.5" stroke-linecap="round">'
+            f'<line x1="252" y1="342" x2="244" y2="430"/>'
+            f'<line x1="284" y1="342" x2="286" y2="430"/>'
+            f"</g>"
+        )
     else:
         parts.append(
             f'<g stroke="{legs}" stroke-width="10" stroke-linecap="round">'
@@ -583,6 +671,8 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         parts.append(f'<path d="M 346 286 L 414 328 L 390 350 L 324 316 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
     elif arch == "duck":
         parts.append(f'<path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+    elif arch == "shorebird":
+        parts.append(f'<path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
     elif tail_style == "forked":
         parts.append(
             f'<path d="M 326 328 L 464 386 L 394 388 L 446 436 L 304 358 Z" fill="{tail}" filter="url(#drop-{sid})"/>'
@@ -606,7 +696,7 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             )
         else:
             parts.append(
-                f'<path d="M 218 164 C 242 122, 286 108, 326 120 C 304 148, 294 172, 282 188 Z" '
+                f'<path d="M 214 176 C 234 128, 282 110, 326 122 C 306 154, 294 180, 276 202 Z" '
                 f'fill="{crest}" filter="url(#drop-{sid})"/>'
             )
 
@@ -679,6 +769,12 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 "
             "C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 "
             "C 188 184, 194 150, 226 150 Z"
+        )
+    elif arch == "shorebird":
+        body_path = (
+            "M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 "
+            "C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 "
+            "C 198 234, 204 168, 240 168 Z"
         )
     else:
         body_path = (
@@ -952,6 +1048,11 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 "
             "C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z"
         )
+    elif arch == "shorebird":
+        wing_path = (
+            "M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 "
+            "C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z"
+        )
     else:
         wing_path = (
             "M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 "
@@ -1013,7 +1114,16 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f"</g>"
         )
     else:
-        if arch == "crow":
+        if beak_style == "grosbeak":
+            beak_pts = "204,220 158,240 204,260"
+            beak_hi_pts = "204,220 158,240 204,240"
+        elif beak_style == "spear":
+            beak_pts = "204,220 124,236 204,250"
+            beak_hi_pts = "204,220 124,236 204,235"
+        elif beak_style == "slender":
+            beak_pts = "200,230 158,239 200,247"
+            beak_hi_pts = "200,230 158,239 200,238"
+        elif arch == "crow":
             beak_pts = "198,224 144,238 198,252"
             beak_hi_pts = "198,224 144,238 198,238"
         elif arch == "woodpecker":
@@ -1028,6 +1138,9 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         elif arch == "heron":
             beak_pts = "206,158 108,172 206,180"
             beak_hi_pts = "206,158 108,172 206,169"
+        elif arch == "shorebird":
+            beak_pts = "202,212 156,222 202,230"
+            beak_hi_pts = "202,212 156,222 202,221"
         else:
             beak_pts = "202,226 164,240 202,254"
             beak_hi_pts = "202,226 164,240 202,240"
@@ -1048,9 +1161,9 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             )
         parts.append(
             '<circle cx="226" cy="210" r="12" fill="#181512"/>'
-            '<circle cx="222" cy="206" r="3.6" fill="#FFFFFF"/>'
+            '<circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/>'
             '<circle cx="282" cy="210" r="12" fill="#181512"/>'
-            '<circle cx="278" cy="206" r="3.6" fill="#FFFFFF"/>'
+            '<circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>'
         )
     else:
         if arch == "woodpecker":
@@ -1063,13 +1176,15 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             ex, ey = 222, 166
         elif arch == "duck":
             ex, ey = 212, 198
+        elif arch == "shorebird":
+            ex, ey = 226, 214
         else:
             ex, ey = 228, 232
         if eye_ring:
             parts.append(f'<circle cx="{ex}" cy="{ey}" r="11" fill="{eye_ring}"/>')
         parts.append(
             f'<circle cx="{ex}" cy="{ey}" r="7.5" fill="{eye_color}"/>'
-            f'<circle cx="{ex - 2.5}" cy="{ey - 2.5}" r="2.6" fill="#FFFFFF"/>'
+            f'<circle cx="{ex - 2.5}" cy="{ey - 2.5}" r="2.6" fill="#FAF7F0"/>'
         )
 
     return "\n  ".join(parts), body_path
@@ -1113,18 +1228,19 @@ def main() -> None:
         out_prop = PROPS_DIR / f"{prop['slug']}.svg"
         out_prop.write_text(psvg, encoding="utf-8")
         prop_svgs[prop["slug"]] = psvg
-        props_catalog.append(
-            {
-                "slug": prop["slug"],
-                "name": prop["name"],
-                "layer": prop["layer"],
-                "category": prop["category"],
-                "anchor": prop["anchor"],
-                "triggers": prop.get("triggers", []),
-                "file": f"props/{prop['slug']}.svg",
-                "license": "MIT",
-            }
-        )
+        prop_entry: dict[str, Any] = {
+            "slug": prop["slug"],
+            "name": prop["name"],
+            "layer": prop["layer"],
+            "category": prop["category"],
+            "anchor": prop["anchor"],
+            "triggers": prop.get("triggers", []),
+            "file": f"props/{prop['slug']}.svg",
+            "license": "MIT",
+        }
+        if prop.get("compatible_archetypes"):
+            prop_entry["compatible_archetypes"] = list(prop["compatible_archetypes"])
+        props_catalog.append(prop_entry)
 
     back_props = [p for p in props_catalog if p["layer"] == "back"]
     fun_props = [p for p in props_catalog if p["layer"] == "front" and p["category"] in ("fun", "weather")]
@@ -1151,11 +1267,15 @@ def main() -> None:
             }
         )
 
-        # Pick deterministic demo props for the preview gallery toggle
+        # Pick deterministic habitat-compatible demo props for the preview gallery toggle
         back_layer = ""
         front_layer = ""
-        if back_props:
-            bp = back_props[idx % len(back_props)]
+        arch = sp["archetype"]
+        water_back = [p for p in back_props if arch in p.get("compatible_archetypes", [])]
+        land_back = [p for p in back_props if not p.get("compatible_archetypes")]
+        compat_back = water_back if water_back else land_back
+        if compat_back:
+            bp = compat_back[idx % len(compat_back)]
             dx = anchors["feet"][0] - CANONICAL_ANCHORS["feet"][0]
             dy = anchors["feet"][1] - CANONICAL_ANCHORS["feet"][1]
             tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
@@ -1170,11 +1290,21 @@ def main() -> None:
             tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
             front_layer = f'<div class="prop-layer prop-front"{tf}>{prop_svgs[fp["slug"]]}</div>'
 
+        anchor_dots = (
+            '<div class="anchor-layer"><svg viewBox="0 0 512 512">'
+            f'<circle cx="{anchors["crown"][0]}" cy="{anchors["crown"][1]}" r="8" fill="#FACC15" stroke="#111" stroke-width="2.5"/>'
+            f'<circle cx="{anchors["eye"][0]}" cy="{anchors["eye"][1]}" r="8" fill="#38BDF8" stroke="#111" stroke-width="2.5"/>'
+            f'<circle cx="{anchors["neck"][0]}" cy="{anchors["neck"][1]}" r="8" fill="#FB7185" stroke="#111" stroke-width="2.5"/>'
+            f'<circle cx="{anchors["feet"][0]}" cy="{anchors["feet"][1]}" r="8" fill="#4ADE80" stroke="#111" stroke-width="2.5"/>'
+            "</svg></div>"
+        )
+
+        search_key = f"{sp['common_name']} {sp['scientific_name']} {sp['ebird_code']} {arch}".lower()
         cards.append(
-            f'<div class="card">'
-            f'<div class="stage">{back_layer}<div class="bird-layer">{svg}</div>{front_layer}</div>'
+            f'<div class="card bird-card" data-arch="{arch}" data-search="{search_key}">'
+            f'<div class="stage">{back_layer}<div class="bird-layer">{svg}</div>{front_layer}{anchor_dots}</div>'
             f'<div class="meta"><strong>{sp["common_name"]}</strong>'
-            f'<span>{sp["scientific_name"]} · {sp["archetype"]} · scale {sp["relative_scale"]}</span></div>'
+            f'<span>{sp["scientific_name"]} · {sp["ebird_code"]} · {arch} · {sp["relative_scale"]}</span></div>'
             f"</div>"
         )
 
@@ -1222,6 +1352,9 @@ def main() -> None:
             f"</div>"
         )
 
+    arch_options = "".join(
+        f'<option value="{a}">{a}</option>' for a in sorted({s["archetype"] for s in species_list})
+    )
     index_html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -1231,19 +1364,29 @@ def main() -> None:
   :root {{ --bg: #171d1b; --card: #212926; --stage: #333e39; --text: #f3efe6; --muted: #9aa5a0; }}
   body.cream {{ --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }}
   body {{ margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }}
-  header {{ display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; }}
+  header {{ display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }}
   h1 {{ margin: 0; font-family: Georgia, serif; font-size: 34px; }}
   h2 {{ margin: 40px 0 16px; font-family: Georgia, serif; font-size: 26px; }}
   p {{ margin: 4px 0 0; color: var(--muted); }}
-  .btns {{ display: flex; gap: 10px; flex-wrap: wrap; }}
-  button, a.btn {{ background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 15px; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: none; }}
+  .btns, .qc-bar {{ display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }}
+  .qc-bar {{ margin-bottom: 20px; }}
+  button, a.btn, input, select {{ background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 14px; font-weight: 600; font-size: 13px; text-decoration: none; }}
+  button, a.btn, select {{ cursor: pointer; }}
+  input {{ min-width: 220px; font-weight: 500; }}
   .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 20px; }}
+  body.size-128 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 14px; }}
+  body.size-64 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }}
+  body.size-64 .bird-grid .meta span {{ display: none; }}
+  body.size-64 .bird-grid .meta strong {{ font-size: 12px; }}
   .card {{ background: var(--card); border: 1px solid rgba(128,128,128,0.16); border-radius: 18px; padding: 14px; }}
+  body.size-64 .bird-card {{ padding: 8px; border-radius: 12px; }}
   .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
-  .bird-layer, .prop-layer, .show-layer {{ position: absolute; inset: 8px; }}
+  .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
   .bird-layer {{ z-index: 2; }}
   .prop-back, .show-layer.back {{ z-index: 1; }}
   .prop-front, .show-layer.front {{ z-index: 3; }}
+  .anchor-layer {{ z-index: 4; display: none; pointer-events: none; }}
+  body.show-anchors .anchor-layer {{ display: block; }}
   .prop-back, .prop-front {{ display: none; }}
   body.props-natural .prop-back {{ display: block; }}
   body.props-fun .prop-back, body.props-fun .prop-front {{ display: block; }}
@@ -1251,6 +1394,7 @@ def main() -> None:
   .meta {{ margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }}
   .meta strong {{ font-family: Georgia, serif; font-size: 18px; }}
   .meta span {{ font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }}
+  .count-note {{ font-size: 13px; color: var(--muted); margin-left: auto; }}
 </style>
 </head>
 <body class="props-fun">
@@ -1262,11 +1406,21 @@ def main() -> None:
     <div class="btns">
       <button onclick="document.body.classList.toggle('cream')">Toggle Charcoal / Cream Paper</button>
       <button id="props-btn" onclick="cycleProps()">Props: Fun</button>
+      <button id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
+      <button id="size-btn" onclick="cycleSize()">Size: Full</button>
       <a class="btn" href="#props-showcase">Jump to {len(props_catalog)} Props ↓</a>
       <a class="btn" href="collage.html">View 1280×800 Shadowbox Collage →</a>
     </div>
   </header>
-  <div class="grid">{''.join(cards)}</div>
+  <div class="qc-bar">
+    <input id="search" type="search" placeholder="Search species, scientific name, eBird code..." oninput="filterBirds()">
+    <select id="arch-filter" onchange="filterBirds()">
+      <option value="">All archetypes ({len(ARCHETYPE_ANCHORS)})</option>
+      {arch_options}
+    </select>
+    <span class="count-note" id="count-note">Showing {len(catalog)} of {len(catalog)} species</span>
+  </div>
+  <div class="grid bird-grid" id="bird-grid">{''.join(cards)}</div>
   <h2 id="props-showcase">Composable Cut-Paper Props ({len(props_catalog)})</h2>
   <div class="grid">{''.join(prop_cards)}</div>
   <script>
@@ -1278,6 +1432,31 @@ def main() -> None:
       document.body.classList.remove('props-fun', 'props-natural');
       if (m !== 'off') document.body.classList.add('props-' + m);
       document.getElementById('props-btn').textContent = 'Props: ' + m.charAt(0).toUpperCase() + m.slice(1);
+    }}
+    function toggleAnchors() {{
+      const on = document.body.classList.toggle('show-anchors');
+      document.getElementById('anchors-btn').textContent = 'Anchors: ' + (on ? 'On' : 'Off');
+    }}
+    const sizes = ['', 'size-128', 'size-64'];
+    const sizeLabels = ['Full', '128px', '64px'];
+    let si = 0;
+    function cycleSize() {{
+      si = (si + 1) % sizes.length;
+      document.body.classList.remove('size-128', 'size-64');
+      if (sizes[si]) document.body.classList.add(sizes[si]);
+      document.getElementById('size-btn').textContent = 'Size: ' + sizeLabels[si];
+    }}
+    function filterBirds() {{
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      const arch = document.getElementById('arch-filter').value;
+      const all = document.querySelectorAll('.bird-card');
+      let shown = 0;
+      all.forEach(c => {{
+        const ok = (!arch || c.dataset.arch === arch) && (!q || c.dataset.search.includes(q));
+        c.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      }});
+      document.getElementById('count-note').textContent = `Showing ${{shown}} of ${{all.length}} species`;
     }}
   </script>
 </body>
