@@ -11,7 +11,9 @@ Reads species.json and props.json and writes:
 
 from __future__ import annotations
 
+import argparse
 import json
+import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
@@ -1210,7 +1212,172 @@ def render_bird_svg(sp: dict[str, Any]) -> str:
 """
 
 
+def _build_html_pages(
+    catalog: list[dict[str, Any]],
+    props_catalog: list[dict[str, Any]],
+    cards: list[str],
+    prop_cards: list[str],
+    arch_options: str,
+    collage_svg: str,
+    asset_prefix: str,
+) -> tuple[str, str]:
+    index_html = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PaperBIRB — Paper Botanical &amp; Illustrated Repository of Birds. {len(catalog)} open-source stacked construction-paper SVG birds and {len(props_catalog)} composable cut-paper props for PerchFrame, BirdNET-Go, and e-ink displays.">
+<link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-dark.svg" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-light.svg" media="(prefers-color-scheme: light)">
+<title>PaperBIRB — Stacked Paper Bird Catalog ({len(catalog)} Species · {len(props_catalog)} Props)</title>
+<style>
+  :root {{ --bg: #171d1b; --card: #212926; --stage: #333e39; --text: #f3efe6; --muted: #9aa5a0; }}
+  body.cream {{ --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }}
+  body {{ margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }}
+  header {{ display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }}
+  .brand {{ display: flex; align-items: center; gap: 14px; }}
+  .brand img {{ width: 56px; height: 56px; border-radius: 13px; display: block; box-shadow: 0 6px 18px rgba(0,0,0,0.28); }}
+  .logo-light {{ display: none !important; }}
+  body.cream .logo-dark {{ display: none !important; }}
+  body.cream .logo-light {{ display: block !important; }}
+  h1 {{ margin: 0; font-family: Georgia, serif; font-size: 32px; line-height: 1.1; }}
+  h2 {{ margin: 40px 0 16px; font-family: Georgia, serif; font-size: 26px; }}
+  p {{ margin: 4px 0 0; color: var(--muted); font-size: 14px; }}
+  .btns, .qc-bar {{ display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }}
+  .qc-bar {{ margin-bottom: 20px; }}
+  button, a.btn, input, select {{ background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 14px; font-weight: 600; font-size: 13px; text-decoration: none; }}
+  button, a.btn, select {{ cursor: pointer; }}
+  input {{ min-width: 220px; font-weight: 500; }}
+  .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 20px; }}
+  body.size-128 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 14px; }}
+  body.size-64 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }}
+  body.size-64 .bird-grid .meta span {{ display: none; }}
+  body.size-64 .bird-grid .meta strong {{ font-size: 12px; }}
+  .card {{ background: var(--card); border: 1px solid rgba(128,128,128,0.16); border-radius: 18px; padding: 14px; }}
+  body.size-64 .bird-card {{ padding: 8px; border-radius: 12px; }}
+  .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
+  .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
+  .bird-layer {{ z-index: 2; }}
+  .prop-back, .show-layer.back {{ z-index: 1; }}
+  .prop-front, .show-layer.front {{ z-index: 3; }}
+  .anchor-layer {{ z-index: 4; display: none; pointer-events: none; }}
+  body.show-anchors .anchor-layer {{ display: block; }}
+  .prop-back, .prop-front {{ display: none; }}
+  body.props-natural .prop-back {{ display: block; }}
+  body.props-fun .prop-back, body.props-fun .prop-front {{ display: block; }}
+  .stage svg {{ width: 100%; height: 100%; display: block; }}
+  .meta {{ margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }}
+  .meta strong {{ font-family: Georgia, serif; font-size: 18px; }}
+  .meta span {{ font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }}
+  .count-note {{ font-size: 13px; color: var(--muted); margin-left: auto; }}
+  footer {{ margin-top: 48px; padding-top: 18px; border-top: 1px solid rgba(128,128,128,0.18); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 13px; }}
+  footer a {{ color: var(--text); text-decoration: none; font-weight: 600; }}
+</style>
+</head>
+<body class="props-fun">
+  <header>
+    <div class="brand">
+      <img class="logo-dark" src="{asset_prefix}assets/icon-dark.svg" alt="PaperBIRB">
+      <img class="logo-light" src="{asset_prefix}assets/icon-light.svg" alt="PaperBIRB">
+      <div>
+        <h1>PaperBIRB</h1>
+        <p>Paper Botanical &amp; Illustrated Repository of Birds · {len(catalog)} species · {len(props_catalog)} props · MIT</p>
+      </div>
+    </div>
+    <div class="btns">
+      <button onclick="document.body.classList.toggle('cream')">Toggle Charcoal / Cream Paper</button>
+      <button id="props-btn" onclick="cycleProps()">Props: Fun</button>
+      <button id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
+      <button id="size-btn" onclick="cycleSize()">Size: Full</button>
+      <a class="btn" href="#props-showcase">Props ({len(props_catalog)}) ↓</a>
+      <a class="btn" href="collage.html">Shadowbox →</a>
+      <a class="btn" href="{asset_prefix}catalog.json">catalog.json</a>
+      <a class="btn" href="https://github.com/ahze/PaperBIRB" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+  <div class="qc-bar">
+    <input id="search" type="search" placeholder="Search species, scientific name, eBird code..." oninput="filterBirds()">
+    <select id="arch-filter" onchange="filterBirds()">
+      <option value="">All archetypes ({len(ARCHETYPE_ANCHORS)})</option>
+      {arch_options}
+    </select>
+    <span class="count-note" id="count-note">Showing {len(catalog)} of {len(catalog)} species</span>
+  </div>
+  <div class="grid bird-grid" id="bird-grid">{''.join(cards)}</div>
+  <h2 id="props-showcase">Composable Cut-Paper Props ({len(props_catalog)})</h2>
+  <div class="grid">{''.join(prop_cards)}</div>
+  <footer>
+    <span>PaperBIRB · Built for PerchFrame, BirdNET-Go &amp; e-ink displays</span>
+    <span><a href="{asset_prefix}catalog.json">catalog.json</a> · <a href="collage.html">1280×800 Shadowbox</a> · <a href="https://github.com/ahze/PaperBIRB" target="_blank" rel="noopener">github.com/ahze/PaperBIRB</a></span>
+  </footer>
+  <script>
+    const modes = ['fun', 'natural', 'off'];
+    let mi = 0;
+    function cycleProps() {{
+      mi = (mi + 1) % modes.length;
+      const m = modes[mi];
+      document.body.classList.remove('props-fun', 'props-natural');
+      if (m !== 'off') document.body.classList.add('props-' + m);
+      document.getElementById('props-btn').textContent = 'Props: ' + m.charAt(0).toUpperCase() + m.slice(1);
+    }}
+    function toggleAnchors() {{
+      const on = document.body.classList.toggle('show-anchors');
+      document.getElementById('anchors-btn').textContent = 'Anchors: ' + (on ? 'On' : 'Off');
+    }}
+    const sizes = ['', 'size-128', 'size-64'];
+    const sizeLabels = ['Full', '128px', '64px'];
+    let si = 0;
+    function cycleSize() {{
+      si = (si + 1) % sizes.length;
+      document.body.classList.remove('size-128', 'size-64');
+      if (sizes[si]) document.body.classList.add(sizes[si]);
+      document.getElementById('size-btn').textContent = 'Size: ' + sizeLabels[si];
+    }}
+    function filterBirds() {{
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      const arch = document.getElementById('arch-filter').value;
+      const all = document.querySelectorAll('.bird-card');
+      let shown = 0;
+      all.forEach(c => {{
+        const ok = (!arch || c.dataset.arch === arch) && (!q || c.dataset.search.includes(q));
+        c.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      }});
+      document.getElementById('count-note').textContent = `Showing ${{shown}} of ${{all.length}} species`;
+    }}
+  </script>
+</body>
+</html>
+"""
+    collage_html = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-dark.svg" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-light.svg" media="(prefers-color-scheme: light)">
+<title>PaperBIRB — 1280×800 Shadowbox Collage</title>
+<style>
+  body {{ margin: 0; padding: 24px; background: #0d1110; color: #f3efe6; font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; gap: 14px; }}
+  .frame {{ max-width: 1280px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 28px 80px rgba(0,0,0,0.7); border: 10px solid #1b1e1d; }}
+  svg {{ display: block; width: 100%; height: auto; }}
+  a {{ color: #4ade80; font-weight: 600; text-decoration: none; }}
+</style>
+</head>
+<body>
+  <div><strong>PaperBIRB — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to {len(catalog)}-Bird Catalog</a></div>
+  <div class="frame">{collage_svg}</div>
+</body>
+</html>
+"""
+    return index_html, collage_html
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Build PaperBIRB SVGs, catalog.json, and preview/Pages site.")
+    parser.add_argument("--pages", type=Path, default=None, help="Optional output directory for GitHub Pages site bundle.")
+    parser.add_argument("--cname", type=str, default="paperbirb.perchframe.org", help="CNAME domain written when --pages is set.")
+    args = parser.parse_args()
     species_list: list[dict[str, Any]] = json.loads(SPECIES_FILE.read_text(encoding="utf-8"))
     props_list: list[dict[str, Any]] = json.loads(PROPS_FILE.read_text(encoding="utf-8")) if PROPS_FILE.exists() else []
     BIRDS_DIR.mkdir(parents=True, exist_ok=True)
@@ -1355,114 +1522,6 @@ def main() -> None:
     arch_options = "".join(
         f'<option value="{a}">{a}</option>' for a in sorted({s["archetype"] for s in species_list})
     )
-    index_html = f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>PaperBIRB — Stacked Paper Bird Catalog ({len(catalog)} Species · {len(props_catalog)} Props)</title>
-<style>
-  :root {{ --bg: #171d1b; --card: #212926; --stage: #333e39; --text: #f3efe6; --muted: #9aa5a0; }}
-  body.cream {{ --bg: #efe8da; --card: #f8f4eb; --stage: #ebe3d3; --text: #1c2620; --muted: #5d6b63; }}
-  body {{ margin: 0; padding: 28px 34px; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; transition: background .2s; }}
-  header {{ display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 18px; }}
-  h1 {{ margin: 0; font-family: Georgia, serif; font-size: 34px; }}
-  h2 {{ margin: 40px 0 16px; font-family: Georgia, serif; font-size: 26px; }}
-  p {{ margin: 4px 0 0; color: var(--muted); }}
-  .btns, .qc-bar {{ display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }}
-  .qc-bar {{ margin-bottom: 20px; }}
-  button, a.btn, input, select {{ background: var(--card); color: var(--text); border: 1px solid rgba(128,128,128,0.28); border-radius: 10px; padding: 9px 14px; font-weight: 600; font-size: 13px; text-decoration: none; }}
-  button, a.btn, select {{ cursor: pointer; }}
-  input {{ min-width: 220px; font-weight: 500; }}
-  .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 20px; }}
-  body.size-128 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 14px; }}
-  body.size-64 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }}
-  body.size-64 .bird-grid .meta span {{ display: none; }}
-  body.size-64 .bird-grid .meta strong {{ font-size: 12px; }}
-  .card {{ background: var(--card); border: 1px solid rgba(128,128,128,0.16); border-radius: 18px; padding: 14px; }}
-  body.size-64 .bird-card {{ padding: 8px; border-radius: 12px; }}
-  .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
-  .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
-  .bird-layer {{ z-index: 2; }}
-  .prop-back, .show-layer.back {{ z-index: 1; }}
-  .prop-front, .show-layer.front {{ z-index: 3; }}
-  .anchor-layer {{ z-index: 4; display: none; pointer-events: none; }}
-  body.show-anchors .anchor-layer {{ display: block; }}
-  .prop-back, .prop-front {{ display: none; }}
-  body.props-natural .prop-back {{ display: block; }}
-  body.props-fun .prop-back, body.props-fun .prop-front {{ display: block; }}
-  .stage svg {{ width: 100%; height: 100%; display: block; }}
-  .meta {{ margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }}
-  .meta strong {{ font-family: Georgia, serif; font-size: 18px; }}
-  .meta span {{ font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }}
-  .count-note {{ font-size: 13px; color: var(--muted); margin-left: auto; }}
-</style>
-</head>
-<body class="props-fun">
-  <header>
-    <div>
-      <h1>PaperBIRB</h1>
-      <p>{len(catalog)} borderless stacked-paper SVG birds · {len(props_catalog)} composable props · MIT License</p>
-    </div>
-    <div class="btns">
-      <button onclick="document.body.classList.toggle('cream')">Toggle Charcoal / Cream Paper</button>
-      <button id="props-btn" onclick="cycleProps()">Props: Fun</button>
-      <button id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
-      <button id="size-btn" onclick="cycleSize()">Size: Full</button>
-      <a class="btn" href="#props-showcase">Jump to {len(props_catalog)} Props ↓</a>
-      <a class="btn" href="collage.html">View 1280×800 Shadowbox Collage →</a>
-    </div>
-  </header>
-  <div class="qc-bar">
-    <input id="search" type="search" placeholder="Search species, scientific name, eBird code..." oninput="filterBirds()">
-    <select id="arch-filter" onchange="filterBirds()">
-      <option value="">All archetypes ({len(ARCHETYPE_ANCHORS)})</option>
-      {arch_options}
-    </select>
-    <span class="count-note" id="count-note">Showing {len(catalog)} of {len(catalog)} species</span>
-  </div>
-  <div class="grid bird-grid" id="bird-grid">{''.join(cards)}</div>
-  <h2 id="props-showcase">Composable Cut-Paper Props ({len(props_catalog)})</h2>
-  <div class="grid">{''.join(prop_cards)}</div>
-  <script>
-    const modes = ['fun', 'natural', 'off'];
-    let mi = 0;
-    function cycleProps() {{
-      mi = (mi + 1) % modes.length;
-      const m = modes[mi];
-      document.body.classList.remove('props-fun', 'props-natural');
-      if (m !== 'off') document.body.classList.add('props-' + m);
-      document.getElementById('props-btn').textContent = 'Props: ' + m.charAt(0).toUpperCase() + m.slice(1);
-    }}
-    function toggleAnchors() {{
-      const on = document.body.classList.toggle('show-anchors');
-      document.getElementById('anchors-btn').textContent = 'Anchors: ' + (on ? 'On' : 'Off');
-    }}
-    const sizes = ['', 'size-128', 'size-64'];
-    const sizeLabels = ['Full', '128px', '64px'];
-    let si = 0;
-    function cycleSize() {{
-      si = (si + 1) % sizes.length;
-      document.body.classList.remove('size-128', 'size-64');
-      if (sizes[si]) document.body.classList.add(sizes[si]);
-      document.getElementById('size-btn').textContent = 'Size: ' + sizeLabels[si];
-    }}
-    function filterBirds() {{
-      const q = document.getElementById('search').value.trim().toLowerCase();
-      const arch = document.getElementById('arch-filter').value;
-      const all = document.querySelectorAll('.bird-card');
-      let shown = 0;
-      all.forEach(c => {{
-        const ok = (!arch || c.dataset.arch === arch) && (!q || c.dataset.search.includes(q));
-        c.style.display = ok ? '' : 'none';
-        if (ok) shown++;
-      }});
-      document.getElementById('count-note').textContent = `Showing ${{shown}} of ${{all.length}} species`;
-    }}
-  </script>
-</body>
-</html>
-"""
-    (PREVIEW_DIR / "index.html").write_text(index_html, encoding="utf-8")
 
     # 1280x800 shadowbox collage preview with 10 birds perched on 2 branches
     by_slug = {s["slug"]: s for s in species_list}
@@ -1515,25 +1574,32 @@ def main() -> None:
   <text x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="18">10 species · borderless stacked-paper SVGs</text>
 </svg>
 """
-    collage_html = f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>PaperBIRB — 1280×800 Shadowbox Collage</title>
-<style>
-  body {{ margin: 0; padding: 24px; background: #0d1110; color: #f3efe6; font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; gap: 14px; }}
-  .frame {{ max-width: 1280px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 28px 80px rgba(0,0,0,0.7); border: 10px solid #1b1e1d; }}
-  svg {{ display: block; width: 100%; height: auto; }}
-  a {{ color: #4ade80; font-weight: 600; text-decoration: none; }}
-</style>
-</head>
-<body>
-  <div><strong>PaperBIRB — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to {len(catalog)}-Bird Catalog</a></div>
-  <div class="frame">{collage_svg}</div>
-</body>
-</html>
-"""
+    index_html, collage_html = _build_html_pages(
+        catalog, props_catalog, cards, prop_cards, arch_options, collage_svg, asset_prefix="../"
+    )
+    (PREVIEW_DIR / "index.html").write_text(index_html, encoding="utf-8")
     (PREVIEW_DIR / "collage.html").write_text(collage_html, encoding="utf-8")
+
+    if args.pages:
+        site_dir = args.pages.resolve()
+        if site_dir.exists():
+            shutil.rmtree(site_dir)
+        site_dir.mkdir(parents=True, exist_ok=True)
+        site_index, site_collage = _build_html_pages(
+            catalog, props_catalog, cards, prop_cards, arch_options, collage_svg, asset_prefix=""
+        )
+        (site_dir / "index.html").write_text(site_index, encoding="utf-8")
+        (site_dir / "collage.html").write_text(site_collage, encoding="utf-8")
+        (site_dir / ".nojekyll").write_text("", encoding="utf-8")
+        if args.cname:
+            (site_dir / "CNAME").write_text(args.cname.strip() + "\n", encoding="utf-8")
+        shutil.copy2(ROOT / "catalog.json", site_dir / "catalog.json")
+        shutil.copytree(BIRDS_DIR, site_dir / "birds")
+        shutil.copytree(PROPS_DIR, site_dir / "props")
+        if (ROOT / "assets").exists():
+            shutil.copytree(ROOT / "assets", site_dir / "assets")
+        print(f"Built GitHub Pages site bundle in {site_dir}")
+
     print(f"Built & XML-validated {len(catalog)} birds in {BIRDS_DIR} and {len(props_catalog)} props in {PROPS_DIR}")
 
 

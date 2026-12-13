@@ -166,7 +166,9 @@ def validate() -> list[str]:
     for orphan in sorted(actual_props - expected_props):
         errors.append(f"props/{orphan}: orphaned SVG not in props.json")
 
-    for svg_path in sorted(list(BIRDS_DIR.glob("*.svg")) + list(PROPS_DIR.glob("*.svg"))):
+    assets_dir = ROOT / "assets"
+    asset_svgs = sorted(assets_dir.glob("*.svg")) if assets_dir.exists() else []
+    for svg_path in sorted(list(BIRDS_DIR.glob("*.svg")) + list(PROPS_DIR.glob("*.svg")) + asset_svgs):
         rel = svg_path.relative_to(ROOT).as_posix()
         raw = svg_path.read_text(encoding="utf-8")
         try:

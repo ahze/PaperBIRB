@@ -1,8 +1,16 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/icon-light.svg">
+    <img src="assets/icon-transparent.svg" alt="PaperBIRB" width="128" height="128">
+  </picture>
+</p>
+
 # PaperBIRB
 
-*Paper Botanical & Illustrated Repository of Birds*
+*Paper Botanical & Illustrated Repository of Birds* · **[paperbirb.perchframe.org](https://paperbirb.perchframe.org)**
 
-Open-source, MIT-licensed **stacked construction-paper SVG bird illustrations and composable cut-paper props** designed for digital bird frames (**BirdFrame**), BirdNET-Go dashboards, e-ink displays, and natural-history shadowbox collages.
+Open-source, MIT-licensed **stacked construction-paper SVG bird illustrations and composable cut-paper props** designed for digital bird frames (**PerchFrame**), BirdNET-Go dashboards, e-ink displays, and natural-history shadowbox collages.
 
 ## Design Philosophy
 
