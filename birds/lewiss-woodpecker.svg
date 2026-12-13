@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-lewiss-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-lewiss-woodpecker" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-lewiss-woodpecker">
+      <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#4A5259" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#1B2923" filter="url(#drop-lewiss-woodpecker)"/>
+  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#2F473E" filter="url(#drop-lewiss-woodpecker)"/>
+  <g clip-path="url(#bodyclip-lewiss-woodpecker)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E06D7A" filter="url(#lift-lewiss-woodpecker)"/></g>
+  <g clip-path="url(#bodyclip-lewiss-woodpecker)"><path d="M 190 242 Q 234 256 278 242" stroke="#B8C4CC" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-lewiss-woodpecker)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#B8C4CC" filter="url(#lift-lewiss-woodpecker)"/></g>
+  <g clip-path="url(#bodyclip-lewiss-woodpecker)"><ellipse cx="216" cy="222" rx="34" ry="34" fill="#C93228" filter="url(#lift-lewiss-woodpecker)"/></g>
+  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#182620" filter="url(#lift-lewiss-woodpecker)"/>
+  <g filter="url(#lift-lewiss-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#2A2E33"/><polygon points="204,202 146,214 204,213" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FAF7F0"/>
+</svg>

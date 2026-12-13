@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-marbled-godwit" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-marbled-godwit" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-marbled-godwit">
+      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#475059" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#785434" filter="url(#drop-marbled-godwit)"/>
+  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#BA8B5E" filter="url(#drop-marbled-godwit)"/>
+  <g clip-path="url(#bodyclip-marbled-godwit)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D9B38C" filter="url(#lift-marbled-godwit)"/></g>
+  <g clip-path="url(#bodyclip-marbled-godwit)" fill="#5C3E24" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#855E3A" filter="url(#lift-marbled-godwit)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#C99A6B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g fill="#5C3E24" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-marbled-godwit)"><path d="M 202 214 C 168 216, 136 212, 114 196 C 136 218, 168 228, 202 228 Z" fill="#E08670"/><path d="M 202 214 C 170 216, 140 212, 118 198 C 142 214, 172 221, 202 220 Z" fill="#22252A" opacity="0.50"/></g>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

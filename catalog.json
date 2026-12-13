@@ -3356,24 +3356,24 @@
       "common_name": "Brown Pelican",
       "scientific_name": "Pelecanus occidentalis",
       "ebird_code": "brnpel",
-      "archetype": "duck",
+      "archetype": "pelican",
       "relative_scale": 0.9,
       "anchors": {
         "crown": [
-          228,
-          150
+          232,
+          134
         ],
         "eye": [
-          212,
-          198
+          216,
+          174
         ],
         "neck": [
-          232,
-          248
+          244,
+          238
         ],
         "feet": [
-          264,
-          414
+          268,
+          420
         ]
       },
       "file": "birds/brown-pelican.svg",
@@ -3384,24 +3384,24 @@
       "common_name": "Double-crested Cormorant",
       "scientific_name": "Nannopterum auritum",
       "ebird_code": "doccor",
-      "archetype": "duck",
+      "archetype": "pelican",
       "relative_scale": 0.82,
       "anchors": {
         "crown": [
-          228,
-          150
+          232,
+          134
         ],
         "eye": [
-          212,
-          198
+          216,
+          174
         ],
         "neck": [
-          232,
-          248
+          244,
+          238
         ],
         "feet": [
-          264,
-          414
+          268,
+          420
         ]
       },
       "file": "birds/double-crested-cormorant.svg",
@@ -3664,24 +3664,24 @@
       "common_name": "Magnificent Frigatebird",
       "scientific_name": "Fregata magnificens",
       "ebird_code": "magfri",
-      "archetype": "gull",
+      "archetype": "pelican",
       "relative_scale": 0.88,
       "anchors": {
         "crown": [
-          236,
-          160
+          232,
+          134
         ],
         "eye": [
-          218,
-          200
+          216,
+          174
         ],
         "neck": [
-          236,
-          250
+          244,
+          238
         ],
         "feet": [
-          264,
-          418
+          268,
+          420
         ]
       },
       "file": "birds/magnificent-frigatebird.svg",
@@ -5814,6 +5814,7314 @@
       },
       "file": "birds/plain-chachalaca.svg",
       "license": "MIT"
+    },
+    {
+      "slug": "american-goshawk",
+      "common_name": "American Goshawk",
+      "scientific_name": "Astur atricapillus",
+      "ebird_code": "norgos",
+      "archetype": "hawk",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/american-goshawk.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "golden-eagle",
+      "common_name": "Golden Eagle",
+      "scientific_name": "Aquila chrysaetos",
+      "ebird_code": "goleag",
+      "archetype": "hawk",
+      "relative_scale": 0.9,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/golden-eagle.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "harriss-hawk",
+      "common_name": "Harris's Hawk",
+      "scientific_name": "Parabuteo unicinctus",
+      "ebird_code": "hrshaw",
+      "archetype": "hawk",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/harriss-hawk.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "rough-legged-hawk",
+      "common_name": "Rough-legged Hawk",
+      "scientific_name": "Buteo lagopus",
+      "ebird_code": "rolhaw",
+      "archetype": "hawk",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/rough-legged-hawk.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "swainsons-hawk",
+      "common_name": "Swainson's Hawk",
+      "scientific_name": "Buteo swainsoni",
+      "ebird_code": "swahaw",
+      "archetype": "hawk",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/swainsons-hawk.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "swallow-tailed-kite",
+      "common_name": "Swallow-tailed Kite",
+      "scientific_name": "Elanoides forficatus",
+      "ebird_code": "swtkit",
+      "archetype": "hawk",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/swallow-tailed-kite.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-tailed-kite",
+      "common_name": "White-tailed Kite",
+      "scientific_name": "Elanus leucurus",
+      "ebird_code": "whtkit",
+      "archetype": "hawk",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/white-tailed-kite.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-black-duck",
+      "common_name": "American Black Duck",
+      "scientific_name": "Anas rubripes",
+      "ebird_code": "ambduc",
+      "archetype": "duck",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/american-black-duck.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-wigeon",
+      "common_name": "American Wigeon",
+      "scientific_name": "Mareca americana",
+      "ebird_code": "amewig",
+      "archetype": "duck",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/american-wigeon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "barnacle-goose",
+      "common_name": "Barnacle Goose",
+      "scientific_name": "Branta leucopsis",
+      "ebird_code": "bargoo",
+      "archetype": "duck",
+      "relative_scale": 0.8,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/barnacle-goose.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "blue-winged-teal",
+      "common_name": "Blue-winged Teal",
+      "scientific_name": "Spatula discors",
+      "ebird_code": "buwtea",
+      "archetype": "duck",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/blue-winged-teal.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brant",
+      "common_name": "Brant",
+      "scientific_name": "Branta bernicla",
+      "ebird_code": "brant",
+      "archetype": "duck",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/brant.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "cackling-goose",
+      "common_name": "Cackling Goose",
+      "scientific_name": "Branta hutchinsii",
+      "ebird_code": "cacgoo1",
+      "archetype": "duck",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/cackling-goose.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "canvasback",
+      "common_name": "Canvasback",
+      "scientific_name": "Aythya valisineria",
+      "ebird_code": "canvas",
+      "archetype": "duck",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/canvasback.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-eider",
+      "common_name": "Common Eider",
+      "scientific_name": "Somateria mollissima",
+      "ebird_code": "comeid",
+      "archetype": "duck",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/common-eider.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-goldeneye",
+      "common_name": "Common Goldeneye",
+      "scientific_name": "Bucephala clangula",
+      "ebird_code": "comgol",
+      "archetype": "duck",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/common-goldeneye.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-merganser",
+      "common_name": "Common Merganser",
+      "scientific_name": "Mergus merganser",
+      "ebird_code": "commer",
+      "archetype": "duck",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/common-merganser.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "greater-scaup",
+      "common_name": "Greater Scaup",
+      "scientific_name": "Aythya marila",
+      "ebird_code": "gresca",
+      "archetype": "duck",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/greater-scaup.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "greater-white-fronted-goose",
+      "common_name": "Greater White-fronted Goose",
+      "scientific_name": "Anser albifrons",
+      "ebird_code": "gwfgoo",
+      "archetype": "duck",
+      "relative_scale": 0.82,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/greater-white-fronted-goose.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "harlequin-duck",
+      "common_name": "Harlequin Duck",
+      "scientific_name": "Histrionicus histrionicus",
+      "ebird_code": "harduc",
+      "archetype": "duck",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/harlequin-duck.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "king-eider",
+      "common_name": "King Eider",
+      "scientific_name": "Somateria spectabilis",
+      "ebird_code": "kineid",
+      "archetype": "duck",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/king-eider.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "long-tailed-duck",
+      "common_name": "Long-tailed Duck",
+      "scientific_name": "Clangula hyemalis",
+      "ebird_code": "lotduc",
+      "archetype": "duck",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/long-tailed-duck.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-shoveler",
+      "common_name": "Northern Shoveler",
+      "scientific_name": "Spatula clypeata",
+      "ebird_code": "norsho",
+      "archetype": "duck",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/northern-shoveler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-breasted-merganser",
+      "common_name": "Red-breasted Merganser",
+      "scientific_name": "Mergus serrator",
+      "ebird_code": "rebmer",
+      "archetype": "duck",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/red-breasted-merganser.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "redhead",
+      "common_name": "Redhead",
+      "scientific_name": "Aythya americana",
+      "ebird_code": "redhea",
+      "archetype": "duck",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/redhead.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "ring-necked-duck",
+      "common_name": "Ring-necked Duck",
+      "scientific_name": "Aythya collaris",
+      "ebird_code": "rinduc",
+      "archetype": "duck",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/ring-necked-duck.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "smew",
+      "common_name": "Smew",
+      "scientific_name": "Mergellus albellus",
+      "ebird_code": "smew",
+      "archetype": "duck",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/smew.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "snow-goose",
+      "common_name": "Snow Goose",
+      "scientific_name": "Anser caerulescens",
+      "ebird_code": "snogoo",
+      "archetype": "duck",
+      "relative_scale": 0.8,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/snow-goose.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "stellers-eider",
+      "common_name": "Steller's Eider",
+      "scientific_name": "Polysticta stelleri",
+      "ebird_code": "steeid",
+      "archetype": "duck",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/stellers-eider.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "surf-scoter",
+      "common_name": "Surf Scoter",
+      "scientific_name": "Melanitta perspicillata",
+      "ebird_code": "sursco",
+      "archetype": "duck",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/surf-scoter.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "trumpeter-swan",
+      "common_name": "Trumpeter Swan",
+      "scientific_name": "Cygnus buccinator",
+      "ebird_code": "truswa",
+      "archetype": "duck",
+      "relative_scale": 0.96,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/trumpeter-swan.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-winged-scoter",
+      "common_name": "White-winged Scoter",
+      "scientific_name": "Melanitta deglandi",
+      "ebird_code": "whwsco2",
+      "archetype": "duck",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/white-winged-scoter.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "green-breasted-mango",
+      "common_name": "Green-breasted Mango",
+      "scientific_name": "Anthracothorax prevostii",
+      "ebird_code": "gnbman",
+      "archetype": "hummingbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          246,
+          178
+        ],
+        "eye": [
+          228,
+          224
+        ],
+        "neck": [
+          242,
+          268
+        ],
+        "feet": [
+          256,
+          404
+        ]
+      },
+      "file": "birds/green-breasted-mango.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "rufous-hummingbird",
+      "common_name": "Rufous Hummingbird",
+      "scientific_name": "Selasphorus rufus",
+      "ebird_code": "rufhum",
+      "archetype": "hummingbird",
+      "relative_scale": 0.38,
+      "anchors": {
+        "crown": [
+          246,
+          178
+        ],
+        "eye": [
+          228,
+          224
+        ],
+        "neck": [
+          242,
+          268
+        ],
+        "feet": [
+          256,
+          404
+        ]
+      },
+      "file": "birds/rufous-hummingbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "chuck-wills-widow",
+      "common_name": "Chuck-will's-widow",
+      "scientific_name": "Antrostomus carolinensis",
+      "ebird_code": "chwwid",
+      "archetype": "songbird",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/chuck-wills-widow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "eastern-whip-poor-will",
+      "common_name": "Eastern Whip-poor-will",
+      "scientific_name": "Antrostomus vociferus",
+      "ebird_code": "easwpw1",
+      "archetype": "songbird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/eastern-whip-poor-will.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "california-condor",
+      "common_name": "California Condor",
+      "scientific_name": "Gymnogyps californianus",
+      "ebird_code": "calcon",
+      "archetype": "hawk",
+      "relative_scale": 0.94,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/california-condor.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "ancient-murrelet",
+      "common_name": "Ancient Murrelet",
+      "scientific_name": "Synthliboramphus antiquus",
+      "ebird_code": "ancmur",
+      "archetype": "alcid",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/ancient-murrelet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "atlantic-puffin",
+      "common_name": "Atlantic Puffin",
+      "scientific_name": "Fratercula arctica",
+      "ebird_code": "atlpuf",
+      "archetype": "alcid",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/atlantic-puffin.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-guillemot",
+      "common_name": "Black Guillemot",
+      "scientific_name": "Cepphus grylle",
+      "ebird_code": "blkgui",
+      "archetype": "alcid",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/black-guillemot.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-murre",
+      "common_name": "Common Murre",
+      "scientific_name": "Uria aalge",
+      "ebird_code": "commur",
+      "archetype": "alcid",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/common-murre.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "crested-auklet",
+      "common_name": "Crested Auklet",
+      "scientific_name": "Aethia cristatella",
+      "ebird_code": "creauk",
+      "archetype": "alcid",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/crested-auklet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "dovekie",
+      "common_name": "Dovekie",
+      "scientific_name": "Alle alle",
+      "ebird_code": "doveki",
+      "archetype": "alcid",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/dovekie.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "horned-puffin",
+      "common_name": "Horned Puffin",
+      "scientific_name": "Fratercula corniculata",
+      "ebird_code": "horpuf",
+      "archetype": "alcid",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/horned-puffin.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "least-auklet",
+      "common_name": "Least Auklet",
+      "scientific_name": "Aethia pusilla",
+      "ebird_code": "leaauk",
+      "archetype": "alcid",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/least-auklet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "marbled-murrelet",
+      "common_name": "Marbled Murrelet",
+      "scientific_name": "Brachyramphus marmoratus",
+      "ebird_code": "marmur",
+      "archetype": "alcid",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/marbled-murrelet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "razorbill",
+      "common_name": "Razorbill",
+      "scientific_name": "Alca torda",
+      "ebird_code": "razorb",
+      "archetype": "alcid",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/razorbill.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "rhinoceros-auklet",
+      "common_name": "Rhinoceros Auklet",
+      "scientific_name": "Cerorhinca monocerata",
+      "ebird_code": "rhiauk",
+      "archetype": "alcid",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/rhinoceros-auklet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "thick-billed-murre",
+      "common_name": "Thick-billed Murre",
+      "scientific_name": "Uria lomvia",
+      "ebird_code": "thbmur",
+      "archetype": "alcid",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/thick-billed-murre.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "tufted-puffin",
+      "common_name": "Tufted Puffin",
+      "scientific_name": "Fratercula cirrhata",
+      "ebird_code": "tufpuf",
+      "archetype": "alcid",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          248,
+          146
+        ],
+        "eye": [
+          224,
+          198
+        ],
+        "neck": [
+          244,
+          246
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/tufted-puffin.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "arctic-tern",
+      "common_name": "Arctic Tern",
+      "scientific_name": "Sterna paradisaea",
+      "ebird_code": "arcter",
+      "archetype": "gull",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/arctic-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-tern",
+      "common_name": "Black Tern",
+      "scientific_name": "Chlidonias niger",
+      "ebird_code": "blkter",
+      "archetype": "gull",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/black-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-headed-gull",
+      "common_name": "Black-headed Gull",
+      "scientific_name": "Chroicocephalus ridibundus",
+      "ebird_code": "bkhgul",
+      "archetype": "gull",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/black-headed-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-legged-kittiwake",
+      "common_name": "Black-legged Kittiwake",
+      "scientific_name": "Rissa tridactyla",
+      "ebird_code": "bklkit",
+      "archetype": "gull",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/black-legged-kittiwake.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bonapartes-gull",
+      "common_name": "Bonaparte's Gull",
+      "scientific_name": "Chroicocephalus philadelphia",
+      "ebird_code": "bongul",
+      "archetype": "gull",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/bonapartes-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brown-noddy",
+      "common_name": "Brown Noddy",
+      "scientific_name": "Anous stolidus",
+      "ebird_code": "brnnod",
+      "archetype": "gull",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/brown-noddy.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "forsters-tern",
+      "common_name": "Forster's Tern",
+      "scientific_name": "Sterna forsteri",
+      "ebird_code": "forter",
+      "archetype": "gull",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/forsters-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "glaucous-gull",
+      "common_name": "Glaucous Gull",
+      "scientific_name": "Larus hyperboreus",
+      "ebird_code": "glagul",
+      "archetype": "gull",
+      "relative_scale": 0.84,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/glaucous-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "great-black-backed-gull",
+      "common_name": "Great Black-backed Gull",
+      "scientific_name": "Larus marinus",
+      "ebird_code": "gbbgul",
+      "archetype": "gull",
+      "relative_scale": 0.86,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/great-black-backed-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "iceland-gull",
+      "common_name": "Iceland Gull",
+      "scientific_name": "Larus glaucoides",
+      "ebird_code": "y00478",
+      "archetype": "gull",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/iceland-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "ivory-gull",
+      "common_name": "Ivory Gull",
+      "scientific_name": "Pagophila eburnea",
+      "ebird_code": "ivogul",
+      "archetype": "gull",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/ivory-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "least-tern",
+      "common_name": "Least Tern",
+      "scientific_name": "Sternula antillarum",
+      "ebird_code": "leater1",
+      "archetype": "gull",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/least-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "roseate-tern",
+      "common_name": "Roseate Tern",
+      "scientific_name": "Sterna dougallii",
+      "ebird_code": "roster",
+      "archetype": "gull",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/roseate-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sabines-gull",
+      "common_name": "Sabine's Gull",
+      "scientific_name": "Xema sabini",
+      "ebird_code": "sabgul",
+      "archetype": "gull",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/sabines-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sandwich-tern",
+      "common_name": "Sandwich Tern",
+      "scientific_name": "Thalasseus sandvicensis",
+      "ebird_code": "santer1",
+      "archetype": "gull",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/sandwich-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "snowy-crowned-tern",
+      "common_name": "Snowy-crowned Tern",
+      "scientific_name": "Sterna trudeaui",
+      "ebird_code": "truter",
+      "archetype": "gull",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/snowy-crowned-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sooty-tern",
+      "common_name": "Sooty Tern",
+      "scientific_name": "Onychoprion fuscatus",
+      "ebird_code": "sooter1",
+      "archetype": "gull",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/sooty-tern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-oystercatcher",
+      "common_name": "Black Oystercatcher",
+      "scientific_name": "Haematopus bachmani",
+      "ebird_code": "blkoys",
+      "archetype": "shorebird",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/black-oystercatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-golden-plover",
+      "common_name": "American Golden-Plover",
+      "scientific_name": "Pluvialis dominica",
+      "ebird_code": "amgplo",
+      "archetype": "shorebird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/american-golden-plover.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "mountain-plover",
+      "common_name": "Mountain Plover",
+      "scientific_name": "Anarhynchus montanus",
+      "ebird_code": "mouplo",
+      "archetype": "shorebird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/mountain-plover.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "piping-plover",
+      "common_name": "Piping Plover",
+      "scientific_name": "Charadrius melodus",
+      "ebird_code": "pipplo",
+      "archetype": "shorebird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/piping-plover.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "semipalmated-plover",
+      "common_name": "Semipalmated Plover",
+      "scientific_name": "Charadrius semipalmatus",
+      "ebird_code": "semplo",
+      "archetype": "shorebird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/semipalmated-plover.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "buff-breasted-sandpiper",
+      "common_name": "Buff-breasted Sandpiper",
+      "scientific_name": "Calidris subruficollis",
+      "ebird_code": "bubsan",
+      "archetype": "shorebird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/buff-breasted-sandpiper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-greenshank",
+      "common_name": "Common Greenshank",
+      "scientific_name": "Tringa nebularia",
+      "ebird_code": "comgre",
+      "archetype": "shorebird",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/common-greenshank.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "curlew-sandpiper",
+      "common_name": "Curlew Sandpiper",
+      "scientific_name": "Calidris ferruginea",
+      "ebird_code": "cursan",
+      "archetype": "shorebird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/curlew-sandpiper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "hudsonian-godwit",
+      "common_name": "Hudsonian Godwit",
+      "scientific_name": "Limosa haemastica",
+      "ebird_code": "hudgod",
+      "archetype": "shorebird",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/hudsonian-godwit.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "hudsonian-whimbrel",
+      "common_name": "Hudsonian Whimbrel",
+      "scientific_name": "Numenius hudsonicus",
+      "ebird_code": "whimbr3",
+      "archetype": "shorebird",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/hudsonian-whimbrel.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "long-billed-curlew",
+      "common_name": "Long-billed Curlew",
+      "scientific_name": "Numenius americanus",
+      "ebird_code": "lobcur",
+      "archetype": "shorebird",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/long-billed-curlew.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "marbled-godwit",
+      "common_name": "Marbled Godwit",
+      "scientific_name": "Limosa fedoa",
+      "ebird_code": "margod",
+      "archetype": "shorebird",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/marbled-godwit.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pectoral-sandpiper",
+      "common_name": "Pectoral Sandpiper",
+      "scientific_name": "Calidris melanotos",
+      "ebird_code": "pecsan",
+      "archetype": "shorebird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/pectoral-sandpiper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "purple-sandpiper",
+      "common_name": "Purple Sandpiper",
+      "scientific_name": "Calidris maritima",
+      "ebird_code": "pursan",
+      "archetype": "shorebird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/purple-sandpiper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-knot",
+      "common_name": "Red Knot",
+      "scientific_name": "Calidris canutus",
+      "ebird_code": "redkno",
+      "archetype": "shorebird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/red-knot.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-phalarope",
+      "common_name": "Red Phalarope",
+      "scientific_name": "Phalaropus fulicarius",
+      "ebird_code": "redpha1",
+      "archetype": "shorebird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/red-phalarope.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-necked-phalarope",
+      "common_name": "Red-necked Phalarope",
+      "scientific_name": "Phalaropus lobatus",
+      "ebird_code": "renpha",
+      "archetype": "shorebird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/red-necked-phalarope.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "ruddy-turnstone",
+      "common_name": "Ruddy Turnstone",
+      "scientific_name": "Arenaria interpres",
+      "ebird_code": "rudtur",
+      "archetype": "shorebird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/ruddy-turnstone.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "stilt-sandpiper",
+      "common_name": "Stilt Sandpiper",
+      "scientific_name": "Calidris himantopus",
+      "ebird_code": "stisan",
+      "archetype": "shorebird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/stilt-sandpiper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "surfbird",
+      "common_name": "Surfbird",
+      "scientific_name": "Calidris virgata",
+      "ebird_code": "surfbi",
+      "archetype": "shorebird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/surfbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "upland-sandpiper",
+      "common_name": "Upland Sandpiper",
+      "scientific_name": "Bartramia longicauda",
+      "ebird_code": "uplsan",
+      "archetype": "shorebird",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/upland-sandpiper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-rumped-sandpiper",
+      "common_name": "White-rumped Sandpiper",
+      "scientific_name": "Calidris fuscicollis",
+      "ebird_code": "whrsan",
+      "archetype": "shorebird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/white-rumped-sandpiper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wilsons-phalarope",
+      "common_name": "Wilson's Phalarope",
+      "scientific_name": "Phalaropus tricolor",
+      "ebird_code": "wilpha",
+      "archetype": "shorebird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/wilsons-phalarope.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wilsons-snipe",
+      "common_name": "Wilson's Snipe",
+      "scientific_name": "Gallinago delicata",
+      "ebird_code": "wilsni1",
+      "archetype": "shorebird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/wilsons-snipe.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "long-tailed-jaeger",
+      "common_name": "Long-tailed Jaeger",
+      "scientific_name": "Stercorarius longicaudus",
+      "ebird_code": "lotjae",
+      "archetype": "gull",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/long-tailed-jaeger.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "parasitic-jaeger",
+      "common_name": "Parasitic Jaeger",
+      "scientific_name": "Stercorarius parasiticus",
+      "ebird_code": "parjae",
+      "archetype": "gull",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/parasitic-jaeger.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pomarine-jaeger",
+      "common_name": "Pomarine Jaeger",
+      "scientific_name": "Stercorarius pomarinus",
+      "ebird_code": "pomjae",
+      "archetype": "gull",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/pomarine-jaeger.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-avocet",
+      "common_name": "American Avocet",
+      "scientific_name": "Recurvirostra americana",
+      "ebird_code": "ameavo",
+      "archetype": "shorebird",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/american-avocet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wood-stork",
+      "common_name": "Wood Stork",
+      "scientific_name": "Mycteria americana",
+      "ebird_code": "woosto",
+      "archetype": "heron",
+      "relative_scale": 0.94,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/wood-stork.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "band-tailed-pigeon",
+      "common_name": "Band-tailed Pigeon",
+      "scientific_name": "Patagioenas fasciata",
+      "ebird_code": "batpig1",
+      "archetype": "dove",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/band-tailed-pigeon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "blue-headed-quail-dove",
+      "common_name": "Blue-headed Quail-Dove",
+      "scientific_name": "Starnoenas cyanocephala",
+      "ebird_code": "bhqdov1",
+      "archetype": "dove",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/blue-headed-quail-dove.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-ground-dove",
+      "common_name": "Common Ground Dove",
+      "scientific_name": "Columbina passerina",
+      "ebird_code": "cogdov",
+      "archetype": "dove",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/common-ground-dove.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "key-west-quail-dove",
+      "common_name": "Key West Quail-Dove",
+      "scientific_name": "Geotrygon chrysia",
+      "ebird_code": "kwqdov",
+      "archetype": "dove",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/key-west-quail-dove.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-crowned-pigeon",
+      "common_name": "White-crowned Pigeon",
+      "scientific_name": "Patagioenas leucocephala",
+      "ebird_code": "whcpig2",
+      "archetype": "dove",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/white-crowned-pigeon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-billed-cuckoo",
+      "common_name": "Black-billed Cuckoo",
+      "scientific_name": "Coccyzus erythropthalmus",
+      "ebird_code": "bkbcuc",
+      "archetype": "dove",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/black-billed-cuckoo.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "mangrove-cuckoo",
+      "common_name": "Mangrove Cuckoo",
+      "scientific_name": "Coccyzus minor",
+      "ebird_code": "mancuc",
+      "archetype": "dove",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/mangrove-cuckoo.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "crested-caracara",
+      "common_name": "Crested Caracara",
+      "scientific_name": "Caracara plancus",
+      "ebird_code": "y00678",
+      "archetype": "hawk",
+      "relative_scale": 0.82,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/crested-caracara.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "gyrfalcon",
+      "common_name": "Gyrfalcon",
+      "scientific_name": "Falco rusticolus",
+      "ebird_code": "gyrfal",
+      "archetype": "hawk",
+      "relative_scale": 0.82,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/gyrfalcon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "peregrine-falcon",
+      "common_name": "Peregrine Falcon",
+      "scientific_name": "Falco peregrinus",
+      "ebird_code": "perfal",
+      "archetype": "hawk",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/peregrine-falcon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "california-quail",
+      "common_name": "California Quail",
+      "scientific_name": "Callipepla californica",
+      "ebird_code": "calqua",
+      "archetype": "gamebird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/california-quail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "mountain-quail",
+      "common_name": "Mountain Quail",
+      "scientific_name": "Oreortyx pictus",
+      "ebird_code": "mouqua",
+      "archetype": "gamebird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/mountain-quail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scaled-quail",
+      "common_name": "Scaled Quail",
+      "scientific_name": "Callipepla squamata",
+      "ebird_code": "scaqua",
+      "archetype": "gamebird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/scaled-quail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "dusky-grouse",
+      "common_name": "Dusky Grouse",
+      "scientific_name": "Dendragapus obscurus",
+      "ebird_code": "dusgro",
+      "archetype": "gamebird",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/dusky-grouse.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "greater-prairie-chicken",
+      "common_name": "Greater Prairie-Chicken",
+      "scientific_name": "Tympanuchus cupido",
+      "ebird_code": "grpchi",
+      "archetype": "gamebird",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/greater-prairie-chicken.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "greater-sage-grouse",
+      "common_name": "Greater Sage-Grouse",
+      "scientific_name": "Centrocercus urophasianus",
+      "ebird_code": "saggro",
+      "archetype": "gamebird",
+      "relative_scale": 0.86,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/greater-sage-grouse.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "rock-ptarmigan",
+      "common_name": "Rock Ptarmigan",
+      "scientific_name": "Lagopus muta",
+      "ebird_code": "rocpta1",
+      "archetype": "gamebird",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/rock-ptarmigan.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "ruffed-grouse",
+      "common_name": "Ruffed Grouse",
+      "scientific_name": "Bonasa umbellus",
+      "ebird_code": "rufgro",
+      "archetype": "gamebird",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/ruffed-grouse.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sharp-tailed-grouse",
+      "common_name": "Sharp-tailed Grouse",
+      "scientific_name": "Tympanuchus phasianellus",
+      "ebird_code": "shtgro",
+      "archetype": "gamebird",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/sharp-tailed-grouse.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "spruce-grouse",
+      "common_name": "Spruce Grouse",
+      "scientific_name": "Canachites canadensis",
+      "ebird_code": "sprgro",
+      "archetype": "gamebird",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/spruce-grouse.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-tailed-ptarmigan",
+      "common_name": "White-tailed Ptarmigan",
+      "scientific_name": "Lagopus leucura",
+      "ebird_code": "whtpta1",
+      "archetype": "gamebird",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/white-tailed-ptarmigan.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "willow-ptarmigan",
+      "common_name": "Willow Ptarmigan",
+      "scientific_name": "Lagopus lagopus",
+      "ebird_code": "wilpta",
+      "archetype": "gamebird",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          212,
+          162
+        ],
+        "eye": [
+          208,
+          196
+        ],
+        "neck": [
+          218,
+          250
+        ],
+        "feet": [
+          262,
+          422
+        ]
+      },
+      "file": "birds/willow-ptarmigan.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "arctic-loon",
+      "common_name": "Arctic Loon",
+      "scientific_name": "Gavia arctica",
+      "ebird_code": "arcloo",
+      "archetype": "duck",
+      "relative_scale": 0.8,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/arctic-loon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-throated-loon",
+      "common_name": "Red-throated Loon",
+      "scientific_name": "Gavia stellata",
+      "ebird_code": "retloo",
+      "archetype": "duck",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/red-throated-loon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "whooping-crane",
+      "common_name": "Whooping Crane",
+      "scientific_name": "Grus americana",
+      "ebird_code": "whocra",
+      "archetype": "heron",
+      "relative_scale": 0.98,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/whooping-crane.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "limpkin",
+      "common_name": "Limpkin",
+      "scientific_name": "Aramus guarauna",
+      "ebird_code": "limpki",
+      "archetype": "heron",
+      "relative_scale": 0.8,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/limpkin.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-rail",
+      "common_name": "Black Rail",
+      "scientific_name": "Laterallus jamaicensis",
+      "ebird_code": "blkrai",
+      "archetype": "shorebird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/black-rail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "clapper-rail",
+      "common_name": "Clapper Rail",
+      "scientific_name": "Rallus crepitans",
+      "ebird_code": "clarai11",
+      "archetype": "shorebird",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/clapper-rail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-gallinule",
+      "common_name": "Common Gallinule",
+      "scientific_name": "Gallinula galeata",
+      "ebird_code": "comgal1",
+      "archetype": "shorebird",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/common-gallinule.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "king-rail",
+      "common_name": "King Rail",
+      "scientific_name": "Rallus elegans",
+      "ebird_code": "kinrai4",
+      "archetype": "shorebird",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/king-rail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "purple-gallinule",
+      "common_name": "Purple Gallinule",
+      "scientific_name": "Porphyrio martinica",
+      "ebird_code": "purgal2",
+      "archetype": "shorebird",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/purple-gallinule.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sora",
+      "common_name": "Sora",
+      "scientific_name": "Porzana carolina",
+      "ebird_code": "sora",
+      "archetype": "shorebird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/sora.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "virginia-rail",
+      "common_name": "Virginia Rail",
+      "scientific_name": "Rallus limicola",
+      "ebird_code": "virrai",
+      "archetype": "shorebird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/virginia-rail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellow-rail",
+      "common_name": "Yellow Rail",
+      "scientific_name": "Coturnicops noveboracensis",
+      "ebird_code": "yelrai",
+      "archetype": "shorebird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/yellow-rail.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-headed-grosbeak",
+      "common_name": "Black-headed Grosbeak",
+      "scientific_name": "Pheucticus melanocephalus",
+      "ebird_code": "bkhgro",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/black-headed-grosbeak.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lazuli-bunting",
+      "common_name": "Lazuli Bunting",
+      "scientific_name": "Passerina amoena",
+      "ebird_code": "lazbun",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/lazuli-bunting.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "western-tanager",
+      "common_name": "Western Tanager",
+      "scientific_name": "Piranga ludoviciana",
+      "ebird_code": "westan",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/western-tanager.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-billed-magpie",
+      "common_name": "Black-billed Magpie",
+      "scientific_name": "Pica hudsonia",
+      "ebird_code": "bkbmag1",
+      "archetype": "crow",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/black-billed-magpie.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "canada-jay",
+      "common_name": "Canada Jay",
+      "scientific_name": "Perisoreus canadensis",
+      "ebird_code": "gryjay",
+      "archetype": "crow",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/canada-jay.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "clarks-nutcracker",
+      "common_name": "Clark's Nutcracker",
+      "scientific_name": "Nucifraga columbiana",
+      "ebird_code": "clanut",
+      "archetype": "crow",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/clarks-nutcracker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "florida-scrub-jay",
+      "common_name": "Florida Scrub-Jay",
+      "scientific_name": "Aphelocoma coerulescens",
+      "ebird_code": "flsjay",
+      "archetype": "crow",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/florida-scrub-jay.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "mexican-jay",
+      "common_name": "Mexican Jay",
+      "scientific_name": "Aphelocoma wollweberi",
+      "ebird_code": "mexjay4",
+      "archetype": "crow",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/mexican-jay.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "stellers-jay",
+      "common_name": "Steller's Jay",
+      "scientific_name": "Cyanocitta stelleri",
+      "ebird_code": "stejay",
+      "archetype": "crested",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          248,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/stellers-jay.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-throated-magpie-jay",
+      "common_name": "White-throated Magpie-Jay",
+      "scientific_name": "Cyanocorax formosus",
+      "ebird_code": "wtmjay1",
+      "archetype": "crested",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          248,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/white-throated-magpie-jay.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellow-billed-magpie",
+      "common_name": "Yellow-billed Magpie",
+      "scientific_name": "Pica nuttalli",
+      "ebird_code": "yebmag",
+      "archetype": "crow",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/yellow-billed-magpie.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-dipper",
+      "common_name": "American Dipper",
+      "scientific_name": "Cinclus mexicanus",
+      "ebird_code": "amedip",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/american-dipper.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "evening-grosbeak",
+      "common_name": "Evening Grosbeak",
+      "scientific_name": "Hesperiphona vespertina",
+      "ebird_code": "evegro",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/evening-grosbeak.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "gray-crowned-rosy-finch",
+      "common_name": "Gray-crowned Rosy-Finch",
+      "scientific_name": "Leucosticte tephrocotis",
+      "ebird_code": "gcrfin",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/gray-crowned-rosy-finch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lesser-goldfinch",
+      "common_name": "Lesser Goldfinch",
+      "scientific_name": "Spinus psaltria",
+      "ebird_code": "lesgol",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/lesser-goldfinch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pine-grosbeak",
+      "common_name": "Pine Grosbeak",
+      "scientific_name": "Pinicola enucleator",
+      "ebird_code": "pingro",
+      "archetype": "songbird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/pine-grosbeak.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-crossbill",
+      "common_name": "Red Crossbill",
+      "scientific_name": "Loxia curvirostra",
+      "ebird_code": "redcro",
+      "archetype": "songbird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/red-crossbill.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "redpoll",
+      "common_name": "Redpoll",
+      "scientific_name": "Acanthis flammea",
+      "ebird_code": "redpol1",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/redpoll.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-winged-crossbill",
+      "common_name": "White-winged Crossbill",
+      "scientific_name": "Loxia leucoptera",
+      "ebird_code": "whwcro",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/white-winged-crossbill.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "horned-lark",
+      "common_name": "Horned Lark",
+      "scientific_name": "Eremophila alpestris",
+      "ebird_code": "horlar",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/horned-lark.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bushtit",
+      "common_name": "Bushtit",
+      "scientific_name": "Psaltriparus minimus",
+      "ebird_code": "bushti",
+      "archetype": "songbird",
+      "relative_scale": 0.38,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/bushtit.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "chestnut-collared-longspur",
+      "common_name": "Chestnut-collared Longspur",
+      "scientific_name": "Calcarius ornatus",
+      "ebird_code": "chclon",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/chestnut-collared-longspur.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lapland-longspur",
+      "common_name": "Lapland Longspur",
+      "scientific_name": "Calcarius lapponicus",
+      "ebird_code": "laplon",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/lapland-longspur.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "snow-bunting",
+      "common_name": "Snow Bunting",
+      "scientific_name": "Plectrophenax nivalis",
+      "ebird_code": "snobun",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/snow-bunting.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "thick-billed-longspur",
+      "common_name": "Thick-billed Longspur",
+      "scientific_name": "Rhynchophanes mccownii",
+      "ebird_code": "mcclon",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/thick-billed-longspur.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sage-thrasher",
+      "common_name": "Sage Thrasher",
+      "scientific_name": "Oreoscoptes montanus",
+      "ebird_code": "sagthr",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/sage-thrasher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-tree-sparrow",
+      "common_name": "American Tree Sparrow",
+      "scientific_name": "Spizelloides arborea",
+      "ebird_code": "amtspa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/american-tree-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bachmans-sparrow",
+      "common_name": "Bachman's Sparrow",
+      "scientific_name": "Peucaea aestivalis",
+      "ebird_code": "bacspa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/bachmans-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "clay-colored-sparrow",
+      "common_name": "Clay-colored Sparrow",
+      "scientific_name": "Spizella pallida",
+      "ebird_code": "clcspa",
+      "archetype": "songbird",
+      "relative_scale": 0.43,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/clay-colored-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "fox-sparrow",
+      "common_name": "Fox Sparrow",
+      "scientific_name": "Passerella iliaca",
+      "ebird_code": "foxspa",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/fox-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "golden-crowned-sparrow",
+      "common_name": "Golden-crowned Sparrow",
+      "scientific_name": "Zonotrichia atricapilla",
+      "ebird_code": "gocspa",
+      "archetype": "songbird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/golden-crowned-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "henslows-sparrow",
+      "common_name": "Henslow's Sparrow",
+      "scientific_name": "Centronyx henslowii",
+      "ebird_code": "henspa",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/henslows-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lark-bunting",
+      "common_name": "Lark Bunting",
+      "scientific_name": "Calamospiza melanocorys",
+      "ebird_code": "larbun",
+      "archetype": "songbird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/lark-bunting.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lark-sparrow",
+      "common_name": "Lark Sparrow",
+      "scientific_name": "Chondestes grammacus",
+      "ebird_code": "larspa",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/lark-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lincolns-sparrow",
+      "common_name": "Lincoln's Sparrow",
+      "scientific_name": "Melospiza lincolnii",
+      "ebird_code": "linspa",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/lincolns-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "saltmarsh-sparrow",
+      "common_name": "Saltmarsh Sparrow",
+      "scientific_name": "Ammospiza caudacuta",
+      "ebird_code": "sstspa",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/saltmarsh-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "seaside-sparrow",
+      "common_name": "Seaside Sparrow",
+      "scientific_name": "Ammospiza maritima",
+      "ebird_code": "seaspa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/seaside-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "spotted-towhee",
+      "common_name": "Spotted Towhee",
+      "scientific_name": "Pipilo maculatus",
+      "ebird_code": "spotow",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/spotted-towhee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "vesper-sparrow",
+      "common_name": "Vesper Sparrow",
+      "scientific_name": "Pooecetes gramineus",
+      "ebird_code": "vesspa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/vesper-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-crowned-sparrow",
+      "common_name": "White-crowned Sparrow",
+      "scientific_name": "Zonotrichia leucophrys",
+      "ebird_code": "whcspa",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/white-crowned-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-throated-blue-warbler",
+      "common_name": "Black-throated Blue Warbler",
+      "scientific_name": "Setophaga caerulescens",
+      "ebird_code": "btbwar",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/black-throated-blue-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-throated-gray-warbler",
+      "common_name": "Black-throated Gray Warbler",
+      "scientific_name": "Setophaga nigrescens",
+      "ebird_code": "btywar",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/black-throated-gray-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "blackburnian-warbler",
+      "common_name": "Blackburnian Warbler",
+      "scientific_name": "Setophaga fusca",
+      "ebird_code": "bkbwar",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/blackburnian-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "canada-warbler",
+      "common_name": "Canada Warbler",
+      "scientific_name": "Cardellina canadensis",
+      "ebird_code": "canwar",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/canada-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "cerulean-warbler",
+      "common_name": "Cerulean Warbler",
+      "scientific_name": "Setophaga cerulea",
+      "ebird_code": "cerwar",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/cerulean-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "connecticut-warbler",
+      "common_name": "Connecticut Warbler",
+      "scientific_name": "Oporornis agilis",
+      "ebird_code": "conwar",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/connecticut-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "golden-winged-warbler",
+      "common_name": "Golden-winged Warbler",
+      "scientific_name": "Vermivora chrysoptera",
+      "ebird_code": "gowwar",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/golden-winged-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "hermit-warbler",
+      "common_name": "Hermit Warbler",
+      "scientific_name": "Setophaga occidentalis",
+      "ebird_code": "herwar",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/hermit-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "kentucky-warbler",
+      "common_name": "Kentucky Warbler",
+      "scientific_name": "Geothlypis formosa",
+      "ebird_code": "kenwar",
+      "archetype": "songbird",
+      "relative_scale": 0.43,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/kentucky-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "mourning-warbler",
+      "common_name": "Mourning Warbler",
+      "scientific_name": "Geothlypis philadelphia",
+      "ebird_code": "mouwar",
+      "archetype": "songbird",
+      "relative_scale": 0.43,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/mourning-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "nashville-warbler",
+      "common_name": "Nashville Warbler",
+      "scientific_name": "Leiothlypis ruficapilla",
+      "ebird_code": "naswar",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/nashville-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "orange-crowned-warbler",
+      "common_name": "Orange-crowned Warbler",
+      "scientific_name": "Leiothlypis celata",
+      "ebird_code": "orcwar",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/orange-crowned-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "prairie-warbler",
+      "common_name": "Prairie Warbler",
+      "scientific_name": "Setophaga discolor",
+      "ebird_code": "prawar",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/prairie-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "swainsons-warbler",
+      "common_name": "Swainson's Warbler",
+      "scientific_name": "Limnothlypis swainsonii",
+      "ebird_code": "swawar",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/swainsons-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "townsends-warbler",
+      "common_name": "Townsend's Warbler",
+      "scientific_name": "Setophaga townsendi",
+      "ebird_code": "towwar",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/townsends-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wilsons-warbler",
+      "common_name": "Wilson's Warbler",
+      "scientific_name": "Cardellina pusilla",
+      "ebird_code": "wlswar",
+      "archetype": "songbird",
+      "relative_scale": 0.39,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/wilsons-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "worm-eating-warbler",
+      "common_name": "Worm-eating Warbler",
+      "scientific_name": "Helmitheros vermivorum",
+      "ebird_code": "woewar1",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/worm-eating-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellow-throated-warbler",
+      "common_name": "Yellow-throated Warbler",
+      "scientific_name": "Setophaga dominica",
+      "ebird_code": "yetwar",
+      "archetype": "songbird",
+      "relative_scale": 0.43,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/yellow-throated-warbler.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pygmy-nuthatch",
+      "common_name": "Pygmy Nuthatch",
+      "scientific_name": "Sitta pygmaea",
+      "ebird_code": "pygnut",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/pygmy-nuthatch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "loggerhead-shrike",
+      "common_name": "Loggerhead Shrike",
+      "scientific_name": "Lanius ludovicianus",
+      "ebird_code": "logshr",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/loggerhead-shrike.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-shrike",
+      "common_name": "Northern Shrike",
+      "scientific_name": "Lanius borealis",
+      "ebird_code": "norshr4",
+      "archetype": "songbird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/northern-shrike.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bank-swallow",
+      "common_name": "Bank Swallow",
+      "scientific_name": "Riparia riparia",
+      "ebird_code": "banswa",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/bank-swallow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "cliff-swallow",
+      "common_name": "Cliff Swallow",
+      "scientific_name": "Petrochelidon pyrrhonota",
+      "ebird_code": "cliswa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/cliff-swallow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "violet-green-swallow",
+      "common_name": "Violet-green Swallow",
+      "scientific_name": "Tachycineta thalassina",
+      "ebird_code": "vigswa",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/violet-green-swallow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "mountain-bluebird",
+      "common_name": "Mountain Bluebird",
+      "scientific_name": "Sialia currucoides",
+      "ebird_code": "moublu",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/mountain-bluebird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "townsends-solitaire",
+      "common_name": "Townsend's Solitaire",
+      "scientific_name": "Myadestes townsendi",
+      "ebird_code": "towsol",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/townsends-solitaire.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "varied-thrush",
+      "common_name": "Varied Thrush",
+      "scientific_name": "Ixoreus naevius",
+      "ebird_code": "varthr",
+      "archetype": "songbird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/varied-thrush.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "western-bluebird",
+      "common_name": "Western Bluebird",
+      "scientific_name": "Sialia mexicana",
+      "ebird_code": "wesblu",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/western-bluebird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "boreal-chickadee",
+      "common_name": "Boreal Chickadee",
+      "scientific_name": "Poecile hudsonicus",
+      "ebird_code": "borchi2",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/boreal-chickadee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "chestnut-backed-chickadee",
+      "common_name": "Chestnut-backed Chickadee",
+      "scientific_name": "Poecile rufescens",
+      "ebird_code": "chbchi",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/chestnut-backed-chickadee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bullocks-oriole",
+      "common_name": "Bullock's Oriole",
+      "scientific_name": "Icterus bullockii",
+      "ebird_code": "bulori",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/bullocks-oriole.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "orchard-oriole",
+      "common_name": "Orchard Oriole",
+      "scientific_name": "Icterus spurius",
+      "ebird_code": "orcori",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/orchard-oriole.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "tricolored-blackbird",
+      "common_name": "Tricolored Blackbird",
+      "scientific_name": "Agelaius tricolor",
+      "ebird_code": "tribla",
+      "archetype": "songbird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/tricolored-blackbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "western-meadowlark",
+      "common_name": "Western Meadowlark",
+      "scientific_name": "Sturnella neglecta",
+      "ebird_code": "wesmea",
+      "archetype": "songbird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/western-meadowlark.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellow-headed-blackbird",
+      "common_name": "Yellow-headed Blackbird",
+      "scientific_name": "Xanthocephalus xanthocephalus",
+      "ebird_code": "yehbla",
+      "archetype": "songbird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/yellow-headed-blackbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "alder-flycatcher",
+      "common_name": "Alder Flycatcher",
+      "scientific_name": "Empidonax alnorum",
+      "ebird_code": "aldfly",
+      "archetype": "songbird",
+      "relative_scale": 0.45,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/alder-flycatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "fork-tailed-flycatcher",
+      "common_name": "Fork-tailed Flycatcher",
+      "scientific_name": "Tyrannus savana",
+      "ebird_code": "fotfly",
+      "archetype": "songbird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/fork-tailed-flycatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "hammonds-flycatcher",
+      "common_name": "Hammond's Flycatcher",
+      "scientific_name": "Empidonax hammondii",
+      "ebird_code": "hamfly",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/hammonds-flycatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "olive-sided-flycatcher",
+      "common_name": "Olive-sided Flycatcher",
+      "scientific_name": "Contopus cooperi",
+      "ebird_code": "olsfly",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/olive-sided-flycatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "says-phoebe",
+      "common_name": "Say's Phoebe",
+      "scientific_name": "Sayornis saya",
+      "ebird_code": "saypho",
+      "archetype": "songbird",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/says-phoebe.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scissor-tailed-flycatcher",
+      "common_name": "Scissor-tailed Flycatcher",
+      "scientific_name": "Tyrannus forficatus",
+      "ebird_code": "sctfly",
+      "archetype": "songbird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/scissor-tailed-flycatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "western-kingbird",
+      "common_name": "Western Kingbird",
+      "scientific_name": "Tyrannus verticalis",
+      "ebird_code": "weskin",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/western-kingbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "western-wood-pewee",
+      "common_name": "Western Wood-Pewee",
+      "scientific_name": "Contopus sordidulus",
+      "ebird_code": "wewpew",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/western-wood-pewee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "willow-flycatcher",
+      "common_name": "Willow Flycatcher",
+      "scientific_name": "Empidonax traillii",
+      "ebird_code": "wilfly",
+      "archetype": "songbird",
+      "relative_scale": 0.45,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/willow-flycatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "blue-headed-vireo",
+      "common_name": "Blue-headed Vireo",
+      "scientific_name": "Vireo solitarius",
+      "ebird_code": "buhvir",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/blue-headed-vireo.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellow-green-vireo",
+      "common_name": "Yellow-green Vireo",
+      "scientific_name": "Vireo flavoviridis",
+      "ebird_code": "yegvir",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/yellow-green-vireo.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "spragues-pipit",
+      "common_name": "Sprague's Pipit",
+      "scientific_name": "Anthus spragueii",
+      "ebird_code": "sprpip",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/spragues-pipit.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bohemian-waxwing",
+      "common_name": "Bohemian Waxwing",
+      "scientific_name": "Bombycilla garrulus",
+      "ebird_code": "bohwax",
+      "archetype": "crested",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          248,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/bohemian-waxwing.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bewicks-wren",
+      "common_name": "Bewick's Wren",
+      "scientific_name": "Thryomanes bewickii",
+      "ebird_code": "bewwre",
+      "archetype": "wren",
+      "relative_scale": 0.43,
+      "anchors": {
+        "crown": [
+          252,
+          188
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          244,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/bewicks-wren.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "eastern-marsh-wren",
+      "common_name": "Eastern Marsh Wren",
+      "scientific_name": "Cistothorus palustris",
+      "ebird_code": "eamwre1",
+      "archetype": "wren",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          252,
+          188
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          244,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/eastern-marsh-wren.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "rock-wren",
+      "common_name": "Rock Wren",
+      "scientific_name": "Salpinctes obsoletus",
+      "ebird_code": "rocwre",
+      "archetype": "wren",
+      "relative_scale": 0.45,
+      "anchors": {
+        "crown": [
+          252,
+          188
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          244,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/rock-wren.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sedge-wren",
+      "common_name": "Sedge Wren",
+      "scientific_name": "Cistothorus stellaris",
+      "ebird_code": "sedwre1",
+      "archetype": "wren",
+      "relative_scale": 0.39,
+      "anchors": {
+        "crown": [
+          252,
+          188
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          244,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/sedge-wren.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-bittern",
+      "common_name": "American Bittern",
+      "scientific_name": "Botaurus lentiginosus",
+      "ebird_code": "amebit",
+      "archetype": "heron",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/american-bittern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "least-bittern",
+      "common_name": "Least Bittern",
+      "scientific_name": "Botaurus exilis",
+      "ebird_code": "leabit",
+      "archetype": "heron",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/least-bittern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "tricolored-heron",
+      "common_name": "Tricolored Heron",
+      "scientific_name": "Egretta tricolor",
+      "ebird_code": "triher",
+      "archetype": "heron",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/tricolored-heron.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "glossy-ibis",
+      "common_name": "Glossy Ibis",
+      "scientific_name": "Plegadis falcinellus",
+      "ebird_code": "gloibi",
+      "archetype": "heron",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/glossy-ibis.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "roseate-spoonbill",
+      "common_name": "Roseate Spoonbill",
+      "scientific_name": "Platalea ajaja",
+      "ebird_code": "rosspo1",
+      "archetype": "heron",
+      "relative_scale": 0.82,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/roseate-spoonbill.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scarlet-ibis",
+      "common_name": "Scarlet Ibis",
+      "scientific_name": "Eudocimus ruber",
+      "ebird_code": "scaibi",
+      "archetype": "heron",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/scarlet-ibis.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-white-pelican",
+      "common_name": "American White Pelican",
+      "scientific_name": "Pelecanus erythrorhynchos",
+      "ebird_code": "amwpel",
+      "archetype": "pelican",
+      "relative_scale": 0.98,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/american-white-pelican.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "white-tailed-tropicbird",
+      "common_name": "White-tailed Tropicbird",
+      "scientific_name": "Phaethon lepturus",
+      "ebird_code": "whttro",
+      "archetype": "gull",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/white-tailed-tropicbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-flamingo",
+      "common_name": "American Flamingo",
+      "scientific_name": "Phoenicopterus ruber",
+      "ebird_code": "grefla2",
+      "archetype": "heron",
+      "relative_scale": 0.94,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/american-flamingo.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-backed-woodpecker",
+      "common_name": "Black-backed Woodpecker",
+      "scientific_name": "Picoides arcticus",
+      "ebird_code": "bkbwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/black-backed-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lewiss-woodpecker",
+      "common_name": "Lewis's Woodpecker",
+      "scientific_name": "Melanerpes lewis",
+      "ebird_code": "lewwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/lewiss-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-breasted-sapsucker",
+      "common_name": "Red-breasted Sapsucker",
+      "scientific_name": "Sphyrapicus ruber",
+      "ebird_code": "rebsap",
+      "archetype": "woodpecker",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/red-breasted-sapsucker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-cockaded-woodpecker",
+      "common_name": "Red-cockaded Woodpecker",
+      "scientific_name": "Leuconotopicus borealis",
+      "ebird_code": "recwoo",
+      "archetype": "woodpecker",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/red-cockaded-woodpecker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "eared-grebe",
+      "common_name": "Eared Grebe",
+      "scientific_name": "Podiceps nigricollis",
+      "ebird_code": "eargre",
+      "archetype": "duck",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/eared-grebe.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "horned-grebe",
+      "common_name": "Horned Grebe",
+      "scientific_name": "Podiceps auritus",
+      "ebird_code": "horgre",
+      "archetype": "duck",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/horned-grebe.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-necked-grebe",
+      "common_name": "Red-necked Grebe",
+      "scientific_name": "Podiceps grisegena",
+      "ebird_code": "rengre",
+      "archetype": "duck",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/red-necked-grebe.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "light-mantled-albatross",
+      "common_name": "Light-mantled Albatross",
+      "scientific_name": "Phoebetria palpebrata",
+      "ebird_code": "limalb1",
+      "archetype": "gull",
+      "relative_scale": 0.9,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/light-mantled-albatross.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "european-storm-petrel",
+      "common_name": "European Storm-Petrel",
+      "scientific_name": "Hydrobates pelagicus",
+      "ebird_code": "bripet",
+      "archetype": "gull",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/european-storm-petrel.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "leachs-storm-petrel",
+      "common_name": "Leach's Storm-Petrel",
+      "scientific_name": "Hydrobates leucorhous",
+      "ebird_code": "lcspet",
+      "archetype": "gull",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/leachs-storm-petrel.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "great-shearwater",
+      "common_name": "Great Shearwater",
+      "scientific_name": "Ardenna gravis",
+      "ebird_code": "greshe",
+      "archetype": "gull",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/great-shearwater.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "manx-shearwater",
+      "common_name": "Manx Shearwater",
+      "scientific_name": "Puffinus puffinus",
+      "ebird_code": "manshe",
+      "archetype": "gull",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/manx-shearwater.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-fulmar",
+      "common_name": "Northern Fulmar",
+      "scientific_name": "Fulmarus glacialis",
+      "ebird_code": "norful",
+      "archetype": "gull",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/northern-fulmar.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sargasso-shearwater",
+      "common_name": "Sargasso Shearwater",
+      "scientific_name": "Puffinus lherminieri",
+      "ebird_code": "audshe",
+      "archetype": "gull",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/sargasso-shearwater.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "wilsons-storm-petrel",
+      "common_name": "Wilson's Storm-Petrel",
+      "scientific_name": "Oceanites oceanicus",
+      "ebird_code": "wispet",
+      "archetype": "gull",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/wilsons-storm-petrel.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "boreal-owl",
+      "common_name": "Boreal Owl",
+      "scientific_name": "Aegolius funereus",
+      "ebird_code": "borowl",
+      "archetype": "owl",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/boreal-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "burrowing-owl",
+      "common_name": "Burrowing Owl",
+      "scientific_name": "Athene cunicularia",
+      "ebird_code": "burowl",
+      "archetype": "owl",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/burrowing-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "great-gray-owl",
+      "common_name": "Great Gray Owl",
+      "scientific_name": "Strix nebulosa",
+      "ebird_code": "grgowl",
+      "archetype": "owl",
+      "relative_scale": 0.9,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/great-gray-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "long-eared-owl",
+      "common_name": "Long-eared Owl",
+      "scientific_name": "Asio otus",
+      "ebird_code": "loeowl",
+      "archetype": "owl",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/long-eared-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-hawk-owl",
+      "common_name": "Northern Hawk Owl",
+      "scientific_name": "Surnia ulula",
+      "ebird_code": "nohowl",
+      "archetype": "owl",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/northern-hawk-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-pygmy-owl",
+      "common_name": "Northern Pygmy-Owl",
+      "scientific_name": "Glaucidium gnoma",
+      "ebird_code": "nopowl",
+      "archetype": "owl",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/northern-pygmy-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-saw-whet-owl",
+      "common_name": "Northern Saw-whet Owl",
+      "scientific_name": "Aegolius acadicus",
+      "ebird_code": "nswowl",
+      "archetype": "owl",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/northern-saw-whet-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "short-eared-owl",
+      "common_name": "Short-eared Owl",
+      "scientific_name": "Asio flammeus",
+      "ebird_code": "sheowl",
+      "archetype": "owl",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/short-eared-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "snowy-owl",
+      "common_name": "Snowy Owl",
+      "scientific_name": "Bubo scandiacus",
+      "ebird_code": "snoowl1",
+      "archetype": "owl",
+      "relative_scale": 0.88,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/snowy-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "anhinga",
+      "common_name": "Anhinga",
+      "scientific_name": "Anhinga anhinga",
+      "ebird_code": "anhing",
+      "archetype": "pelican",
+      "relative_scale": 0.86,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/anhinga.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brown-booby",
+      "common_name": "Brown Booby",
+      "scientific_name": "Sula leucogaster",
+      "ebird_code": "brnboo",
+      "archetype": "pelican",
+      "relative_scale": 0.8,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/brown-booby.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-gannet",
+      "common_name": "Northern Gannet",
+      "scientific_name": "Morus bassanus",
+      "ebird_code": "norgan",
+      "archetype": "pelican",
+      "relative_scale": 0.88,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/northern-gannet.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brandts-cormorant",
+      "common_name": "Brandt's Cormorant",
+      "scientific_name": "Urile penicillatus",
+      "ebird_code": "bracor",
+      "archetype": "pelican",
+      "relative_scale": 0.84,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/brandts-cormorant.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "great-cormorant",
+      "common_name": "Great Cormorant",
+      "scientific_name": "Phalacrocorax carbo",
+      "ebird_code": "grecor",
+      "archetype": "pelican",
+      "relative_scale": 0.9,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/great-cormorant.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "pelagic-cormorant",
+      "common_name": "Pelagic Cormorant",
+      "scientific_name": "Urile pelagicus",
+      "ebird_code": "pelcor",
+      "archetype": "pelican",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/pelagic-cormorant.svg",
+      "license": "MIT"
     }
   ],
   "props": [
@@ -5965,7 +13273,9 @@
         "duck",
         "heron",
         "shorebird",
-        "gull"
+        "gull",
+        "alcid",
+        "pelican"
       ]
     },
     {
@@ -5986,7 +13296,9 @@
         "duck",
         "heron",
         "shorebird",
-        "gull"
+        "gull",
+        "alcid",
+        "pelican"
       ]
     },
     {
@@ -6006,7 +13318,9 @@
         "duck",
         "heron",
         "shorebird",
-        "gull"
+        "gull",
+        "alcid",
+        "pelican"
       ]
     },
     {

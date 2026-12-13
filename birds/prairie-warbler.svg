@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-prairie-warbler" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-prairie-warbler" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-prairie-warbler">
+      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#3A3632" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#526125" filter="url(#drop-prairie-warbler)"/>
+  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F2EDE4"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#7B8E3A" filter="url(#drop-prairie-warbler)"/>
+  <g clip-path="url(#bodyclip-prairie-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2C924" filter="url(#lift-prairie-warbler)"/></g>
+  <g clip-path="url(#bodyclip-prairie-warbler)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#24282E" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#24282E" opacity="0.88"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#5E6E2B" filter="url(#lift-prairie-warbler)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#D9D468" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-prairie-warbler)"><polygon points="200,230 158,239 200,247" fill="#2D3136"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

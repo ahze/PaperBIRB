@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-hudsonian-whimbrel" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-hudsonian-whimbrel" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-hudsonian-whimbrel">
+      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#5C6E7D" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#5C4A3A" filter="url(#drop-hudsonian-whimbrel)"/>
+  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#967B60" filter="url(#drop-hudsonian-whimbrel)"/>
+  <g clip-path="url(#bodyclip-hudsonian-whimbrel)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E3D7C4" filter="url(#lift-hudsonian-whimbrel)"/></g>
+  <g clip-path="url(#bodyclip-hudsonian-whimbrel)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#4E3D2E" filter="url(#lift-hudsonian-whimbrel)"/></g>
+  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-hudsonian-whimbrel)"/>
+  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#665240" filter="url(#lift-hudsonian-whimbrel)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#B89E82" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-hudsonian-whimbrel)"><path d="M 202 210 C 164 210, 132 224, 114 252 C 136 234, 166 224, 202 226 Z" fill="#4A525D"/><path d="M 202 210 C 166 210, 136 222, 118 244 C 142 226, 170 218, 202 217 Z" fill="#6F7986" opacity="0.50"/></g>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

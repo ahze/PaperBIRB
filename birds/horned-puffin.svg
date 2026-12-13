@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-horned-puffin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-horned-puffin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-horned-puffin">
+      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#E05A2B" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
+  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#1A1E24" filter="url(#drop-horned-puffin)"/>
+  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#303740" filter="url(#drop-horned-puffin)"/>
+  <g clip-path="url(#bodyclip-horned-puffin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-horned-puffin)"/></g>
+  <g clip-path="url(#bodyclip-horned-puffin)"><path d="M 176 126 L 324 126 L 316 232 C 272 248, 220 248, 180 234 Z" fill="#F4EFE6" filter="url(#lift-horned-puffin)"/></g>
+  <g clip-path="url(#bodyclip-horned-puffin)"><path d="M 190 242 Q 234 256 278 242" stroke="#1E2228" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-horned-puffin)"><path d="M 186 126 L 316 126 L 308 190 C 268 202, 224 200, 186 190 Z" fill="#1E2228" filter="url(#lift-horned-puffin)"/></g>
+  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#1A1E24" filter="url(#lift-horned-puffin)"/>
+  <g filter="url(#lift-horned-puffin)"><path d="M 204 184 C 176 184, 146 196, 144 212 C 156 224, 182 226, 204 222 Z" fill="#F2C424"/><path d="M 182 186 C 174 198, 174 212, 182 224 L 192 223 C 185 212, 185 198, 192 185 Z" fill="#D9382E"/></g>
+  <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

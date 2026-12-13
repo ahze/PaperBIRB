@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-sedge-wren" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-sedge-wren" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-sedge-wren">
+      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#A68262" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#6E4B28" filter="url(#drop-sedge-wren)"/>
+  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#A87948" filter="url(#drop-sedge-wren)"/>
+  <g clip-path="url(#bodyclip-sedge-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2E8D2" filter="url(#lift-sedge-wren)"/></g>
+  <g clip-path="url(#bodyclip-sedge-wren)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#D49452" filter="url(#lift-sedge-wren)"/></g>
+  <g clip-path="url(#bodyclip-sedge-wren)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#7D542E" filter="url(#lift-sedge-wren)"/></g>
+  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-sedge-wren)"/>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7D5630" filter="url(#lift-sedge-wren)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#E6CFA8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-sedge-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#C9A682" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>
