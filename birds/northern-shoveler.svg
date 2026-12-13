@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-northern-shoveler" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-northern-shoveler" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-northern-shoveler">
+      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#EA6A1A" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#262A2E" filter="url(#drop-northern-shoveler)"/>
+  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#F4EFE6" filter="url(#drop-northern-shoveler)"/>
+  <g clip-path="url(#bodyclip-northern-shoveler)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#B84624" filter="url(#lift-northern-shoveler)"/></g>
+  <g clip-path="url(#bodyclip-northern-shoveler)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#1D5E46" filter="url(#lift-northern-shoveler)"/></g>
+  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#3A3E42" filter="url(#lift-northern-shoveler)"/>
+  <g filter="url(#lift-northern-shoveler)"><path d="M 272 252 C 296 244, 326 256, 336 278 C 312 288, 284 286, 268 272 Z" fill="#699ED4"/><path d="M 274 274 Q 306 286 336 278" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+  <path d="M 284 326 Q 326 318 362 328" stroke="#247A4B" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-northern-shoveler)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#2A2E33"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#5A626B" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="7.5" fill="#F2C424"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

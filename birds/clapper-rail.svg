@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-clapper-rail" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-clapper-rail" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-clapper-rail">
+      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#787066" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#63584A" filter="url(#drop-clapper-rail)"/>
+  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#9E907C" filter="url(#drop-clapper-rail)"/>
+  <g clip-path="url(#bodyclip-clapper-rail)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#C9B89E" filter="url(#lift-clapper-rail)"/></g>
+  <g clip-path="url(#bodyclip-clapper-rail)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#7D7468" filter="url(#lift-clapper-rail)"/></g>
+  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-clapper-rail)"/>
+  <g clip-path="url(#bodyclip-clapper-rail)" fill="#EFE8DC" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#756858" filter="url(#lift-clapper-rail)"/>
+  <g fill="#EFE8DC" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-clapper-rail)"><polygon points="204,220 124,236 204,250" fill="#D48E4A"/><polygon points="204,220 124,236 204,235" fill="#383D42" opacity="0.55"/></g>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

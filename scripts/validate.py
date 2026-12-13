@@ -26,7 +26,7 @@ from build import (  # noqa: E402
 
 HEX_RE = re.compile(r"^#[0-9A-Fa-f]{6}$")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-EBIRD_RE = re.compile(r"^[a-z0-9]{5,8}$")
+EBIRD_RE = re.compile(r"^[a-z0-9]{4,8}$")
 FORBIDDEN_HEX = {"#FF0000", "#000000", "#FFFFFF"}
 COLOR_KEYS = (
     "body",
@@ -73,6 +73,19 @@ def validate() -> list[str]:
     # 1. Validate species.json
     seen_slugs: set[str] = set()
     seen_ebird: set[str] = set()
+    seen_sci: set[str] = set()
+    beak_style_archs: dict[str, set[str]] = {
+        "grosbeak": {"songbird", "crested", "wren", "crow", "dove"},
+        "spear": {"songbird", "crested", "crow", "woodpecker", "heron", "shorebird", "gull"},
+        "slender": {"songbird", "crested", "wren", "woodpecker", "dove", "shorebird"},
+        "decurved": {"heron", "shorebird"},
+        "upturned": {"shorebird"},
+        "spoon": {"heron"},
+        "tern": {"gull"},
+        "puffin": {"alcid"},
+        "pouch": {"pelican"},
+        "crossbill": {"songbird"},
+    }
     for idx, sp in enumerate(species_list):
         slug = sp.get("slug", f"<index {idx}>")
         for req in ("slug", "common_name", "scientific_name", "ebird_code", "archetype", "relative_scale", "body", "wing", "beak"):
@@ -91,6 +104,13 @@ def validate() -> list[str]:
             errors.append(f"species[{slug}]: duplicate ebird_code {code!r}")
         seen_ebird.add(str(code))
 
+        sci = sp.get("scientific_name", "")
+        if isinstance(sci, str) and sci:
+            sci_low = sci.lower()
+            if sci_low in seen_sci:
+                errors.append(f"species[{slug}]: duplicate scientific_name {sci!r}")
+            seen_sci.add(sci_low)
+
         arch = sp.get("archetype")
         if arch not in ARCHETYPE_ANCHORS:
             errors.append(f"species[{slug}]: unknown archetype {arch!r}")
@@ -100,12 +120,15 @@ def validate() -> list[str]:
             errors.append(f"species[{slug}]: relative_scale {sc!r} outside [0.30, 1.0]")
 
         bs = sp.get("beak_style")
-        if bs is not None and bs not in VALID_BEAK_STYLES:
-            errors.append(f"species[{slug}]: unknown beak_style {bs!r}")
+        if bs is not None:
+            if bs not in VALID_BEAK_STYLES:
+                errors.append(f"species[{slug}]: unknown beak_style {bs!r}")
+            elif arch in ARCHETYPE_ANCHORS and bs in beak_style_archs and arch not in beak_style_archs[bs]:
+                errors.append(f"species[{slug}]: beak_style {bs!r} is not supported on archetype {arch!r}")
 
         if sp.get("tail_tip") and arch not in ("songbird", "crested", "hawk", "dove", "gamebird", "gull"):
             errors.append(f"species[{slug}]: tail_tip is ignored by archetype {arch!r}")
-        if sp.get("tail_style") == "forked" and arch not in ("songbird", "crested"):
+        if sp.get("tail_style") == "forked" and arch not in ("songbird", "crested", "gull", "pelican"):
             errors.append(f"species[{slug}]: tail_style='forked' is ignored by archetype {arch!r}")
         if sp.get("ear_tufts") and arch != "owl":
             errors.append(f"species[{slug}]: ear_tufts is only supported on 'owl' (got {arch!r})")

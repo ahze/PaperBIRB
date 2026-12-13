@@ -85,7 +85,7 @@
     "layer": "back",
     "category": "natural",
     "anchor": "feet",
-    "compatible_archetypes": ["duck", "heron", "shorebird", "gull"],
+    "compatible_archetypes": ["duck", "heron", "shorebird", "gull", "alcid", "pelican"],
     "triggers": ["natural", "water"]
   },
   {
@@ -94,7 +94,7 @@
     "layer": "back",
     "category": "natural",
     "anchor": "feet",
-    "compatible_archetypes": ["duck", "heron", "shorebird", "gull"],
+    "compatible_archetypes": ["duck", "heron", "shorebird", "gull", "alcid", "pelican"],
     "triggers": ["natural", "spring", "summer", "water"]
   },
   {
@@ -103,7 +103,7 @@
     "layer": "back",
     "category": "natural",
     "anchor": "feet",
-    "compatible_archetypes": ["duck", "heron", "shorebird", "gull"],
+    "compatible_archetypes": ["duck", "heron", "shorebird", "gull", "alcid", "pelican"],
     "triggers": ["natural", "autumn", "water"]
   },
   {

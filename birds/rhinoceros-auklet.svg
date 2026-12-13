@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-rhinoceros-auklet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-rhinoceros-auklet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-rhinoceros-auklet">
+      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#9E946E" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
+  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#2A2F36" filter="url(#drop-rhinoceros-auklet)"/>
+  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#4E555E" filter="url(#drop-rhinoceros-auklet)"/>
+  <g clip-path="url(#bodyclip-rhinoceros-auklet)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D4DAE0" filter="url(#lift-rhinoceros-auklet)"/></g>
+  <g clip-path="url(#bodyclip-rhinoceros-auklet)"><path d="M 194 218 Q 222 224 244 206 M 196 236 Q 226 242 252 224" stroke="#F4EFE6" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#323840" filter="url(#lift-rhinoceros-auklet)"/>
+  <g filter="url(#lift-rhinoceros-auklet)"><polygon points="202,190 150,204 202,216" fill="#D98A32"/><polygon points="202,190 150,204 202,203" fill="#F2D694" opacity="0.55"/></g>
+  <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

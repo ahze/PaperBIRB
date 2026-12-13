@@ -15,7 +15,7 @@
   <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z" fill="#F4EFE6" filter="url(#drop-white-ibis)"/>
   <path d="M 278 246 C 326 244, 376 266, 392 308 C 396 324, 380 338, 354 342 C 308 348, 266 328, 258 294 C 254 270, 262 248, 278 246 Z" fill="#DDD6C8" filter="url(#lift-white-ibis)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#22252A" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-white-ibis)"><polygon points="206,158 108,172 206,180" fill="#E05A47"/><polygon points="206,158 108,172 206,169" fill="#F4978E" opacity="0.55"/></g>
+  <g filter="url(#lift-white-ibis)"><path d="M 206 158 C 166 158, 132 178, 112 216 C 134 194, 166 178, 206 176 Z" fill="#E05A47"/><path d="M 206 158 C 168 158, 136 176, 116 208 C 140 184, 170 170, 206 168 Z" fill="#F4978E" opacity="0.50"/></g>
   <circle cx="222" cy="166" r="11" fill="#E05A47"/>
   <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
 </svg>

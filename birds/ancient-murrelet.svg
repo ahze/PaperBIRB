@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-ancient-murrelet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-ancient-murrelet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-ancient-murrelet">
+      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#8C9BA8" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
+  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#38444F" filter="url(#drop-ancient-murrelet)"/>
+  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#687B8C" filter="url(#drop-ancient-murrelet)"/>
+  <g clip-path="url(#bodyclip-ancient-murrelet)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-ancient-murrelet)"/></g>
+  <g clip-path="url(#bodyclip-ancient-murrelet)"><path d="M 176 126 L 324 126 L 316 232 C 272 248, 220 248, 180 234 Z" fill="#22262C" filter="url(#lift-ancient-murrelet)"/></g>
+  <g clip-path="url(#bodyclip-ancient-murrelet)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#E6ECEF" filter="url(#lift-ancient-murrelet)"/></g>
+  <path d="M 214 190 Q 250 174 288 188" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-ancient-murrelet)"/>
+  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#4E5F6E" filter="url(#lift-ancient-murrelet)"/>
+  <g filter="url(#lift-ancient-murrelet)"><polygon points="202,190 150,204 202,216" fill="#E6D8B8"/><polygon points="202,190 150,204 202,203" fill="#F4EFE6" opacity="0.55"/></g>
+  <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

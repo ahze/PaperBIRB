@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-rock-ptarmigan" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-rock-ptarmigan" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-rock-ptarmigan">
+      <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#EAE6DE" stroke-width="11" stroke-linecap="round"><line x1="248" y1="364" x2="242" y2="422"/><line x1="282" y1="364" x2="284" y2="422"/></g>
+  <path d="M 314 278 C 362 162, 466 190, 464 304 C 462 368, 396 392, 326 362 Z" fill="#22252A" filter="url(#drop-rock-ptarmigan)"/>
+  <path d="M 378 206 C 430 212, 464 252, 464 304 C 462 340, 434 366, 398 372 C 424 346, 438 318, 436 286 C 434 248, 412 220, 378 206 Z" fill="#F4EFE6"/>
+  <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z" fill="#F4EFE6" filter="url(#drop-rock-ptarmigan)"/>
+  <g clip-path="url(#bodyclip-rock-ptarmigan)"><path d="M 172 188 Q 214 176 256 192 L 250 210 Q 210 200 170 212 Z" fill="#1A1918" filter="url(#lift-rock-ptarmigan)"/><path d="M 178 186 Q 216 174 254 188" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 260 272 C 312 264, 364 286, 380 332 C 384 350, 368 366, 338 370 C 292 376, 246 356, 238 320 C 232 294, 242 276, 260 272 Z" fill="#E6E2DA" filter="url(#lift-rock-ptarmigan)"/>
+  <g filter="url(#lift-rock-ptarmigan)"><polygon points="188,196 154,206 188,214" fill="#22252A"/><polygon points="188,196 154,206 188,205" fill="#4A5259" opacity="0.55"/></g>
+  <circle cx="208" cy="196" r="11" fill="#D93228"/>
+  <circle cx="208" cy="196" r="7.5" fill="#141414"/><circle cx="205.5" cy="193.5" r="2.6" fill="#FAF7F0"/>
+</svg>
