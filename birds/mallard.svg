@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-mallard" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-mallard" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-mallard">
+      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#EA6A1A" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#2A2E33" filter="url(#drop-mallard)"/>
+  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#9C968D" filter="url(#drop-mallard)"/>
+  <g clip-path="url(#bodyclip-mallard)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#8C4630" filter="url(#lift-mallard)"/></g>
+  <g clip-path="url(#bodyclip-mallard)"><path d="M 190 242 Q 234 256 278 242" stroke="#F4EFE6" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-mallard)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#1E6B47" filter="url(#lift-mallard)"/></g>
+  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#696158" filter="url(#lift-mallard)"/>
+  <path d="M 284 326 Q 326 318 362 328" stroke="#2563EB" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-mallard)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#EAB308"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#FEF08A" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FFFFFF"/>
+</svg>

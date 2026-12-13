@@ -17,5 +17,5 @@
   <g filter="url(#lift-barred-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#EFE6D5"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#EFE6D5"/></g>
   <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#6E4F35" filter="url(#lift-barred-owl)"/>
   <polygon points="244,218 264,218 254,244" fill="#E5B84B" filter="url(#lift-barred-owl)"/>
-  <circle cx="226" cy="210" r="14" fill="#181512"/><circle cx="222" cy="206" r="4" fill="#FFFFFF"/><circle cx="282" cy="210" r="14" fill="#181512"/><circle cx="278" cy="206" r="4" fill="#FFFFFF"/>
+  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FFFFFF"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FFFFFF"/>
 </svg>

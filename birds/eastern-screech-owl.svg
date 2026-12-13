@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-eastern-screech-owl" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-eastern-screech-owl" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-eastern-screech-owl">
+      <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
+  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#7D341A" filter="url(#drop-eastern-screech-owl)"/>
+  <g fill="#964021" filter="url(#drop-eastern-screech-owl)"><path d="M 212 162 L 184 106 L 240 144 Z"/><path d="M 300 162 L 328 106 L 272 144 Z"/></g>
+  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#B5522E" filter="url(#drop-eastern-screech-owl)"/>
+  <g clip-path="url(#bodyclip-eastern-screech-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#EFE3D2" filter="url(#lift-eastern-screech-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#B5522E" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <g filter="url(#lift-eastern-screech-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#E6B89C"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#E6B89C"/></g>
+  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#8F3D1E" filter="url(#lift-eastern-screech-owl)"/>
+  <polygon points="244,218 264,218 254,244" fill="#D4C5A9" filter="url(#lift-eastern-screech-owl)"/>
+  <circle cx="226" cy="210" r="18" fill="#F5C451"/><circle cx="282" cy="210" r="18" fill="#F5C451"/>
+  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FFFFFF"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FFFFFF"/>
+</svg>
