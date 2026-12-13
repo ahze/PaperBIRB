@@ -1306,6 +1306,314 @@
       },
       "file": "birds/eastern-phoebe.svg",
       "license": "MIT"
+    },
+    {
+      "slug": "painted-bunting",
+      "common_name": "Painted Bunting",
+      "scientific_name": "Passerina ciris",
+      "ebird_code": "paibun",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/painted-bunting.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-flicker",
+      "common_name": "Northern Flicker",
+      "scientific_name": "Colaptes auratus",
+      "ebird_code": "norfli",
+      "archetype": "woodpecker",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          248,
+          148
+        ],
+        "eye": [
+          232,
+          208
+        ],
+        "neck": [
+          246,
+          258
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/northern-flicker.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brown-thrasher",
+      "common_name": "Brown Thrasher",
+      "scientific_name": "Toxostoma rufum",
+      "ebird_code": "brnthr",
+      "archetype": "songbird",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/brown-thrasher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "house-wren",
+      "common_name": "House Wren",
+      "scientific_name": "Troglodytes aedon",
+      "ebird_code": "houwre",
+      "archetype": "wren",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          252,
+          188
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          244,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/house-wren.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-capped-chickadee",
+      "common_name": "Black-capped Chickadee",
+      "scientific_name": "Poecile atricapillus",
+      "ebird_code": "bkcchi",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/black-capped-chickadee.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "chipping-sparrow",
+      "common_name": "Chipping Sparrow",
+      "scientific_name": "Spizella passerina",
+      "ebird_code": "chispa",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/chipping-sparrow.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-grackle",
+      "common_name": "Common Grackle",
+      "scientific_name": "Quiscalus quiscula",
+      "ebird_code": "comgra",
+      "archetype": "crow",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          242,
+          162
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/common-grackle.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "brown-headed-cowbird",
+      "common_name": "Brown-headed Cowbird",
+      "scientific_name": "Molothrus ater",
+      "ebird_code": "bnhcow",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/brown-headed-cowbird.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "purple-finch",
+      "common_name": "Purple Finch",
+      "scientific_name": "Haemorhous purpureus",
+      "ebird_code": "purfin",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/purple-finch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "red-breasted-nuthatch",
+      "common_name": "Red-breasted Nuthatch",
+      "scientific_name": "Sitta canadensis",
+      "ebird_code": "rebnut",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/red-breasted-nuthatch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "fish-crow",
+      "common_name": "Fish Crow",
+      "scientific_name": "Corvus ossifragus",
+      "ebird_code": "fiscro",
+      "archetype": "crow",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          242,
+          162
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/fish-crow.svg",
+      "license": "MIT"
     }
   ],
   "props": [
