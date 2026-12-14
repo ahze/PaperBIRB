@@ -306,6 +306,269 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'    <rect x="401" y="328" width="11" height="32" rx="5.5" transform="rotate(12 406 344)" fill="#6D472B"/>\n'
             f"  </g>"
         )
+    elif slug == "bg-pine-grove":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <polygon points="104,132 54,264 78,264 46,356 76,356 42,434 166,434 132,356 162,356 130,264 154,264" fill="#2A4A3A"/>\n'
+            f'    <polygon points="410,118 358,256 382,256 350,352 380,352 346,434 474,434 440,352 470,352 438,256 462,256" fill="#264335"/>\n'
+            f'    <polygon points="158,186 116,294 136,294 106,386 210,386 180,294 200,294" fill="#375F4A"/>\n'
+            f'    <polygon points="354,196 314,302 334,302 304,390 404,390 374,302 394,302" fill="#3B6650"/>\n'
+            f'    <ellipse cx="256" cy="432" rx="210" ry="24" fill="#355642"/>\n'
+            f'  </g>\n'
+            f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#634A38" filter="url(#{fid})"/>'
+        )
+    elif slug == "bg-birch-trees":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 76 432 L 88 86 L 122 86 L 114 432 Z" fill="#E6E1D6"/>\n'
+            f'    <path d="M 392 432 L 382 96 L 414 96 L 426 432 Z" fill="#DDD7CA"/>\n'
+            f'    <path d="M 88 148 L 106 146 M 84 218 L 112 214 M 82 288 L 104 286 M 80 356 L 110 352 M 388 164 L 410 162 M 392 246 L 414 244 M 396 322 L 418 320" stroke="#4A453E" stroke-width="4.5" stroke-linecap="round"/>\n'
+            f'    <circle cx="106" cy="116" r="44" fill="#8EA65B" opacity="0.88"/>\n'
+            f'    <circle cx="144" cy="140" r="32" fill="#B5B85A" opacity="0.85"/>\n'
+            f'    <circle cx="396" cy="126" r="42" fill="#7D9952" opacity="0.88"/>\n'
+            f'    <circle cx="358" cy="150" r="30" fill="#A9AE56" opacity="0.85"/>\n'
+            f'  </g>\n'
+            f'  {_branch_base(fid)}'
+        )
+    elif slug == "bg-oak-canopy":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <rect x="404" y="210" width="38" height="226" rx="10" fill="#5D4635"/>\n'
+            f'    <circle cx="110" cy="154" r="62" fill="#2F543D"/>\n'
+            f'    <circle cx="186" cy="114" r="68" fill="#3B684B"/>\n'
+            f'    <circle cx="288" cy="106" r="70" fill="#355F45"/>\n'
+            f'    <circle cx="384" cy="144" r="68" fill="#2F543D"/>\n'
+            f'    <circle cx="430" cy="204" r="52" fill="#467657"/>\n'
+            f'    <circle cx="84" cy="214" r="44" fill="#416F52"/>\n'
+            f'  </g>\n'
+            f'  <path d="M 88 426 Q 240 404 434 420 L 430 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#{fid})"/>'
+        )
+    elif slug == "bg-autumn-woods":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="102" cy="364" r="64" fill="#A64428"/>\n'
+            f'    <circle cx="164" cy="390" r="48" fill="#C96A29"/>\n'
+            f'    <circle cx="408" cy="358" r="68" fill="#9E3C24"/>\n'
+            f'    <circle cx="348" cy="388" r="50" fill="#D48832"/>\n'
+            f'    <circle cx="74" cy="404" r="40" fill="#D99B38"/>\n'
+            f'    <circle cx="442" cy="400" r="38" fill="#C45627"/>\n'
+            f'  </g>\n'
+            f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#684E3B" filter="url(#{fid})"/>'
+        )
+    elif slug == "bg-flowering-bush":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="104" cy="370" r="62" fill="#356347"/>\n'
+            f'    <circle cx="164" cy="394" r="46" fill="#447A59"/>\n'
+            f'    <circle cx="406" cy="368" r="64" fill="#325D43"/>\n'
+            f'    <circle cx="346" cy="394" r="46" fill="#467E5C"/>\n'
+            f'    <circle cx="96" cy="348" r="9" fill="#F49BB8"/><circle cx="96" cy="348" r="3.5" fill="#FACC15"/>\n'
+            f'    <circle cx="144" cy="374" r="8" fill="#F9C5D5"/><circle cx="144" cy="374" r="3" fill="#FACC15"/>\n'
+            f'    <circle cx="394" cy="344" r="9" fill="#F49BB8"/><circle cx="394" cy="344" r="3.5" fill="#FACC15"/>\n'
+            f'    <circle cx="430" cy="378" r="8" fill="#F9C5D5"/><circle cx="430" cy="378" r="3" fill="#FACC15"/>\n'
+            f'    <circle cx="352" cy="376" r="7.5" fill="#F49BB8"/><circle cx="352" cy="376" r="3" fill="#FACC15"/>\n'
+            f'  </g>\n'
+            f'  {_branch_base(fid)}'
+        )
+    elif slug == "bg-berry-hedge":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="96" cy="376" r="58" fill="#234736"/>\n'
+            f'    <circle cx="156" cy="396" r="44" fill="#2E5944"/>\n'
+            f'    <circle cx="414" cy="374" r="60" fill="#214232"/>\n'
+            f'    <circle cx="354" cy="396" r="46" fill="#2E5944"/>\n'
+            f'    <circle cx="84" cy="360" r="6" fill="#D9382E"/><circle cx="96" cy="368" r="5.5" fill="#B82920"/>\n'
+            f'    <circle cx="144" cy="382" r="5.5" fill="#E03C31"/>\n'
+            f'    <circle cx="404" cy="356" r="6" fill="#D9382E"/><circle cx="418" cy="364" r="5.5" fill="#B82920"/>\n'
+            f'    <circle cx="364" cy="380" r="5.5" fill="#E03C31"/>\n'
+            f'  </g>\n'
+            f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5D4738" filter="url(#{fid})"/>'
+        )
+    elif slug == "bg-meadow-grass":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="258" cy="436" rx="206" ry="30" fill="#467349"/>\n'
+            f'    <ellipse cx="258" cy="430" rx="166" ry="18" fill="#5A8A58"/>\n'
+            f'    <path d="M 96 428 Q 84 378 72 346 M 114 426 Q 112 384 122 356 M 136 424 Q 130 392 126 368 M 384 424 Q 394 380 408 348 M 404 426 Q 416 388 428 362 M 366 422 Q 370 390 364 368" stroke="#3B6640" stroke-width="5" stroke-linecap="round" fill="none"/>\n'
+            f'    <circle cx="72" cy="344" r="7" fill="#F2C94C"/>\n'
+            f'    <circle cx="122" cy="354" r="6.5" fill="#C4A1E0"/>\n'
+            f'    <circle cx="408" cy="346" r="7" fill="#F2C94C"/>\n'
+            f'    <circle cx="428" cy="360" r="6" fill="#F49BB8"/>\n'
+            f'  </g>'
+        )
+    elif slug == "bg-fence-post":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="118" cy="378" r="52" fill="#3B684B"/>\n'
+            f'    <circle cx="396" cy="382" r="48" fill="#355F45"/>\n'
+            f'    <rect x="92" y="344" width="32" height="106" rx="4" fill="#7D624C"/>\n'
+            f'    <rect x="384" y="344" width="32" height="106" rx="4" fill="#745A45"/>\n'
+            f'    <rect x="66" y="410" width="380" height="22" rx="4" fill="#8C7058"/>\n'
+            f'    <rect x="66" y="370" width="380" height="16" rx="3" fill="#7A5F49" opacity="0.88"/>\n'
+            f'  </g>'
+        )
+    elif slug == "bg-birdhouse-post":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <rect x="398" y="256" width="18" height="186" rx="4" fill="#6D5440"/>\n'
+            f'    <rect x="364" y="180" width="86" height="84" rx="6" fill="#C9A87C"/>\n'
+            f'    <polygon points="350,186 407,132 464,186" fill="#7B4B3A"/>\n'
+            f'    <circle cx="407" cy="214" r="15" fill="#2A2420"/>\n'
+            f'    <rect x="398" y="238" width="18" height="6" rx="3" fill="#6D5440"/>\n'
+            f'    <path d="M 400 416 Q 380 376 402 332 Q 420 296 402 262" stroke="#3D6E4C" stroke-width="5" fill="none" stroke-linecap="round"/>\n'
+            f'    <ellipse cx="384" cy="364" rx="12" ry="6" transform="rotate(-24 384 364)" fill="#4D845D"/>\n'
+            f'    <ellipse cx="416" cy="322" rx="12" ry="6" transform="rotate(24 416 322)" fill="#4D845D"/>\n'
+            f'  </g>\n'
+            f'  {_branch_base(fid)}'
+        )
+    elif slug == "bg-desert-cactus":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 48 432 Q 130 348 228 386 Q 320 340 462 432 Z" fill="#A66B4F" opacity="0.72"/>\n'
+            f'    <rect x="92" y="198" width="28" height="230" rx="14" fill="#4F7A54"/>\n'
+            f'    <path d="M 92 292 L 66 292 Q 56 292 56 280 L 56 244" stroke="#4F7A54" stroke-width="18" stroke-linecap="round" fill="none"/>\n'
+            f'    <path d="M 120 264 L 144 264 Q 154 264 154 252 L 154 224" stroke="#5B8960" stroke-width="16" stroke-linecap="round" fill="none"/>\n'
+            f'    <ellipse cx="402" cy="378" rx="22" ry="30" fill="#5B8960"/>\n'
+            f'    <ellipse cx="428" cy="356" rx="16" ry="22" transform="rotate(18 428 356)" fill="#6A986F"/>\n'
+            f'    <ellipse cx="262" cy="426" rx="166" ry="18" fill="#B8845E"/>\n'
+            f'  </g>'
+        )
+    elif slug == "bg-coastal-rocks":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="264" cy="432" rx="200" ry="20" fill="#3B6E8C"/>\n'
+            f'    <path d="M 102 428 Q 146 376 214 396 Q 266 382 324 400 Q 378 378 422 428 Z" fill="#6F7880"/>\n'
+            f'    <path d="M 136 428 Q 214 400 318 408 Q 370 404 404 428 Z" fill="#848E96"/>\n'
+            f'    <path d="M 118 414 Q 104 374 92 346 M 132 412 Q 128 378 136 352 M 392 414 Q 406 374 418 348" stroke="#8C9B6E" stroke-width="4.5" stroke-linecap="round" fill="none"/>\n'
+            f'  </g>'
+        )
+    elif slug == "bg-moonlit-pines":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 404 94 A 46 46 0 1 0 434 176 A 36 36 0 1 1 404 94 Z" fill="#F2E6C2"/>\n'
+            f'    <circle cx="116" cy="112" r="3.5" fill="#F2E6C2" opacity="0.85"/>\n'
+            f'    <circle cx="164" cy="88" r="2.8" fill="#F2E6C2" opacity="0.72"/>\n'
+            f'    <circle cx="332" cy="96" r="3" fill="#F2E6C2" opacity="0.78"/>\n'
+            f'    <polygon points="94,200 54,322 72,322 44,432 144,432 116,322 134,322" fill="#233738"/>\n'
+            f'    <polygon points="418,214 380,328 398,328 372,432 464,432 438,328 456,328" fill="#233738"/>\n'
+            f'    <polygon points="150,256 118,354 134,354 112,432 188,432 166,354 182,354" fill="#2D4648"/>\n'
+            f'  </g>\n'
+            f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#4E3F35" filter="url(#{fid})"/>'
+        )
+    elif slug == "scene-pine-tree":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <rect x="238" y="380" width="36" height="84" rx="6" fill="#5D4433"/>\n'
+            f'    <polygon points="256,64 166,220 202,220 144,326 188,326 128,412 384,412 324,326 368,326 310,220 346,220" fill="#2B523F"/>\n'
+            f'    <polygon points="256,64 256,412 384,412 324,326 368,326 310,220 346,220" fill="#234434" opacity="0.55"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-oak-tree":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 228 464 C 234 402, 236 336, 234 274 L 278 274 C 276 336, 278 402, 286 464 Z" fill="#634A37"/>\n'
+            f'    <circle cx="176" cy="244" r="76" fill="#356347"/>\n'
+            f'    <circle cx="336" cy="248" r="74" fill="#2F5940"/>\n'
+            f'    <circle cx="256" cy="170" r="88" fill="#3E7252"/>\n'
+            f'    <circle cx="222" cy="238" r="68" fill="#49815E"/>\n'
+            f'    <circle cx="298" cy="236" r="64" fill="#3A6B4D"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-birch-cluster":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 184 464 L 194 114 L 228 114 L 220 464 Z" fill="#E6E1D6"/>\n'
+            f'    <path d="M 284 464 L 276 144 L 308 144 L 318 464 Z" fill="#DDD7CA"/>\n'
+            f'    <path d="M 196 176 L 216 174 M 192 246 L 220 242 M 190 318 L 214 316 M 188 388 L 218 384 M 280 204 L 304 202 M 284 282 L 308 280 M 288 358 L 312 356" stroke="#4A453E" stroke-width="5" stroke-linecap="round"/>\n'
+            f'    <circle cx="198" cy="126" r="56" fill="#8EA65B"/>\n'
+            f'    <circle cx="256" cy="150" r="46" fill="#B5B85A"/>\n'
+            f'    <circle cx="312" cy="144" r="52" fill="#7D9952"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-autumn-tree":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 232 464 C 236 404, 238 340, 236 280 L 276 280 C 274 340, 276 404, 282 464 Z" fill="#5D4433"/>\n'
+            f'    <circle cx="182" cy="248" r="74" fill="#B84A27"/>\n'
+            f'    <circle cx="330" cy="252" r="72" fill="#A63E22"/>\n'
+            f'    <circle cx="256" cy="176" r="84" fill="#D4762A"/>\n'
+            f'    <circle cx="222" cy="240" r="64" fill="#E09434"/>\n'
+            f'    <circle cx="294" cy="238" r="60" fill="#C95826"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-flowering-bush":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="164" cy="376" r="74" fill="#356347"/>\n'
+            f'    <circle cx="348" cy="378" r="72" fill="#2F5B41"/>\n'
+            f'    <circle cx="256" cy="342" r="90" fill="#3E7353"/>\n'
+            f'    <circle cx="256" cy="396" r="82" fill="#467E5C"/>\n'
+            f'    <circle cx="176" cy="346" r="11" fill="#F49BB8"/><circle cx="176" cy="346" r="4.5" fill="#FACC15"/>\n'
+            f'    <circle cx="246" cy="306" r="12" fill="#F9C5D5"/><circle cx="246" cy="306" r="5" fill="#FACC15"/>\n'
+            f'    <circle cx="322" cy="342" r="11" fill="#F49BB8"/><circle cx="322" cy="342" r="4.5" fill="#FACC15"/>\n'
+            f'    <circle cx="284" cy="388" r="10" fill="#F9C5D5"/><circle cx="284" cy="388" r="4" fill="#FACC15"/>\n'
+            f'    <circle cx="206" cy="396" r="10" fill="#F49BB8"/><circle cx="206" cy="396" r="4" fill="#FACC15"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-berry-bush":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <circle cx="168" cy="380" r="72" fill="#234736"/>\n'
+            f'    <circle cx="344" cy="382" r="70" fill="#1E3F30"/>\n'
+            f'    <circle cx="256" cy="346" r="86" fill="#2B5641"/>\n'
+            f'    <circle cx="256" cy="398" r="78" fill="#32624B"/>\n'
+            f'    <circle cx="182" cy="356" r="8" fill="#D9382E"/><circle cx="196" cy="368" r="7" fill="#B82920"/>\n'
+            f'    <circle cx="254" cy="316" r="8" fill="#E03C31"/><circle cx="270" cy="326" r="7" fill="#B82920"/>\n'
+            f'    <circle cx="326" cy="356" r="8" fill="#D9382E"/><circle cx="312" cy="370" r="7" fill="#E03C31"/>\n'
+            f'    <circle cx="242" cy="390" r="7.5" fill="#D9382E"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-wildflowers":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 212 456 Q 190 368 164 316 M 240 456 Q 232 360 226 294 M 268 456 Q 278 364 292 302 M 298 456 Q 322 374 348 326" stroke="#3E6E46" stroke-width="8" stroke-linecap="round" fill="none"/>\n'
+            f'    <path d="M 222 456 Q 198 410 176 384 M 288 456 Q 312 406 336 382" stroke="#528658" stroke-width="7" stroke-linecap="round" fill="none"/>\n'
+            f'    <circle cx="164" cy="312" r="16" fill="#F2C94C"/><circle cx="164" cy="312" r="6" fill="#8C5A2B"/>\n'
+            f'    <circle cx="226" cy="290" r="15" fill="#C4A1E0"/><circle cx="226" cy="290" r="5.5" fill="#FACC15"/>\n'
+            f'    <circle cx="292" cy="298" r="16" fill="#F49BB8"/><circle cx="292" cy="298" r="6" fill="#FACC15"/>\n'
+            f'    <circle cx="348" cy="322" r="14" fill="#F2C94C"/><circle cx="348" cy="322" r="5.5" fill="#8C5A2B"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-mossy-boulder":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 104 446 C 102 356, 174 316, 256 322 C 344 328, 412 366, 408 446 Z" fill="#6F777E"/>\n'
+            f'    <path d="M 136 446 C 144 378, 212 352, 286 364 C 348 374, 386 402, 392 446 Z" fill="#848D94"/>\n'
+            f'    <path d="M 148 352 C 186 324, 248 318, 296 332 C 264 352, 206 358, 148 352 Z" fill="#4D7E54"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-toadstools":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <rect x="208" y="346" width="38" height="106" rx="14" fill="#EFE6D5"/>\n'
+            f'    <path d="M 144 354 C 148 268, 306 268, 310 354 Z" fill="#D43B2E"/>\n'
+            f'    <circle cx="196" cy="316" r="11" fill="#F4EFE6"/><circle cx="252" cy="306" r="13" fill="#F4EFE6"/><circle cx="276" cy="336" r="8" fill="#F4EFE6"/>\n'
+            f'    <rect x="312" y="384" width="26" height="68" rx="10" fill="#E6DBC6"/>\n'
+            f'    <path d="M 272 390 C 276 334, 374 334, 378 390 Z" fill="#C43326"/>\n'
+            f'    <circle cx="312" cy="364" r="7.5" fill="#F4EFE6"/><circle cx="346" cy="372" r="6" fill="#F4EFE6"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-crescent-moon":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 284 128 A 104 104 0 1 0 354 316 A 82 82 0 1 1 284 128 Z" fill="#F2E6C2"/>\n'
+            f'    <polygon points="348,140 354,156 370,162 354,168 348,184 342,168 326,162 342,156" fill="#F4ECCE"/>\n'
+            f'    <circle cx="388" cy="224" r="7" fill="#F2E6C2" opacity="0.88"/>\n'
+            f'    <circle cx="144" cy="186" r="6" fill="#F2E6C2" opacity="0.80"/>\n'
+            f'  </g>'
+        )
+    elif slug == "scene-clouds":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 116 308 C 86 308, 74 274, 96 254 C 102 214, 152 194, 190 214 C 218 176, 286 176, 314 218 C 358 212, 398 242, 392 282 C 398 300, 384 308, 362 308 Z" fill="#E8E4DA"/>\n'
+            f'    <path d="M 148 332 C 122 332, 114 302, 134 286 C 144 252, 192 242, 224 258 C 254 228, 312 232, 336 268 C 372 266, 404 290, 398 318 C 396 328, 382 332, 364 332 Z" fill="#F2EFE6" opacity="0.92"/>\n'
+            f'  </g>'
+        )
     elif slug == "music-notes":
         body = (
             f'<g fill="#4ADE80" filter="url(#{fid})" opacity="0.95">\n'
@@ -2030,6 +2293,7 @@ def main() -> None:
             "layer": prop["layer"],
             "category": prop["category"],
             "anchor": prop["anchor"],
+            "contexts": list(prop.get("contexts", ["portrait"])),
             "triggers": prop.get("triggers", []),
             "file": f"props/{prop['slug']}.svg",
             "license": "MIT",
@@ -2038,7 +2302,10 @@ def main() -> None:
             prop_entry["compatible_archetypes"] = list(prop["compatible_archetypes"])
         props_catalog.append(prop_entry)
 
-    back_props = [p for p in props_catalog if p["layer"] == "back"]
+    back_props = [
+        p for p in props_catalog
+        if p["layer"] == "back" and "portrait" in p.get("contexts", ["portrait"])
+    ]
     fun_props = [p for p in props_catalog if p["layer"] == "front" and p["category"] in ("fun", "weather")]
 
     for idx, sp in enumerate(species_list):

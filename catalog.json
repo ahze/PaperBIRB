@@ -13131,6 +13131,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural"
       ],
@@ -13143,6 +13146,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "cold"
@@ -13156,6 +13162,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "autumn"
@@ -13169,6 +13178,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "spring"
@@ -13182,6 +13194,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "cold",
@@ -13196,6 +13211,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "autumn"
@@ -13209,6 +13227,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "summer",
@@ -13223,6 +13244,9 @@
       "layer": "back",
       "category": "weather",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "snow",
         "cold"
@@ -13236,6 +13260,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "rain"
@@ -13249,6 +13276,9 @@
       "layer": "back",
       "category": "fun",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "night",
         "evening",
@@ -13263,6 +13293,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "water"
@@ -13284,6 +13317,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "spring",
@@ -13307,6 +13343,9 @@
       "layer": "back",
       "category": "natural",
       "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
       "triggers": [
         "natural",
         "autumn",
@@ -13324,11 +13363,222 @@
       ]
     },
     {
+      "slug": "bg-pine-grove",
+      "name": "Evergreen Pine Grove",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "winter",
+        "cold"
+      ],
+      "file": "props/bg-pine-grove.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-birch-trees",
+      "name": "Silver Birch Trees",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "spring",
+        "autumn"
+      ],
+      "file": "props/bg-birch-trees.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-oak-canopy",
+      "name": "Woodland Oak Canopy",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "summer"
+      ],
+      "file": "props/bg-oak-canopy.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-autumn-woods",
+      "name": "Autumn Foliage Bush",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "autumn"
+      ],
+      "file": "props/bg-autumn-woods.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-flowering-bush",
+      "name": "Flowering Garden Bush",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/bg-flowering-bush.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-berry-hedge",
+      "name": "Winter Berry Hedge",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "winter",
+        "cold"
+      ],
+      "file": "props/bg-berry-hedge.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-meadow-grass",
+      "name": "Wildflower Meadow Knoll",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/bg-meadow-grass.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-fence-post",
+      "name": "Rustic Fence & Shrubs",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural"
+      ],
+      "file": "props/bg-fence-post.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-birdhouse-post",
+      "name": "Garden Birdhouse & Vine",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/bg-birdhouse-post.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-desert-cactus",
+      "name": "Desert Saguaro & Sage",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "summer",
+        "hot"
+      ],
+      "file": "props/bg-desert-cactus.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-coastal-rocks",
+      "name": "Coastal Rocks & Sea Oats",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "water"
+      ],
+      "file": "props/bg-coastal-rocks.svg",
+      "license": "MIT",
+      "compatible_archetypes": [
+        "duck",
+        "heron",
+        "shorebird",
+        "gull",
+        "alcid",
+        "pelican"
+      ]
+    },
+    {
+      "slug": "bg-moonlit-pines",
+      "name": "Moonlit Pine Silhouette",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "night",
+        "evening"
+      ],
+      "file": "props/bg-moonlit-pines.svg",
+      "license": "MIT"
+    },
+    {
       "slug": "music-notes",
       "name": "Singing Notes",
       "layer": "front",
       "category": "natural",
       "anchor": "none",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "natural"
       ],
@@ -13341,6 +13591,10 @@
       "layer": "front",
       "category": "natural",
       "anchor": "none",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "natural",
         "fun"
@@ -13354,6 +13608,10 @@
       "layer": "front",
       "category": "weather",
       "anchor": "none",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "snow",
         "cold"
@@ -13367,6 +13625,10 @@
       "layer": "front",
       "category": "weather",
       "anchor": "none",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "rain",
         "storm"
@@ -13380,6 +13642,10 @@
       "layer": "front",
       "category": "natural",
       "anchor": "none",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "natural",
         "spring",
@@ -13394,6 +13660,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "neck",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "cold",
         "snow",
@@ -13408,6 +13678,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "neck",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13420,6 +13694,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "neck",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13432,6 +13710,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "neck",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13444,6 +13726,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "cold",
         "snow",
@@ -13458,6 +13744,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13470,6 +13760,10 @@
       "layer": "front",
       "category": "weather",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "rain",
         "storm"
@@ -13483,6 +13777,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13495,6 +13793,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13507,6 +13809,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "hot",
         "clear",
@@ -13522,6 +13828,10 @@
       "layer": "front",
       "category": "seasonal",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "snow",
         "cold",
@@ -13536,6 +13846,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13548,6 +13862,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "night",
         "fun"
@@ -13561,6 +13879,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13573,6 +13895,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "spring",
         "summer",
@@ -13587,6 +13913,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13599,6 +13929,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "crown",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13611,6 +13945,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "eye",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "hot",
         "clear",
@@ -13625,6 +13963,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "eye",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13637,6 +13979,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "eye",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13649,6 +13995,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "feet",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "morning",
         "fun"
@@ -13662,6 +14012,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "feet",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13674,6 +14028,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "feet",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "night",
         "evening",
@@ -13688,6 +14046,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "feet",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13700,6 +14062,10 @@
       "layer": "front",
       "category": "seasonal",
       "anchor": "feet",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "autumn",
         "october"
@@ -13713,6 +14079,10 @@
       "layer": "front",
       "category": "fun",
       "anchor": "feet",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "fun"
       ],
@@ -13725,6 +14095,10 @@
       "layer": "front",
       "category": "seasonal",
       "anchor": "feet",
+      "contexts": [
+        "portrait",
+        "shadowbox"
+      ],
       "triggers": [
         "snow",
         "cold",
@@ -13732,6 +14106,210 @@
         "fun"
       ],
       "file": "props/candy-cane.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-pine-tree",
+      "name": "Cut-Paper Pine Tree",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "winter",
+        "cold"
+      ],
+      "file": "props/scene-pine-tree.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-oak-tree",
+      "name": "Cut-Paper Woodland Tree",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/scene-oak-tree.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-birch-cluster",
+      "name": "Birch Tree Cluster",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "spring",
+        "autumn"
+      ],
+      "file": "props/scene-birch-cluster.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-autumn-tree",
+      "name": "Autumn Maple Tree",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "autumn"
+      ],
+      "file": "props/scene-autumn-tree.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-flowering-bush",
+      "name": "Flowering Shrub",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/scene-flowering-bush.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-berry-bush",
+      "name": "Winter Berry Bush",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "winter",
+        "cold"
+      ],
+      "file": "props/scene-berry-bush.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-wildflowers",
+      "name": "Wildflower Tuft",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/scene-wildflowers.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-mossy-boulder",
+      "name": "Mossy Woodland Boulder",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural"
+      ],
+      "file": "props/scene-mossy-boulder.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-toadstools",
+      "name": "Forest Mushroom Patch",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural",
+        "rain",
+        "autumn"
+      ],
+      "file": "props/scene-toadstools.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-crescent-moon",
+      "name": "Paper Crescent Moon & Stars",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "sky",
+        "night",
+        "evening"
+      ],
+      "file": "props/scene-crescent-moon.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-clouds",
+      "name": "Layered Paper Clouds",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "sky",
+        "natural",
+        "day"
+      ],
+      "file": "props/scene-clouds.svg",
       "license": "MIT"
     }
   ]

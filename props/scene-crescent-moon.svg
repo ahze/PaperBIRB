@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-scene-crescent-moon" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-scene-crescent-moon)">
+    <path d="M 284 128 A 104 104 0 1 0 354 316 A 82 82 0 1 1 284 128 Z" fill="#F2E6C2"/>
+    <polygon points="348,140 354,156 370,162 354,168 348,184 342,168 326,162 342,156" fill="#F4ECCE"/>
+    <circle cx="388" cy="224" r="7" fill="#F2E6C2" opacity="0.88"/>
+    <circle cx="144" cy="186" r="6" fill="#F2E6C2" opacity="0.80"/>
+  </g>
+</svg>
