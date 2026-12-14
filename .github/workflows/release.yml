@@ -1,0 +1,48 @@
+name: Release PaperBIRB
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Rebuild and validate catalog
+        run: |
+          python3 scripts/build.py
+          python3 scripts/validate.py
+          git diff --exit-code
+
+      - name: Package release archives
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          STAGE="dist/paperbirb-${TAG}"
+          mkdir -p "${STAGE}"
+          cp -r birds props assets catalog.json species.json props.json LICENSE README.md "${STAGE}/"
+          tar -czf "dist/paperbirb-${TAG}.tar.gz" -C dist "paperbirb-${TAG}"
+          (cd dist && zip -rq "paperbirb-${TAG}.zip" "paperbirb-${TAG}")
+          (cd dist && sha256sum "paperbirb-${TAG}.tar.gz" "paperbirb-${TAG}.zip" > SHA256SUMS.txt)
+          ls -lh dist/
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "${TAG}" \
+            "dist/paperbirb-${TAG}.tar.gz" \
+            "dist/paperbirb-${TAG}.zip" \
+            "dist/SHA256SUMS.txt" \
+            --title "PaperBIRB ${TAG}" \
+            --generate-notes
