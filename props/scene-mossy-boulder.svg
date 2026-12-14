@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-scene-mossy-boulder" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-scene-mossy-boulder)">
+    <path d="M 104 446 C 102 356, 174 316, 256 322 C 344 328, 412 366, 408 446 Z" fill="#6F777E"/>
+    <path d="M 136 446 C 144 378, 212 352, 286 364 C 348 374, 386 402, 392 446 Z" fill="#848D94"/>
+    <path d="M 148 352 C 186 324, 248 318, 296 332 C 264 352, 206 358, 148 352 Z" fill="#4D7E54"/>
+  </g>
+</svg>

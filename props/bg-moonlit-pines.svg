@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-bg-moonlit-pines" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-bg-moonlit-pines)">
+    <path d="M 404 94 A 46 46 0 1 0 434 176 A 36 36 0 1 1 404 94 Z" fill="#F2E6C2"/>
+    <circle cx="116" cy="112" r="3.5" fill="#F2E6C2" opacity="0.85"/>
+    <circle cx="164" cy="88" r="2.8" fill="#F2E6C2" opacity="0.72"/>
+    <circle cx="332" cy="96" r="3" fill="#F2E6C2" opacity="0.78"/>
+    <polygon points="94,200 54,322 72,322 44,432 144,432 116,322 134,322" fill="#233738"/>
+    <polygon points="418,214 380,328 398,328 372,432 464,432 438,328 456,328" fill="#233738"/>
+    <polygon points="150,256 118,354 134,354 112,432 188,432 166,354 182,354" fill="#2D4648"/>
+  </g>
+  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#4E3F35" filter="url(#prop-bg-moonlit-pines)"/>
+</svg>

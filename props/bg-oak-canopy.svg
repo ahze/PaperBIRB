@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-bg-oak-canopy" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-bg-oak-canopy)">
+    <rect x="404" y="210" width="38" height="226" rx="10" fill="#5D4635"/>
+    <circle cx="110" cy="154" r="62" fill="#2F543D"/>
+    <circle cx="186" cy="114" r="68" fill="#3B684B"/>
+    <circle cx="288" cy="106" r="70" fill="#355F45"/>
+    <circle cx="384" cy="144" r="68" fill="#2F543D"/>
+    <circle cx="430" cy="204" r="52" fill="#467657"/>
+    <circle cx="84" cy="214" r="44" fill="#416F52"/>
+  </g>
+  <path d="M 88 426 Q 240 404 434 420 L 430 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-bg-oak-canopy)"/>
+</svg>

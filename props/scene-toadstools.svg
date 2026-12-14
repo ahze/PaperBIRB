@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-scene-toadstools" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-scene-toadstools)">
+    <rect x="208" y="346" width="38" height="106" rx="14" fill="#EFE6D5"/>
+    <path d="M 144 354 C 148 268, 306 268, 310 354 Z" fill="#D43B2E"/>
+    <circle cx="196" cy="316" r="11" fill="#F4EFE6"/><circle cx="252" cy="306" r="13" fill="#F4EFE6"/><circle cx="276" cy="336" r="8" fill="#F4EFE6"/>
+    <rect x="312" y="384" width="26" height="68" rx="10" fill="#E6DBC6"/>
+    <path d="M 272 390 C 276 334, 374 334, 378 390 Z" fill="#C43326"/>
+    <circle cx="312" cy="364" r="7.5" fill="#F4EFE6"/><circle cx="346" cy="372" r="6" fill="#F4EFE6"/>
+  </g>
+</svg>

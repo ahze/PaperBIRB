@@ -181,6 +181,10 @@ def validate() -> list[str]:
             errors.append(f"prop[{slug}]: invalid layer {prop.get('layer')!r}")
         if prop.get("anchor") not in valid_anchors:
             errors.append(f"prop[{slug}]: invalid anchor {prop.get('anchor')!r}")
+        contexts = prop.get("contexts")
+        if contexts is not None:
+            if not isinstance(contexts, list) or not contexts or not all(c in ("portrait", "shadowbox") for c in contexts):
+                errors.append(f"prop[{slug}]: invalid contexts {contexts!r}")
         for ca in prop.get("compatible_archetypes", []):
             if ca not in ARCHETYPE_ANCHORS:
                 errors.append(f"prop[{slug}]: unknown compatible_archetype {ca!r}")
