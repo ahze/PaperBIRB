@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-black-billed-cuckoo">
-      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+      <path d="M 232.3 175.8 C 262.9 174.8 278.3 198.6 290.4 226.5 C 337.6 243.6 376.1 285.6 372.3 333.5 C 366.0 377.0 312.6 396.8 255.7 393.1 C 203.3 388.7 178.5 352.2 188.4 302.9 C 196.5 264.2 200.7 176.7 232.4 174.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#647482" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#544637" filter="url(#drop-black-billed-cuckoo)"/>
-  <path d="M 432 392 L 468 416 L 448 438 L 412 414 Z" fill="#DCD6CA"/>
-  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#7D6A56" filter="url(#drop-black-billed-cuckoo)"/>
+  <path d="M 335.5 326.7 L 466.2 414.4 L 449.3 438.4 L 310.1 358.5 Z" fill="#544637" filter="url(#drop-black-billed-cuckoo)"/>
+  <path d="M 433.0 390.3 L 468.3 415.0 L 448.1 439.5 L 412.9 413.4 Z" fill="#DCD6CA"/>
+  <path d="M 232.3 175.8 C 262.9 174.8 278.3 198.6 290.4 226.5 C 337.6 243.6 376.1 285.6 372.3 333.5 C 366.0 377.0 312.6 396.8 255.7 393.1 C 203.3 388.7 178.5 352.2 188.4 302.9 C 196.5 264.2 200.7 176.7 232.4 174.5 Z" fill="#7D6A56" filter="url(#drop-black-billed-cuckoo)"/>
   <g clip-path="url(#bodyclip-black-billed-cuckoo)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-black-billed-cuckoo)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#635241" filter="url(#lift-black-billed-cuckoo)"/>
-  <g filter="url(#lift-black-billed-cuckoo)"><polygon points="202,226 164,240 202,254" fill="#22252A"/><polygon points="202,226 164,240 202,240" fill="#4A5259" opacity="0.55"/></g>
+  <path d="M 279.7 243.9 C 322.8 234.1 375.3 273.2 390.4 333.2 C 397.0 353.1 387.1 367.2 364.5 366.0 C 316.5 372.4 264.0 346.9 255.1 305.4 C 245.7 273.5 255.9 246.3 277.4 242.0 Z" fill="#635241" filter="url(#lift-black-billed-cuckoo)"/>
+  <g filter="url(#lift-black-billed-cuckoo)"><polygon points="201.2,225.2 163.6,239.3 202.3,254.0" fill="#22252A"/><polygon points="201.9,225.6 163.8,239.0 202.1,239.1" fill="#4A5259" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#D9382E"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

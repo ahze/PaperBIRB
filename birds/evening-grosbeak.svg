@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-evening-grosbeak">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.4 168.5 C 286.2 166.9 316.0 190.4 322.2 227.4 C 359.8 249.7 372.7 290.3 363.9 335.0 C 353.4 376.2 306.9 392.2 258.9 390.9 C 210.7 387.8 188.9 348.6 195.9 296.5 C 194.9 248.7 210.0 168.5 248.0 169.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#B88C7E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#22262C" filter="url(#drop-evening-grosbeak)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#C9A428" filter="url(#drop-evening-grosbeak)"/>
+  <path d="M 329.9 329.9 L 429.0 403.8 L 405.8 425.6 L 307.0 359.9 Z" fill="#22262C" filter="url(#drop-evening-grosbeak)"/>
+  <path d="M 248.4 168.5 C 286.2 166.9 316.0 190.4 322.2 227.4 C 359.8 249.7 372.7 290.3 363.9 335.0 C 353.4 376.2 306.9 392.2 258.9 390.9 C 210.7 387.8 188.9 348.6 195.9 296.5 C 194.9 248.7 210.0 168.5 248.0 169.5 Z" fill="#C9A428" filter="url(#drop-evening-grosbeak)"/>
   <g clip-path="url(#bodyclip-evening-grosbeak)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EAB308" filter="url(#lift-evening-grosbeak)"/></g>
-  <g clip-path="url(#bodyclip-evening-grosbeak)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#4A3B2C" filter="url(#lift-evening-grosbeak)"/></g>
+  <g clip-path="url(#bodyclip-evening-grosbeak)"><path d="M 173.4 117.0 L 336.1 117.3 L 324.3 254.4 C 283.3 289.0 225.1 293.4 173.5 267.6 Z" fill="#4A3B2C" filter="url(#lift-evening-grosbeak)"/></g>
   <g clip-path="url(#bodyclip-evening-grosbeak)"><ellipse cx="254" cy="178" rx="22" ry="10" fill="#F5C71A" filter="url(#lift-evening-grosbeak)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#24282E" filter="url(#lift-evening-grosbeak)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#F2EDE4" filter="url(#lift-evening-grosbeak)"/>
-  <g filter="url(#lift-evening-grosbeak)"><polygon points="204,220 158,240 204,260" fill="#D4D8B8"/><polygon points="204,220 158,240 204,240" fill="#EEF0DA" opacity="0.55"/></g>
+  <path d="M 276.7 240.0 C 323.0 235.3 376.6 272.4 392.2 330.6 C 399.8 353.4 388.6 365.1 367.7 369.5 C 315.7 371.2 266.3 346.0 255.7 305.0 C 247.8 275.5 254.0 245.6 279.8 241.5 Z" fill="#24282E" filter="url(#lift-evening-grosbeak)"/>
+  <path d="M 270.2 286.4 C 305.9 285.1 339.9 309.8 344.8 344.9 C 332.0 354.7 302.0 357.2 281.1 344.3 C 266.5 329.3 265.2 303.7 273.3 289.3 Z" fill="#F2EDE4" filter="url(#lift-evening-grosbeak)"/>
+  <g filter="url(#lift-evening-grosbeak)"><polygon points="204.3,220.9 158.3,239.5 204.9,259.0" fill="#D4D8B8"/><polygon points="204.7,219.8 158.8,239.4 203.3,239.7" fill="#EEF0DA" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

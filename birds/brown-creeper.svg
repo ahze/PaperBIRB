@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-brown-creeper">
-      <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/>
+      <path d="M 245.3 146.7 C 284.7 146.9 313.4 179.6 322.6 223.6 C 344.1 266.7 353.6 318.7 336.0 359.0 C 316.4 391.6 272.8 397.4 236.2 378.3 C 204.1 365.2 195.9 322.1 201.8 268.5 C 200.7 220.3 211.3 147.2 245.1 148.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#5E432D" filter="url(#drop-brown-creeper)"/>
-  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#8C6849" filter="url(#drop-brown-creeper)"/>
+  <path d="M 327.9 334.1 L 385.7 438.2 L 352.4 442.6 L 300.7 356.0 Z" fill="#5E432D" filter="url(#drop-brown-creeper)"/>
+  <path d="M 245.3 146.7 C 284.7 146.9 313.4 179.6 322.6 223.6 C 344.1 266.7 353.6 318.7 336.0 359.0 C 316.4 391.6 272.8 397.4 236.2 378.3 C 204.1 365.2 195.9 322.1 201.8 268.5 C 200.7 220.3 211.3 147.2 245.1 148.9 Z" fill="#8C6849" filter="url(#drop-brown-creeper)"/>
   <g clip-path="url(#bodyclip-brown-creeper)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-brown-creeper)"/></g>
-  <path d="M 222 200 Q 258 184 296 198" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-brown-creeper)"/>
-  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#694C34" filter="url(#lift-brown-creeper)"/>
-  <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#DFC8A6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
-  <g filter="url(#lift-brown-creeper)"><polygon points="204,206 154,216 204,222" fill="#4A3F38"/><polygon points="204,206 154,216 204,214" fill="#85756B" opacity="0.55"/></g>
+  <path d="M 221.2 200.1 Q 258.9 184.7 297.8 200.0" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-brown-creeper)"/>
+  <path d="M 268.2 229.9 C 310.5 226.2 344.0 268.3 346.1 332.6 C 348.1 354.2 336.9 362.9 315.9 360.7 C 277.7 360.0 251.3 328.0 246.0 280.1 C 247.9 250.8 251.8 227.1 267.5 227.5 Z" fill="#694C34" filter="url(#lift-brown-creeper)"/>
+  <path d="M 273.9 267.8 L 327.9 274.3 M 273.3 295.1 L 333.4 301.3 M 276.3 322.2 L 325.3 329.7" stroke="#DFC8A6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
+  <g filter="url(#lift-brown-creeper)"><polygon points="203.6,206.7 153.6,215.6 203.6,221.3" fill="#4A3F38"/><polygon points="203.8,206.9 153.8,216.3 203.7,213.3" fill="#85756B" opacity="0.55"/></g>
   <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FAF7F0"/>
 </svg>

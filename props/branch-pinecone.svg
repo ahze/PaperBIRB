@@ -4,13 +4,13 @@
       <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
     </filter>
   </defs>
-  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5D4635" filter="url(#prop-branch-pinecone)"/>
+  <path d="M 91.6 422.3 Q 244.1 407.6 424.5 420.3 L 424.9 434.1 Q 234.7 423.1 82.5 441.0 Z" fill="#5D4635" filter="url(#prop-branch-pinecone)"/>
   <g stroke="#2F5D46" stroke-width="5" stroke-linecap="round" filter="url(#prop-branch-pinecone)">
     <line x1="126" y1="422" x2="96" y2="394"/><line x1="126" y1="422" x2="112" y2="386"/><line x1="126" y1="422" x2="136" y2="388"/>
     <line x1="386" y1="418" x2="414" y2="390"/><line x1="386" y1="418" x2="404" y2="382"/><line x1="386" y1="418" x2="424" y2="406"/>
   </g>
   <g transform="translate(346 376)" filter="url(#prop-branch-pinecone)">
     <ellipse cx="14" cy="24" rx="14" ry="19" fill="#7C5435"/>
-    <path d="M 4 18 Q 14 24 24 18 M 3 26 Q 14 33 25 26 M 6 34 Q 14 39 22 34" stroke="#4F331E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M 2.8 15.1 Q 14.6 22.9 22.3 14.3 M 3.7 28.9 Q 11.4 32.5 25.0 28.2 M 7.1 34.8 Q 18.7 40.9 25.9 36.7" stroke="#4F331E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
   </g>
 </svg>

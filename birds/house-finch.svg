@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-house-finch">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.6 167.8 C 288.5 167.7 314.4 192.2 323.3 224.9 C 358.3 251.9 373.8 293.7 362.4 337.3 C 354.8 379.3 306.1 394.0 259.4 388.1 C 210.1 387.2 189.2 346.2 195.7 297.5 C 194.7 248.3 208.5 170.0 249.8 166.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#6E5748" filter="url(#drop-house-finch)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E8470" filter="url(#drop-house-finch)"/>
+  <path d="M 332.0 330.7 L 427.0 402.4 L 403.2 425.9 L 308.8 358.2 Z" fill="#6E5748" filter="url(#drop-house-finch)"/>
+  <path d="M 248.6 167.8 C 288.5 167.7 314.4 192.2 323.3 224.9 C 358.3 251.9 373.8 293.7 362.4 337.3 C 354.8 379.3 306.1 394.0 259.4 388.1 C 210.1 387.2 189.2 346.2 195.7 297.5 C 194.7 248.3 208.5 170.0 249.8 166.1 Z" fill="#9E8470" filter="url(#drop-house-finch)"/>
   <g clip-path="url(#bodyclip-house-finch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DFD5C5" filter="url(#lift-house-finch)"/></g>
-  <g clip-path="url(#bodyclip-house-finch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#D4423C" filter="url(#lift-house-finch)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7A6252" filter="url(#lift-house-finch)"/>
-  <g filter="url(#lift-house-finch)"><polygon points="202,226 164,240 202,254" fill="#736860"/><polygon points="202,226 164,240 202,240" fill="#A89F96" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-house-finch)"><path d="M 174.7 115.2 L 331.2 117.5 L 321.5 225.2 C 279.4 240.1 222.2 239.9 177.2 226.9 Z" fill="#D4423C" filter="url(#lift-house-finch)"/></g>
+  <path d="M 279.2 241.0 C 323.4 234.8 378.0 272.3 390.8 332.0 C 396.7 352.6 387.7 367.5 364.2 367.6 C 314.6 371.6 264.6 347.7 255.8 304.3 C 244.5 273.7 255.9 244.9 278.4 240.7 Z" fill="#7A6252" filter="url(#lift-house-finch)"/>
+  <g filter="url(#lift-house-finch)"><polygon points="201.5,226.2 164.1,239.3 202.5,254.0" fill="#736860"/><polygon points="201.5,225.6 163.4,240.7 201.6,240.2" fill="#A89F96" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

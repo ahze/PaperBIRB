@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-great-shearwater">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 232.4 158.2 C 269.4 161.3 285.6 186.0 291.6 220.9 C 337.1 244.2 381.5 274.2 376.7 318.7 C 369.2 358.9 307.9 371.7 244.7 363.4 C 191.5 355.4 173.5 319.8 186.5 270.3 C 199.0 236.0 197.7 160.0 230.2 159.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D4A8A4" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#42372E" filter="url(#drop-great-shearwater)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#78695A" filter="url(#drop-great-shearwater)"/>
+  <path d="M 351.6 317.8 L 456.8 349.1 L 441.2 372.0 L 336.3 345.0 Z" fill="#42372E" filter="url(#drop-great-shearwater)"/>
+  <path d="M 232.4 158.2 C 269.4 161.3 285.6 186.0 291.6 220.9 C 337.1 244.2 381.5 274.2 376.7 318.7 C 369.2 358.9 307.9 371.7 244.7 363.4 C 191.5 355.4 173.5 319.8 186.5 270.3 C 199.0 236.0 197.7 160.0 230.2 159.1 Z" fill="#78695A" filter="url(#drop-great-shearwater)"/>
   <g clip-path="url(#bodyclip-great-shearwater)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-great-shearwater)"/></g>
   <g clip-path="url(#bodyclip-great-shearwater)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#6E6154" filter="url(#lift-great-shearwater)"/></g>
-  <g clip-path="url(#bodyclip-great-shearwater)"><path d="M 190 242 Q 234 256 278 242" stroke="#F4EFE6" stroke-width="11" fill="none" stroke-linecap="round"/></g>
-  <g clip-path="url(#bodyclip-great-shearwater)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#382E28" filter="url(#lift-great-shearwater)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#4F4238" filter="url(#lift-great-shearwater)"/>
-  <g filter="url(#lift-great-shearwater)"><polygon points="198,198 138,210 198,218" fill="#2A2D32"/><polygon points="198,198 138,210 198,208" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-great-shearwater)"><path d="M 190.4 241.3 Q 232.1 256.6 279.5 241.5" stroke="#F4EFE6" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-great-shearwater)"><path d="M 177.7 117.9 L 329.2 117.2 L 319.9 227.8 C 281.8 242.5 222.0 239.7 174.6 227.3 Z" fill="#382E28" filter="url(#lift-great-shearwater)"/></g>
+  <path d="M 265.5 243.9 C 324.5 239.3 391.0 265.0 424.3 323.2 C 431.5 339.4 411.4 351.6 378.0 351.0 C 318.9 350.0 265.1 326.7 250.4 293.1 C 242.7 269.9 248.4 247.2 265.7 243.4 Z" fill="#4F4238" filter="url(#lift-great-shearwater)"/>
+  <g filter="url(#lift-great-shearwater)"><polygon points="198.2,198.7 138.5,210.7 197.2,218.9" fill="#2A2D32"/><polygon points="198.1,198.6 137.7,209.5 198.6,207.1" fill="#64748B" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-great-gray-owl">
-      <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/>
+      <path d="M 256.4 138.9 C 313.2 137.1 346.0 177.4 349.1 239.4 C 354.3 304.8 337.9 377.2 281.5 391.1 C 227.5 405.5 177.9 370.9 173.6 309.8 C 171.2 247.5 187.3 136.6 257.5 139.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#8A9199" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
-  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#4E5459" filter="url(#drop-great-gray-owl)"/>
-  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#7A828A" filter="url(#drop-great-gray-owl)"/>
-  <g clip-path="url(#bodyclip-great-gray-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#C9CFD4" filter="url(#lift-great-gray-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#7A828A" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <path d="M 293.1 351.2 L 359.2 417.2 L 326.7 428.0 L 268.2 370.1 Z" fill="#4E5459" filter="url(#drop-great-gray-owl)"/>
+  <path d="M 256.4 138.9 C 313.2 137.1 346.0 177.4 349.1 239.4 C 354.3 304.8 337.9 377.2 281.5 391.1 C 227.5 405.5 177.9 370.9 173.6 309.8 C 171.2 247.5 187.3 136.6 257.5 139.2 Z" fill="#7A828A" filter="url(#drop-great-gray-owl)"/>
+  <g clip-path="url(#bodyclip-great-gray-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#C9CFD4" filter="url(#lift-great-gray-owl)"/><path d="M 206.9 296.0 L 289.2 294.6 M 201.5 324.8 L 295.7 324.1 M 213.4 351.4 L 282.0 352.7" stroke="#7A828A" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
   <g clip-path="url(#bodyclip-great-gray-owl)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-great-gray-owl)"/></g>
   <g filter="url(#lift-great-gray-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#9AA3AB"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#9AA3AB"/></g>
-  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#596066" filter="url(#lift-great-gray-owl)"/>
-  <polygon points="244,218 264,218 254,244" fill="#E5C454" filter="url(#lift-great-gray-owl)"/>
+  <path d="M 283.9 246.2 C 328.8 247.7 359.8 290.8 353.3 352.4 C 348.2 373.1 330.1 382.4 307.4 381.6 C 276.2 374.9 261.3 331.3 267.4 285.7 C 267.0 258.3 270.1 245.8 283.7 244.2 Z" fill="#596066" filter="url(#lift-great-gray-owl)"/>
+  <polygon points="244.9,218.2 263.0,218.5 254.9,244.1" fill="#E5C454" filter="url(#lift-great-gray-owl)"/>
   <circle cx="226" cy="210" r="18" fill="#F2C424"/><circle cx="282" cy="210" r="18" fill="#F2C424"/>
   <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
 </svg>

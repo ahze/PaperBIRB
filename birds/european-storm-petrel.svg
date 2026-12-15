@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-european-storm-petrel">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 230.0 161.5 C 266.4 158.2 287.9 186.2 288.3 221.8 C 336.9 244.9 382.8 276.7 375.0 317.7 C 369.5 356.9 309.2 374.0 245.7 363.4 C 190.5 357.9 174.3 319.8 188.9 270.6 C 196.3 236.6 197.8 160.3 231.0 158.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24282E" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#1C2026" filter="url(#drop-european-storm-petrel)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#353C45" filter="url(#drop-european-storm-petrel)"/>
+  <path d="M 350.2 315.5 L 455.5 348.0 L 440.3 373.9 L 335.5 346.5 Z" fill="#1C2026" filter="url(#drop-european-storm-petrel)"/>
+  <path d="M 230.0 161.5 C 266.4 158.2 287.9 186.2 288.3 221.8 C 336.9 244.9 382.8 276.7 375.0 317.7 C 369.5 356.9 309.2 374.0 245.7 363.4 C 190.5 357.9 174.3 319.8 188.9 270.6 C 196.3 236.6 197.8 160.3 231.0 158.2 Z" fill="#353C45" filter="url(#drop-european-storm-petrel)"/>
   <g clip-path="url(#bodyclip-european-storm-petrel)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F4EFE6" filter="url(#lift-european-storm-petrel)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#1A1E24" filter="url(#lift-european-storm-petrel)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#D8D5CE" opacity="0.95"/>
-  <g filter="url(#lift-european-storm-petrel)"><polygon points="198,198 138,210 198,218" fill="#22252A"/><polygon points="198,198 138,210 198,208" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 266.7 242.4 C 323.5 237.9 388.1 263.3 422.8 321.4 C 430.4 336.6 412.2 348.0 375.1 349.1 C 320.3 350.9 264.8 327.6 248.4 292.7 C 241.4 268.1 246.6 248.0 265.0 242.2 Z" fill="#1A1E24" filter="url(#lift-european-storm-petrel)"/>
+  <path d="M 378.4 288.5 C 403.9 303.5 418.0 312.3 424.0 325.6 C 428.2 338.2 413.5 349.1 381.2 350.5 C 378.7 331.0 377.6 308.1 377.2 289.6 Z" fill="#D8D5CE" opacity="0.95"/>
+  <g filter="url(#lift-european-storm-petrel)"><polygon points="198.2,197.6 137.3,210.9 197.8,217.1" fill="#22252A"/><polygon points="198.0,198.0 138.8,210.2 198.6,208.8" fill="#64748B" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

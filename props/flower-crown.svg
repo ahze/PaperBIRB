@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g filter="url(#prop-flower-crown)">
-    <path d="M 206 180 Q 254 166 302 180" stroke="#3D6B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M 203.9 179.4 Q 252.1 165.1 303.1 180.3" stroke="#3D6B4A" stroke-width="8" stroke-linecap="round" fill="none"/>
     <circle cx="220" cy="174" r="9" fill="#F9A8D4"/><circle cx="220" cy="174" r="4" fill="#FACC15"/>
     <circle cx="254" cy="168" r="10" fill="#F4EFE6"/><circle cx="254" cy="168" r="4.5" fill="#F59E0B"/>
     <circle cx="288" cy="174" r="9" fill="#C4B5FD"/><circle cx="288" cy="174" r="4" fill="#FACC15"/>

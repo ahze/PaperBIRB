@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-dark-eyed-junco">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.8 169.9 C 286.7 167.1 315.2 190.6 322.8 225.8 C 358.7 251.5 375.3 292.0 364.2 334.8 C 354.9 377.8 307.9 393.1 260.4 388.1 C 208.3 384.5 188.4 348.1 194.5 297.5 C 194.0 249.8 211.2 170.8 247.5 168.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#363D44" filter="url(#drop-dark-eyed-junco)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#5C6670" filter="url(#drop-dark-eyed-junco)"/>
+  <path d="M 331.7 330.3 L 429.4 402.8 L 402.6 424.8 L 309.6 358.6 Z" fill="#363D44" filter="url(#drop-dark-eyed-junco)"/>
+  <path d="M 247.8 169.9 C 286.7 167.1 315.2 190.6 322.8 225.8 C 358.7 251.5 375.3 292.0 364.2 334.8 C 354.9 377.8 307.9 393.1 260.4 388.1 C 208.3 384.5 188.4 348.1 194.5 297.5 C 194.0 249.8 211.2 170.8 247.5 168.4 Z" fill="#5C6670" filter="url(#drop-dark-eyed-junco)"/>
   <g clip-path="url(#bodyclip-dark-eyed-junco)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F1ECE3" filter="url(#lift-dark-eyed-junco)"/></g>
-  <g clip-path="url(#bodyclip-dark-eyed-junco)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3B4248" filter="url(#lift-dark-eyed-junco)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3A424A" filter="url(#lift-dark-eyed-junco)"/>
-  <g filter="url(#lift-dark-eyed-junco)"><polygon points="202,226 164,240 202,254" fill="#F2B8B5"/><polygon points="202,226 164,240 202,240" fill="#FDE8E8" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-dark-eyed-junco)"><path d="M 174.6 115.7 L 329.8 116.9 L 320.4 225.6 C 279.0 240.4 224.2 240.7 175.2 227.1 Z" fill="#3B4248" filter="url(#lift-dark-eyed-junco)"/></g>
+  <path d="M 277.3 241.0 C 324.4 236.3 374.9 270.3 390.2 330.2 C 398.6 354.6 389.2 364.9 365.4 368.3 C 316.8 372.4 267.0 347.3 252.4 302.3 C 244.6 275.9 255.0 244.5 277.5 241.0 Z" fill="#3A424A" filter="url(#lift-dark-eyed-junco)"/>
+  <g filter="url(#lift-dark-eyed-junco)"><polygon points="201.7,226.6 164.6,239.4 202.6,253.8" fill="#F2B8B5"/><polygon points="201.1,226.4 164.7,240.5 202.7,240.3" fill="#FDE8E8" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

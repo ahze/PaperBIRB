@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-tufted-titmouse">
-      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+      <path d="M 263.0 124.3 C 277.6 153.9 286.3 170.5 293.8 197.8 C 339.2 218.3 368.4 266.8 364.5 317.8 C 362.6 366.3 316.8 394.5 266.0 389.2 C 216.0 384.4 191.8 347.5 195.3 295.0 C 194.6 252.6 202.8 223.4 213.6 192.6 C 226.7 162.3 243.3 143.9 262.1 124.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#687480" filter="url(#drop-tufted-titmouse)"/>
-  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#8C98A3" filter="url(#drop-tufted-titmouse)"/>
+  <path d="M 328.2 331.4 L 426.6 401.9 L 403.0 425.0 L 306.6 359.0 Z" fill="#687480" filter="url(#drop-tufted-titmouse)"/>
+  <path d="M 263.0 124.3 C 277.6 153.9 286.3 170.5 293.8 197.8 C 339.2 218.3 368.4 266.8 364.5 317.8 C 362.6 366.3 316.8 394.5 266.0 389.2 C 216.0 384.4 191.8 347.5 195.3 295.0 C 194.6 252.6 202.8 223.4 213.6 192.6 C 226.7 162.3 243.3 143.9 262.1 124.9 Z" fill="#8C98A3" filter="url(#drop-tufted-titmouse)"/>
   <g clip-path="url(#bodyclip-tufted-titmouse)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFEAE0" filter="url(#lift-tufted-titmouse)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#717E8A" filter="url(#lift-tufted-titmouse)"/>
-  <g filter="url(#lift-tufted-titmouse)"><polygon points="202,226 164,240 202,254" fill="#2E3236"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 278.0 242.5 C 324.9 234.6 377.3 270.5 393.2 333.6 C 398.3 353.3 388.6 366.2 364.9 368.7 C 317.1 371.3 267.5 346.8 253.7 302.1 C 247.9 272.7 253.5 248.0 279.6 242.1 Z" fill="#717E8A" filter="url(#lift-tufted-titmouse)"/>
+  <g filter="url(#lift-tufted-titmouse)"><polygon points="203.0,226.1 163.9,239.8 202.4,253.3" fill="#2E3236"/><polygon points="201.4,226.3 163.9,240.0 201.3,239.1" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

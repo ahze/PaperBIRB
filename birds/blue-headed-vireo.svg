@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-blue-headed-vireo">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.3 167.5 C 289.0 166.8 312.8 191.6 323.0 226.0 C 357.1 249.8 373.9 292.2 364.1 336.1 C 353.0 380.0 306.4 393.2 262.0 388.6 C 212.0 386.4 189.4 347.1 192.4 294.0 C 194.1 251.4 209.0 168.0 246.6 166.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#566470" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3F4A2C" filter="url(#drop-blue-headed-vireo)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#6D8242" filter="url(#drop-blue-headed-vireo)"/>
+  <path d="M 330.5 328.7 L 426.8 403.1 L 403.7 425.6 L 309.8 359.2 Z" fill="#3F4A2C" filter="url(#drop-blue-headed-vireo)"/>
+  <path d="M 248.3 167.5 C 289.0 166.8 312.8 191.6 323.0 226.0 C 357.1 249.8 373.9 292.2 364.1 336.1 C 353.0 380.0 306.4 393.2 262.0 388.6 C 212.0 386.4 189.4 347.1 192.4 294.0 C 194.1 251.4 209.0 168.0 246.6 166.6 Z" fill="#6D8242" filter="url(#drop-blue-headed-vireo)"/>
   <g clip-path="url(#bodyclip-blue-headed-vireo)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-blue-headed-vireo)"/></g>
   <g clip-path="url(#bodyclip-blue-headed-vireo)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#C9C644" filter="url(#lift-blue-headed-vireo)"/></g>
-  <g clip-path="url(#bodyclip-blue-headed-vireo)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#566E85" filter="url(#lift-blue-headed-vireo)"/></g>
+  <g clip-path="url(#bodyclip-blue-headed-vireo)"><path d="M 172.2 118.0 L 335.9 116.5 L 327.1 253.3 C 283.0 288.0 223.3 292.7 175.4 267.9 Z" fill="#566E85" filter="url(#lift-blue-headed-vireo)"/></g>
   <g clip-path="url(#bodyclip-blue-headed-vireo)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-blue-headed-vireo)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#485432" filter="url(#lift-blue-headed-vireo)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-blue-headed-vireo)"><polygon points="200,230 158,239 200,247" fill="#363B40"/><polygon points="200,230 158,239 200,238" fill="#94A3B8" opacity="0.55"/></g>
+  <path d="M 278.6 240.2 C 325.4 237.5 377.8 270.1 391.2 330.8 C 397.8 354.7 387.5 364.2 366.1 369.6 C 314.5 371.3 264.8 345.7 254.8 302.6 C 245.0 274.0 256.0 246.7 276.6 242.2 Z" fill="#485432" filter="url(#lift-blue-headed-vireo)"/>
+  <path d="M 282.3 294.3 Q 327.8 286.4 362.9 304.5" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-blue-headed-vireo)"><polygon points="199.5,229.8 158.0,239.7 200.4,247.9" fill="#363B40"/><polygon points="200.6,230.0 157.0,239.8 199.7,237.6" fill="#94A3B8" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F4EFE6"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

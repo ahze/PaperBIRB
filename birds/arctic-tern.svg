@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-arctic-tern">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 232.7 161.0 C 267.4 161.9 287.8 185.6 290.0 220.1 C 334.4 243.9 381.8 275.8 375.4 317.2 C 366.4 356.6 307.5 373.0 247.5 362.7 C 192.9 356.0 175.9 317.9 187.5 272.8 C 197.7 236.2 196.2 158.5 232.5 159.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C82E28" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 474 342 L 412 352 L 462 384 L 336 346 Z" fill="#F4EFE6" filter="url(#drop-arctic-tern)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#D8E0E6" filter="url(#drop-arctic-tern)"/>
+  <path d="M 350.1 314.5 L 474.9 340.7 L 410.4 351.0 L 462.8 382.3 L 335.0 345.1 Z" fill="#F4EFE6" filter="url(#drop-arctic-tern)"/>
+  <path d="M 232.7 161.0 C 267.4 161.9 287.8 185.6 290.0 220.1 C 334.4 243.9 381.8 275.8 375.4 317.2 C 366.4 356.6 307.5 373.0 247.5 362.7 C 192.9 356.0 175.9 317.9 187.5 272.8 C 197.7 236.2 196.2 158.5 232.5 159.3 Z" fill="#D8E0E6" filter="url(#drop-arctic-tern)"/>
   <g clip-path="url(#bodyclip-arctic-tern)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-arctic-tern)"/></g>
-  <g clip-path="url(#bodyclip-arctic-tern)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-arctic-tern)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#A4B0BA" filter="url(#lift-arctic-tern)"/>
-  <g filter="url(#lift-arctic-tern)"><polygon points="198,198 124,208 198,215" fill="#C82E28"/><polygon points="198,198 124,208 198,206" fill="#E65248" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-arctic-tern)"><path d="M 177.3 117.0 L 330.3 116.7 L 319.9 225.7 C 278.8 241.0 225.4 238.7 175.8 227.9 Z" fill="#1E2126" filter="url(#lift-arctic-tern)"/></g>
+  <path d="M 266.5 242.8 C 324.4 238.2 390.3 264.3 425.1 320.9 C 429.5 337.3 413.3 351.0 374.7 350.3 C 320.6 351.5 264.8 327.8 250.0 292.2 C 241.8 267.4 247.0 244.1 264.8 242.7 Z" fill="#A4B0BA" filter="url(#lift-arctic-tern)"/>
+  <g filter="url(#lift-arctic-tern)"><polygon points="198.2,198.1 124.0,208.1 197.2,215.6" fill="#C82E28"/><polygon points="198.5,197.1 123.5,207.9 197.5,205.4" fill="#E65248" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

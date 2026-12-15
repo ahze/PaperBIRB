@@ -7,20 +7,20 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-blackburnian-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.5 166.2 C 287.5 164.4 314.8 192.5 322.0 227.1 C 358.1 250.3 374.6 293.6 362.4 337.9 C 355.6 378.2 309.1 393.1 261.6 390.3 C 211.1 384.1 190.7 347.3 194.9 296.2 C 197.8 249.0 210.1 169.7 247.4 169.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#5E4F44" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#24282E" filter="url(#drop-blackburnian-warbler)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F4EFE6"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#323842" filter="url(#drop-blackburnian-warbler)"/>
+  <path d="M 330.8 328.1 L 427.7 403.1 L 403.2 426.9 L 308.6 358.9 Z" fill="#24282E" filter="url(#drop-blackburnian-warbler)"/>
+  <path d="M 404.5 382.9 L 427.1 403.0 L 402.4 424.4 L 380.3 408.7 Z" fill="#F4EFE6"/>
+  <path d="M 247.5 166.2 C 287.5 164.4 314.8 192.5 322.0 227.1 C 358.1 250.3 374.6 293.6 362.4 337.9 C 355.6 378.2 309.1 393.1 261.6 390.3 C 211.1 384.1 190.7 347.3 194.9 296.2 C 197.8 249.0 210.1 169.7 247.4 169.6 Z" fill="#323842" filter="url(#drop-blackburnian-warbler)"/>
   <g clip-path="url(#bodyclip-blackburnian-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-blackburnian-warbler)"/></g>
   <g clip-path="url(#bodyclip-blackburnian-warbler)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#E8C868" filter="url(#lift-blackburnian-warbler)"/></g>
-  <g clip-path="url(#bodyclip-blackburnian-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#262A30" filter="url(#lift-blackburnian-warbler)"/></g>
+  <g clip-path="url(#bodyclip-blackburnian-warbler)"><path d="M 177.2 116.9 L 331.6 115.8 L 319.1 225.2 C 280.6 240.9 222.5 239.8 175.3 225.3 Z" fill="#262A30" filter="url(#lift-blackburnian-warbler)"/></g>
   <g clip-path="url(#bodyclip-blackburnian-warbler)"><ellipse cx="254" cy="178" rx="22" ry="10" fill="#F2651D" filter="url(#lift-blackburnian-warbler)"/></g>
   <g clip-path="url(#bodyclip-blackburnian-warbler)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F2651D" filter="url(#lift-blackburnian-warbler)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#22262E" filter="url(#lift-blackburnian-warbler)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#F4EFE6" filter="url(#lift-blackburnian-warbler)"/>
-  <g filter="url(#lift-blackburnian-warbler)"><polygon points="200,230 158,239 200,247" fill="#2A2E33"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 278.4 243.1 C 324.9 234.7 374.0 273.8 390.2 331.9 C 397.9 354.1 386.4 364.9 365.7 367.9 C 314.8 373.2 264.3 346.2 254.8 305.6 C 245.4 273.6 252.4 246.2 276.7 240.7 Z" fill="#22262E" filter="url(#lift-blackburnian-warbler)"/>
+  <path d="M 273.2 286.2 C 305.2 287.9 336.1 307.6 343.9 344.8 C 331.2 356.8 302.3 359.7 280.6 342.9 C 266.8 331.1 265.5 304.0 270.5 287.7 Z" fill="#F4EFE6" filter="url(#lift-blackburnian-warbler)"/>
+  <g filter="url(#lift-blackburnian-warbler)"><polygon points="200.8,230.8 158.5,238.2 200.9,247.5" fill="#2A2E33"/><polygon points="199.6,230.7 158.6,239.5 199.2,238.3" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-shrike">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 246.9 166.6 C 287.2 165.1 315.1 192.7 324.9 227.9 C 360.0 251.5 372.3 291.7 365.1 335.6 C 354.3 379.0 309.3 395.3 259.1 392.0 C 210.8 384.9 190.1 347.5 192.5 295.2 C 194.7 249.7 209.0 168.6 246.0 166.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2E3238" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#262A30" filter="url(#drop-northern-shrike)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F2EFE8"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9CA4AD" filter="url(#drop-northern-shrike)"/>
+  <path d="M 329.6 330.2 L 426.7 403.1 L 405.2 426.4 L 306.7 357.6 Z" fill="#262A30" filter="url(#drop-northern-shrike)"/>
+  <path d="M 404.9 383.3 L 426.2 402.5 L 405.9 426.2 L 382.4 409.9 Z" fill="#F2EFE8"/>
+  <path d="M 246.9 166.6 C 287.2 165.1 315.1 192.7 324.9 227.9 C 360.0 251.5 372.3 291.7 365.1 335.6 C 354.3 379.0 309.3 395.3 259.1 392.0 C 210.8 384.9 190.1 347.5 192.5 295.2 C 194.7 249.7 209.0 168.6 246.0 166.7 Z" fill="#9CA4AD" filter="url(#drop-northern-shrike)"/>
   <g clip-path="url(#bodyclip-northern-shrike)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFECE6" filter="url(#lift-northern-shrike)"/></g>
-  <g clip-path="url(#bodyclip-northern-shrike)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#B5B9BF" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#B5B9BF" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-northern-shrike)"><path d="M 192 224 Q 234 212 276 228 L 270 246 Q 230 236 190 248 Z" fill="#1A1918" filter="url(#lift-northern-shrike)"/><path d="M 198 222 Q 236 210 274 224" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#282C32" filter="url(#lift-northern-shrike)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#F2EFE8" filter="url(#lift-northern-shrike)"/>
-  <g filter="url(#lift-northern-shrike)"><polygon points="202,226 164,240 202,254" fill="#2C3036"/><polygon points="202,226 164,240 202,240" fill="#8E949B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-northern-shrike)"><path d="M 206.1 289.2 L 199.0 342.3 M 222.6 294.7 L 218.9 354.7 M 243.5 295.5 L 240.3 359.4 M 261.5 305.1 L 260.4 353.1" stroke="#B5B9BF" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#B5B9BF" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-northern-shrike)"><path d="M 190.9 222.4 Q 233.9 213.4 275.1 227.7 L 270.2 246.4 Q 231.3 234.9 191.5 246.3 Z" fill="#1A1918" filter="url(#lift-northern-shrike)"/><path d="M 198.1 223.5 Q 235.4 210.8 274.1 222.4" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 279.8 243.2 C 322.9 237.4 374.2 270.9 390.1 333.5 C 396.5 354.5 386.7 367.2 366.1 366.4 C 314.4 373.1 265.4 347.3 254.7 304.6 C 244.9 272.6 252.8 246.1 278.8 241.8 Z" fill="#282C32" filter="url(#lift-northern-shrike)"/>
+  <path d="M 271.2 286.4 C 307.9 286.8 339.5 307.6 343.9 345.9 C 331.4 354.6 304.3 359.5 281.3 344.4 C 267.3 331.0 264.8 303.9 273.7 290.0 Z" fill="#F2EFE8" filter="url(#lift-northern-shrike)"/>
+  <g filter="url(#lift-northern-shrike)"><polygon points="202.4,225.2 164.1,240.1 202.9,254.2" fill="#2C3036"/><polygon points="201.0,225.9 164.8,240.9 202.9,241.0" fill="#8E949B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

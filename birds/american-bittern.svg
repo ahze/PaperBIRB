@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-american-bittern">
-      <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z"/>
+      <path d="M 233.9 128.9 C 265.1 127.7 276.6 154.0 272.2 176.2 C 266.8 202.4 285.3 221.6 319.0 243.6 C 363.9 268.1 384.7 304.8 360.5 337.7 C 339.7 365.0 282.8 366.7 242.2 350.1 C 207.6 335.1 204.5 295.6 227.0 256.1 C 245.4 227.7 241.9 201.0 217.5 186.9 C 196.1 174.9 196.9 128.1 234.1 129.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#8C9E42" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
-  <path d="M 346 286 L 414 328 L 390 350 L 324 316 Z" fill="#5E4226" filter="url(#drop-american-bittern)"/>
-  <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z" fill="#9C7448" filter="url(#drop-american-bittern)"/>
+  <path d="M 345.7 285.7 L 412.2 326.2 L 389.6 351.9 L 322.7 317.6 Z" fill="#5E4226" filter="url(#drop-american-bittern)"/>
+  <path d="M 233.9 128.9 C 265.1 127.7 276.6 154.0 272.2 176.2 C 266.8 202.4 285.3 221.6 319.0 243.6 C 363.9 268.1 384.7 304.8 360.5 337.7 C 339.7 365.0 282.8 366.7 242.2 350.1 C 207.6 335.1 204.5 295.6 227.0 256.1 C 245.4 227.7 241.9 201.0 217.5 186.9 C 196.1 174.9 196.9 128.1 234.1 129.5 Z" fill="#9C7448" filter="url(#drop-american-bittern)"/>
   <g clip-path="url(#bodyclip-american-bittern)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8D8BA" filter="url(#lift-american-bittern)"/></g>
-  <g clip-path="url(#bodyclip-american-bittern)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#6E4C2C" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#6E4C2C" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-american-bittern)"><path d="M 186 116 L 296 116 L 288 158 C 254 166, 214 164, 186 154 Z" fill="#4A3420" filter="url(#lift-american-bittern)"/></g>
+  <g clip-path="url(#bodyclip-american-bittern)"><path d="M 204.9 290.1 L 201.2 343.3 M 225.9 294.2 L 219.5 356.5 M 242.4 297.6 L 240.5 357.2 M 262.6 303.6 L 262.2 351.7" stroke="#6E4C2C" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#6E4C2C" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-american-bittern)"><path d="M 186.0 115.4 L 294.6 116.0 L 287.5 157.9 C 255.8 166.1 215.2 163.4 187.2 156.0 Z" fill="#4A3420" filter="url(#lift-american-bittern)"/></g>
   <g clip-path="url(#bodyclip-american-bittern)"><ellipse cx="206" cy="180" rx="34" ry="34" fill="#1E2022" filter="url(#lift-american-bittern)"/></g>
-  <path d="M 278 246 C 326 244, 376 266, 392 308 C 396 324, 380 338, 354 342 C 308 348, 266 328, 258 294 C 254 270, 262 248, 278 246 Z" fill="#6E4E2E" filter="url(#lift-american-bittern)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#383B40" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-american-bittern)"><polygon points="206,158 108,172 206,180" fill="#C9B448"/><polygon points="206,158 108,172 206,169" fill="#4A4838" opacity="0.55"/></g>
+  <path d="M 278.0 244.7 C 327.0 244.7 374.2 265.2 392.9 309.2 C 396.5 324.1 378.9 339.0 354.1 342.9 C 307.1 349.3 264.3 326.8 257.9 292.7 C 252.5 270.2 262.7 249.3 278.1 246.1 Z" fill="#6E4E2E" filter="url(#lift-american-bittern)"/>
+  <path d="M 285.0 295.5 Q 326.7 286.1 364.5 305.2" stroke="#383B40" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-american-bittern)"><polygon points="206.9,158.9 108.7,172.7 205.8,180.3" fill="#C9B448"/><polygon points="205.5,157.1 108.5,171.4 206.2,168.8" fill="#4A4838" opacity="0.55"/></g>
   <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
 </svg>

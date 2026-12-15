@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-bobwhite">
-      <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z"/>
+      <path d="M 212.3 163.6 C 238.1 162.5 249.1 186.0 240.9 214.8 C 241.2 241.2 271.0 253.1 317.7 265.4 C 367.9 280.6 384.4 323.9 365.4 356.6 C 342.4 390.3 284.0 401.8 231.5 391.2 C 182.2 378.7 166.8 336.3 183.3 290.7 C 193.1 255.6 201.3 239.0 190.5 211.6 C 181.5 185.2 184.9 163.5 212.6 162.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="11" stroke-linecap="round"><line x1="248" y1="364" x2="242" y2="422"/><line x1="282" y1="364" x2="284" y2="422"/></g>
-  <path d="M 314 278 C 362 162, 466 190, 464 304 C 462 368, 396 392, 326 362 Z" fill="#693B24" filter="url(#drop-northern-bobwhite)"/>
-  <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z" fill="#A85E3B" filter="url(#drop-northern-bobwhite)"/>
+  <path d="M 315.8 278.8 C 362.4 163.3 466.3 190.8 462.4 303.1 C 461.0 367.6 395.7 393.1 325.9 361.0 Z" fill="#693B24" filter="url(#drop-northern-bobwhite)"/>
+  <path d="M 212.3 163.6 C 238.1 162.5 249.1 186.0 240.9 214.8 C 241.2 241.2 271.0 253.1 317.7 265.4 C 367.9 280.6 384.4 323.9 365.4 356.6 C 342.4 390.3 284.0 401.8 231.5 391.2 C 182.2 378.7 166.8 336.3 183.3 290.7 C 193.1 255.6 201.3 239.0 190.5 211.6 C 181.5 185.2 184.9 163.5 212.6 162.9 Z" fill="#A85E3B" filter="url(#drop-northern-bobwhite)"/>
   <g clip-path="url(#bodyclip-northern-bobwhite)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#EFE5D5" filter="url(#lift-northern-bobwhite)"/></g>
-  <g clip-path="url(#bodyclip-northern-bobwhite)"><path d="M 176 184 Q 222 168 272 184" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-northern-bobwhite)"/><path d="M 174 198 Q 220 190 270 200" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 260 272 C 312 264, 364 286, 380 332 C 384 350, 368 366, 338 370 C 292 376, 246 356, 238 320 C 232 294, 242 276, 260 272 Z" fill="#784228" filter="url(#lift-northern-bobwhite)"/>
-  <g filter="url(#lift-northern-bobwhite)"><polygon points="188,196 154,206 188,214" fill="#2A2E33"/><polygon points="188,196 154,206 188,205" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-northern-bobwhite)"><path d="M 175.9 182.0 Q 220.3 169.1 270.9 183.6" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-northern-bobwhite)"/><path d="M 173.4 199.1 Q 221.7 189.9 269.9 200.4" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 261.2 270.4 C 313.2 264.5 362.8 286.8 379.1 333.1 C 382.5 348.8 369.6 367.4 336.5 368.1 C 292.6 375.9 244.7 355.4 236.4 319.5 C 230.6 292.5 242.8 277.3 259.2 272.8 Z" fill="#784228" filter="url(#lift-northern-bobwhite)"/>
+  <g filter="url(#lift-northern-bobwhite)"><polygon points="188.0,195.7 153.3,205.8 187.4,213.8" fill="#2A2E33"/><polygon points="187.2,196.7 154.7,205.5 187.1,205.1" fill="#64748B" opacity="0.55"/></g>
   <circle cx="208" cy="196" r="7.5" fill="#141414"/><circle cx="205.5" cy="193.5" r="2.6" fill="#FAF7F0"/>
 </svg>

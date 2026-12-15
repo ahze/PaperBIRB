@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-chestnut-sided-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.4 168.9 C 286.1 166.1 315.3 192.6 323.4 227.3 C 357.8 250.6 372.6 292.3 363.8 335.4 C 353.5 376.8 308.7 394.9 261.4 389.4 C 209.5 386.3 192.0 346.5 194.6 297.2 C 195.2 248.2 210.5 168.2 249.7 166.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#484F3E" filter="url(#drop-chestnut-sided-warbler)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8C9478" filter="url(#drop-chestnut-sided-warbler)"/>
+  <path d="M 329.5 331.7 L 427.6 401.4 L 402.0 425.6 L 309.9 357.2 Z" fill="#484F3E" filter="url(#drop-chestnut-sided-warbler)"/>
+  <path d="M 247.4 168.9 C 286.1 166.1 315.3 192.6 323.4 227.3 C 357.8 250.6 372.6 292.3 363.8 335.4 C 353.5 376.8 308.7 394.9 261.4 389.4 C 209.5 386.3 192.0 346.5 194.6 297.2 C 195.2 248.2 210.5 168.2 249.7 166.2 Z" fill="#8C9478" filter="url(#drop-chestnut-sided-warbler)"/>
   <g clip-path="url(#bodyclip-chestnut-sided-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-chestnut-sided-warbler)"/></g>
   <g clip-path="url(#bodyclip-chestnut-sided-warbler)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#A83B28" filter="url(#lift-chestnut-sided-warbler)"/></g>
   <g clip-path="url(#bodyclip-chestnut-sided-warbler)"><ellipse cx="254" cy="178" rx="22" ry="10" fill="#F2CA24" filter="url(#lift-chestnut-sided-warbler)"/></g>
-  <g clip-path="url(#bodyclip-chestnut-sided-warbler)"><path d="M 196 220 Q 242 204 292 220" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-chestnut-sided-warbler)"/><path d="M 194 234 Q 240 226 290 236" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#525947" filter="url(#lift-chestnut-sided-warbler)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F2E088" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-chestnut-sided-warbler)"><polygon points="200,230 158,239 200,247" fill="#24272B"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-chestnut-sided-warbler)"><path d="M 196.6 219.5 Q 240.4 205.1 290.1 218.7" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-chestnut-sided-warbler)"/><path d="M 194.3 233.1 Q 241.6 224.5 288.5 237.5" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 278.2 241.1 C 323.9 238.0 376.4 271.1 390.3 332.1 C 397.9 353.1 386.9 364.6 368.0 368.1 C 315.9 373.5 264.6 344.2 253.2 304.0 C 246.3 272.0 255.3 246.4 276.4 240.5 Z" fill="#525947" filter="url(#lift-chestnut-sided-warbler)"/>
+  <path d="M 284.0 294.1 Q 328.3 285.7 363.4 304.1" stroke="#F2E088" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-chestnut-sided-warbler)"><polygon points="200.6,229.2 158.0,238.3 200.1,247.2" fill="#24272B"/><polygon points="199.6,230.2 158.2,238.5 199.9,238.2" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

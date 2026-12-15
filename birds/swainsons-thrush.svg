@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-swainsons-thrush">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.4 167.4 C 289.9 167.6 313.2 190.6 323.7 226.5 C 357.8 251.5 372.1 293.9 363.2 334.6 C 354.4 379.9 309.0 393.0 261.2 390.7 C 209.3 384.6 188.0 348.0 192.0 295.2 C 196.1 248.4 208.5 170.1 246.3 169.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4F4638" filter="url(#drop-swainsons-thrush)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#7D705C" filter="url(#drop-swainsons-thrush)"/>
+  <path d="M 330.3 332.0 L 427.7 403.7 L 403.1 425.5 L 306.0 359.3 Z" fill="#4F4638" filter="url(#drop-swainsons-thrush)"/>
+  <path d="M 248.4 167.4 C 289.9 167.6 313.2 190.6 323.7 226.5 C 357.8 251.5 372.1 293.9 363.2 334.6 C 354.4 379.9 309.0 393.0 261.2 390.7 C 209.3 384.6 188.0 348.0 192.0 295.2 C 196.1 248.4 208.5 170.1 246.3 169.6 Z" fill="#7D705C" filter="url(#drop-swainsons-thrush)"/>
   <g clip-path="url(#bodyclip-swainsons-thrush)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2ECE0" filter="url(#lift-swainsons-thrush)"/></g>
   <g clip-path="url(#bodyclip-swainsons-thrush)" fill="#594D3E" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#594F40" filter="url(#lift-swainsons-thrush)"/>
+  <path d="M 276.6 243.0 C 322.5 235.2 376.4 272.1 393.5 331.3 C 397.9 353.4 386.3 367.8 365.6 369.9 C 315.1 371.5 264.7 344.9 252.9 303.9 C 245.8 274.7 253.8 247.1 277.0 243.3 Z" fill="#594F40" filter="url(#lift-swainsons-thrush)"/>
   <g fill="#594D3E" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-swainsons-thrush)"><polygon points="202,226 164,240 202,254" fill="#4A3F38"/><polygon points="202,226 164,240 202,240" fill="#B89A84" opacity="0.55"/></g>
+  <g filter="url(#lift-swainsons-thrush)"><polygon points="201.3,225.8 163.9,239.1 202.8,253.3" fill="#4A3F38"/><polygon points="201.0,226.4 164.8,240.3 202.2,240.5" fill="#B89A84" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#E8C88C"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

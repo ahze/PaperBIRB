@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-horned-grebe">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 224.8 151.5 C 259.6 151.7 275.8 181.9 264.8 217.4 C 260.4 242.8 288.2 258.4 330.7 269.1 C 378.3 279.7 396.9 317.8 374.4 353.6 C 357.1 385.1 293.8 394.0 237.8 385.1 C 183.5 376.8 164.7 336.8 183.5 291.9 C 196.5 262.3 207.9 245.6 196.2 215.9 C 186.7 183.5 193.1 148.3 225.5 150.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#384047" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#252A30" filter="url(#drop-horned-grebe)"/>
-  <path d="M 218 156 C 254 138, 294 148, 316 176 C 284 182, 260 188, 240 190 Z" fill="#EAB308" filter="url(#drop-horned-grebe)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#9E4228" filter="url(#drop-horned-grebe)"/>
+  <path d="M 358.2 308.3 L 432.7 292.7 L 421.8 332.8 L 349.3 351.8 Z" fill="#252A30" filter="url(#drop-horned-grebe)"/>
+  <path d="M 217.0 154.8 C 252.0 137.2 296.0 149.2 314.2 177.4 C 284.7 180.5 260.1 189.4 240.7 188.8 Z" fill="#EAB308" filter="url(#drop-horned-grebe)"/>
+  <path d="M 224.8 151.5 C 259.6 151.7 275.8 181.9 264.8 217.4 C 260.4 242.8 288.2 258.4 330.7 269.1 C 378.3 279.7 396.9 317.8 374.4 353.6 C 357.1 385.1 293.8 394.0 237.8 385.1 C 183.5 376.8 164.7 336.8 183.5 291.9 C 196.5 262.3 207.9 245.6 196.2 215.9 C 186.7 183.5 193.1 148.3 225.5 150.2 Z" fill="#9E4228" filter="url(#drop-horned-grebe)"/>
   <g clip-path="url(#bodyclip-horned-grebe)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#F2EDE4" filter="url(#lift-horned-grebe)"/></g>
   <g clip-path="url(#bodyclip-horned-grebe)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#9E4228" filter="url(#lift-horned-grebe)"/></g>
-  <g clip-path="url(#bodyclip-horned-grebe)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#1E2228" filter="url(#lift-horned-grebe)"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#2B3138" filter="url(#lift-horned-grebe)"/>
-  <path d="M 284 326 Q 326 318 362 328" stroke="#F2EDE4" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
-  <g filter="url(#lift-horned-grebe)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#22262B"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#E6DFD1" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-horned-grebe)"><path d="M 163.3 129.9 L 296.5 126.8 L 287.2 242.4 C 250.0 255.6 206.2 257.2 175.7 242.4 Z" fill="#1E2228" filter="url(#lift-horned-grebe)"/></g>
+  <path d="M 264.6 277.4 C 318.0 264.1 373.4 284.0 396.6 322.9 C 400.3 337.8 387.9 353.4 359.0 357.1 C 312.7 369.2 260.2 358.0 244.9 325.9 C 240.0 303.2 245.4 281.0 264.8 275.5 Z" fill="#2B3138" filter="url(#lift-horned-grebe)"/>
+  <path d="M 285.0 324.8 Q 325.2 318.4 362.7 329.4" stroke="#F2EDE4" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-horned-grebe)"><path d="M 196.4 194.6 L 136.2 201.8 C 127.4 206.8 126.3 218.5 139.4 223.3 L 199.4 221.7 Z" fill="#22262B"/><path d="M 196.8 194.6 L 139.5 201.2 C 131.0 203.7 130.8 212.1 141.2 209.7 L 195.2 207.7 Z" fill="#E6DFD1" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="7.5" fill="#D92E28"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

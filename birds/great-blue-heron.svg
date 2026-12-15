@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-great-blue-heron">
-      <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z"/>
+      <path d="M 233.8 127.7 C 265.0 128.2 276.0 151.5 274.0 178.9 C 265.1 204.6 285.6 222.0 317.2 243.2 C 364.7 266.5 382.1 304.8 362.1 337.3 C 341.8 365.0 283.8 367.4 243.8 350.8 C 205.6 334.0 205.8 295.5 226.2 258.4 C 244.5 227.2 240.4 200.4 220.0 186.7 C 197.7 174.6 197.4 127.3 235.5 128.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#4A5259" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
-  <path d="M 346 286 L 414 328 L 390 350 L 324 316 Z" fill="#445666" filter="url(#drop-great-blue-heron)"/>
-  <path d="M 244 132 C 282 124, 324 134, 358 156 C 322 152, 286 154, 256 158 Z" fill="#1E2226" filter="url(#drop-great-blue-heron)"/>
-  <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z" fill="#6D8296" filter="url(#drop-great-blue-heron)"/>
+  <path d="M 347.9 287.2 L 416.0 326.6 L 391.9 348.3 L 322.5 314.9 Z" fill="#445666" filter="url(#drop-great-blue-heron)"/>
+  <path d="M 245.8 130.4 C 281.6 125.5 322.6 135.0 356.6 157.5 C 322.2 152.6 287.6 152.9 254.5 156.0 Z" fill="#1E2226" filter="url(#drop-great-blue-heron)"/>
+  <path d="M 233.8 127.7 C 265.0 128.2 276.0 151.5 274.0 178.9 C 265.1 204.6 285.6 222.0 317.2 243.2 C 364.7 266.5 382.1 304.8 362.1 337.3 C 341.8 365.0 283.8 367.4 243.8 350.8 C 205.6 334.0 205.8 295.5 226.2 258.4 C 244.5 227.2 240.4 200.4 220.0 186.7 C 197.7 174.6 197.4 127.3 235.5 128.1 Z" fill="#6D8296" filter="url(#drop-great-blue-heron)"/>
   <g clip-path="url(#bodyclip-great-blue-heron)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D9E0E6" filter="url(#lift-great-blue-heron)"/></g>
-  <g clip-path="url(#bodyclip-great-blue-heron)"><path d="M 186 116 L 296 116 L 288 158 C 254 166, 214 164, 186 154 Z" fill="#1E2226" filter="url(#lift-great-blue-heron)"/></g>
-  <path d="M 278 246 C 326 244, 376 266, 392 308 C 396 324, 380 338, 354 342 C 308 348, 266 328, 258 294 C 254 270, 262 248, 278 246 Z" fill="#4E6275" filter="url(#lift-great-blue-heron)"/>
-  <g filter="url(#lift-great-blue-heron)"><polygon points="206,158 108,172 206,180" fill="#E0A83B"/><polygon points="206,158 108,172 206,169" fill="#FDE68A" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-great-blue-heron)"><path d="M 184.7 116.0 L 295.3 115.8 L 288.6 156.0 C 253.0 166.0 215.6 164.0 184.9 153.4 Z" fill="#1E2226" filter="url(#lift-great-blue-heron)"/></g>
+  <path d="M 278.9 245.6 C 327.9 242.1 375.9 267.0 392.7 309.5 C 395.7 323.2 378.4 339.9 355.1 340.3 C 308.3 348.3 266.6 326.6 258.3 294.6 C 255.4 268.6 260.5 246.4 277.0 247.5 Z" fill="#4E6275" filter="url(#lift-great-blue-heron)"/>
+  <g filter="url(#lift-great-blue-heron)"><polygon points="206.5,159.0 108.3,171.8 206.6,180.2" fill="#E0A83B"/><polygon points="206.9,157.5 108.2,172.3 205.2,168.1" fill="#FDE68A" opacity="0.55"/></g>
   <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
 </svg>

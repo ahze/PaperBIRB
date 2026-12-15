@@ -4,8 +4,8 @@
       <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
     </filter>
   </defs>
-  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-autumn)"/>
-  <path d="M 118 424 Q 78 394 104 372 Q 134 392 126 422 Z" fill="#D97724" filter="url(#prop-branch-autumn)"/>
-  <path d="M 148 418 Q 132 384 156 374 Q 176 392 158 418 Z" fill="#C93B2B" filter="url(#prop-branch-autumn)"/>
-  <path d="M 380 418 Q 416 386 436 404 Q 414 430 384 424 Z" fill="#E5A93B" filter="url(#prop-branch-autumn)"/>
+  <path d="M 87.7 428.6 Q 238.9 400.2 429.7 416.5 L 417.1 439.2 Q 244.4 419.5 82.5 440.0 Z" fill="#6D5543" filter="url(#prop-branch-autumn)"/>
+  <path d="M 116.3 424.5 Q 75.9 390.4 106.2 376.8 Q 137.7 396.8 127.1 425.5 Z" fill="#D97724" filter="url(#prop-branch-autumn)"/>
+  <path d="M 144.4 412.9 Q 129.6 383.4 155.6 371.0 Q 178.1 388.4 156.6 420.4 Z" fill="#C93B2B" filter="url(#prop-branch-autumn)"/>
+  <path d="M 384.8 414.4 Q 418.9 386.8 439.6 405.8 Q 418.5 430.7 386.6 423.8 Z" fill="#E5A93B" filter="url(#prop-branch-autumn)"/>
 </svg>

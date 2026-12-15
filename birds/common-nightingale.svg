@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-common-nightingale">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.5 166.3 C 287.4 167.7 315.0 193.6 325.5 227.4 C 358.4 248.2 372.7 293.0 364.7 334.4 C 353.6 377.0 306.4 393.0 258.1 391.6 C 210.9 386.6 188.6 349.3 193.9 295.9 C 196.9 248.5 209.5 169.4 249.0 167.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#B85C32" filter="url(#drop-common-nightingale)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E7856" filter="url(#drop-common-nightingale)"/>
+  <path d="M 331.1 329.2 L 430.0 403.4 L 404.0 424.2 L 307.4 356.0 Z" fill="#B85C32" filter="url(#drop-common-nightingale)"/>
+  <path d="M 249.5 166.3 C 287.4 167.7 315.0 193.6 325.5 227.4 C 358.4 248.2 372.7 293.0 364.7 334.4 C 353.6 377.0 306.4 393.0 258.1 391.6 C 210.9 386.6 188.6 349.3 193.9 295.9 C 196.9 248.5 209.5 169.4 249.0 167.6 Z" fill="#9E7856" filter="url(#drop-common-nightingale)"/>
   <g clip-path="url(#bodyclip-common-nightingale)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6DDD0" filter="url(#lift-common-nightingale)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#73543B" filter="url(#lift-common-nightingale)"/>
-  <g filter="url(#lift-common-nightingale)"><polygon points="200,230 158,239 200,247" fill="#4A3E36"/><polygon points="200,230 158,239 200,238" fill="#9E8473" opacity="0.55"/></g>
+  <path d="M 278.9 242.0 C 323.2 235.5 377.9 273.6 393.0 330.7 C 396.9 353.8 386.4 367.3 364.5 369.0 C 317.3 373.1 264.4 346.0 255.5 303.3 C 246.0 273.4 252.7 244.4 279.2 240.0 Z" fill="#73543B" filter="url(#lift-common-nightingale)"/>
+  <g filter="url(#lift-common-nightingale)"><polygon points="200.0,229.4 158.6,238.4 199.2,246.3" fill="#4A3E36"/><polygon points="200.0,230.9 158.7,238.5 200.4,237.1" fill="#9E8473" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#EFE8DC"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

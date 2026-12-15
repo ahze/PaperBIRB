@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-fish-crow">
-      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+      <path d="M 236.7 163.2 C 273.0 155.4 306.0 181.7 319.9 218.6 C 356.8 246.2 376.8 293.0 372.0 338.8 C 360.9 377.9 313.7 393.0 265.6 385.0 C 219.8 379.0 193.9 342.1 196.6 290.0 C 196.9 248.8 205.4 167.4 234.5 161.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#191D26" filter="url(#drop-fish-crow)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#384152" filter="url(#drop-fish-crow)"/>
-  <g clip-path="url(#bodyclip-fish-crow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#222938" filter="url(#lift-fish-crow)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1D222D" filter="url(#lift-fish-crow)"/>
-  <g filter="url(#lift-fish-crow)"><polygon points="198,224 144,238 198,252" fill="#1A1E24"/><polygon points="198,224 144,238 198,238" fill="#5A6575" opacity="0.55"/></g>
+  <path d="M 337.4 320.4 L 439.1 390.3 L 414.5 420.7 L 314.4 351.1 Z" fill="#191D26" filter="url(#drop-fish-crow)"/>
+  <path d="M 236.7 163.2 C 273.0 155.4 306.0 181.7 319.9 218.6 C 356.8 246.2 376.8 293.0 372.0 338.8 C 360.9 377.9 313.7 393.0 265.6 385.0 C 219.8 379.0 193.9 342.1 196.6 290.0 C 196.9 248.8 205.4 167.4 234.5 161.8 Z" fill="#384152" filter="url(#drop-fish-crow)"/>
+  <g clip-path="url(#bodyclip-fish-crow)"><path d="M 176.9 115.8 L 328.4 115.5 L 319.7 227.7 C 278.8 242.7 223.2 238.5 175.9 226.5 Z" fill="#222938" filter="url(#lift-fish-crow)"/></g>
+  <path d="M 279.4 243.2 C 322.5 234.1 374.8 273.4 391.6 331.4 C 398.4 353.2 386.2 364.9 365.6 368.5 C 317.9 373.4 266.9 345.3 253.3 304.5 C 246.3 274.5 254.5 245.0 278.1 242.8 Z" fill="#1D222D" filter="url(#lift-fish-crow)"/>
+  <g filter="url(#lift-fish-crow)"><polygon points="197.3,224.2 144.2,237.1 198.2,252.2" fill="#1A1E24"/><polygon points="198.5,223.0 143.4,238.5 197.4,237.9" fill="#5A6575" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

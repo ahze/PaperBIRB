@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-bachmans-sparrow">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.6 167.5 C 287.4 167.5 312.8 191.6 324.4 228.0 C 356.3 250.6 375.7 293.0 364.7 334.8 C 353.3 378.6 308.9 392.9 259.9 390.2 C 208.0 387.5 191.8 348.3 194.5 297.7 C 195.4 251.9 209.0 168.7 247.7 169.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C49A8A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#6B4630" filter="url(#drop-bachmans-sparrow)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9A6A4A" filter="url(#drop-bachmans-sparrow)"/>
+  <path d="M 328.5 329.8 L 428.4 403.2 L 405.3 424.8 L 306.8 358.2 Z" fill="#6B4630" filter="url(#drop-bachmans-sparrow)"/>
+  <path d="M 249.6 167.5 C 287.4 167.5 312.8 191.6 324.4 228.0 C 356.3 250.6 375.7 293.0 364.7 334.8 C 353.3 378.6 308.9 392.9 259.9 390.2 C 208.0 387.5 191.8 348.3 194.5 297.7 C 195.4 251.9 209.0 168.7 247.7 169.7 Z" fill="#9A6A4A" filter="url(#drop-bachmans-sparrow)"/>
   <g clip-path="url(#bodyclip-bachmans-sparrow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DFCBB2" filter="url(#lift-bachmans-sparrow)"/></g>
-  <g clip-path="url(#bodyclip-bachmans-sparrow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#8C4D32" filter="url(#lift-bachmans-sparrow)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-bachmans-sparrow)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#784F35" filter="url(#lift-bachmans-sparrow)"/>
-  <g filter="url(#lift-bachmans-sparrow)"><polygon points="202,226 164,240 202,254" fill="#8E7A72"/><polygon points="202,226 164,240 202,240" fill="#C4B0A6" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-bachmans-sparrow)"><path d="M 174.1 115.5 L 332.0 114.1 L 320.6 224.5 C 281.2 243.2 223.9 241.6 175.6 224.3 Z" fill="#8C4D32" filter="url(#lift-bachmans-sparrow)"/></g>
+  <path d="M 217.6 225.2 Q 254.7 206.3 291.7 223.3" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-bachmans-sparrow)"/>
+  <path d="M 278.0 242.8 C 322.9 238.0 374.3 272.3 390.7 331.3 C 396.7 353.3 386.7 366.8 367.7 367.6 C 316.0 372.7 266.2 346.3 252.9 304.4 C 244.5 273.7 255.7 246.5 279.5 242.8 Z" fill="#784F35" filter="url(#lift-bachmans-sparrow)"/>
+  <g filter="url(#lift-bachmans-sparrow)"><polygon points="201.5,226.1 164.0,239.4 202.2,253.7" fill="#8E7A72"/><polygon points="201.5,225.6 164.1,240.5 202.9,240.2" fill="#C4B0A6" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

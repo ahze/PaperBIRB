@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g filter="url(#prop-santa-hat)">
-    <path d="M 206 180 C 216 128, 286 122, 326 164 L 298 180 Z" fill="#D9382E"/>
+    <path d="M 207.4 181.9 C 218.1 128.2 287.1 121.6 328.2 162.0 L 296.5 179.7 Z" fill="#D9382E"/>
     <rect x="200" y="172" width="106" height="18" rx="9" fill="#F4EFE6"/>
     <circle cx="328" cy="168" r="11" fill="#F4EFE6"/>
   </g>

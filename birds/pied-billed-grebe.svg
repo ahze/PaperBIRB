@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-pied-billed-grebe">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 224.7 151.1 C 259.6 148.5 274.8 181.2 267.7 219.2 C 260.4 241.1 290.0 259.8 332.3 266.1 C 380.2 278.5 396.4 319.4 375.7 352.4 C 355.1 384.8 291.7 393.2 237.3 384.9 C 186.0 376.4 164.2 336.8 185.8 294.0 C 194.6 260.2 210.0 244.3 197.3 213.3 C 188.8 182.1 194.7 149.4 225.3 148.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#4A5259" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#544638" filter="url(#drop-pied-billed-grebe)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#8C7660" filter="url(#drop-pied-billed-grebe)"/>
+  <path d="M 359.3 308.6 L 432.1 290.2 L 420.2 332.7 L 349.1 352.1 Z" fill="#544638" filter="url(#drop-pied-billed-grebe)"/>
+  <path d="M 224.7 151.1 C 259.6 148.5 274.8 181.2 267.7 219.2 C 260.4 241.1 290.0 259.8 332.3 266.1 C 380.2 278.5 396.4 319.4 375.7 352.4 C 355.1 384.8 291.7 393.2 237.3 384.9 C 186.0 376.4 164.2 336.8 185.8 294.0 C 194.6 260.2 210.0 244.3 197.3 213.3 C 188.8 182.1 194.7 149.4 225.3 148.9 Z" fill="#8C7660" filter="url(#drop-pied-billed-grebe)"/>
   <g clip-path="url(#bodyclip-pied-billed-grebe)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#CFC2B2" filter="url(#lift-pied-billed-grebe)"/></g>
   <g clip-path="url(#bodyclip-pied-billed-grebe)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#1E2022" filter="url(#lift-pied-billed-grebe)"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#635242" filter="url(#lift-pied-billed-grebe)"/>
-  <g filter="url(#lift-pied-billed-grebe)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#DDD6C8"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#1E2022" opacity="0.55"/></g>
+  <path d="M 265.1 277.6 C 315.6 264.8 374.7 280.4 395.2 323.2 C 400.5 335.3 388.9 350.2 358.1 358.0 C 311.7 367.8 261.9 354.8 246.8 324.4 C 236.7 301.2 245.3 278.9 264.4 277.5 Z" fill="#635242" filter="url(#lift-pied-billed-grebe)"/>
+  <g filter="url(#lift-pied-billed-grebe)"><path d="M 195.8 197.1 L 137.9 203.2 C 124.0 204.7 127.4 221.4 140.5 223.5 L 198.3 220.8 Z" fill="#DDD6C8"/><path d="M 195.3 196.0 L 139.7 201.1 C 130.5 204.6 133.2 210.8 142.5 209.7 L 197.5 210.1 Z" fill="#1E2022" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="11" fill="#F4EFE6"/>
   <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

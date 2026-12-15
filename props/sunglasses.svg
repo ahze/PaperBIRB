@@ -6,7 +6,7 @@
   </defs>
   <g filter="url(#prop-sunglasses)">
     <rect x="210" y="222" width="34" height="20" rx="6" fill="#18181B"/>
-    <path d="M 216 226 L 226 226 L 220 238 L 214 238 Z" fill="#38BDF8" opacity="0.45"/>
+    <path d="M 217.5 227.1 L 226.8 227.2 L 218.2 238.8 L 215.7 236.5 Z" fill="#38BDF8" opacity="0.45"/>
     <line x1="244" y1="229" x2="274" y2="225" stroke="#18181B" stroke-width="4" stroke-linecap="round"/>
   </g>
 </svg>

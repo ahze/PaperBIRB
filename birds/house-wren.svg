@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-house-wren">
-      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+      <path d="M 249.8 187.7 C 284.4 183.9 315.8 207.8 328.0 234.2 C 356.8 257.5 368.5 295.7 355.0 334.4 C 337.9 371.6 295.7 387.7 250.3 383.8 C 205.4 378.4 185.7 347.5 193.9 299.4 C 196.8 258.4 211.7 190.1 249.9 189.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#785D46" filter="url(#drop-house-wren)"/>
-  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#8E7259" filter="url(#drop-house-wren)"/>
+  <path d="M 333.3 297.5 L 423.3 216.0 L 435.3 250.1 L 348.0 330.5 Z" fill="#785D46" filter="url(#drop-house-wren)"/>
+  <path d="M 249.8 187.7 C 284.4 183.9 315.8 207.8 328.0 234.2 C 356.8 257.5 368.5 295.7 355.0 334.4 C 337.9 371.6 295.7 387.7 250.3 383.8 C 205.4 378.4 185.7 347.5 193.9 299.4 C 196.8 258.4 211.7 190.1 249.9 189.6 Z" fill="#8E7259" filter="url(#drop-house-wren)"/>
   <g clip-path="url(#bodyclip-house-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D9C9B4" filter="url(#lift-house-wren)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#6D543F" filter="url(#lift-house-wren)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#A88D73" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-house-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#85756B" opacity="0.55"/></g>
+  <path d="M 277.7 241.3 C 324.5 236.4 374.9 270.5 390.7 332.0 C 397.6 352.5 389.3 367.5 365.1 367.6 C 316.7 372.7 264.3 347.4 252.4 302.3 C 246.5 272.9 252.8 244.3 278.7 242.3 Z" fill="#6D543F" filter="url(#lift-house-wren)"/>
+  <path d="M 285.5 294.1 Q 328.7 287.8 365.4 304.9" stroke="#A88D73" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-house-wren)"><polygon points="198.1,230.7 155.8,239.9 198.6,248.5" fill="#4A3F38"/><polygon points="198.4,230.2 155.5,240.7 197.4,238.1" fill="#85756B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#E8DFD1"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

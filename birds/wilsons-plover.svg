@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-wilsons-plover">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 241.6 169.6 C 277.9 169.4 298.0 192.6 302.2 224.9 C 345.9 245.9 373.3 274.3 367.3 312.1 C 354.6 347.8 302.6 358.9 248.1 354.5 C 199.6 349.8 180.3 312.0 188.1 272.3 C 196.6 235.1 204.9 166.2 239.8 169.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D9A89C" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#6E5B4A" filter="url(#drop-wilsons-plover)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#9E8770" filter="url(#drop-wilsons-plover)"/>
+  <path d="M 340.8 306.6 L 433.8 345.1 L 414.2 367.6 L 325.8 335.5 Z" fill="#6E5B4A" filter="url(#drop-wilsons-plover)"/>
+  <path d="M 241.6 169.6 C 277.9 169.4 298.0 192.6 302.2 224.9 C 345.9 245.9 373.3 274.3 367.3 312.1 C 354.6 347.8 302.6 358.9 248.1 354.5 C 199.6 349.8 180.3 312.0 188.1 272.3 C 196.6 235.1 204.9 166.2 239.8 169.0 Z" fill="#9E8770" filter="url(#drop-wilsons-plover)"/>
   <g clip-path="url(#bodyclip-wilsons-plover)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-wilsons-plover)"/></g>
-  <g clip-path="url(#bodyclip-wilsons-plover)"><path d="M 184 296 Q 242 316 306 296" stroke="#24272B" stroke-width="18" fill="none" stroke-linecap="round"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-wilsons-plover)"/>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#786452" filter="url(#lift-wilsons-plover)"/>
-  <g filter="url(#lift-wilsons-plover)"><polygon points="202,212 156,222 202,230" fill="#22252A"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-wilsons-plover)"><path d="M 183.3 297.2 Q 240.4 314.0 307.0 295.2" stroke="#24272B" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <path d="M 214.6 205.4 Q 253.2 188.5 291.9 204.3" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-wilsons-plover)"/>
+  <path d="M 271.4 240.6 C 321.9 236.5 375.7 259.0 393.9 305.2 C 398.5 321.8 384.2 333.4 356.1 339.7 C 308.2 343.1 264.5 324.6 255.7 290.3 C 246.2 266.9 252.3 243.5 271.0 241.1 Z" fill="#786452" filter="url(#lift-wilsons-plover)"/>
+  <g filter="url(#lift-wilsons-plover)"><polygon points="202.4,212.5 155.1,222.3 201.6,230.9" fill="#22252A"/><polygon points="203.0,212.3 156.4,222.3 202.0,220.8" fill="#64748B" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

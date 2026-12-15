@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-black-legged-kittiwake">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 233.8 158.4 C 266.7 161.6 287.5 185.0 290.8 221.6 C 334.3 244.5 382.1 276.7 374.8 316.4 C 369.5 357.3 309.3 370.0 247.6 363.1 C 190.1 354.0 174.3 316.8 187.6 272.2 C 198.1 235.5 195.1 159.6 232.4 159.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#22262B" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#E6E2DA" filter="url(#drop-black-legged-kittiwake)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-black-legged-kittiwake)"/>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#8C9CA8" filter="url(#lift-black-legged-kittiwake)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#1E2228" opacity="0.95"/>
-  <g filter="url(#lift-black-legged-kittiwake)"><polygon points="198,198 138,210 198,218" fill="#EAB308"/><polygon points="198,198 138,210 198,208" fill="#FDE047" opacity="0.55"/></g>
+  <path d="M 353.8 316.9 L 456.6 346.8 L 442.9 373.1 L 334.3 345.2 Z" fill="#E6E2DA" filter="url(#drop-black-legged-kittiwake)"/>
+  <path d="M 233.8 158.4 C 266.7 161.6 287.5 185.0 290.8 221.6 C 334.3 244.5 382.1 276.7 374.8 316.4 C 369.5 357.3 309.3 370.0 247.6 363.1 C 190.1 354.0 174.3 316.8 187.6 272.2 C 198.1 235.5 195.1 159.6 232.4 159.7 Z" fill="#F4EFE6" filter="url(#drop-black-legged-kittiwake)"/>
+  <path d="M 267.5 244.0 C 325.4 238.3 390.7 263.1 423.7 322.0 C 431.1 337.7 412.4 351.9 376.8 351.1 C 319.1 349.3 265.0 326.9 250.3 290.6 C 243.6 267.3 246.0 245.9 264.9 245.8 Z" fill="#8C9CA8" filter="url(#lift-black-legged-kittiwake)"/>
+  <path d="M 377.8 289.6 C 401.2 301.4 418.9 314.6 423.9 325.9 C 427.2 340.0 410.1 349.0 380.1 351.1 C 378.4 328.6 374.6 306.7 376.4 291.9 Z" fill="#1E2228" opacity="0.95"/>
+  <g filter="url(#lift-black-legged-kittiwake)"><polygon points="197.9,198.6 137.2,209.5 198.8,219.0" fill="#EAB308"/><polygon points="198.7,198.3 138.0,210.4 198.9,208.7" fill="#FDE047" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -5,8 +5,8 @@
     </filter>
   </defs>
   <g filter="url(#prop-baseball-cap)">
-    <path d="M 210 182 C 214 140, 294 140, 298 182 Z" fill="#2E6F4E"/>
-    <path d="M 214 176 Q 174 174 166 188 Q 196 190 236 184 Z" fill="#1E4D35"/>
+    <path d="M 210.1 179.9 C 213.9 140.2 296.1 140.4 298.9 183.5 Z" fill="#2E6F4E"/>
+    <path d="M 214.9 173.8 Q 174.0 173.3 163.9 186.4 Q 197.5 190.7 236.7 186.1 Z" fill="#1E4D35"/>
     <circle cx="254" cy="144" r="5" fill="#EAB308"/>
   </g>
 </svg>

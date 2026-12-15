@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-great-cormorant">
-      <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z"/>
+      <path d="M 228.9 132.6 C 262.9 133.2 277.5 158.7 270.5 192.6 C 265.9 222.0 293.1 241.8 337.1 255.0 C 384.7 272.5 402.3 313.8 384.4 350.6 C 364.1 388.2 296.1 395.1 239.9 386.4 C 185.0 376.4 173.9 335.1 196.4 285.8 C 214.0 246.5 229.7 220.9 209.2 194.7 C 191.6 176.6 196.1 134.8 228.3 132.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#22262B" stroke-width="11" stroke-linecap="round"><line x1="254" y1="368" x2="248" y2="420"/><line x1="288" y1="368" x2="290" y2="420"/><line x1="234" y1="420" x2="262" y2="420"/><line x1="276" y1="420" x2="304" y2="420"/></g>
-  <path d="M 366 318 L 444 336 L 430 364 L 352 350 Z" fill="#1A1E24" filter="url(#drop-great-cormorant)"/>
-  <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z" fill="#353D45" filter="url(#drop-great-cormorant)"/>
+  <path d="M 367.0 320.0 L 443.9 334.6 L 428.8 363.4 L 352.7 350.6 Z" fill="#1A1E24" filter="url(#drop-great-cormorant)"/>
+  <path d="M 228.9 132.6 C 262.9 133.2 277.5 158.7 270.5 192.6 C 265.9 222.0 293.1 241.8 337.1 255.0 C 384.7 272.5 402.3 313.8 384.4 350.6 C 364.1 388.2 296.1 395.1 239.9 386.4 C 185.0 376.4 173.9 335.1 196.4 285.8 C 214.0 246.5 229.7 220.9 209.2 194.7 C 191.6 176.6 196.1 134.8 228.3 132.5 Z" fill="#353D45" filter="url(#drop-great-cormorant)"/>
   <g clip-path="url(#bodyclip-great-cormorant)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#F4EFE6" filter="url(#lift-great-cormorant)"/></g>
   <g clip-path="url(#bodyclip-great-cormorant)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-great-cormorant)"/></g>
-  <path d="M 268 256 C 324 250, 384 274, 408 320 C 414 338, 396 352, 366 356 C 314 364, 260 346, 248 310 C 242 284, 250 258, 268 256 Z" fill="#191E24" filter="url(#lift-great-cormorant)"/>
-  <g filter="url(#lift-great-cormorant)"><path d="M 200 166 L 114 176 C 106 180, 108 192, 118 190 L 200 188 Z" fill="#5A5E66"/><path d="M 200 166 L 116 176 C 110 178, 110 183, 120 182 L 200 178 Z" fill="#E5B84B" opacity="0.55"/></g>
+  <path d="M 267.3 257.5 C 325.5 248.1 383.1 274.5 407.0 321.5 C 412.4 336.2 394.4 350.0 364.3 354.8 C 315.6 365.4 261.3 345.1 247.6 310.9 C 243.9 284.1 249.9 259.0 266.3 255.2 Z" fill="#191E24" filter="url(#lift-great-cormorant)"/>
+  <g filter="url(#lift-great-cormorant)"><path d="M 199.3 164.5 L 115.3 177.5 C 104.6 181.1 107.5 191.7 117.6 190.7 L 200.9 189.3 Z" fill="#5A5E66"/><path d="M 198.9 164.8 L 115.7 177.8 C 108.2 179.6 111.4 183.7 121.5 181.4 L 198.7 178.3 Z" fill="#E5B84B" opacity="0.55"/></g>
   <circle cx="216" cy="174" r="11" fill="#EAB308"/>
   <circle cx="216" cy="174" r="7.5" fill="#141414"/><circle cx="213.5" cy="171.5" r="2.6" fill="#FAF7F0"/>
 </svg>

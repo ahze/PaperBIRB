@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-great-black-backed-gull">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 232.2 161.5 C 266.0 160.7 285.0 184.6 289.0 221.0 C 337.9 242.9 381.9 277.8 377.6 316.0 C 367.6 359.5 307.4 373.3 244.1 363.0 C 192.1 357.3 173.7 318.8 186.3 272.0 C 197.8 237.4 197.1 159.3 233.3 161.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#DFB4B4" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#ECE8E0" filter="url(#drop-great-black-backed-gull)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-great-black-backed-gull)"/>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#2B3138" filter="url(#lift-great-black-backed-gull)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#F4EFE6" opacity="0.95"/>
-  <g filter="url(#lift-great-black-backed-gull)"><polygon points="198,198 138,210 198,218" fill="#F2B82B"/><polygon points="198,198 138,210 198,208" fill="#D9382E" opacity="0.55"/></g>
+  <path d="M 350.6 317.1 L 457.7 346.2 L 440.9 373.9 L 335.4 345.3 Z" fill="#ECE8E0" filter="url(#drop-great-black-backed-gull)"/>
+  <path d="M 232.2 161.5 C 266.0 160.7 285.0 184.6 289.0 221.0 C 337.9 242.9 381.9 277.8 377.6 316.0 C 367.6 359.5 307.4 373.3 244.1 363.0 C 192.1 357.3 173.7 318.8 186.3 272.0 C 197.8 237.4 197.1 159.3 233.3 161.4 Z" fill="#F4EFE6" filter="url(#drop-great-black-backed-gull)"/>
+  <path d="M 266.0 243.6 C 325.9 237.3 391.3 263.9 425.2 320.9 C 429.8 336.4 412.5 348.8 374.9 350.3 C 320.6 348.2 266.0 325.8 249.0 292.1 C 243.0 268.9 247.0 246.1 266.2 244.3 Z" fill="#2B3138" filter="url(#lift-great-black-backed-gull)"/>
+  <path d="M 377.5 291.8 C 402.3 302.1 418.8 315.6 425.3 325.7 C 427.0 337.3 411.1 348.5 381.4 349.7 C 376.7 329.5 375.9 308.2 379.7 289.8 Z" fill="#F4EFE6" opacity="0.95"/>
+  <g filter="url(#lift-great-black-backed-gull)"><polygon points="198.3,197.3 137.2,209.4 197.7,218.3" fill="#F2B82B"/><polygon points="197.4,197.0 137.3,210.5 198.1,207.7" fill="#D9382E" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="11" fill="#F2C438"/>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

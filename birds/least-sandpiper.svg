@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-least-sandpiper">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 241.5 166.7 C 276.0 169.1 298.9 192.3 303.6 226.2 C 342.4 243.2 374.5 273.2 366.6 310.9 C 357.1 348.2 304.9 361.6 250.1 353.0 C 199.0 349.3 178.7 315.8 188.3 270.0 C 196.1 233.8 205.7 167.9 240.3 168.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C9B84A" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#594532" filter="url(#drop-least-sandpiper)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#8C6F52" filter="url(#drop-least-sandpiper)"/>
+  <path d="M 342.7 307.4 L 433.0 345.6 L 414.5 368.0 L 325.6 334.0 Z" fill="#594532" filter="url(#drop-least-sandpiper)"/>
+  <path d="M 241.5 166.7 C 276.0 169.1 298.9 192.3 303.6 226.2 C 342.4 243.2 374.5 273.2 366.6 310.9 C 357.1 348.2 304.9 361.6 250.1 353.0 C 199.0 349.3 178.7 315.8 188.3 270.0 C 196.1 233.8 205.7 167.9 240.3 168.2 Z" fill="#8C6F52" filter="url(#drop-least-sandpiper)"/>
   <g clip-path="url(#bodyclip-least-sandpiper)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2ECE0" filter="url(#lift-least-sandpiper)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-least-sandpiper)"/>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#634D38" filter="url(#lift-least-sandpiper)"/>
-  <g filter="url(#lift-least-sandpiper)"><polygon points="202,212 156,222 202,230" fill="#2A2E33"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 216.4 207.4 Q 252.7 190.1 288.0 205.4" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-least-sandpiper)"/>
+  <path d="M 271.3 243.4 C 322.8 237.5 375.6 261.6 392.1 304.9 C 400.0 319.4 384.2 334.5 359.8 337.1 C 308.7 346.0 265.4 324.3 255.4 290.9 C 249.8 269.7 255.8 242.8 271.1 242.6 Z" fill="#634D38" filter="url(#lift-least-sandpiper)"/>
+  <g filter="url(#lift-least-sandpiper)"><polygon points="202.7,212.7 155.6,222.5 202.0,229.1" fill="#2A2E33"/><polygon points="202.4,212.8 155.7,222.1 201.7,221.2" fill="#64748B" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

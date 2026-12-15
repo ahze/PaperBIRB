@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-purple-gallinule">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 241.8 168.2 C 274.7 169.1 298.3 192.2 304.2 227.7 C 344.2 243.6 375.4 275.8 366.3 311.8 C 356.4 346.5 303.9 359.2 250.6 355.9 C 198.7 349.9 178.5 312.9 191.0 271.4 C 199.4 234.6 203.6 167.4 238.9 166.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#EAB308" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#246B44" filter="url(#drop-purple-gallinule)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#38429E" filter="url(#drop-purple-gallinule)"/>
+  <path d="M 341.1 309.7 L 431.9 342.2 L 413.4 367.8 L 325.6 334.4 Z" fill="#246B44" filter="url(#drop-purple-gallinule)"/>
+  <path d="M 241.8 168.2 C 274.7 169.1 298.3 192.2 304.2 227.7 C 344.2 243.6 375.4 275.8 366.3 311.8 C 356.4 346.5 303.9 359.2 250.6 355.9 C 198.7 349.9 178.5 312.9 191.0 271.4 C 199.4 234.6 203.6 167.4 238.9 166.1 Z" fill="#38429E" filter="url(#drop-purple-gallinule)"/>
   <g clip-path="url(#bodyclip-purple-gallinule)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#2D3585" filter="url(#lift-purple-gallinule)"/></g>
   <g clip-path="url(#bodyclip-purple-gallinule)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F4EFE6" filter="url(#lift-purple-gallinule)"/></g>
-  <g clip-path="url(#bodyclip-purple-gallinule)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#2D3585" filter="url(#lift-purple-gallinule)"/></g>
-  <g clip-path="url(#bodyclip-purple-gallinule)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#60A5FA" filter="url(#lift-purple-gallinule)"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#2E8B57" filter="url(#lift-purple-gallinule)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#4BB878" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-purple-gallinule)"><polygon points="202,212 156,222 202,230" fill="#D93228"/><polygon points="202,212 156,222 202,221" fill="#F2CA24" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-purple-gallinule)"><path d="M 173.9 114.8 L 335.3 115.2 L 326.7 255.7 C 282.8 289.9 225.7 290.0 174.3 267.5 Z" fill="#2D3585" filter="url(#lift-purple-gallinule)"/></g>
+  <g clip-path="url(#bodyclip-purple-gallinule)"><path d="M 174.8 116.6 L 330.9 116.0 L 320.9 227.4 C 278.8 242.1 222.8 240.2 175.7 227.1 Z" fill="#60A5FA" filter="url(#lift-purple-gallinule)"/></g>
+  <path d="M 271.1 242.8 C 323.4 237.3 373.1 261.0 392.7 305.6 C 396.6 321.3 384.4 335.3 358.1 339.6 C 309.2 342.7 262.3 326.0 252.8 292.3 C 247.3 268.4 252.0 243.2 270.7 242.3 Z" fill="#2E8B57" filter="url(#lift-purple-gallinule)"/>
+  <path d="M 282.2 293.3 Q 327.9 284.3 365.8 303.2" stroke="#4BB878" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-purple-gallinule)"><polygon points="201.3,211.4 155.0,222.9 201.7,230.6" fill="#D93228"/><polygon points="202.9,212.9 155.7,222.2 202.2,221.3" fill="#F2CA24" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-rough-winged-swallow">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.0 166.5 C 289.6 165.8 312.9 191.1 322.2 226.2 C 358.8 249.7 372.6 290.4 363.5 334.0 C 355.9 377.0 306.2 394.0 258.1 391.2 C 208.5 385.9 190.5 349.7 193.5 297.4 C 195.7 251.5 210.7 169.5 246.7 168.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 326 328 L 464 386 L 394 388 L 446 436 L 304 358 Z" fill="#594A3C" filter="url(#drop-northern-rough-winged-swallow)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8C7560" filter="url(#drop-northern-rough-winged-swallow)"/>
+  <path d="M 325.6 329.4 L 464.4 386.5 L 393.2 389.8 L 444.3 436.0 L 303.2 357.4 Z" fill="#594A3C" filter="url(#drop-northern-rough-winged-swallow)"/>
+  <path d="M 248.0 166.5 C 289.6 165.8 312.9 191.1 322.2 226.2 C 358.8 249.7 372.6 290.4 363.5 334.0 C 355.9 377.0 306.2 394.0 258.1 391.2 C 208.5 385.9 190.5 349.7 193.5 297.4 C 195.7 251.5 210.7 169.5 246.7 168.9 Z" fill="#8C7560" filter="url(#drop-northern-rough-winged-swallow)"/>
   <g clip-path="url(#bodyclip-northern-rough-winged-swallow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFECE4" filter="url(#lift-northern-rough-winged-swallow)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#635242" filter="url(#lift-northern-rough-winged-swallow)"/>
-  <g filter="url(#lift-northern-rough-winged-swallow)"><polygon points="200,230 158,239 200,247" fill="#2A2E33"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 277.9 240.8 C 323.2 236.0 375.2 272.7 392.0 331.1 C 399.4 353.5 389.6 364.8 366.9 367.4 C 317.3 372.5 266.7 346.1 252.4 304.9 C 245.6 273.5 253.8 247.5 277.2 240.7 Z" fill="#635242" filter="url(#lift-northern-rough-winged-swallow)"/>
+  <g filter="url(#lift-northern-rough-winged-swallow)"><polygon points="200.6,229.2 157.7,238.8 200.2,247.2" fill="#2A2E33"/><polygon points="199.3,229.2 157.2,238.2 200.6,237.4" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

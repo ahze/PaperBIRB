@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-atlantic-puffin">
-      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+      <path d="M 247.3 146.2 C 283.3 145.9 308.7 177.8 314.0 216.1 C 344.0 264.0 355.1 327.7 337.3 371.9 C 319.2 401.2 266.3 408.3 223.7 394.6 C 186.1 378.6 183.7 329.3 193.1 271.7 C 202.0 223.5 208.1 147.1 247.1 147.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#E05A2B" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
-  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#1A1E24" filter="url(#drop-atlantic-puffin)"/>
-  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#303740" filter="url(#drop-atlantic-puffin)"/>
+  <path d="M 325.8 351.5 L 377.4 379.3 L 363.8 401.7 L 309.7 379.2 Z" fill="#1A1E24" filter="url(#drop-atlantic-puffin)"/>
+  <path d="M 247.3 146.2 C 283.3 145.9 308.7 177.8 314.0 216.1 C 344.0 264.0 355.1 327.7 337.3 371.9 C 319.2 401.2 266.3 408.3 223.7 394.6 C 186.1 378.6 183.7 329.3 193.1 271.7 C 202.0 223.5 208.1 147.1 247.1 147.6 Z" fill="#303740" filter="url(#drop-atlantic-puffin)"/>
   <g clip-path="url(#bodyclip-atlantic-puffin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-atlantic-puffin)"/></g>
-  <g clip-path="url(#bodyclip-atlantic-puffin)"><path d="M 176 126 L 324 126 L 316 232 C 272 248, 220 248, 180 234 Z" fill="#DCE0E5" filter="url(#lift-atlantic-puffin)"/></g>
-  <g clip-path="url(#bodyclip-atlantic-puffin)"><path d="M 190 242 Q 234 256 278 242" stroke="#1E2228" stroke-width="11" fill="none" stroke-linecap="round"/></g>
-  <g clip-path="url(#bodyclip-atlantic-puffin)"><path d="M 186 126 L 316 126 L 308 190 C 268 202, 224 200, 186 190 Z" fill="#1E2228" filter="url(#lift-atlantic-puffin)"/></g>
-  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#1A1E24" filter="url(#lift-atlantic-puffin)"/>
-  <g filter="url(#lift-atlantic-puffin)"><path d="M 204 184 C 176 184, 146 196, 144 212 C 156 224, 182 226, 204 222 Z" fill="#E04A28"/><path d="M 182 186 C 174 198, 174 212, 182 224 L 192 223 C 185 212, 185 198, 192 185 Z" fill="#F2C424"/></g>
+  <g clip-path="url(#bodyclip-atlantic-puffin)"><path d="M 176.6 125.7 L 323.6 126.4 L 317.6 230.8 C 272.5 246.1 218.5 246.0 179.3 233.7 Z" fill="#DCE0E5" filter="url(#lift-atlantic-puffin)"/></g>
+  <g clip-path="url(#bodyclip-atlantic-puffin)"><path d="M 190.6 243.2 Q 235.0 254.6 278.8 241.7" stroke="#1E2228" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-atlantic-puffin)"><path d="M 187.1 126.5 L 316.3 127.1 L 307.6 190.0 C 266.3 202.8 223.3 201.0 187.8 190.1 Z" fill="#1E2228" filter="url(#lift-atlantic-puffin)"/></g>
+  <path d="M 262.3 235.0 C 311.3 234.6 344.7 281.0 348.2 346.1 C 349.5 369.1 330.9 378.8 304.2 376.6 C 266.0 370.0 240.3 331.0 240.3 282.7 C 240.9 255.0 249.3 235.6 264.8 235.4 Z" fill="#1A1E24" filter="url(#lift-atlantic-puffin)"/>
+  <g filter="url(#lift-atlantic-puffin)"><path d="M 205.7 183.6 C 177.7 184.1 146.4 197.6 144.0 211.9 C 155.3 223.4 182.0 226.3 204.7 223.5 Z" fill="#E04A28"/><path d="M 183.9 187.8 C 172.1 197.1 173.1 210.9 183.3 222.6 L 192.5 221.5 C 186.9 210.7 183.9 199.3 192.1 186.2 Z" fill="#F2C424"/></g>
   <circle cx="224" cy="198" r="11" fill="#D9442E"/>
   <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

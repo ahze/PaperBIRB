@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-henslows-sparrow">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.8 167.7 C 286.8 164.4 313.8 192.5 322.1 224.6 C 359.4 251.5 373.8 292.5 365.0 335.5 C 354.2 377.2 309.4 394.9 260.1 389.5 C 210.9 385.5 191.5 349.5 193.4 296.3 C 195.2 251.9 209.8 171.8 246.9 168.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#CCA096" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#69523D" filter="url(#drop-henslows-sparrow)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8E6E4E" filter="url(#drop-henslows-sparrow)"/>
+  <path d="M 330.1 330.8 L 427.2 403.4 L 403.4 425.8 L 306.8 357.7 Z" fill="#69523D" filter="url(#drop-henslows-sparrow)"/>
+  <path d="M 249.8 167.7 C 286.8 164.4 313.8 192.5 322.1 224.6 C 359.4 251.5 373.8 292.5 365.0 335.5 C 354.2 377.2 309.4 394.9 260.1 389.5 C 210.9 385.5 191.5 349.5 193.4 296.3 C 195.2 251.9 209.8 171.8 246.9 168.0 Z" fill="#8E6E4E" filter="url(#drop-henslows-sparrow)"/>
   <g clip-path="url(#bodyclip-henslows-sparrow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EAE0CC" filter="url(#lift-henslows-sparrow)"/></g>
-  <g clip-path="url(#bodyclip-henslows-sparrow)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#3E3830" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#3E3830" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-henslows-sparrow)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#7B8752" filter="url(#lift-henslows-sparrow)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#9E462C" filter="url(#lift-henslows-sparrow)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#D4B89C" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-henslows-sparrow)"><polygon points="202,226 164,240 202,254" fill="#A8948E"/><polygon points="202,226 164,240 202,240" fill="#D9C6C0" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-henslows-sparrow)"><path d="M 206.9 291.1 L 200.3 345.0 M 224.6 295.6 L 220.1 356.4 M 244.2 296.7 L 243.2 356.1 M 260.2 304.8 L 263.5 350.7" stroke="#3E3830" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#3E3830" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-henslows-sparrow)"><path d="M 170.7 117.7 L 334.8 116.8 L 326.6 255.1 C 280.6 286.8 223.6 290.6 176.0 269.6 Z" fill="#7B8752" filter="url(#lift-henslows-sparrow)"/></g>
+  <path d="M 277.4 240.9 C 322.5 236.2 374.3 272.8 390.1 331.1 C 396.5 354.2 388.8 364.3 366.5 369.8 C 314.9 372.2 266.8 346.4 254.8 305.1 C 245.9 273.0 253.1 244.2 278.0 241.3 Z" fill="#9E462C" filter="url(#lift-henslows-sparrow)"/>
+  <path d="M 284.9 292.3 Q 329.0 285.8 363.2 304.6" stroke="#D4B89C" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-henslows-sparrow)"><polygon points="201.6,226.3 164.5,239.6 202.5,254.4" fill="#A8948E"/><polygon points="202.9,226.7 163.6,239.1 202.4,239.1" fill="#D9C6C0" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

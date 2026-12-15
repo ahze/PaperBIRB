@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-townsends-solitaire">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.0 166.5 C 289.3 167.5 315.3 192.3 324.4 227.8 C 358.9 251.2 374.5 291.6 365.2 335.8 C 354.4 379.4 309.9 393.8 261.7 391.0 C 210.7 384.6 189.7 349.2 193.0 297.8 C 195.0 251.4 209.3 169.6 247.1 168.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3A3E42" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4C535A" filter="url(#drop-townsends-solitaire)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F2EDE4"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#788088" filter="url(#drop-townsends-solitaire)"/>
+  <path d="M 331.2 331.8 L 427.6 402.9 L 404.7 426.4 L 306.4 356.1 Z" fill="#4C535A" filter="url(#drop-townsends-solitaire)"/>
+  <path d="M 405.5 385.4 L 430.0 400.2 L 402.6 427.6 L 383.3 410.7 Z" fill="#F2EDE4"/>
+  <path d="M 247.0 166.5 C 289.3 167.5 315.3 192.3 324.4 227.8 C 358.9 251.2 374.5 291.6 365.2 335.8 C 354.4 379.4 309.9 393.8 261.7 391.0 C 210.7 384.6 189.7 349.2 193.0 297.8 C 195.0 251.4 209.3 169.6 247.1 168.7 Z" fill="#788088" filter="url(#drop-townsends-solitaire)"/>
   <g clip-path="url(#bodyclip-townsends-solitaire)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#8E969E" filter="url(#lift-townsends-solitaire)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#586068" filter="url(#lift-townsends-solitaire)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#D4A366" filter="url(#lift-townsends-solitaire)"/>
-  <g filter="url(#lift-townsends-solitaire)"><polygon points="200,230 158,239 200,247" fill="#2E3338"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 276.9 240.3 C 325.3 237.5 377.6 271.2 393.9 332.1 C 396.5 352.2 386.3 364.6 367.8 366.2 C 315.3 371.6 264.2 344.6 254.8 303.0 C 246.9 274.7 253.4 246.9 277.1 240.4 Z" fill="#586068" filter="url(#lift-townsends-solitaire)"/>
+  <path d="M 271.6 286.1 C 304.7 285.4 339.8 308.3 342.6 343.5 C 329.1 354.8 305.1 357.3 280.4 344.1 C 266.1 330.7 263.6 303.7 271.9 286.5 Z" fill="#D4A366" filter="url(#lift-townsends-solitaire)"/>
+  <g filter="url(#lift-townsends-solitaire)"><polygon points="199.8,230.7 157.2,239.8 199.1,246.3" fill="#2E3338"/><polygon points="200.0,229.5 157.7,238.5 200.6,237.8" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F4F0E8"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

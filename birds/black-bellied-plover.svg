@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-black-bellied-plover">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 239.1 167.3 C 274.3 169.3 297.8 193.6 302.8 226.9 C 345.5 245.3 372.4 272.6 364.7 312.4 C 355.1 349.5 304.3 358.1 248.5 352.8 C 199.5 346.7 178.3 312.2 189.9 271.2 C 197.2 233.6 203.3 167.8 239.5 168.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#383D42" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#78736A" filter="url(#drop-black-bellied-plover)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#CFCAC0" filter="url(#drop-black-bellied-plover)"/>
+  <path d="M 343.0 306.5 L 433.7 342.5 L 413.9 369.0 L 324.7 336.8 Z" fill="#78736A" filter="url(#drop-black-bellied-plover)"/>
+  <path d="M 239.1 167.3 C 274.3 169.3 297.8 193.6 302.8 226.9 C 345.5 245.3 372.4 272.6 364.7 312.4 C 355.1 349.5 304.3 358.1 248.5 352.8 C 199.5 346.7 178.3 312.2 189.9 271.2 C 197.2 233.6 203.3 167.8 239.5 168.5 Z" fill="#CFCAC0" filter="url(#drop-black-bellied-plover)"/>
   <g clip-path="url(#bodyclip-black-bellied-plover)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#1E2126" filter="url(#lift-black-bellied-plover)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-black-bellied-plover)"/>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#8A857C" filter="url(#lift-black-bellied-plover)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-black-bellied-plover)"><polygon points="202,212 156,222 202,230" fill="#22252A"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 217.8 206.4 Q 251.1 191.4 291.3 203.9" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-black-bellied-plover)"/>
+  <path d="M 272.0 242.4 C 322.7 238.5 376.0 258.3 394.1 303.2 C 397.1 320.5 386.9 334.2 356.9 336.1 C 309.9 344.0 265.8 325.0 253.6 293.4 C 249.5 266.1 253.3 242.6 272.5 241.5 Z" fill="#8A857C" filter="url(#lift-black-bellied-plover)"/>
+  <path d="M 283.9 292.7 Q 326.7 284.2 362.9 305.1" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-black-bellied-plover)"><polygon points="201.7,212.7 155.2,221.9 202.4,229.2" fill="#22252A"/><polygon points="201.3,212.6 156.8,221.5 202.7,221.2" fill="#64748B" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

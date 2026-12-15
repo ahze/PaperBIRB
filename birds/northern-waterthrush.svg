@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-waterthrush">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.5 169.9 C 288.3 164.9 314.6 191.1 324.9 227.3 C 359.4 248.1 373.8 292.4 363.2 335.7 C 355.5 377.4 306.4 393.2 261.1 388.5 C 210.4 384.4 188.6 349.2 193.9 295.6 C 196.4 248.8 211.4 169.2 246.7 167.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#B88673" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#443A2F" filter="url(#drop-northern-waterthrush)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#736452" filter="url(#drop-northern-waterthrush)"/>
+  <path d="M 328.9 331.0 L 426.5 401.7 L 403.0 424.9 L 308.6 357.7 Z" fill="#443A2F" filter="url(#drop-northern-waterthrush)"/>
+  <path d="M 248.5 169.9 C 288.3 164.9 314.6 191.1 324.9 227.3 C 359.4 248.1 373.8 292.4 363.2 335.7 C 355.5 377.4 306.4 393.2 261.1 388.5 C 210.4 384.4 188.6 349.2 193.9 295.6 C 196.4 248.8 211.4 169.2 246.7 167.0 Z" fill="#736452" filter="url(#drop-northern-waterthrush)"/>
   <g clip-path="url(#bodyclip-northern-waterthrush)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFE5B8" filter="url(#lift-northern-waterthrush)"/></g>
-  <g clip-path="url(#bodyclip-northern-waterthrush)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#3E3428" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#3E3428" opacity="0.88"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-northern-waterthrush)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#4D4236" filter="url(#lift-northern-waterthrush)"/>
-  <g filter="url(#lift-northern-waterthrush)"><polygon points="200,230 158,239 200,247" fill="#383430"/><polygon points="200,230 158,239 200,238" fill="#78716C" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-northern-waterthrush)"><path d="M 205.0 289.0 L 198.0 342.5 M 223.6 292.6 L 221.0 354.1 M 242.0 296.2 L 243.2 359.6 M 261.2 302.0 L 261.2 350.7" stroke="#3E3428" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#3E3428" opacity="0.88"/></g>
+  <path d="M 218.5 224.2 Q 255.0 208.5 292.3 222.9" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-northern-waterthrush)"/>
+  <path d="M 278.6 243.6 C 325.5 236.4 376.9 273.4 393.0 330.9 C 399.7 353.4 387.4 368.0 364.3 369.2 C 316.0 370.7 264.9 346.1 255.2 304.9 C 247.2 272.3 255.8 244.5 276.2 242.5 Z" fill="#4D4236" filter="url(#lift-northern-waterthrush)"/>
+  <g filter="url(#lift-northern-waterthrush)"><polygon points="200.5,230.6 158.4,239.9 200.7,248.0" fill="#383430"/><polygon points="199.6,229.0 158.1,238.6 199.7,238.3" fill="#78716C" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

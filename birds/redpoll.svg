@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-redpoll">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.6 169.4 C 288.8 167.4 315.5 192.1 324.4 224.8 C 358.4 249.8 375.4 293.0 363.1 335.3 C 353.5 379.7 308.4 393.8 258.4 388.3 C 211.4 387.7 189.7 346.0 192.8 296.4 C 195.5 251.0 208.5 168.5 246.1 166.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#363230" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#594C40" filter="url(#drop-redpoll)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E8D7B" filter="url(#drop-redpoll)"/>
+  <path d="M 329.8 329.2 L 427.9 402.5 L 405.0 427.5 L 306.2 358.1 Z" fill="#594C40" filter="url(#drop-redpoll)"/>
+  <path d="M 249.6 169.4 C 288.8 167.4 315.5 192.1 324.4 224.8 C 358.4 249.8 375.4 293.0 363.1 335.3 C 353.5 379.7 308.4 393.8 258.4 388.3 C 211.4 387.7 189.7 346.0 192.8 296.4 C 195.5 251.0 208.5 168.5 246.1 166.8 Z" fill="#9E8D7B" filter="url(#drop-redpoll)"/>
   <g clip-path="url(#bodyclip-redpoll)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6C8CC" filter="url(#lift-redpoll)"/></g>
-  <g clip-path="url(#bodyclip-redpoll)"><path d="M 192 266 L 266 266 L 228 338 Z" fill="#DC5C6C" filter="url(#lift-redpoll)"/></g>
+  <g clip-path="url(#bodyclip-redpoll)"><path d="M 192.2 267.4 L 267.1 264.9 L 226.4 337.4 Z" fill="#DC5C6C" filter="url(#lift-redpoll)"/></g>
   <g clip-path="url(#bodyclip-redpoll)"><ellipse cx="254" cy="178" rx="22" ry="10" fill="#D93238" filter="url(#lift-redpoll)"/></g>
   <g clip-path="url(#bodyclip-redpoll)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#2A2828" filter="url(#lift-redpoll)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#695A4C" filter="url(#lift-redpoll)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#EDE8DF" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-redpoll)"><polygon points="202,226 164,240 202,254" fill="#E5B832"/><polygon points="202,226 164,240 202,240" fill="#F7DF78" opacity="0.55"/></g>
+  <path d="M 278.0 243.7 C 325.5 235.4 377.1 270.5 392.6 331.4 C 396.2 354.4 386.6 366.3 364.4 369.2 C 316.0 373.9 267.5 344.2 253.0 305.2 C 245.3 274.2 256.0 245.0 279.5 240.3 Z" fill="#695A4C" filter="url(#lift-redpoll)"/>
+  <path d="M 284.3 293.0 Q 328.6 285.2 363.8 306.0" stroke="#EDE8DF" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-redpoll)"><polygon points="202.5,225.6 163.6,239.5 202.5,254.7" fill="#E5B832"/><polygon points="201.7,225.1 163.4,240.2 202.9,240.0" fill="#F7DF78" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

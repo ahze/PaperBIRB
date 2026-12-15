@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-gannet">
-      <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z"/>
+      <path d="M 228.3 135.4 C 263.7 134.1 275.6 160.4 269.1 192.5 C 268.0 221.3 295.4 240.5 335.5 253.7 C 384.8 271.4 403.6 312.6 383.5 351.0 C 365.0 389.3 294.1 394.9 240.9 387.9 C 186.5 374.9 175.9 332.8 197.1 287.3 C 215.1 247.1 227.4 220.9 209.7 196.2 C 193.4 178.3 197.1 133.0 231.8 134.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2E363D" stroke-width="11" stroke-linecap="round"><line x1="254" y1="368" x2="248" y2="420"/><line x1="288" y1="368" x2="290" y2="420"/><line x1="234" y1="420" x2="262" y2="420"/><line x1="276" y1="420" x2="304" y2="420"/></g>
-  <path d="M 366 318 L 444 336 L 430 364 L 352 350 Z" fill="#DDD7CC" filter="url(#drop-northern-gannet)"/>
-  <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z" fill="#F4EFE6" filter="url(#drop-northern-gannet)"/>
-  <g clip-path="url(#bodyclip-northern-gannet)"><path d="M 176 116 L 306 116 L 294 218 C 254 232, 210 232, 178 218 Z" fill="#E8BA54" filter="url(#lift-northern-gannet)"/></g>
-  <path d="M 268 256 C 324 250, 384 274, 408 320 C 414 338, 396 352, 366 356 C 314 364, 260 346, 248 310 C 242 284, 250 258, 268 256 Z" fill="#DFDAD0" filter="url(#lift-northern-gannet)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#1E2126" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-northern-gannet)"><path d="M 200 166 L 114 176 C 106 180, 108 192, 118 190 L 200 188 Z" fill="#7D94A6"/><path d="M 200 166 L 116 176 C 110 178, 110 183, 120 182 L 200 178 Z" fill="#CBD5E1" opacity="0.55"/></g>
+  <path d="M 364.7 317.9 L 442.2 334.9 L 428.8 365.9 L 351.7 351.1 Z" fill="#DDD7CC" filter="url(#drop-northern-gannet)"/>
+  <path d="M 228.3 135.4 C 263.7 134.1 275.6 160.4 269.1 192.5 C 268.0 221.3 295.4 240.5 335.5 253.7 C 384.8 271.4 403.6 312.6 383.5 351.0 C 365.0 389.3 294.1 394.9 240.9 387.9 C 186.5 374.9 175.9 332.8 197.1 287.3 C 215.1 247.1 227.4 220.9 209.7 196.2 C 193.4 178.3 197.1 133.0 231.8 134.4 Z" fill="#F4EFE6" filter="url(#drop-northern-gannet)"/>
+  <g clip-path="url(#bodyclip-northern-gannet)"><path d="M 176.7 115.3 L 305.4 115.1 L 295.7 217.6 C 255.4 232.5 211.9 231.9 177.8 217.4 Z" fill="#E8BA54" filter="url(#lift-northern-gannet)"/></g>
+  <path d="M 267.7 256.3 C 322.8 251.9 385.1 275.0 407.9 321.1 C 415.5 339.7 395.5 350.7 367.7 354.9 C 314.2 363.6 258.0 345.5 249.2 311.6 C 242.1 282.1 248.7 258.4 268.6 254.8 Z" fill="#DFDAD0" filter="url(#lift-northern-gannet)"/>
+  <path d="M 283.2 294.9 Q 327.8 287.1 363.7 303.2" stroke="#1E2126" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-northern-gannet)"><path d="M 199.5 167.5 L 112.0 176.1 C 107.2 181.7 108.8 192.3 116.2 191.3 L 199.9 188.0 Z" fill="#7D94A6"/><path d="M 200.1 164.4 L 115.2 174.8 C 108.1 179.5 111.3 183.2 119.2 181.7 L 201.9 178.2 Z" fill="#CBD5E1" opacity="0.55"/></g>
   <circle cx="216" cy="174" r="7.5" fill="#141414"/><circle cx="213.5" cy="171.5" r="2.6" fill="#FAF7F0"/>
 </svg>

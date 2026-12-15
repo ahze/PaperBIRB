@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-long-tailed-jaeger">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 232.8 158.5 C 269.8 161.7 285.1 184.9 288.2 221.6 C 334.9 245.0 381.5 274.7 375.8 319.8 C 369.0 359.9 308.6 374.0 244.7 363.7 C 193.2 357.3 174.8 319.2 186.2 273.9 C 198.2 236.1 198.0 158.9 230.0 162.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#788896" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#3D434A" filter="url(#drop-long-tailed-jaeger)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#A8B2BC" filter="url(#drop-long-tailed-jaeger)"/>
+  <path d="M 351.0 315.3 L 454.8 347.4 L 442.7 375.5 L 336.4 346.0 Z" fill="#3D434A" filter="url(#drop-long-tailed-jaeger)"/>
+  <path d="M 232.8 158.5 C 269.8 161.7 285.1 184.9 288.2 221.6 C 334.9 245.0 381.5 274.7 375.8 319.8 C 369.0 359.9 308.6 374.0 244.7 363.7 C 193.2 357.3 174.8 319.2 186.2 273.9 C 198.2 236.1 198.0 158.9 230.0 162.0 Z" fill="#A8B2BC" filter="url(#drop-long-tailed-jaeger)"/>
   <g clip-path="url(#bodyclip-long-tailed-jaeger)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-long-tailed-jaeger)"/></g>
-  <g clip-path="url(#bodyclip-long-tailed-jaeger)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-long-tailed-jaeger)"/></g>
+  <g clip-path="url(#bodyclip-long-tailed-jaeger)"><path d="M 174.6 116.3 L 331.5 117.6 L 320.8 224.2 C 281.7 240.6 224.8 239.7 174.6 227.9 Z" fill="#1E2126" filter="url(#lift-long-tailed-jaeger)"/></g>
   <g clip-path="url(#bodyclip-long-tailed-jaeger)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#F2E4A8" filter="url(#lift-long-tailed-jaeger)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#5A626B" filter="url(#lift-long-tailed-jaeger)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#24282E" opacity="0.95"/>
-  <g filter="url(#lift-long-tailed-jaeger)"><polygon points="198,198 138,210 198,218" fill="#22252A"/><polygon points="198,198 138,210 198,208" fill="#5A6470" opacity="0.55"/></g>
+  <path d="M 264.5 244.4 C 326.0 238.1 391.5 263.7 423.3 321.7 C 429.1 336.0 413.3 351.5 376.4 349.6 C 321.1 349.7 263.0 326.6 250.4 291.9 C 241.7 266.4 246.0 246.7 265.7 243.7 Z" fill="#5A626B" filter="url(#lift-long-tailed-jaeger)"/>
+  <path d="M 376.0 290.6 C 403.4 303.0 419.0 313.4 424.3 324.9 C 428.7 336.9 412.4 350.3 381.8 349.5 C 377.7 331.0 378.0 307.8 379.8 288.3 Z" fill="#24282E" opacity="0.95"/>
+  <g filter="url(#lift-long-tailed-jaeger)"><polygon points="197.2,198.4 137.8,210.4 197.2,217.1" fill="#22252A"/><polygon points="198.1,197.2 137.6,210.5 198.3,207.4" fill="#5A6470" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

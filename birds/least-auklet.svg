@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-least-auklet">
-      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+      <path d="M 246.4 146.8 C 284.3 148.0 307.1 177.4 317.6 217.4 C 345.0 262.1 353.8 329.6 334.0 372.1 C 318.2 403.1 264.9 408.6 222.4 393.7 C 189.1 380.0 185.1 326.5 195.6 270.9 C 202.6 224.0 208.1 144.4 247.1 144.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#4A5259" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
-  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#22272E" filter="url(#drop-least-auklet)"/>
-  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#343B44" filter="url(#drop-least-auklet)"/>
+  <path d="M 324.5 351.1 L 379.2 379.2 L 363.2 401.0 L 309.2 378.4 Z" fill="#22272E" filter="url(#drop-least-auklet)"/>
+  <path d="M 246.4 146.8 C 284.3 148.0 307.1 177.4 317.6 217.4 C 345.0 262.1 353.8 329.6 334.0 372.1 C 318.2 403.1 264.9 408.6 222.4 393.7 C 189.1 380.0 185.1 326.5 195.6 270.9 C 202.6 224.0 208.1 144.4 247.1 144.4 Z" fill="#343B44" filter="url(#drop-least-auklet)"/>
   <g clip-path="url(#bodyclip-least-auklet)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-least-auklet)"/></g>
-  <path d="M 214 190 Q 250 174 288 188" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-least-auklet)"/>
+  <path d="M 215.7 189.9 Q 251.7 172.3 286.7 187.7" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-least-auklet)"/>
   <g clip-path="url(#bodyclip-least-auklet)" fill="#383F47" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#1E2329" filter="url(#lift-least-auklet)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <path d="M 263.5 234.5 C 311.8 236.8 344.3 282.6 348.3 347.5 C 346.5 370.2 333.3 380.3 304.8 377.4 C 266.6 370.5 238.8 332.6 240.8 283.4 C 241.9 253.5 248.1 237.8 263.4 236.9 Z" fill="#1E2329" filter="url(#lift-least-auklet)"/>
+  <path d="M 285.8 292.6 Q 327.7 286.8 364.2 305.1" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
   <g fill="#383F47" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-least-auklet)"><polygon points="202,190 150,204 202,216" fill="#B83B2E"/><polygon points="202,190 150,204 202,203" fill="#22252A" opacity="0.55"/></g>
+  <g filter="url(#lift-least-auklet)"><polygon points="201.2,190.1 150.0,203.6 202.9,216.4" fill="#B83B2E"/><polygon points="202.8,190.6 149.0,204.8 201.1,202.8" fill="#22252A" opacity="0.55"/></g>
   <circle cx="224" cy="198" r="7.5" fill="#F2EFE6"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

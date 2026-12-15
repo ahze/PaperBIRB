@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-lesser-goldfinch">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.6 168.3 C 287.8 165.5 314.0 191.7 325.4 225.9 C 356.6 248.0 374.0 291.4 365.7 337.4 C 355.8 379.9 306.3 396.0 258.4 389.8 C 212.0 385.0 191.3 349.3 193.7 294.5 C 196.2 251.1 209.5 170.5 249.2 169.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3A3D40" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#24282C" filter="url(#drop-lesser-goldfinch)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F2EDE4"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#3D4E34" filter="url(#drop-lesser-goldfinch)"/>
+  <path d="M 329.4 331.0 L 426.8 401.0 L 405.1 425.9 L 306.7 356.8 Z" fill="#24282C" filter="url(#drop-lesser-goldfinch)"/>
+  <path d="M 402.1 382.0 L 429.8 401.3 L 403.0 426.5 L 380.2 408.1 Z" fill="#F2EDE4"/>
+  <path d="M 249.6 168.3 C 287.8 165.5 314.0 191.7 325.4 225.9 C 356.6 248.0 374.0 291.4 365.7 337.4 C 355.8 379.9 306.3 396.0 258.4 389.8 C 212.0 385.0 191.3 349.3 193.7 294.5 C 196.2 251.1 209.5 170.5 249.2 169.3 Z" fill="#3D4E34" filter="url(#drop-lesser-goldfinch)"/>
   <g clip-path="url(#bodyclip-lesser-goldfinch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2C924" filter="url(#lift-lesser-goldfinch)"/></g>
-  <g clip-path="url(#bodyclip-lesser-goldfinch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#24282C" filter="url(#lift-lesser-goldfinch)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#24282C" filter="url(#lift-lesser-goldfinch)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F2EDE4" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-lesser-goldfinch)"><polygon points="202,226 164,240 202,254" fill="#8C9298"/><polygon points="202,226 164,240 202,240" fill="#C4CAD0" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-lesser-goldfinch)"><path d="M 175.8 114.1 L 329.2 118.0 L 320.6 226.2 C 279.7 242.9 226.0 240.5 177.7 224.5 Z" fill="#24282C" filter="url(#lift-lesser-goldfinch)"/></g>
+  <path d="M 279.9 241.2 C 324.1 234.4 377.2 270.4 391.8 331.2 C 398.2 353.0 387.4 364.9 366.0 367.3 C 315.7 372.6 264.5 347.1 255.7 304.1 C 247.5 274.7 253.1 246.7 276.3 241.6 Z" fill="#24282C" filter="url(#lift-lesser-goldfinch)"/>
+  <path d="M 285.5 293.1 Q 327.6 286.1 365.6 305.9" stroke="#F2EDE4" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-lesser-goldfinch)"><polygon points="201.5,226.9 164.3,240.6 202.5,254.0" fill="#8C9298"/><polygon points="202.1,226.3 164.7,240.2 201.1,239.3" fill="#C4CAD0" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,21 +7,21 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-townsends-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.1 166.9 C 289.8 164.8 312.1 190.0 324.6 225.6 C 356.4 248.6 374.2 292.6 365.8 335.2 C 354.2 378.4 307.2 392.4 260.0 388.2 C 211.0 384.6 189.8 348.3 193.9 296.9 C 196.3 251.9 209.3 170.1 247.4 166.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3A3D40" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3E4D24" filter="url(#drop-townsends-warbler)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F2EDE4"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#647B3A" filter="url(#drop-townsends-warbler)"/>
+  <path d="M 329.2 331.4 L 428.0 401.9 L 403.4 427.7 L 309.4 357.9 Z" fill="#3E4D24" filter="url(#drop-townsends-warbler)"/>
+  <path d="M 404.7 382.0 L 427.3 401.8 L 403.9 424.9 L 380.4 410.1 Z" fill="#F2EDE4"/>
+  <path d="M 247.1 166.9 C 289.8 164.8 312.1 190.0 324.6 225.6 C 356.4 248.6 374.2 292.6 365.8 335.2 C 354.2 378.4 307.2 392.4 260.0 388.2 C 211.0 384.6 189.8 348.3 193.9 296.9 C 196.3 251.9 209.3 170.1 247.4 166.4 Z" fill="#647B3A" filter="url(#drop-townsends-warbler)"/>
   <g clip-path="url(#bodyclip-townsends-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2C924" filter="url(#lift-townsends-warbler)"/></g>
-  <g clip-path="url(#bodyclip-townsends-warbler)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#262A30" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#262A30" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-townsends-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#24282E" filter="url(#lift-townsends-warbler)"/></g>
+  <g clip-path="url(#bodyclip-townsends-warbler)"><path d="M 206.2 290.4 L 199.2 342.1 M 222.3 294.4 L 218.0 354.4 M 245.6 296.7 L 240.5 358.3 M 263.4 304.6 L 260.7 353.3" stroke="#262A30" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#262A30" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-townsends-warbler)"><path d="M 176.2 114.5 L 330.7 114.8 L 319.3 224.5 C 278.3 240.9 223.5 241.7 175.8 226.7 Z" fill="#24282E" filter="url(#lift-townsends-warbler)"/></g>
   <g clip-path="url(#bodyclip-townsends-warbler)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#24282E" filter="url(#lift-townsends-warbler)"/></g>
   <g clip-path="url(#bodyclip-townsends-warbler)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#24282E" filter="url(#lift-townsends-warbler)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#495A2B" filter="url(#lift-townsends-warbler)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F2EDE4" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-townsends-warbler)"><polygon points="200,230 158,239 200,247" fill="#262A30"/><polygon points="200,230 158,239 200,238" fill="#5E6873" opacity="0.55"/></g>
+  <path d="M 279.9 242.6 C 322.2 235.8 377.7 272.6 393.2 333.8 C 397.2 354.3 386.4 365.9 365.5 369.7 C 316.5 371.3 266.7 345.8 254.3 303.0 C 245.3 274.8 252.8 244.6 277.1 243.8 Z" fill="#495A2B" filter="url(#lift-townsends-warbler)"/>
+  <path d="M 283.4 292.1 Q 329.4 284.6 365.7 305.8" stroke="#F2EDE4" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-townsends-warbler)"><polygon points="199.7,229.9 157.2,238.8 200.4,246.4" fill="#262A30"/><polygon points="199.1,230.6 157.3,238.4 200.9,238.0" fill="#5E6873" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F2C924"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

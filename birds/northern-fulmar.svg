@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-fulmar">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 230.0 158.1 C 268.6 161.8 285.8 185.9 288.3 222.3 C 335.3 242.6 380.9 277.5 376.8 319.4 C 370.0 359.8 307.2 371.3 246.4 365.5 C 193.8 355.8 174.3 316.2 189.3 273.0 C 198.9 235.9 197.3 159.6 231.5 159.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#94A3B8" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#B8C4CF" filter="url(#drop-northern-fulmar)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-northern-fulmar)"/>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#8D9BA8" filter="url(#lift-northern-fulmar)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#DCE4EC" opacity="0.95"/>
-  <g filter="url(#lift-northern-fulmar)"><polygon points="198,198 138,210 198,218" fill="#E5B84B"/><polygon points="198,198 138,210 198,208" fill="#948C78" opacity="0.55"/></g>
+  <path d="M 353.0 315.1 L 454.7 348.6 L 443.1 373.3 L 335.1 344.9 Z" fill="#B8C4CF" filter="url(#drop-northern-fulmar)"/>
+  <path d="M 230.0 158.1 C 268.6 161.8 285.8 185.9 288.3 222.3 C 335.3 242.6 380.9 277.5 376.8 319.4 C 370.0 359.8 307.2 371.3 246.4 365.5 C 193.8 355.8 174.3 316.2 189.3 273.0 C 198.9 235.9 197.3 159.6 231.5 159.8 Z" fill="#F4EFE6" filter="url(#drop-northern-fulmar)"/>
+  <path d="M 267.8 243.9 C 322.7 236.8 391.0 262.5 425.4 321.4 C 430.5 338.6 413.5 349.2 374.2 350.8 C 319.8 350.3 265.5 324.7 251.6 293.1 C 240.8 267.2 247.7 244.3 265.7 245.5 Z" fill="#8D9BA8" filter="url(#lift-northern-fulmar)"/>
+  <path d="M 378.3 289.7 C 402.2 303.6 417.7 315.9 422.2 322.0 C 429.4 338.8 412.4 348.5 381.0 348.3 C 377.8 328.7 377.7 306.2 376.7 292.0 Z" fill="#DCE4EC" opacity="0.95"/>
+  <g filter="url(#lift-northern-fulmar)"><polygon points="198.0,197.4 138.1,210.5 197.1,218.9" fill="#E5B84B"/><polygon points="197.2,197.7 138.2,210.4 198.4,208.7" fill="#948C78" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="11" fill="#4A5259"/>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-sabines-gull">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 230.6 160.7 C 268.0 161.6 287.7 186.2 288.4 223.8 C 336.6 242.9 382.7 274.3 377.0 317.9 C 369.0 356.3 309.5 373.8 246.8 363.7 C 190.3 356.4 173.3 319.7 188.7 273.3 C 199.1 234.1 195.4 161.8 233.2 161.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#383D42" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 474 342 L 412 352 L 462 384 L 336 346 Z" fill="#F4EFE6" filter="url(#drop-sabines-gull)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-sabines-gull)"/>
-  <g clip-path="url(#bodyclip-sabines-gull)"><path d="M 168 136 L 306 136 L 296 226 C 256 240, 212 240, 174 226 Z" fill="#5A6570" filter="url(#lift-sabines-gull)"/></g>
-  <g clip-path="url(#bodyclip-sabines-gull)"><path d="M 190 242 Q 234 256 278 242" stroke="#22252A" stroke-width="11" fill="none" stroke-linecap="round"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#8C98A6" filter="url(#lift-sabines-gull)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#22252A" opacity="0.95"/>
-  <g filter="url(#lift-sabines-gull)"><polygon points="198,198 138,210 198,218" fill="#22252A"/><polygon points="198,198 138,210 198,208" fill="#F2C424" opacity="0.55"/></g>
+  <path d="M 351.2 318.0 L 472.9 340.4 L 411.7 352.9 L 463.0 385.6 L 335.7 345.0 Z" fill="#F4EFE6" filter="url(#drop-sabines-gull)"/>
+  <path d="M 230.6 160.7 C 268.0 161.6 287.7 186.2 288.4 223.8 C 336.6 242.9 382.7 274.3 377.0 317.9 C 369.0 356.3 309.5 373.8 246.8 363.7 C 190.3 356.4 173.3 319.7 188.7 273.3 C 199.1 234.1 195.4 161.8 233.2 161.5 Z" fill="#F4EFE6" filter="url(#drop-sabines-gull)"/>
+  <g clip-path="url(#bodyclip-sabines-gull)"><path d="M 166.2 135.8 L 307.0 137.8 L 296.4 225.3 C 254.0 241.9 210.8 239.5 175.7 225.6 Z" fill="#5A6570" filter="url(#lift-sabines-gull)"/></g>
+  <g clip-path="url(#bodyclip-sabines-gull)"><path d="M 191.5 243.8 Q 234.3 256.0 276.1 243.2" stroke="#22252A" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <path d="M 265.3 243.5 C 323.2 238.8 389.0 263.9 424.1 320.0 C 430.1 337.0 410.9 350.8 375.3 350.2 C 321.0 350.8 265.4 326.9 251.6 293.3 C 242.0 269.9 247.1 246.9 265.2 242.2 Z" fill="#8C98A6" filter="url(#lift-sabines-gull)"/>
+  <path d="M 379.8 288.2 C 400.2 303.3 418.6 315.2 425.3 322.0 C 428.8 336.6 411.4 350.0 381.4 351.9 C 379.4 331.7 376.2 307.8 376.1 289.6 Z" fill="#22252A" opacity="0.95"/>
+  <g filter="url(#lift-sabines-gull)"><polygon points="197.3,198.4 137.9,210.6 197.1,217.9" fill="#22252A"/><polygon points="197.9,198.7 137.1,209.2 197.8,208.8" fill="#F2C424" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

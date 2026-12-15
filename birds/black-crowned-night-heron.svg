@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-black-crowned-night-heron">
-      <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z"/>
+      <path d="M 234.3 127.2 C 266.0 127.5 277.7 152.6 273.4 176.3 C 265.5 205.3 287.1 222.4 319.8 244.0 C 365.7 268.9 383.7 304.3 361.5 337.0 C 339.8 364.4 284.9 365.2 242.3 348.1 C 204.1 332.5 204.2 294.3 224.7 259.1 C 245.4 227.2 240.1 203.6 216.3 187.9 C 199.4 174.3 198.1 128.0 235.9 128.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D9B84E" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
-  <path d="M 346 286 L 414 328 L 390 350 L 324 316 Z" fill="#788491" filter="url(#drop-black-crowned-night-heron)"/>
-  <path d="M 244 132 C 282 124, 324 134, 358 156 C 322 152, 286 154, 256 158 Z" fill="#F4EFE6" filter="url(#drop-black-crowned-night-heron)"/>
-  <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z" fill="#D6DCE0" filter="url(#drop-black-crowned-night-heron)"/>
+  <path d="M 346.7 287.3 L 412.6 329.8 L 388.3 351.1 L 325.8 316.7 Z" fill="#788491" filter="url(#drop-black-crowned-night-heron)"/>
+  <path d="M 244.4 133.7 C 280.8 125.5 324.1 133.8 359.4 155.7 C 323.1 150.5 285.7 153.6 257.7 156.5 Z" fill="#F4EFE6" filter="url(#drop-black-crowned-night-heron)"/>
+  <path d="M 234.3 127.2 C 266.0 127.5 277.7 152.6 273.4 176.3 C 265.5 205.3 287.1 222.4 319.8 244.0 C 365.7 268.9 383.7 304.3 361.5 337.0 C 339.8 364.4 284.9 365.2 242.3 348.1 C 204.1 332.5 204.2 294.3 224.7 259.1 C 245.4 227.2 240.1 203.6 216.3 187.9 C 199.4 174.3 198.1 128.0 235.9 128.2 Z" fill="#D6DCE0" filter="url(#drop-black-crowned-night-heron)"/>
   <g clip-path="url(#bodyclip-black-crowned-night-heron)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-black-crowned-night-heron)"/></g>
-  <g clip-path="url(#bodyclip-black-crowned-night-heron)"><path d="M 186 116 L 296 116 L 288 158 C 254 166, 214 164, 186 154 Z" fill="#1E242B" filter="url(#lift-black-crowned-night-heron)"/></g>
-  <path d="M 278 246 C 326 244, 376 266, 392 308 C 396 324, 380 338, 354 342 C 308 348, 266 328, 258 294 C 254 270, 262 248, 278 246 Z" fill="#8A96A3" filter="url(#lift-black-crowned-night-heron)"/>
-  <g filter="url(#lift-black-crowned-night-heron)"><polygon points="206,158 108,172 206,180" fill="#22262B"/><polygon points="206,158 108,172 206,169" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-black-crowned-night-heron)"><path d="M 187.9 116.7 L 297.9 117.7 L 288.6 156.3 C 253.5 167.3 215.3 165.2 184.3 153.3 Z" fill="#1E242B" filter="url(#lift-black-crowned-night-heron)"/></g>
+  <path d="M 279.2 246.1 C 324.0 243.1 376.5 266.6 391.2 306.6 C 394.7 323.0 378.0 339.4 352.2 342.7 C 306.7 346.4 264.0 329.4 256.3 292.3 C 253.9 271.9 260.9 249.3 279.0 245.2 Z" fill="#8A96A3" filter="url(#lift-black-crowned-night-heron)"/>
+  <g filter="url(#lift-black-crowned-night-heron)"><polygon points="206.3,157.2 108.3,172.5 205.7,180.1" fill="#22262B"/><polygon points="206.4,158.8 107.3,172.7 206.5,168.9" fill="#64748B" opacity="0.55"/></g>
   <circle cx="222" cy="166" r="7.5" fill="#D9382E"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -5,8 +5,8 @@
     </filter>
   </defs>
   <g transform="translate(116 376)" filter="url(#prop-book)">
-    <path d="M 0 12 Q 16 4 30 12 L 30 34 Q 16 26 0 34 Z" fill="#F4EFE6"/>
-    <path d="M 30 12 Q 44 4 60 12 L 60 34 Q 44 26 30 34 Z" fill="#EAE2D3"/>
-    <path d="M -3 14 L 30 36 L 63 14 L 63 38 L 30 40 L -3 38 Z" fill="#2E6F4E" opacity="0.9"/>
+    <path d="M 2.0 13.4 Q 17.8 2.3 30.1 10.2 L 31.8 33.1 Q 13.9 23.9 -2.0 34.3 Z" fill="#F4EFE6"/>
+    <path d="M 28.8 14.1 Q 43.5 2.4 59.4 10.0 L 61.2 34.3 Q 45.2 27.1 31.3 35.4 Z" fill="#EAE2D3"/>
+    <path d="M -2.6 12.9 L 32.2 33.9 L 62.9 12.0 L 61.1 35.9 L 29.7 38.7 L -2.9 40.2 Z" fill="#2E6F4E" opacity="0.9"/>
   </g>
 </svg>

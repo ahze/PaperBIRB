@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-osprey">
-      <path d="M 242 140 C 284 140, 308 168, 316 206 C 350 242, 366 296, 354 344 C 340 386, 294 400, 248 390 C 202 380, 184 338, 190 282 C 194 234, 202 140, 242 140 Z"/>
+      <path d="M 240.7 140.0 C 286.0 140.9 306.8 169.2 317.1 205.6 C 349.4 241.9 364.1 297.1 355.6 343.3 C 339.7 384.4 294.4 399.3 246.3 389.0 C 203.0 381.9 185.1 338.0 190.7 283.7 C 193.4 232.9 200.8 138.4 240.1 140.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#94A3B8" stroke-width="12" stroke-linecap="round"><line x1="248" y1="362" x2="242" y2="418"/><line x1="286" y1="362" x2="286" y2="418"/></g>
-  <path d="M 318 338 L 414 434 L 366 446 L 286 364 Z" fill="#382E28" filter="url(#drop-osprey)"/>
-  <path d="M 392 412 L 414 434 L 366 446 L 348 424 Z" fill="#EFE8DC"/>
-  <path d="M 242 140 C 284 140, 308 168, 316 206 C 350 242, 366 296, 354 344 C 340 386, 294 400, 248 390 C 202 380, 184 338, 190 282 C 194 234, 202 140, 242 140 Z" fill="#4E4138" filter="url(#drop-osprey)"/>
+  <path d="M 319.2 338.8 L 413.2 433.5 L 364.0 446.2 L 286.1 364.9 Z" fill="#382E28" filter="url(#drop-osprey)"/>
+  <path d="M 392.6 411.2 L 414.2 433.5 L 367.9 445.3 L 349.1 423.8 Z" fill="#EFE8DC"/>
+  <path d="M 240.7 140.0 C 286.0 140.9 306.8 169.2 317.1 205.6 C 349.4 241.9 364.1 297.1 355.6 343.3 C 339.7 384.4 294.4 399.3 246.3 389.0 C 203.0 381.9 185.1 338.0 190.7 283.7 C 193.4 232.9 200.8 138.4 240.1 140.3 Z" fill="#4E4138" filter="url(#drop-osprey)"/>
   <g clip-path="url(#bodyclip-osprey)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-osprey)"/></g>
-  <g clip-path="url(#bodyclip-osprey)"><path d="M 170 116 L 340 116 L 330 240 C 282 262, 224 264, 172 246 Z" fill="#F4EFE6" filter="url(#lift-osprey)"/></g>
-  <g clip-path="url(#bodyclip-osprey)"><path d="M 192 194 Q 234 182 276 198 L 270 216 Q 230 206 190 218 Z" fill="#1A1918" filter="url(#lift-osprey)"/><path d="M 198 192 Q 236 180 274 194" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
-  <path d="M 268 228 C 318 228, 362 276, 372 346 C 374 368, 358 378, 332 374 C 288 368, 254 328, 250 278 C 248 250, 254 228, 268 228 Z" fill="#2E2620" filter="url(#lift-osprey)"/>
-  <g filter="url(#lift-osprey)"><path d="M 204 196 C 176 194, 154 206, 150 230 C 166 220, 184 222, 204 222 Z" fill="#22252A"/><path d="M 204 196 C 180 194, 162 204, 154 218 C 172 212, 188 212, 204 210 Z" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-osprey)"><path d="M 169.7 117.0 L 341.4 115.4 L 330.7 241.0 C 283.6 262.0 222.3 264.8 172.9 244.7 Z" fill="#F4EFE6" filter="url(#lift-osprey)"/></g>
+  <g clip-path="url(#bodyclip-osprey)"><path d="M 193.5 194.4 Q 235.4 181.3 276.9 196.8 L 271.6 216.6 Q 230.4 205.5 191.3 216.2 Z" fill="#1A1918" filter="url(#lift-osprey)"/><path d="M 196.9 192.1 Q 236.4 179.8 275.7 194.1" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 268.5 227.2 C 319.8 226.0 363.9 275.8 372.8 347.4 C 372.1 368.1 358.6 376.5 332.1 374.8 C 288.7 368.1 252.7 328.1 250.8 279.7 C 247.7 250.0 252.6 227.9 269.8 226.6 Z" fill="#2E2620" filter="url(#lift-osprey)"/>
+  <g filter="url(#lift-osprey)"><path d="M 204.5 197.2 C 177.3 195.1 155.4 205.6 148.3 231.6 C 164.6 221.4 185.7 222.0 202.3 224.0 Z" fill="#22252A"/><path d="M 202.5 194.4 C 181.8 195.7 161.5 205.6 154.3 217.9 C 172.0 211.8 189.3 211.3 202.2 209.5 Z" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="202" r="11" fill="#F2C438"/>
   <circle cx="228" cy="202" r="7.5" fill="#141414"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FAF7F0"/>
 </svg>

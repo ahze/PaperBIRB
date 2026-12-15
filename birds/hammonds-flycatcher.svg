@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-hammonds-flycatcher">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 250.0 166.1 C 288.2 164.3 314.1 193.5 322.8 225.7 C 358.1 250.9 374.7 293.1 362.5 336.3 C 354.3 378.6 309.3 392.2 259.0 390.2 C 209.3 384.6 191.0 349.6 193.1 294.8 C 196.2 249.0 209.3 171.0 249.7 170.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3A3D40" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#424840" filter="url(#drop-hammonds-flycatcher)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#6C7568" filter="url(#drop-hammonds-flycatcher)"/>
+  <path d="M 329.5 330.3 L 428.7 403.1 L 404.1 426.7 L 309.0 357.0 Z" fill="#424840" filter="url(#drop-hammonds-flycatcher)"/>
+  <path d="M 250.0 166.1 C 288.2 164.3 314.1 193.5 322.8 225.7 C 358.1 250.9 374.7 293.1 362.5 336.3 C 354.3 378.6 309.3 392.2 259.0 390.2 C 209.3 384.6 191.0 349.6 193.1 294.8 C 196.2 249.0 209.3 171.0 249.7 170.0 Z" fill="#6C7568" filter="url(#drop-hammonds-flycatcher)"/>
   <g clip-path="url(#bodyclip-hammonds-flycatcher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8E6C5" filter="url(#lift-hammonds-flycatcher)"/></g>
   <g clip-path="url(#bodyclip-hammonds-flycatcher)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#8C948A" filter="url(#lift-hammonds-flycatcher)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#495047" filter="url(#lift-hammonds-flycatcher)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#ECE8DA" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-hammonds-flycatcher)"><polygon points="200,230 158,239 200,247" fill="#2F3338"/><polygon points="200,230 158,239 200,238" fill="#A88E72" opacity="0.55"/></g>
+  <path d="M 277.9 240.4 C 322.9 237.6 377.6 271.3 393.8 330.1 C 398.6 355.4 389.9 366.7 365.6 368.9 C 315.9 373.7 265.3 345.1 252.8 303.0 C 247.1 274.9 253.9 246.0 278.6 243.0 Z" fill="#495047" filter="url(#lift-hammonds-flycatcher)"/>
+  <path d="M 284.1 293.8 Q 328.9 285.2 365.9 305.2" stroke="#ECE8DA" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-hammonds-flycatcher)"><polygon points="200.7,229.4 158.8,239.1 199.6,246.7" fill="#2F3338"/><polygon points="200.0,229.8 158.3,238.9 200.6,239.0" fill="#A88E72" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F4EFE6"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

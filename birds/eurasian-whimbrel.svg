@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-eurasian-whimbrel">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 238.2 167.7 C 274.8 167.7 299.4 190.8 302.0 227.9 C 342.7 245.9 373.1 274.3 367.7 312.1 C 354.2 347.4 303.5 359.3 248.5 353.2 C 199.4 346.7 181.4 313.1 191.9 270.8 C 197.1 235.6 202.6 166.4 241.4 167.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#5C6B78" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#5E4F40" filter="url(#drop-eurasian-whimbrel)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#967F68" filter="url(#drop-eurasian-whimbrel)"/>
+  <path d="M 341.7 308.6 L 432.7 342.3 L 416.0 368.9 L 323.9 335.2 Z" fill="#5E4F40" filter="url(#drop-eurasian-whimbrel)"/>
+  <path d="M 238.2 167.7 C 274.8 167.7 299.4 190.8 302.0 227.9 C 342.7 245.9 373.1 274.3 367.7 312.1 C 354.2 347.4 303.5 359.3 248.5 353.2 C 199.4 346.7 181.4 313.1 191.9 270.8 C 197.1 235.6 202.6 166.4 241.4 167.4 Z" fill="#967F68" filter="url(#drop-eurasian-whimbrel)"/>
   <g clip-path="url(#bodyclip-eurasian-whimbrel)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8DFD1" filter="url(#lift-eurasian-whimbrel)"/></g>
-  <g clip-path="url(#bodyclip-eurasian-whimbrel)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#544335" filter="url(#lift-eurasian-whimbrel)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-eurasian-whimbrel)"/>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#695847" filter="url(#lift-eurasian-whimbrel)"/>
-  <g filter="url(#lift-eurasian-whimbrel)"><polygon points="202,212 156,222 202,230" fill="#4A3F38"/><polygon points="202,212 156,222 202,221" fill="#9E8473" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-eurasian-whimbrel)"><path d="M 174.3 115.8 L 329.6 117.1 L 320.7 224.9 C 278.9 243.7 223.4 239.2 174.1 226.0 Z" fill="#544335" filter="url(#lift-eurasian-whimbrel)"/></g>
+  <path d="M 217.5 205.9 Q 250.7 189.7 289.3 202.5" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-eurasian-whimbrel)"/>
+  <path d="M 272.3 240.7 C 323.4 236.6 375.3 261.6 394.0 302.8 C 397.6 320.8 386.5 335.2 358.2 338.6 C 308.4 344.7 263.1 322.1 253.4 290.5 C 246.3 267.1 252.3 243.9 270.2 241.8 Z" fill="#695847" filter="url(#lift-eurasian-whimbrel)"/>
+  <g filter="url(#lift-eurasian-whimbrel)"><polygon points="202.4,211.2 157.0,221.7 202.6,229.7" fill="#4A3F38"/><polygon points="202.4,211.0 156.9,221.9 201.7,220.9" fill="#9E8473" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

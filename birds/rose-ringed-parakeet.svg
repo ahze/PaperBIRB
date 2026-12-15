@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-rose-ringed-parakeet">
-      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+      <path d="M 232.8 177.1 C 263.1 174.5 279.6 200.5 289.7 225.9 C 335.0 243.4 374.1 286.9 370.5 331.0 C 365.3 377.2 312.1 396.4 256.8 392.7 C 200.1 387.8 177.5 352.8 186.7 301.7 C 196.9 264.4 203.9 177.5 232.5 176.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#3E7A5C" filter="url(#drop-rose-ringed-parakeet)"/>
-  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#68B54A" filter="url(#drop-rose-ringed-parakeet)"/>
-  <g clip-path="url(#bodyclip-rose-ringed-parakeet)"><path d="M 190 268 Q 234 282 278 268" stroke="#D94B6A" stroke-width="11" fill="none" stroke-linecap="round"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#4A8C32" filter="url(#lift-rose-ringed-parakeet)"/>
-  <g filter="url(#lift-rose-ringed-parakeet)"><polygon points="202,226 164,240 202,254" fill="#D93228"/><polygon points="202,226 164,240 202,240" fill="#F47264" opacity="0.55"/></g>
+  <path d="M 334.9 329.4 L 470.0 414.7 L 448.4 437.8 L 314.0 356.9 Z" fill="#3E7A5C" filter="url(#drop-rose-ringed-parakeet)"/>
+  <path d="M 232.8 177.1 C 263.1 174.5 279.6 200.5 289.7 225.9 C 335.0 243.4 374.1 286.9 370.5 331.0 C 365.3 377.2 312.1 396.4 256.8 392.7 C 200.1 387.8 177.5 352.8 186.7 301.7 C 196.9 264.4 203.9 177.5 232.5 176.0 Z" fill="#68B54A" filter="url(#drop-rose-ringed-parakeet)"/>
+  <g clip-path="url(#bodyclip-rose-ringed-parakeet)"><path d="M 189.3 269.2 Q 234.3 282.8 278.0 269.7" stroke="#D94B6A" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <path d="M 276.5 240.9 C 323.2 234.2 375.0 271.2 392.3 332.4 C 396.4 353.0 388.7 365.4 364.0 368.9 C 315.9 372.7 265.0 347.7 253.0 303.0 C 246.1 272.3 254.0 246.2 279.8 243.8 Z" fill="#4A8C32" filter="url(#lift-rose-ringed-parakeet)"/>
+  <g filter="url(#lift-rose-ringed-parakeet)"><polygon points="202.9,226.4 163.7,240.2 202.2,254.3" fill="#D93228"/><polygon points="201.8,225.9 164.3,239.4 201.7,239.1" fill="#F47264" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

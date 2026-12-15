@@ -7,21 +7,21 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-california-quail">
-      <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z"/>
+      <path d="M 211.5 163.8 C 239.3 162.8 248.8 185.1 241.2 214.5 C 239.7 242.8 273.3 254.1 317.1 266.5 C 364.6 280.7 382.4 320.0 364.4 359.4 C 344.2 391.1 284.7 402.4 234.0 388.5 C 185.0 379.8 164.2 335.9 180.3 289.4 C 192.7 255.1 202.5 236.9 189.3 211.7 C 181.8 184.8 184.0 161.7 211.5 162.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#475059" stroke-width="11" stroke-linecap="round"><line x1="248" y1="364" x2="242" y2="422"/><line x1="282" y1="364" x2="284" y2="422"/></g>
-  <path d="M 314 278 C 362 162, 466 190, 464 304 C 462 368, 396 392, 326 362 Z" fill="#546270" filter="url(#drop-california-quail)"/>
-  <path d="M 218 156 C 254 138, 294 148, 316 176 C 284 182, 260 188, 240 190 Z" fill="#1E2022" filter="url(#drop-california-quail)"/>
-  <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z" fill="#637587" filter="url(#drop-california-quail)"/>
+  <path d="M 313.0 279.2 C 362.9 163.0 467.5 191.1 465.8 305.1 C 463.8 367.4 396.1 392.0 324.3 361.6 Z" fill="#546270" filter="url(#drop-california-quail)"/>
+  <path d="M 216.1 155.0 C 254.3 139.9 294.2 148.7 318.0 174.1 C 282.0 183.9 261.7 188.1 241.0 189.2 Z" fill="#1E2022" filter="url(#drop-california-quail)"/>
+  <path d="M 211.5 163.8 C 239.3 162.8 248.8 185.1 241.2 214.5 C 239.7 242.8 273.3 254.1 317.1 266.5 C 364.6 280.7 382.4 320.0 364.4 359.4 C 344.2 391.1 284.7 402.4 234.0 388.5 C 185.0 379.8 164.2 335.9 180.3 289.4 C 192.7 255.1 202.5 236.9 189.3 211.7 C 181.8 184.8 184.0 161.7 211.5 162.9 Z" fill="#637587" filter="url(#drop-california-quail)"/>
   <g clip-path="url(#bodyclip-california-quail)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#DFBA84" filter="url(#lift-california-quail)"/></g>
   <g clip-path="url(#bodyclip-california-quail)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#8C4B32" filter="url(#lift-california-quail)"/></g>
   <g clip-path="url(#bodyclip-california-quail)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#1E2022" filter="url(#lift-california-quail)"/></g>
-  <path d="M 198 188 Q 234 172 272 186" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-california-quail)"/>
+  <path d="M 198.5 188.2 Q 235.2 172.1 272.8 186.9" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-california-quail)"/>
   <g clip-path="url(#bodyclip-california-quail)" fill="#38322E" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 260 272 C 312 264, 364 286, 380 332 C 384 350, 368 366, 338 370 C 292 376, 246 356, 238 320 C 232 294, 242 276, 260 272 Z" fill="#6E5640" filter="url(#lift-california-quail)"/>
-  <path d="M 284 326 Q 326 318 362 328" stroke="#D9C4A6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <path d="M 259.2 273.0 C 312.7 262.8 363.8 286.4 379.4 332.6 C 385.3 348.6 369.0 364.7 338.1 368.8 C 293.2 374.1 247.9 356.2 238.1 319.4 C 230.7 292.9 241.0 277.4 258.7 272.6 Z" fill="#6E5640" filter="url(#lift-california-quail)"/>
+  <path d="M 283.4 327.2 Q 327.5 320.0 361.7 327.4" stroke="#D9C4A6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
   <g fill="#38322E" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-california-quail)"><polygon points="188,196 154,206 188,214" fill="#2A2E33"/><polygon points="188,196 154,206 188,205" fill="#64748B" opacity="0.55"/></g>
+  <g filter="url(#lift-california-quail)"><polygon points="188.0,196.1 153.6,205.6 188.0,214.8" fill="#2A2E33"/><polygon points="188.6,196.7 153.7,205.9 187.4,205.4" fill="#64748B" opacity="0.55"/></g>
   <circle cx="208" cy="196" r="7.5" fill="#141414"/><circle cx="205.5" cy="193.5" r="2.6" fill="#FAF7F0"/>
 </svg>

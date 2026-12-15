@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-acadian-flycatcher">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.1 167.0 C 289.8 165.6 314.8 190.9 322.6 225.3 C 359.1 251.0 375.9 293.4 365.0 334.7 C 353.2 376.5 307.1 392.6 260.6 390.9 C 210.2 387.5 192.0 348.7 194.9 295.7 C 195.3 248.7 210.9 170.7 246.2 166.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4B5438" filter="url(#drop-acadian-flycatcher)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#788559" filter="url(#drop-acadian-flycatcher)"/>
+  <path d="M 330.1 330.5 L 428.2 403.2 L 403.6 424.7 L 307.3 359.7 Z" fill="#4B5438" filter="url(#drop-acadian-flycatcher)"/>
+  <path d="M 248.1 167.0 C 289.8 165.6 314.8 190.9 322.6 225.3 C 359.1 251.0 375.9 293.4 365.0 334.7 C 353.2 376.5 307.1 392.6 260.6 390.9 C 210.2 387.5 192.0 348.7 194.9 295.7 C 195.3 248.7 210.9 170.7 246.2 166.6 Z" fill="#788559" filter="url(#drop-acadian-flycatcher)"/>
   <g clip-path="url(#bodyclip-acadian-flycatcher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFECE0" filter="url(#lift-acadian-flycatcher)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#525C3D" filter="url(#lift-acadian-flycatcher)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#E6E0C8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-acadian-flycatcher)"><polygon points="200,230 158,239 200,247" fill="#4A3F38"/><polygon points="200,230 158,239 200,238" fill="#D9A878" opacity="0.55"/></g>
+  <path d="M 279.3 240.5 C 322.5 237.9 374.3 270.6 392.7 330.8 C 396.5 354.7 387.3 366.6 364.0 366.9 C 317.4 371.8 264.1 346.2 252.1 304.3 C 246.2 275.8 255.4 247.1 278.2 242.5 Z" fill="#525C3D" filter="url(#lift-acadian-flycatcher)"/>
+  <path d="M 283.6 292.8 Q 328.5 287.5 363.2 305.8" stroke="#E6E0C8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-acadian-flycatcher)"><polygon points="199.5,230.5 158.1,238.5 199.5,246.6" fill="#4A3F38"/><polygon points="200.8,230.6 158.5,239.5 199.7,238.2" fill="#D9A878" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F4EFE6"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

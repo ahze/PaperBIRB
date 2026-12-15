@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g transform="translate(118 352)" filter="url(#prop-lantern)">
-    <path d="M 14 0 C 14 -10, 30 -10, 30 0" stroke="#B8862B" stroke-width="3.5" fill="none"/>
+    <path d="M 14.6 2.2 C 15.5 -9.8 30.3 -11.9 28.6 -0.4" stroke="#B8862B" stroke-width="3.5" fill="none"/>
     <rect x="10" y="0" width="24" height="8" rx="3" fill="#B8862B"/>
     <rect x="12" y="8" width="20" height="32" rx="4" fill="#FDE047" opacity="0.9"/>
     <rect x="8" y="40" width="28" height="8" rx="3" fill="#9A6E1F"/>

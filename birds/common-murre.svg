@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-common-murre">
-      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+      <path d="M 245.5 147.2 C 285.4 147.8 307.2 177.0 315.9 219.7 C 345.6 263.6 352.1 327.5 336.8 372.5 C 316.7 403.0 265.4 409.7 224.5 393.3 C 189.2 381.8 186.0 328.9 195.2 269.7 C 200.3 221.4 209.3 144.1 246.6 145.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#383B40" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
-  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#2E241F" filter="url(#drop-common-murre)"/>
-  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#4A3C35" filter="url(#drop-common-murre)"/>
+  <path d="M 328.0 348.5 L 377.0 379.2 L 362.5 403.4 L 310.6 379.6 Z" fill="#2E241F" filter="url(#drop-common-murre)"/>
+  <path d="M 245.5 147.2 C 285.4 147.8 307.2 177.0 315.9 219.7 C 345.6 263.6 352.1 327.5 336.8 372.5 C 316.7 403.0 265.4 409.7 224.5 393.3 C 189.2 381.8 186.0 328.9 195.2 269.7 C 200.3 221.4 209.3 144.1 246.6 145.3 Z" fill="#4A3C35" filter="url(#drop-common-murre)"/>
   <g clip-path="url(#bodyclip-common-murre)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-common-murre)"/></g>
-  <g clip-path="url(#bodyclip-common-murre)"><path d="M 176 126 L 324 126 L 316 232 C 272 248, 220 248, 180 234 Z" fill="#3B2F29" filter="url(#lift-common-murre)"/></g>
-  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#332822" filter="url(#lift-common-murre)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-common-murre)"><polygon points="202,190 150,204 202,216" fill="#24272B"/><polygon points="202,190 150,204 202,203" fill="#5A626B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-common-murre)"><path d="M 177.6 124.4 L 322.2 127.9 L 315.6 231.4 C 272.3 248.0 218.1 249.6 178.7 234.7 Z" fill="#3B2F29" filter="url(#lift-common-murre)"/></g>
+  <path d="M 262.1 237.4 C 309.9 237.9 344.1 280.0 347.3 349.9 C 348.6 369.4 332.5 379.3 308.0 374.5 C 267.6 371.4 239.8 332.2 241.7 280.3 C 241.9 255.1 246.0 235.9 265.3 237.5 Z" fill="#332822" filter="url(#lift-common-murre)"/>
+  <path d="M 282.1 295.7 Q 327.3 286.6 364.5 304.0" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-common-murre)"><polygon points="201.9,189.6 149.1,203.4 201.9,215.1" fill="#24272B"/><polygon points="202.8,189.9 150.7,203.4 202.4,202.2" fill="#5A626B" opacity="0.55"/></g>
   <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

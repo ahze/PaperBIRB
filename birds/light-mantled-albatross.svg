@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-light-mantled-albatross">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 233.1 161.5 C 266.6 158.6 287.7 187.5 288.4 222.9 C 337.7 245.8 384.0 276.5 375.2 317.5 C 366.3 359.0 307.7 372.8 246.5 363.7 C 192.2 356.0 173.6 316.1 187.0 273.8 C 197.9 237.0 195.6 159.4 232.5 162.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C9B4B4" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#3D342E" filter="url(#drop-light-mantled-albatross)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#8C8B88" filter="url(#drop-light-mantled-albatross)"/>
+  <path d="M 350.9 317.6 L 456.2 348.5 L 443.3 374.6 L 336.9 344.0 Z" fill="#3D342E" filter="url(#drop-light-mantled-albatross)"/>
+  <path d="M 233.1 161.5 C 266.6 158.6 287.7 187.5 288.4 222.9 C 337.7 245.8 384.0 276.5 375.2 317.5 C 366.3 359.0 307.7 372.8 246.5 363.7 C 192.2 356.0 173.6 316.1 187.0 273.8 C 197.9 237.0 195.6 159.4 232.5 162.0 Z" fill="#8C8B88" filter="url(#drop-light-mantled-albatross)"/>
   <g clip-path="url(#bodyclip-light-mantled-albatross)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#969490" filter="url(#lift-light-mantled-albatross)"/></g>
-  <g clip-path="url(#bodyclip-light-mantled-albatross)"><path d="M 168 136 L 306 136 L 296 226 C 256 240, 212 240, 174 226 Z" fill="#3D342E" filter="url(#lift-light-mantled-albatross)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#4A3E36" filter="url(#lift-light-mantled-albatross)"/>
-  <g filter="url(#lift-light-mantled-albatross)"><polygon points="198,198 138,210 198,218" fill="#22252A"/><polygon points="198,198 138,210 198,208" fill="#60A5FA" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-light-mantled-albatross)"><path d="M 167.3 135.1 L 304.4 136.8 L 294.9 224.9 C 255.9 241.3 211.6 240.7 172.2 226.6 Z" fill="#3D342E" filter="url(#lift-light-mantled-albatross)"/></g>
+  <path d="M 265.6 244.7 C 325.2 238.2 388.8 263.8 425.0 322.6 C 431.8 338.3 410.9 351.0 376.8 351.8 C 320.9 349.9 262.3 325.5 252.0 292.1 C 242.1 269.6 248.4 245.4 264.9 242.1 Z" fill="#4A3E36" filter="url(#lift-light-mantled-albatross)"/>
+  <g filter="url(#lift-light-mantled-albatross)"><polygon points="198.4,198.9 138.2,209.4 197.7,218.8" fill="#22252A"/><polygon points="198.3,197.3 137.8,210.2 198.2,208.8" fill="#60A5FA" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="11" fill="#F4EFE6"/>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g filter="url(#prop-party-hat)">
-    <polygon points="218,180 254,104 290,180" fill="#7C3AED"/>
+    <polygon points="217.9,179.5 235.0,140.3 256.1,101.9 273.2,143.0 288.8,177.5 252.9,180.7" fill="#7C3AED"/>
     <circle cx="254" cy="136" r="5" fill="#FACC15"/>
     <circle cx="240" cy="160" r="5" fill="#F472B6"/>
     <circle cx="268" cy="162" r="5" fill="#4ADE80"/>

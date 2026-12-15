@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-thick-billed-murre">
-      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+      <path d="M 245.4 146.9 C 284.1 146.2 308.5 175.0 314.7 219.7 C 344.9 265.7 354.1 327.8 334.6 373.9 C 318.9 403.6 264.8 407.8 223.6 392.2 C 186.7 379.8 184.3 326.1 194.9 269.2 C 203.6 220.5 211.9 144.3 244.9 146.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2E3238" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
-  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#1C2026" filter="url(#drop-thick-billed-murre)"/>
-  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#303740" filter="url(#drop-thick-billed-murre)"/>
+  <path d="M 326.1 351.1 L 377.0 376.1 L 365.3 402.6 L 311.5 377.6 Z" fill="#1C2026" filter="url(#drop-thick-billed-murre)"/>
+  <path d="M 245.4 146.9 C 284.1 146.2 308.5 175.0 314.7 219.7 C 344.9 265.7 354.1 327.8 334.6 373.9 C 318.9 403.6 264.8 407.8 223.6 392.2 C 186.7 379.8 184.3 326.1 194.9 269.2 C 203.6 220.5 211.9 144.3 244.9 146.3 Z" fill="#303740" filter="url(#drop-thick-billed-murre)"/>
   <g clip-path="url(#bodyclip-thick-billed-murre)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-thick-billed-murre)"/></g>
-  <g clip-path="url(#bodyclip-thick-billed-murre)"><path d="M 176 126 L 324 126 L 316 232 C 272 248, 220 248, 180 234 Z" fill="#1E2329" filter="url(#lift-thick-billed-murre)"/></g>
-  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#1A1E24" filter="url(#lift-thick-billed-murre)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-thick-billed-murre)"><polygon points="202,190 150,204 202,216" fill="#20242A"/><polygon points="202,190 150,204 202,203" fill="#DCE4EC" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-thick-billed-murre)"><path d="M 175.2 126.7 L 324.2 126.9 L 314.1 231.5 C 273.4 249.1 220.4 247.8 179.8 233.6 Z" fill="#1E2329" filter="url(#lift-thick-billed-murre)"/></g>
+  <path d="M 262.6 234.4 C 309.3 235.3 345.6 282.2 349.3 349.9 C 349.2 369.9 332.4 380.7 304.6 377.5 C 266.0 370.2 241.7 333.9 238.3 280.4 C 241.8 252.0 248.5 237.1 265.9 234.5 Z" fill="#1A1E24" filter="url(#lift-thick-billed-murre)"/>
+  <path d="M 282.7 293.1 Q 328.0 285.0 365.3 303.4" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-thick-billed-murre)"><polygon points="201.3,190.0 149.8,204.8 202.3,216.4" fill="#20242A"/><polygon points="201.4,190.8 149.4,204.8 202.8,202.1" fill="#DCE4EC" opacity="0.55"/></g>
   <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-king-rail">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 238.9 166.3 C 276.7 166.9 296.9 193.7 305.5 226.6 C 343.5 243.4 373.2 275.3 365.3 314.0 C 355.6 348.3 303.3 360.0 251.9 353.4 C 196.4 349.9 181.8 312.3 190.6 274.0 C 199.8 234.0 205.5 166.0 239.1 169.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#7D6E62" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#47382A" filter="url(#drop-king-rail)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#B85A34" filter="url(#drop-king-rail)"/>
+  <path d="M 340.3 309.5 L 432.3 345.9 L 412.4 368.7 L 322.1 337.1 Z" fill="#47382A" filter="url(#drop-king-rail)"/>
+  <path d="M 238.9 166.3 C 276.7 166.9 296.9 193.7 305.5 226.6 C 343.5 243.4 373.2 275.3 365.3 314.0 C 355.6 348.3 303.3 360.0 251.9 353.4 C 196.4 349.9 181.8 312.3 190.6 274.0 C 199.8 234.0 205.5 166.0 239.1 169.5 Z" fill="#B85A34" filter="url(#drop-king-rail)"/>
   <g clip-path="url(#bodyclip-king-rail)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#C96B42" filter="url(#lift-king-rail)"/></g>
   <g clip-path="url(#bodyclip-king-rail)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#38322E" filter="url(#lift-king-rail)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-king-rail)"/>
+  <path d="M 215.0 205.6 Q 250.8 191.2 291.2 203.2" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-king-rail)"/>
   <g clip-path="url(#bodyclip-king-rail)" fill="#F4EFE6" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#544232" filter="url(#lift-king-rail)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#D9B684" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <path d="M 273.7 240.9 C 321.7 237.7 374.5 260.4 394.6 303.2 C 400.0 319.3 387.9 335.4 358.3 339.9 C 309.4 344.4 262.5 324.1 255.1 293.7 C 249.0 267.9 253.9 244.8 272.3 240.5 Z" fill="#544232" filter="url(#lift-king-rail)"/>
+  <path d="M 282.7 294.8 Q 329.5 284.3 362.5 305.3" stroke="#D9B684" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
   <g fill="#F4EFE6" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-king-rail)"><polygon points="204,220 124,236 204,250" fill="#D97A38"/><polygon points="204,220 124,236 204,235" fill="#2E3236" opacity="0.55"/></g>
+  <g filter="url(#lift-king-rail)"><polygon points="204.0,219.3 123.6,235.6 204.6,249.7" fill="#D97A38"/><polygon points="203.9,219.1 123.7,236.5 204.5,234.3" fill="#2E3236" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

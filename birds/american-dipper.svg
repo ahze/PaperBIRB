@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-american-dipper">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.0 166.3 C 289.4 167.2 314.4 192.5 323.3 226.8 C 357.1 249.2 375.8 291.6 365.5 335.0 C 354.0 377.7 307.8 395.7 258.3 391.9 C 210.1 387.2 188.2 348.7 194.3 297.8 C 195.2 250.2 211.1 171.3 247.4 167.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#B89C94" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3B4148" filter="url(#drop-american-dipper)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#565E66" filter="url(#drop-american-dipper)"/>
-  <g clip-path="url(#bodyclip-american-dipper)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#4D4A48" filter="url(#lift-american-dipper)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#424950" filter="url(#lift-american-dipper)"/>
-  <g filter="url(#lift-american-dipper)"><polygon points="202,226 164,240 202,254" fill="#2E3338"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 329.0 328.1 L 428.9 401.0 L 402.9 426.5 L 307.2 357.6 Z" fill="#3B4148" filter="url(#drop-american-dipper)"/>
+  <path d="M 249.0 166.3 C 289.4 167.2 314.4 192.5 323.3 226.8 C 357.1 249.2 375.8 291.6 365.5 335.0 C 354.0 377.7 307.8 395.7 258.3 391.9 C 210.1 387.2 188.2 348.7 194.3 297.8 C 195.2 250.2 211.1 171.3 247.4 167.5 Z" fill="#565E66" filter="url(#drop-american-dipper)"/>
+  <g clip-path="url(#bodyclip-american-dipper)"><path d="M 173.2 117.6 L 335.0 117.2 L 327.5 254.7 C 282.8 286.2 222.2 292.3 172.1 266.6 Z" fill="#4D4A48" filter="url(#lift-american-dipper)"/></g>
+  <path d="M 279.3 241.4 C 322.4 237.8 376.1 271.8 393.7 332.5 C 396.8 352.1 388.4 365.3 364.6 367.8 C 314.5 373.3 266.5 344.7 252.7 305.2 C 246.8 274.9 252.4 244.2 278.4 242.0 Z" fill="#424950" filter="url(#lift-american-dipper)"/>
+  <g filter="url(#lift-american-dipper)"><polygon points="202.0,225.4 164.1,239.4 201.2,253.5" fill="#2E3338"/><polygon points="202.9,226.6 163.1,239.3 201.7,240.6" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#EDEAE2"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

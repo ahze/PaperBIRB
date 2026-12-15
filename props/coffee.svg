@@ -5,10 +5,10 @@
     </filter>
   </defs>
   <g transform="translate(132 368)" filter="url(#prop-coffee)">
-    <path d="M 10 -6 Q 6 -16 12 -24" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
-    <path d="M 22 -8 Q 18 -18 24 -26" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 8.8 -7.8 Q 5.1 -15.2 13.2 -24.7" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 19.9 -8.7 Q 18.7 -17.2 23.6 -27.3" stroke="#E5E0D5" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
     <rect x="0" y="0" width="32" height="36" rx="6" fill="#F4EFE6"/>
-    <path d="M 32 7 C 44 7, 44 26, 32 26" stroke="#F4EFE6" stroke-width="5" fill="none"/>
+    <path d="M 33.4 6.0 C 43.1 7.4 43.9 24.1 30.0 25.6" stroke="#F4EFE6" stroke-width="5" fill="none"/>
     <rect x="4" y="10" width="24" height="10" rx="2" fill="#D97736"/>
   </g>
 </svg>

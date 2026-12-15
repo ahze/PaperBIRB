@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-hooded-merganser">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 227.7 148.4 C 261.9 148.5 275.2 179.9 267.6 216.0 C 263.0 243.6 287.9 258.4 332.3 266.3 C 380.4 280.1 396.9 316.3 376.6 350.1 C 355.8 382.8 291.3 390.3 237.1 385.2 C 186.0 376.0 167.5 337.1 182.9 290.9 C 196.4 261.7 208.1 243.6 198.7 212.4 C 189.2 185.5 195.7 150.3 225.7 151.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#8C6D46" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#24282E" filter="url(#drop-hooded-merganser)"/>
-  <path d="M 218 156 C 254 138, 294 148, 316 176 C 284 182, 260 188, 240 190 Z" fill="#F4EFE6" filter="url(#drop-hooded-merganser)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#B56A36" filter="url(#drop-hooded-merganser)"/>
+  <path d="M 359.4 310.3 L 432.7 291.3 L 422.6 330.8 L 346.5 351.8 Z" fill="#24282E" filter="url(#drop-hooded-merganser)"/>
+  <path d="M 218.3 156.3 C 254.3 139.6 296.0 147.5 317.2 175.9 C 282.5 180.0 260.7 187.7 240.7 188.8 Z" fill="#F4EFE6" filter="url(#drop-hooded-merganser)"/>
+  <path d="M 227.7 148.4 C 261.9 148.5 275.2 179.9 267.6 216.0 C 263.0 243.6 287.9 258.4 332.3 266.3 C 380.4 280.1 396.9 316.3 376.6 350.1 C 355.8 382.8 291.3 390.3 237.1 385.2 C 186.0 376.0 167.5 337.1 182.9 290.9 C 196.4 261.7 208.1 243.6 198.7 212.4 C 189.2 185.5 195.7 150.3 225.7 151.4 Z" fill="#B56A36" filter="url(#drop-hooded-merganser)"/>
   <g clip-path="url(#bodyclip-hooded-merganser)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#F4EFE6" filter="url(#lift-hooded-merganser)"/></g>
-  <g clip-path="url(#bodyclip-hooded-merganser)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#1E2126" filter="url(#lift-hooded-merganser)"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#2B2F36" filter="url(#lift-hooded-merganser)"/>
-  <path d="M 284 326 Q 326 318 362 328" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
-  <g filter="url(#lift-hooded-merganser)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#24272B"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-hooded-merganser)"><path d="M 165.6 128.4 L 296.1 128.5 L 284.7 240.4 C 247.6 257.8 205.3 257.5 174.2 242.2 Z" fill="#1E2126" filter="url(#lift-hooded-merganser)"/></g>
+  <path d="M 263.6 276.6 C 314.2 267.4 374.3 283.0 396.1 321.3 C 401.0 337.7 387.6 352.7 359.1 357.5 C 313.9 367.4 260.8 355.9 247.3 323.6 C 237.4 301.3 246.7 280.0 265.3 275.6 Z" fill="#2B2F36" filter="url(#lift-hooded-merganser)"/>
+  <path d="M 282.6 326.2 Q 327.8 318.2 361.7 326.6" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-hooded-merganser)"><path d="M 196.8 194.2 L 138.7 201.8 C 126.3 204.8 127.4 219.0 141.7 221.2 L 196.7 221.1 Z" fill="#24272B"/><path d="M 195.9 195.6 L 139.8 200.3 C 131.7 205.1 132.2 211.3 140.2 212.2 L 194.2 207.9 Z" fill="#64748B" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="11" fill="#F2C424"/>
   <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

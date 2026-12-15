@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-brown-pelican">
-      <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z"/>
+      <path d="M 231.5 134.0 C 265.1 134.4 276.3 161.4 270.2 192.0 C 267.2 218.4 294.3 238.4 334.8 255.7 C 385.2 270.7 405.0 314.9 386.0 353.0 C 364.4 388.3 295.8 396.9 239.5 385.3 C 185.2 374.4 175.6 332.9 195.9 285.4 C 213.7 249.6 227.5 220.2 209.3 194.6 C 191.6 179.0 194.1 135.9 228.1 133.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#383B40" stroke-width="11" stroke-linecap="round"><line x1="254" y1="368" x2="248" y2="420"/><line x1="288" y1="368" x2="290" y2="420"/><line x1="234" y1="420" x2="262" y2="420"/><line x1="276" y1="420" x2="304" y2="420"/></g>
-  <path d="M 366 318 L 444 336 L 430 364 L 352 350 Z" fill="#4A453E" filter="url(#drop-brown-pelican)"/>
-  <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z" fill="#7D766D" filter="url(#drop-brown-pelican)"/>
-  <g clip-path="url(#bodyclip-brown-pelican)"><path d="M 176 116 L 306 116 L 294 218 C 254 232, 210 232, 178 218 Z" fill="#F2E9D5" filter="url(#lift-brown-pelican)"/></g>
-  <g clip-path="url(#bodyclip-brown-pelican)"><path d="M 186 116 L 296 116 L 288 158 C 254 166, 214 164, 186 154 Z" fill="#E8C858" filter="url(#lift-brown-pelican)"/></g>
-  <path d="M 268 256 C 324 250, 384 274, 408 320 C 414 338, 396 352, 366 356 C 314 364, 260 346, 248 310 C 242 284, 250 258, 268 256 Z" fill="#544F48" filter="url(#lift-brown-pelican)"/>
-  <g filter="url(#lift-brown-pelican)"><path d="M 200 182 L 96 184 C 98 214, 146 226, 202 206 Z" fill="#D9C4A6"/><path d="M 202 164 L 92 174 C 86 178, 88 186, 98 186 L 202 184 Z" fill="#8C7D6B"/></g>
+  <path d="M 367.6 317.3 L 442.6 335.0 L 431.4 363.5 L 352.4 351.0 Z" fill="#4A453E" filter="url(#drop-brown-pelican)"/>
+  <path d="M 231.5 134.0 C 265.1 134.4 276.3 161.4 270.2 192.0 C 267.2 218.4 294.3 238.4 334.8 255.7 C 385.2 270.7 405.0 314.9 386.0 353.0 C 364.4 388.3 295.8 396.9 239.5 385.3 C 185.2 374.4 175.6 332.9 195.9 285.4 C 213.7 249.6 227.5 220.2 209.3 194.6 C 191.6 179.0 194.1 135.9 228.1 133.4 Z" fill="#7D766D" filter="url(#drop-brown-pelican)"/>
+  <g clip-path="url(#bodyclip-brown-pelican)"><path d="M 176.7 116.6 L 306.2 114.8 L 292.0 218.4 C 255.5 230.4 208.1 232.2 179.5 216.1 Z" fill="#F2E9D5" filter="url(#lift-brown-pelican)"/></g>
+  <g clip-path="url(#bodyclip-brown-pelican)"><path d="M 186.6 115.9 L 294.4 116.9 L 288.6 159.6 C 253.3 166.1 215.6 162.6 184.0 155.4 Z" fill="#E8C858" filter="url(#lift-brown-pelican)"/></g>
+  <path d="M 266.6 257.3 C 324.9 251.2 385.1 273.0 408.0 321.4 C 414.3 338.8 394.1 353.6 366.4 357.8 C 314.2 362.2 260.3 345.7 249.8 311.8 C 242.9 285.6 249.6 258.0 266.7 257.8 Z" fill="#544F48" filter="url(#lift-brown-pelican)"/>
+  <g filter="url(#lift-brown-pelican)"><path d="M 201.3 180.9 L 97.8 183.1 C 99.4 212.8 146.2 224.7 203.3 205.3 Z" fill="#D9C4A6"/><path d="M 200.8 164.7 L 91.2 175.2 C 85.7 178.6 87.2 187.1 96.5 184.0 L 200.2 185.4 Z" fill="#8C7D6B"/></g>
   <circle cx="216" cy="174" r="7.5" fill="#141414"/><circle cx="213.5" cy="171.5" r="2.6" fill="#FAF7F0"/>
 </svg>

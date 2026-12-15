@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-laughing-gull">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 230.8 160.6 C 268.7 162.0 286.6 186.7 290.6 221.7 C 334.7 244.4 382.6 275.9 377.0 316.2 C 367.2 358.8 307.2 370.4 244.9 364.7 C 190.5 357.6 176.0 318.9 189.4 271.2 C 196.2 236.2 195.5 159.4 232.9 158.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2A2E33" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#E6E2DA" filter="url(#drop-laughing-gull)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-laughing-gull)"/>
-  <g clip-path="url(#bodyclip-laughing-gull)"><path d="M 168 136 L 306 136 L 296 226 C 256 240, 212 240, 174 226 Z" fill="#22252A" filter="url(#lift-laughing-gull)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#6E7B87" filter="url(#lift-laughing-gull)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#1E2126" opacity="0.95"/>
-  <g filter="url(#lift-laughing-gull)"><polygon points="198,198 138,210 198,218" fill="#B83228"/><polygon points="198,198 138,210 198,208" fill="#E05A47" opacity="0.55"/></g>
+  <path d="M 353.4 314.9 L 458.0 349.2 L 443.6 372.3 L 335.3 347.7 Z" fill="#E6E2DA" filter="url(#drop-laughing-gull)"/>
+  <path d="M 230.8 160.6 C 268.7 162.0 286.6 186.7 290.6 221.7 C 334.7 244.4 382.6 275.9 377.0 316.2 C 367.2 358.8 307.2 370.4 244.9 364.7 C 190.5 357.6 176.0 318.9 189.4 271.2 C 196.2 236.2 195.5 159.4 232.9 158.8 Z" fill="#F4EFE6" filter="url(#drop-laughing-gull)"/>
+  <g clip-path="url(#bodyclip-laughing-gull)"><path d="M 166.0 134.5 L 306.9 135.9 L 297.3 226.7 C 257.1 238.2 213.6 240.5 172.3 225.4 Z" fill="#22252A" filter="url(#lift-laughing-gull)"/></g>
+  <path d="M 265.5 242.8 C 324.6 238.0 389.3 262.1 425.8 322.2 C 431.4 338.6 411.9 351.6 376.1 351.4 C 321.1 349.4 265.8 325.2 248.4 292.0 C 243.4 268.5 246.5 244.4 267.5 244.5 Z" fill="#6E7B87" filter="url(#lift-laughing-gull)"/>
+  <path d="M 379.5 288.7 C 401.0 300.3 416.3 315.0 423.5 324.3 C 429.5 339.5 410.1 349.9 378.5 348.9 C 376.1 329.0 377.6 306.3 379.8 288.9 Z" fill="#1E2126" opacity="0.95"/>
+  <g filter="url(#lift-laughing-gull)"><polygon points="197.3,197.5 137.0,210.1 198.9,218.6" fill="#B83228"/><polygon points="198.1,197.9 137.7,209.4 198.0,208.5" fill="#E05A47" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="11" fill="#F4EFE6"/>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

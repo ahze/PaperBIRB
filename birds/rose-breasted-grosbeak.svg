@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-rose-breasted-grosbeak">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.1 167.4 C 289.0 164.2 312.3 192.9 323.3 225.8 C 356.9 249.2 373.1 291.8 364.7 335.9 C 355.2 378.3 308.8 395.0 259.3 391.9 C 208.4 387.7 190.3 349.7 195.8 294.2 C 197.9 250.5 209.2 169.3 249.0 168.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1C1F24" filter="url(#drop-rose-breasted-grosbeak)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#353A42" filter="url(#drop-rose-breasted-grosbeak)"/>
+  <path d="M 328.1 330.0 L 429.4 402.6 L 404.4 426.0 L 307.8 359.3 Z" fill="#1C1F24" filter="url(#drop-rose-breasted-grosbeak)"/>
+  <path d="M 247.1 167.4 C 289.0 164.2 312.3 192.9 323.3 225.8 C 356.9 249.2 373.1 291.8 364.7 335.9 C 355.2 378.3 308.8 395.0 259.3 391.9 C 208.4 387.7 190.3 349.7 195.8 294.2 C 197.9 250.5 209.2 169.3 249.0 168.8 Z" fill="#353A42" filter="url(#drop-rose-breasted-grosbeak)"/>
   <g clip-path="url(#bodyclip-rose-breasted-grosbeak)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-rose-breasted-grosbeak)"/></g>
-  <g clip-path="url(#bodyclip-rose-breasted-grosbeak)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#1B1E22" filter="url(#lift-rose-breasted-grosbeak)"/></g>
-  <g clip-path="url(#bodyclip-rose-breasted-grosbeak)"><path d="M 192 266 L 266 266 L 228 338 Z" fill="#E03850" filter="url(#lift-rose-breasted-grosbeak)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1A1D21" filter="url(#lift-rose-breasted-grosbeak)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-rose-breasted-grosbeak)"><polygon points="204,220 158,240 204,260" fill="#E6DAC6"/><polygon points="204,220 158,240 204,240" fill="#FAF7F0" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-rose-breasted-grosbeak)"><path d="M 170.6 117.5 L 335.8 117.9 L 325.4 252.7 C 281.9 287.3 222.2 290.6 174.3 268.9 Z" fill="#1B1E22" filter="url(#lift-rose-breasted-grosbeak)"/></g>
+  <g clip-path="url(#bodyclip-rose-breasted-grosbeak)"><path d="M 191.2 265.6 L 267.8 264.4 L 229.9 336.8 Z" fill="#E03850" filter="url(#lift-rose-breasted-grosbeak)"/></g>
+  <path d="M 278.2 242.6 C 323.3 234.6 375.8 271.7 392.7 331.3 C 399.3 353.9 389.3 367.8 366.4 369.7 C 314.9 370.2 264.5 348.0 255.5 302.8 C 247.4 272.7 252.2 246.1 278.7 241.5 Z" fill="#1A1D21" filter="url(#lift-rose-breasted-grosbeak)"/>
+  <path d="M 285.8 294.0 Q 329.0 284.2 365.1 303.8" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-rose-breasted-grosbeak)"><polygon points="203.4,219.9 157.1,240.8 204.0,260.3" fill="#E6DAC6"/><polygon points="203.8,220.3 157.5,240.1 203.9,240.7" fill="#FAF7F0" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

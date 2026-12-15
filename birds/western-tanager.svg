@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-western-tanager">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.0 166.6 C 287.8 165.8 315.5 192.4 324.9 226.0 C 357.0 249.8 372.1 292.4 363.8 335.1 C 354.5 378.1 309.7 395.2 258.8 388.3 C 208.1 384.8 189.5 347.7 192.8 296.1 C 194.2 250.0 210.8 170.5 248.7 167.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3A3F45" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#242930" filter="url(#drop-western-tanager)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#EAB308" filter="url(#drop-western-tanager)"/>
-  <g clip-path="url(#bodyclip-western-tanager)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#D93D2B" filter="url(#lift-western-tanager)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#262B32" filter="url(#lift-western-tanager)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F2D64B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-western-tanager)"><polygon points="202,226 164,240 202,254" fill="#D4C69A"/><polygon points="202,226 164,240 202,240" fill="#F2EAD0" opacity="0.55"/></g>
+  <path d="M 330.7 330.0 L 428.0 403.5 L 404.9 427.0 L 307.2 360.0 Z" fill="#242930" filter="url(#drop-western-tanager)"/>
+  <path d="M 248.0 166.6 C 287.8 165.8 315.5 192.4 324.9 226.0 C 357.0 249.8 372.1 292.4 363.8 335.1 C 354.5 378.1 309.7 395.2 258.8 388.3 C 208.1 384.8 189.5 347.7 192.8 296.1 C 194.2 250.0 210.8 170.5 248.7 167.7 Z" fill="#EAB308" filter="url(#drop-western-tanager)"/>
+  <g clip-path="url(#bodyclip-western-tanager)"><path d="M 170.1 114.8 L 337.8 114.9 L 327.0 255.7 C 283.2 288.9 222.4 290.2 174.5 267.4 Z" fill="#D93D2B" filter="url(#lift-western-tanager)"/></g>
+  <path d="M 277.3 241.2 C 323.6 235.2 376.7 270.6 393.0 330.2 C 396.1 353.2 386.0 367.3 366.0 367.9 C 314.0 373.7 267.6 344.5 252.0 304.4 C 245.3 274.4 256.0 244.4 276.3 243.8 Z" fill="#262B32" filter="url(#lift-western-tanager)"/>
+  <path d="M 283.8 293.7 Q 326.1 285.3 365.8 304.5" stroke="#F2D64B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-western-tanager)"><polygon points="201.5,225.8 163.9,240.0 201.4,254.0" fill="#D4C69A"/><polygon points="202.5,225.6 164.3,239.3 201.7,240.0" fill="#F2EAD0" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-willet">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 241.9 170.0 C 275.7 169.2 296.0 190.3 303.4 227.2 C 345.1 244.4 374.7 275.8 366.5 310.6 C 357.5 349.5 303.7 361.8 250.7 354.4 C 198.5 348.0 178.1 313.2 188.4 270.6 C 197.0 235.4 204.0 168.0 242.0 167.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#6E7F8F" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#7D7A73" filter="url(#drop-willet)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#9A968E" filter="url(#drop-willet)"/>
+  <path d="M 340.0 309.7 L 433.9 342.9 L 414.5 369.0 L 322.1 336.1 Z" fill="#7D7A73" filter="url(#drop-willet)"/>
+  <path d="M 241.9 170.0 C 275.7 169.2 296.0 190.3 303.4 227.2 C 345.1 244.4 374.7 275.8 366.5 310.6 C 357.5 349.5 303.7 361.8 250.7 354.4 C 198.5 348.0 178.1 313.2 188.4 270.6 C 197.0 235.4 204.0 168.0 242.0 167.4 Z" fill="#9A968E" filter="url(#drop-willet)"/>
   <g clip-path="url(#bodyclip-willet)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFECE6" filter="url(#lift-willet)"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#696660" filter="url(#lift-willet)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-willet)"><polygon points="202,212 156,222 202,230" fill="#4A5259"/><polygon points="202,212 156,222 202,221" fill="#8C98A3" opacity="0.55"/></g>
+  <path d="M 270.3 242.2 C 320.1 239.3 372.5 261.2 392.7 303.8 C 399.6 320.6 386.8 333.5 357.6 337.6 C 308.6 345.9 263.1 324.1 254.1 291.7 C 248.7 269.7 255.9 244.9 270.8 242.2 Z" fill="#696660" filter="url(#lift-willet)"/>
+  <path d="M 282.5 294.7 Q 326.2 285.5 364.9 305.5" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-willet)"><polygon points="201.3,211.4 155.5,222.1 202.7,230.2" fill="#4A5259"/><polygon points="202.8,212.2 155.2,221.0 201.5,220.8" fill="#8C98A3" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

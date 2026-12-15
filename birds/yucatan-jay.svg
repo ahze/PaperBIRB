@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-yucatan-jay">
-      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+      <path d="M 263.5 127.3 C 276.2 153.9 287.2 171.6 294.8 197.5 C 336.5 218.5 366.0 266.4 367.5 316.0 C 364.7 367.5 319.8 392.2 265.7 392.0 C 214.0 385.9 192.5 345.3 195.6 294.7 C 196.9 252.1 203.1 220.2 214.8 195.1 C 227.9 163.3 244.3 144.6 260.5 124.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#EAB308" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1E4E8C" filter="url(#drop-yucatan-jay)"/>
-  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#343942" filter="url(#drop-yucatan-jay)"/>
-  <g clip-path="url(#bodyclip-yucatan-jay)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#1C1F24" filter="url(#lift-yucatan-jay)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#2B6CB0" filter="url(#lift-yucatan-jay)"/>
-  <g filter="url(#lift-yucatan-jay)"><polygon points="202,226 164,240 202,254" fill="#24282E"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 328.9 331.2 L 426.8 400.1 L 403.8 424.7 L 307.3 357.4 Z" fill="#1E4E8C" filter="url(#drop-yucatan-jay)"/>
+  <path d="M 263.5 127.3 C 276.2 153.9 287.2 171.6 294.8 197.5 C 336.5 218.5 366.0 266.4 367.5 316.0 C 364.7 367.5 319.8 392.2 265.7 392.0 C 214.0 385.9 192.5 345.3 195.6 294.7 C 196.9 252.1 203.1 220.2 214.8 195.1 C 227.9 163.3 244.3 144.6 260.5 124.6 Z" fill="#343942" filter="url(#drop-yucatan-jay)"/>
+  <g clip-path="url(#bodyclip-yucatan-jay)"><path d="M 172.0 115.1 L 337.3 116.7 L 327.8 253.6 C 283.9 287.4 222.7 293.9 175.7 268.1 Z" fill="#1C1F24" filter="url(#lift-yucatan-jay)"/></g>
+  <path d="M 278.3 241.8 C 325.9 236.9 374.7 272.8 391.5 334.0 C 400.0 353.2 388.5 364.2 366.5 366.6 C 317.2 373.7 265.4 347.0 253.3 302.0 C 246.9 275.5 253.8 247.8 277.3 242.2 Z" fill="#2B6CB0" filter="url(#lift-yucatan-jay)"/>
+  <g filter="url(#lift-yucatan-jay)"><polygon points="201.1,225.5 164.9,239.5 202.9,254.3" fill="#24282E"/><polygon points="201.4,225.9 164.9,240.2 201.4,239.9" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

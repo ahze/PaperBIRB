@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-common-greenshank">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 240.5 167.6 C 274.3 166.3 299.5 193.8 305.6 227.0 C 344.9 242.1 374.7 274.9 366.8 313.6 C 355.1 348.0 305.5 358.7 249.1 355.4 C 198.8 349.2 181.8 314.4 189.5 271.4 C 197.6 232.1 202.4 167.7 239.6 166.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#7C9162" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#6E6C65" filter="url(#drop-common-greenshank)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#8A8880" filter="url(#drop-common-greenshank)"/>
+  <path d="M 341.4 306.7 L 433.2 342.8 L 414.3 368.8 L 323.1 337.6 Z" fill="#6E6C65" filter="url(#drop-common-greenshank)"/>
+  <path d="M 240.5 167.6 C 274.3 166.3 299.5 193.8 305.6 227.0 C 344.9 242.1 374.7 274.9 366.8 313.6 C 355.1 348.0 305.5 358.7 249.1 355.4 C 198.8 349.2 181.8 314.4 189.5 271.4 C 197.6 232.1 202.4 167.7 239.6 166.9 Z" fill="#8A8880" filter="url(#drop-common-greenshank)"/>
   <g clip-path="url(#bodyclip-common-greenshank)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-common-greenshank)"/></g>
-  <g clip-path="url(#bodyclip-common-greenshank)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#4A4844" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4A4844" opacity="0.88"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-common-greenshank)"/>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#5E5C56" filter="url(#lift-common-greenshank)"/>
-  <g filter="url(#lift-common-greenshank)"><polygon points="202,212 156,222 202,230" fill="#3A4046"/><polygon points="202,212 156,222 202,221" fill="#788491" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-common-greenshank)"><path d="M 204.6 289.2 L 200.3 343.0 M 224.9 293.2 L 220.4 357.0 M 242.4 297.8 L 240.5 357.5 M 262.6 304.3 L 261.9 352.2" stroke="#4A4844" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4A4844" opacity="0.88"/></g>
+  <path d="M 214.4 207.7 Q 252.4 190.3 288.6 203.6" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-common-greenshank)"/>
+  <path d="M 270.4 244.0 C 323.1 238.5 374.3 260.1 394.7 305.6 C 398.4 320.4 388.0 334.8 359.9 339.2 C 310.1 343.0 262.1 324.6 254.0 291.7 C 249.8 268.2 253.4 245.3 271.9 243.6 Z" fill="#5E5C56" filter="url(#lift-common-greenshank)"/>
+  <g filter="url(#lift-common-greenshank)"><polygon points="201.4,212.7 155.8,221.2 202.6,230.5" fill="#3A4046"/><polygon points="202.1,212.6 156.7,222.3 202.2,220.2" fill="#788491" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g filter="url(#prop-bandana)">
-    <path d="M 192 268 Q 238 286 284 268 L 224 328 Z" fill="#C9342B"/>
+    <path d="M 191.3 269.3 Q 239.7 286.7 282.5 269.6 L 224.8 329.2 Z" fill="#C9342B"/>
     <circle cx="222" cy="292" r="3" fill="#F4EFE6"/>
     <circle cx="236" cy="286" r="2.5" fill="#F4EFE6"/>
     <circle cx="212" cy="282" r="2.5" fill="#F4EFE6"/>

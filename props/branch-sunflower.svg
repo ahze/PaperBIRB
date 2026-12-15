@@ -4,9 +4,9 @@
       <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
     </filter>
   </defs>
-  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-sunflower)"/>
-  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-sunflower)"/>
-  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-sunflower)"/>
+  <path d="M 86.4 427.5 Q 240.9 406.3 422.4 424.3 L 419.9 435.3 Q 242.2 417.0 88.9 437.5 Z" fill="#6D5543" filter="url(#prop-branch-sunflower)"/>
+  <path d="M 113.4 421.3 Q 76.7 397.1 103.7 373.0 Q 129.5 398.8 129.2 420.0 Z" fill="#4D7C5A" filter="url(#prop-branch-sunflower)"/>
+  <path d="M 385.4 422.6 Q 413.5 387.6 438.7 408.4 Q 413.8 425.6 386.3 421.6 Z" fill="#3D6B4A" filter="url(#prop-branch-sunflower)"/>
   <g transform="translate(378 378)" filter="url(#prop-branch-sunflower)">
     <line x1="0" y1="18" x2="0" y2="46" stroke="#3D6B4A" stroke-width="6" stroke-linecap="round"/>
     <circle cx="0" cy="-16" r="8" fill="#FACC15"/><circle cx="14" cy="-8" r="8" fill="#EAB308"/>

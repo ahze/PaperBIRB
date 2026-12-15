@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-pomarine-jaeger">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 230.5 160.6 C 268.9 159.9 287.6 185.0 291.9 223.2 C 335.6 244.7 383.6 274.3 376.0 316.6 C 369.2 358.9 307.4 371.3 245.2 365.3 C 192.7 354.7 173.7 319.9 189.6 273.1 C 196.9 235.8 196.0 159.0 233.8 159.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#22252A" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#2E2925" filter="url(#drop-pomarine-jaeger)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#544C44" filter="url(#drop-pomarine-jaeger)"/>
+  <path d="M 352.9 316.5 L 455.7 347.6 L 442.0 375.3 L 334.4 346.7 Z" fill="#2E2925" filter="url(#drop-pomarine-jaeger)"/>
+  <path d="M 230.5 160.6 C 268.9 159.9 287.6 185.0 291.9 223.2 C 335.6 244.7 383.6 274.3 376.0 316.6 C 369.2 358.9 307.4 371.3 245.2 365.3 C 192.7 354.7 173.7 319.9 189.6 273.1 C 196.9 235.8 196.0 159.0 233.8 159.6 Z" fill="#544C44" filter="url(#drop-pomarine-jaeger)"/>
   <g clip-path="url(#bodyclip-pomarine-jaeger)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2ECE1" filter="url(#lift-pomarine-jaeger)"/></g>
-  <g clip-path="url(#bodyclip-pomarine-jaeger)"><path d="M 184 296 Q 242 316 306 296" stroke="#4A423B" stroke-width="18" fill="none" stroke-linecap="round"/></g>
-  <g clip-path="url(#bodyclip-pomarine-jaeger)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2022" filter="url(#lift-pomarine-jaeger)"/></g>
+  <g clip-path="url(#bodyclip-pomarine-jaeger)"><path d="M 182.8 297.6 Q 240.3 315.0 305.2 294.6" stroke="#4A423B" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-pomarine-jaeger)"><path d="M 174.2 117.9 L 328.7 114.5 L 321.5 225.7 C 281.8 242.9 223.2 240.8 174.4 225.2 Z" fill="#1E2022" filter="url(#lift-pomarine-jaeger)"/></g>
   <g clip-path="url(#bodyclip-pomarine-jaeger)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#E8D482" filter="url(#lift-pomarine-jaeger)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#38322C" filter="url(#lift-pomarine-jaeger)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#D9D2C5" opacity="0.95"/>
-  <g filter="url(#lift-pomarine-jaeger)"><polygon points="198,198 138,210 198,218" fill="#B89E8E"/><polygon points="198,198 138,210 198,208" fill="#1E2022" opacity="0.55"/></g>
+  <path d="M 265.8 244.0 C 323.4 238.9 390.4 264.3 425.1 322.2 C 429.5 336.4 412.5 351.1 376.7 348.7 C 318.6 351.2 264.1 324.3 250.8 291.6 C 242.5 266.9 246.2 247.7 264.2 244.1 Z" fill="#38322C" filter="url(#lift-pomarine-jaeger)"/>
+  <path d="M 377.9 288.4 C 403.4 300.4 416.6 312.4 423.0 322.7 C 428.4 339.8 410.4 348.0 382.0 348.1 C 377.1 331.5 377.0 307.7 379.4 288.2 Z" fill="#D9D2C5" opacity="0.95"/>
+  <g filter="url(#lift-pomarine-jaeger)"><polygon points="198.9,198.8 138.2,210.3 197.6,217.7" fill="#B89E8E"/><polygon points="197.5,197.9 138.9,209.7 197.2,207.6" fill="#1E2022" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

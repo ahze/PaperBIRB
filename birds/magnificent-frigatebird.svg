@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-magnificent-frigatebird">
-      <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z"/>
+      <path d="M 229.3 132.2 C 264.8 134.3 274.1 159.1 271.4 190.8 C 266.2 220.5 295.0 240.4 335.3 255.0 C 385.7 270.4 404.8 315.8 384.6 354.0 C 363.3 386.6 294.6 396.5 240.8 384.6 C 184.3 375.7 173.8 332.2 197.4 284.7 C 215.4 249.8 226.7 221.6 207.8 194.8 C 193.9 180.0 196.1 133.2 231.8 132.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#4A525C" stroke-width="11" stroke-linecap="round"><line x1="254" y1="368" x2="248" y2="420"/><line x1="288" y1="368" x2="290" y2="420"/><line x1="234" y1="420" x2="262" y2="420"/><line x1="276" y1="420" x2="304" y2="420"/></g>
-  <path d="M 366 318 L 474 338 L 418 352 L 464 388 L 352 350 Z" fill="#262C34" filter="url(#drop-magnificent-frigatebird)"/>
-  <path d="M 230 134 C 264 134, 276 160, 270 192 C 266 220, 294 240, 336 254 C 386 272, 404 314, 384 352 C 364 388, 296 396, 240 386 C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 C 192 178, 196 134, 230 134 Z" fill="#2C323B" filter="url(#drop-magnificent-frigatebird)"/>
+  <path d="M 366.8 319.8 L 473.5 338.2 L 419.5 351.5 L 463.4 388.6 L 351.8 350.0 Z" fill="#262C34" filter="url(#drop-magnificent-frigatebird)"/>
+  <path d="M 229.3 132.2 C 264.8 134.3 274.1 159.1 271.4 190.8 C 266.2 220.5 295.0 240.4 335.3 255.0 C 385.7 270.4 404.8 315.8 384.6 354.0 C 363.3 386.6 294.6 396.5 240.8 384.6 C 184.3 375.7 173.8 332.2 197.4 284.7 C 215.4 249.8 226.7 221.6 207.8 194.8 C 193.9 180.0 196.1 133.2 231.8 132.9 Z" fill="#2C323B" filter="url(#drop-magnificent-frigatebird)"/>
   <g clip-path="url(#bodyclip-magnificent-frigatebird)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#D92E2E" filter="url(#lift-magnificent-frigatebird)"/></g>
-  <path d="M 268 256 C 324 250, 384 274, 408 320 C 414 338, 396 352, 366 356 C 314 364, 260 346, 248 310 C 242 284, 250 258, 268 256 Z" fill="#3B434F" filter="url(#lift-magnificent-frigatebird)"/>
-  <g filter="url(#lift-magnificent-frigatebird)"><path d="M 200 166 L 114 176 C 106 180, 108 192, 118 190 L 200 188 Z" fill="#5C6570"/><path d="M 200 166 L 116 176 C 110 178, 110 183, 120 182 L 200 178 Z" fill="#7C8692" opacity="0.55"/></g>
+  <path d="M 266.4 255.8 C 323.9 250.3 383.9 274.3 408.3 321.6 C 414.0 338.9 396.2 351.5 366.1 356.3 C 313.6 363.7 258.4 344.7 248.6 310.2 C 243.6 283.0 251.1 258.9 268.4 256.7 Z" fill="#3B434F" filter="url(#lift-magnificent-frigatebird)"/>
+  <g filter="url(#lift-magnificent-frigatebird)"><path d="M 198.5 165.9 L 112.0 178.0 C 104.0 180.7 107.4 190.7 117.7 191.3 L 199.6 186.5 Z" fill="#5C6570"/><path d="M 199.2 164.7 L 114.9 174.3 C 109.0 179.0 109.0 182.7 121.9 183.0 L 201.1 179.4 Z" fill="#7C8692" opacity="0.55"/></g>
   <circle cx="216" cy="174" r="7.5" fill="#141414"/><circle cx="213.5" cy="171.5" r="2.6" fill="#FAF7F0"/>
 </svg>

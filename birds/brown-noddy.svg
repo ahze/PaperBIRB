@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-brown-noddy">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 233.4 159.7 C 267.3 161.2 285.7 184.2 291.1 222.3 C 334.3 245.6 380.6 276.9 375.9 318.2 C 367.0 357.7 308.8 371.2 246.0 362.2 C 193.7 355.4 174.9 316.6 186.9 272.0 C 196.1 237.6 195.5 161.4 230.0 159.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#382E2A" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#362820" filter="url(#drop-brown-noddy)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#544136" filter="url(#drop-brown-noddy)"/>
-  <g clip-path="url(#bodyclip-brown-noddy)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#DCE0E4" filter="url(#lift-brown-noddy)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#3A2C24" filter="url(#lift-brown-noddy)"/>
-  <g filter="url(#lift-brown-noddy)"><polygon points="198,198 124,208 198,215" fill="#22252A"/><polygon points="198,198 124,208 198,206" fill="#5A626B" opacity="0.55"/></g>
+  <path d="M 350.8 315.8 L 455.9 347.1 L 442.7 373.5 L 335.2 345.6 Z" fill="#362820" filter="url(#drop-brown-noddy)"/>
+  <path d="M 233.4 159.7 C 267.3 161.2 285.7 184.2 291.1 222.3 C 334.3 245.6 380.6 276.9 375.9 318.2 C 367.0 357.7 308.8 371.2 246.0 362.2 C 193.7 355.4 174.9 316.6 186.9 272.0 C 196.1 237.6 195.5 161.4 230.0 159.0 Z" fill="#544136" filter="url(#drop-brown-noddy)"/>
+  <g clip-path="url(#bodyclip-brown-noddy)"><path d="M 176.8 116.5 L 328.3 116.5 L 320.4 227.9 C 281.3 240.4 223.5 241.4 177.5 224.2 Z" fill="#DCE0E4" filter="url(#lift-brown-noddy)"/></g>
+  <path d="M 266.8 245.4 C 325.0 237.3 391.9 262.5 422.9 323.5 C 428.1 339.4 413.7 348.9 376.5 350.7 C 319.4 350.9 262.9 324.8 248.9 290.3 C 241.6 268.2 249.0 247.4 266.6 242.0 Z" fill="#3A2C24" filter="url(#lift-brown-noddy)"/>
+  <g filter="url(#lift-brown-noddy)"><polygon points="198.2,198.6 123.8,208.1 198.4,214.2" fill="#22252A"/><polygon points="198.7,197.4 123.9,208.0 197.3,205.3" fill="#5A626B" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>
