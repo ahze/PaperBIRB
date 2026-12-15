@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-blue-winged-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.7 167.4 C 288.7 164.3 315.1 193.0 324.1 224.0 C 356.7 248.0 374.7 290.8 364.3 338.0 C 354.3 376.0 306.8 395.4 260.8 389.0 C 209.6 385.4 188.2 349.2 195.3 296.1 C 194.4 249.5 209.9 168.7 246.3 167.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4E667D" filter="url(#drop-blue-winged-warbler)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#E6C824" filter="url(#drop-blue-winged-warbler)"/>
+  <path d="M 332.0 328.5 L 428.7 401.9 L 404.6 425.5 L 306.2 357.6 Z" fill="#4E667D" filter="url(#drop-blue-winged-warbler)"/>
+  <path d="M 247.7 167.4 C 288.7 164.3 315.1 193.0 324.1 224.0 C 356.7 248.0 374.7 290.8 364.3 338.0 C 354.3 376.0 306.8 395.4 260.8 389.0 C 209.6 385.4 188.2 349.2 195.3 296.1 C 194.4 249.5 209.9 168.7 246.3 167.6 Z" fill="#E6C824" filter="url(#drop-blue-winged-warbler)"/>
   <g clip-path="url(#bodyclip-blue-winged-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F5D638" filter="url(#lift-blue-winged-warbler)"/></g>
-  <g clip-path="url(#bodyclip-blue-winged-warbler)"><path d="M 196 220 Q 242 204 292 220" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-blue-winged-warbler)"/><path d="M 194 234 Q 240 226 290 236" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#5C7894" filter="url(#lift-blue-winged-warbler)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-blue-winged-warbler)"><polygon points="200,230 158,239 200,247" fill="#24272B"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-blue-winged-warbler)"><path d="M 195.6 220.7 Q 242.0 202.5 293.4 221.5" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-blue-winged-warbler)"/><path d="M 193.1 233.0 Q 241.2 224.1 292.0 237.3" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 278.3 240.1 C 325.0 234.9 375.1 270.1 393.6 331.2 C 399.7 354.7 389.6 366.3 367.9 367.1 C 316.4 373.9 266.6 347.4 252.6 303.5 C 244.7 274.7 253.1 247.5 277.3 243.5 Z" fill="#5C7894" filter="url(#lift-blue-winged-warbler)"/>
+  <path d="M 282.8 293.8 Q 328.6 284.3 362.8 303.7" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-blue-winged-warbler)"><polygon points="200.2,229.8 157.4,238.9 200.7,246.2" fill="#24272B"/><polygon points="200.6,230.0 157.9,239.0 200.4,237.3" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

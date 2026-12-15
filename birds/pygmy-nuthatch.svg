@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-pygmy-nuthatch">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.1 167.5 C 286.6 166.1 313.8 192.1 322.1 225.4 C 360.0 248.4 375.4 291.1 365.9 335.1 C 353.3 379.1 307.8 392.4 258.5 391.3 C 208.1 384.9 190.7 346.2 193.9 297.5 C 194.7 251.7 211.7 171.7 248.8 168.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3E444A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#425666" filter="url(#drop-pygmy-nuthatch)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#668096" filter="url(#drop-pygmy-nuthatch)"/>
+  <path d="M 329.1 331.8 L 428.2 401.5 L 405.7 426.7 L 307.0 358.9 Z" fill="#425666" filter="url(#drop-pygmy-nuthatch)"/>
+  <path d="M 248.1 167.5 C 286.6 166.1 313.8 192.1 322.1 225.4 C 360.0 248.4 375.4 291.1 365.9 335.1 C 353.3 379.1 307.8 392.4 258.5 391.3 C 208.1 384.9 190.7 346.2 193.9 297.5 C 194.7 251.7 211.7 171.7 248.8 168.1 Z" fill="#668096" filter="url(#drop-pygmy-nuthatch)"/>
   <g clip-path="url(#bodyclip-pygmy-nuthatch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EAE0D0" filter="url(#lift-pygmy-nuthatch)"/></g>
-  <g clip-path="url(#bodyclip-pygmy-nuthatch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#756052" filter="url(#lift-pygmy-nuthatch)"/></g>
+  <g clip-path="url(#bodyclip-pygmy-nuthatch)"><path d="M 175.3 114.7 L 331.1 116.0 L 319.2 227.5 C 279.0 241.4 222.9 241.0 175.7 224.0 Z" fill="#756052" filter="url(#lift-pygmy-nuthatch)"/></g>
   <g clip-path="url(#bodyclip-pygmy-nuthatch)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#EAE4D8" filter="url(#lift-pygmy-nuthatch)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#4E6578" filter="url(#lift-pygmy-nuthatch)"/>
-  <g filter="url(#lift-pygmy-nuthatch)"><polygon points="200,230 158,239 200,247" fill="#32373E"/><polygon points="200,230 158,239 200,238" fill="#7A8490" opacity="0.55"/></g>
+  <path d="M 276.5 240.4 C 324.5 237.1 377.4 271.1 390.8 330.4 C 397.6 353.6 386.9 366.2 366.4 369.2 C 315.8 371.0 267.7 345.5 252.8 304.7 C 247.9 273.6 253.1 246.9 277.9 241.3 Z" fill="#4E6578" filter="url(#lift-pygmy-nuthatch)"/>
+  <g filter="url(#lift-pygmy-nuthatch)"><polygon points="199.7,230.3 158.3,239.6 199.5,246.7" fill="#32373E"/><polygon points="199.2,229.6 158.8,238.8 200.4,238.0" fill="#7A8490" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

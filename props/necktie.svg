@@ -5,8 +5,8 @@
     </filter>
   </defs>
   <g filter="url(#prop-necktie)">
-    <polygon points="204,274 220,274 216,288 208,288" fill="#1E3A5F"/>
-    <polygon points="208,286 216,286 222,342 212,354 202,342" fill="#264C7C"/>
-    <path d="M 206 306 L 218 302 M 204 324 L 220 320" stroke="#EAB308" stroke-width="4"/>
+    <polygon points="204.4,276.4 221.4,276.1 213.5,286.1 206.6,286.4" fill="#1E3A5F"/>
+    <polygon points="208.6,287.8 214.2,287.9 217.1,314.0 224.0,341.6 214.1,356.7 200.6,344.4 203.5,313.6" fill="#264C7C"/>
+    <path d="M 205.2 304.3 L 220.0 300.6 M 205.2 325.0 L 221.6 318.5" stroke="#EAB308" stroke-width="4"/>
   </g>
 </svg>

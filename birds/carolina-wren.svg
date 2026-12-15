@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-carolina-wren">
-      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+      <path d="M 246.9 189.7 C 287.4 183.3 315.1 204.1 327.4 238.0 C 356.5 258.4 367.6 294.7 353.0 333.9 C 336.4 373.3 294.2 387.5 251.3 383.6 C 204.1 382.0 184.6 347.2 192.4 296.2 C 195.3 259.5 212.3 191.6 246.4 189.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#9C4E24" filter="url(#drop-carolina-wren)"/>
-  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#B35D2E" filter="url(#drop-carolina-wren)"/>
+  <path d="M 332.0 294.3 L 423.3 216.8 L 433.4 252.7 L 346.1 333.0 Z" fill="#9C4E24" filter="url(#drop-carolina-wren)"/>
+  <path d="M 246.9 189.7 C 287.4 183.3 315.1 204.1 327.4 238.0 C 356.5 258.4 367.6 294.7 353.0 333.9 C 336.4 373.3 294.2 387.5 251.3 383.6 C 204.1 382.0 184.6 347.2 192.4 296.2 C 195.3 259.5 212.3 191.6 246.4 189.6 Z" fill="#B35D2E" filter="url(#drop-carolina-wren)"/>
   <g clip-path="url(#bodyclip-carolina-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8B778" filter="url(#lift-carolina-wren)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-carolina-wren)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F4720" filter="url(#lift-carolina-wren)"/>
-  <g filter="url(#lift-carolina-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#85756B" opacity="0.55"/></g>
+  <path d="M 217.8 222.5 Q 255.2 207.4 290.3 221.2" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-carolina-wren)"/>
+  <path d="M 277.0 243.8 C 322.2 237.6 377.0 271.4 393.4 332.3 C 399.1 355.1 388.6 366.9 366.6 367.7 C 315.2 372.5 266.3 345.4 252.8 304.2 C 244.5 272.3 253.7 245.3 278.4 243.8 Z" fill="#8F4720" filter="url(#lift-carolina-wren)"/>
+  <g filter="url(#lift-carolina-wren)"><polygon points="197.8,229.9 155.3,239.5 198.0,247.7" fill="#4A3F38"/><polygon points="197.6,229.2 155.7,240.3 197.1,239.0" fill="#85756B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

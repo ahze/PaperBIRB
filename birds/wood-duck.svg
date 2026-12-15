@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-wood-duck">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 224.6 149.9 C 261.9 150.3 272.9 179.7 264.6 219.9 C 260.0 242.0 286.6 256.9 331.3 269.2 C 380.1 278.8 394.7 317.5 375.0 353.8 C 354.6 385.3 292.9 390.5 239.5 382.7 C 182.9 376.0 164.5 337.8 182.7 290.6 C 197.6 261.7 206.7 243.2 199.2 213.6 C 187.9 185.4 195.4 151.5 224.5 151.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D99B38" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#1D3852" filter="url(#drop-wood-duck)"/>
-  <path d="M 218 156 C 254 138, 294 148, 316 176 C 284 182, 260 188, 240 190 Z" fill="#247356" filter="url(#drop-wood-duck)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#D9AD5B" filter="url(#drop-wood-duck)"/>
+  <path d="M 357.2 309.7 L 434.7 290.7 L 421.6 331.7 L 349.2 351.8 Z" fill="#1D3852" filter="url(#drop-wood-duck)"/>
+  <path d="M 216.9 157.0 C 254.4 139.4 292.5 149.4 317.1 174.5 C 283.1 183.0 258.6 186.2 241.4 190.7 Z" fill="#247356" filter="url(#drop-wood-duck)"/>
+  <path d="M 224.6 149.9 C 261.9 150.3 272.9 179.7 264.6 219.9 C 260.0 242.0 286.6 256.9 331.3 269.2 C 380.1 278.8 394.7 317.5 375.0 353.8 C 354.6 385.3 292.9 390.5 239.5 382.7 C 182.9 376.0 164.5 337.8 182.7 290.6 C 197.6 261.7 206.7 243.2 199.2 213.6 C 187.9 185.4 195.4 151.5 224.5 151.3 Z" fill="#D9AD5B" filter="url(#drop-wood-duck)"/>
   <g clip-path="url(#bodyclip-wood-duck)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#8C2D38" filter="url(#lift-wood-duck)"/></g>
-  <g clip-path="url(#bodyclip-wood-duck)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#1D5E46" filter="url(#lift-wood-duck)"/></g>
-  <g clip-path="url(#bodyclip-wood-duck)"><path d="M 194 218 Q 222 224 244 206 M 196 236 Q 226 242 252 224" stroke="#F4EFE6" stroke-width="7" stroke-linecap="round" fill="none"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#264C6E" filter="url(#lift-wood-duck)"/>
-  <path d="M 284 326 Q 326 318 362 328" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
-  <g filter="url(#lift-wood-duck)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#D9442E"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#F5B82E" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-wood-duck)"><path d="M 163.2 129.5 L 295.8 128.0 L 287.6 244.0 C 246.7 257.2 204.2 254.6 175.3 243.8 Z" fill="#1D5E46" filter="url(#lift-wood-duck)"/></g>
+  <g clip-path="url(#bodyclip-wood-duck)"><path d="M 195.7 217.3 Q 222.0 224.4 245.1 206.3 M 197.2 237.9 Q 227.1 242.5 253.2 223.4" stroke="#F4EFE6" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <path d="M 264.6 276.8 C 317.0 265.2 372.6 281.3 394.2 320.9 C 403.0 336.5 388.5 351.8 360.3 356.4 C 310.2 368.9 261.5 354.2 245.9 322.3 C 236.7 303.9 246.4 279.7 264.0 274.3 Z" fill="#264C6E" filter="url(#lift-wood-duck)"/>
+  <path d="M 284.7 327.9 Q 327.7 319.2 361.8 329.2" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-wood-duck)"><path d="M 196.4 197.5 L 137.6 203.7 C 127.8 206.4 125.3 218.0 138.0 222.4 L 198.6 221.6 Z" fill="#D9442E"/><path d="M 195.7 196.7 L 141.4 203.8 C 132.5 203.1 130.8 211.9 142.3 211.8 L 197.7 207.3 Z" fill="#F5B82E" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="7.5" fill="#D9382E"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

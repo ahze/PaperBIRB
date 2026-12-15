@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-snowy-owl">
-      <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/>
+      <path d="M 257.5 137.8 C 310.9 136.1 343.7 177.2 347.4 236.3 C 354.7 303.0 335.2 376.9 280.2 393.1 C 227.3 405.7 175.5 373.9 172.3 307.3 C 170.3 248.0 186.4 139.3 256.8 139.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#EDE8DE" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
-  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#DCD7CE" filter="url(#drop-snowy-owl)"/>
-  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#F4EFE6" filter="url(#drop-snowy-owl)"/>
+  <path d="M 295.5 353.8 L 358.2 415.3 L 325.5 426.9 L 266.4 373.5 Z" fill="#DCD7CE" filter="url(#drop-snowy-owl)"/>
+  <path d="M 257.5 137.8 C 310.9 136.1 343.7 177.2 347.4 236.3 C 354.7 303.0 335.2 376.9 280.2 393.1 C 227.3 405.7 175.5 373.9 172.3 307.3 C 170.3 248.0 186.4 139.3 256.8 139.9 Z" fill="#F4EFE6" filter="url(#drop-snowy-owl)"/>
   <g filter="url(#lift-snowy-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#FAF7F0"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#FAF7F0"/></g>
   <g clip-path="url(#bodyclip-snowy-owl)" fill="#4A4E54" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#E2DDD4" filter="url(#lift-snowy-owl)"/>
+  <path d="M 282.8 246.2 C 327.0 247.1 358.8 294.0 352.4 351.6 C 348.2 373.2 330.6 385.9 309.7 380.2 C 279.1 372.7 262.3 331.3 267.2 285.0 C 266.9 260.9 270.2 246.1 282.2 244.5 Z" fill="#E2DDD4" filter="url(#lift-snowy-owl)"/>
   <g fill="#4A4E54" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <polygon points="244,218 264,218 254,244" fill="#22252A" filter="url(#lift-snowy-owl)"/>
+  <polygon points="243.4,219.0 264.3,218.2 253.0,244.3" fill="#22252A" filter="url(#lift-snowy-owl)"/>
   <circle cx="226" cy="210" r="18" fill="#F2C424"/><circle cx="282" cy="210" r="18" fill="#F2C424"/>
   <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
 </svg>

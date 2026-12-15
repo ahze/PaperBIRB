@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-hudsonian-whimbrel">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 241.0 167.1 C 277.5 167.1 297.9 191.1 305.5 226.5 C 345.1 243.3 375.8 274.5 367.6 311.9 C 354.6 349.9 303.2 359.4 249.5 355.6 C 199.7 346.4 179.0 313.0 190.5 270.7 C 199.2 232.1 203.1 167.6 240.8 168.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#5C6E7D" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#5C4A3A" filter="url(#drop-hudsonian-whimbrel)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#967B60" filter="url(#drop-hudsonian-whimbrel)"/>
+  <path d="M 341.9 307.1 L 430.1 342.6 L 413.3 366.2 L 322.5 336.7 Z" fill="#5C4A3A" filter="url(#drop-hudsonian-whimbrel)"/>
+  <path d="M 241.0 167.1 C 277.5 167.1 297.9 191.1 305.5 226.5 C 345.1 243.3 375.8 274.5 367.6 311.9 C 354.6 349.9 303.2 359.4 249.5 355.6 C 199.7 346.4 179.0 313.0 190.5 270.7 C 199.2 232.1 203.1 167.6 240.8 168.2 Z" fill="#967B60" filter="url(#drop-hudsonian-whimbrel)"/>
   <g clip-path="url(#bodyclip-hudsonian-whimbrel)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E3D7C4" filter="url(#lift-hudsonian-whimbrel)"/></g>
-  <g clip-path="url(#bodyclip-hudsonian-whimbrel)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#4E3D2E" filter="url(#lift-hudsonian-whimbrel)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-hudsonian-whimbrel)"/>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#665240" filter="url(#lift-hudsonian-whimbrel)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#B89E82" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-hudsonian-whimbrel)"><path d="M 202 210 C 164 210, 132 224, 114 252 C 136 234, 166 224, 202 226 Z" fill="#4A525D"/><path d="M 202 210 C 166 210, 136 222, 118 244 C 142 226, 170 218, 202 217 Z" fill="#6F7986" opacity="0.50"/></g>
+  <g clip-path="url(#bodyclip-hudsonian-whimbrel)"><path d="M 177.6 117.0 L 330.0 115.6 L 320.1 227.4 C 281.5 240.0 222.5 238.7 177.8 225.9 Z" fill="#4E3D2E" filter="url(#lift-hudsonian-whimbrel)"/></g>
+  <path d="M 217.8 205.0 Q 253.1 189.6 289.0 205.3" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-hudsonian-whimbrel)"/>
+  <path d="M 273.8 243.0 C 322.9 239.6 374.2 260.9 394.2 304.2 C 397.5 318.1 387.0 335.2 357.6 338.8 C 311.9 344.4 265.4 323.7 252.8 292.1 C 249.9 266.5 255.7 243.4 272.9 240.8 Z" fill="#665240" filter="url(#lift-hudsonian-whimbrel)"/>
+  <path d="M 283.7 293.2 Q 328.9 285.5 366.0 304.1" stroke="#B89E82" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-hudsonian-whimbrel)"><path d="M 201.4 208.3 C 164.5 208.2 130.6 224.9 113.2 252.9 C 136.5 234.6 164.6 223.3 200.4 224.6 Z" fill="#4A525D"/><path d="M 201.4 211.8 C 164.1 208.8 134.2 220.8 118.6 243.9 C 141.6 225.5 168.9 219.8 200.6 218.1 Z" fill="#6F7986" opacity="0.50"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

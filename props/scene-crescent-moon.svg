@@ -5,8 +5,8 @@
     </filter>
   </defs>
   <g filter="url(#prop-scene-crescent-moon)">
-    <path d="M 284 128 A 104 104 0 1 0 354 316 A 82 82 0 1 1 284 128 Z" fill="#F2E6C2"/>
-    <polygon points="348,140 354,156 370,162 354,168 348,184 342,168 326,162 342,156" fill="#F4ECCE"/>
+    <path d="M 279.4 126.4 A 104 104 0 1 0 354 316 A 82 82 0 1 1 284 128 Z" fill="#F2E6C2"/>
+    <polygon points="348.5,139.7 358.2,153.0 373.6,166.1 354.1,168.5 350.2,178.7 336.9,166.7 323.3,160.0 347.6,162.1" fill="#F4ECCE"/>
     <circle cx="388" cy="224" r="7" fill="#F2E6C2" opacity="0.88"/>
     <circle cx="144" cy="186" r="6" fill="#F2E6C2" opacity="0.80"/>
   </g>

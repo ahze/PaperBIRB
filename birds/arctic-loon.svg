@@ -7,20 +7,20 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-arctic-loon">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 225.4 151.9 C 258.6 149.0 275.9 180.0 266.6 219.5 C 262.1 242.6 288.0 257.8 332.3 270.0 C 380.8 278.1 395.9 317.8 376.5 353.9 C 355.1 384.8 290.3 392.3 236.2 384.5 C 185.9 375.6 164.1 334.1 182.1 292.7 C 197.1 260.3 207.6 244.0 198.3 214.5 C 188.6 185.8 194.4 150.5 226.8 150.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#383D42" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#1C2026" filter="url(#drop-arctic-loon)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#383F47" filter="url(#drop-arctic-loon)"/>
+  <path d="M 357.3 311.5 L 435.5 291.8 L 423.9 333.5 L 349.7 350.5 Z" fill="#1C2026" filter="url(#drop-arctic-loon)"/>
+  <path d="M 225.4 151.9 C 258.6 149.0 275.9 180.0 266.6 219.5 C 262.1 242.6 288.0 257.8 332.3 270.0 C 380.8 278.1 395.9 317.8 376.5 353.9 C 355.1 384.8 290.3 392.3 236.2 384.5 C 185.9 375.6 164.1 334.1 182.1 292.7 C 197.1 260.3 207.6 244.0 198.3 214.5 C 188.6 185.8 194.4 150.5 226.8 150.8 Z" fill="#383F47" filter="url(#drop-arctic-loon)"/>
   <g clip-path="url(#bodyclip-arctic-loon)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#F4EFE6" filter="url(#lift-arctic-loon)"/></g>
   <g clip-path="url(#bodyclip-arctic-loon)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#F4EFE6" filter="url(#lift-arctic-loon)"/></g>
-  <g clip-path="url(#bodyclip-arctic-loon)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#788591" filter="url(#lift-arctic-loon)"/></g>
-  <g clip-path="url(#bodyclip-arctic-loon)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#8C98A4" filter="url(#lift-arctic-loon)"/></g>
+  <g clip-path="url(#bodyclip-arctic-loon)"><path d="M 162.5 129.9 L 297.9 126.3 L 286.4 242.3 C 248.1 254.5 205.3 254.0 173.3 243.2 Z" fill="#788591" filter="url(#lift-arctic-loon)"/></g>
+  <g clip-path="url(#bodyclip-arctic-loon)"><path d="M 174.5 114.2 L 329.4 114.1 L 318.0 226.8 C 279.8 240.5 225.1 241.0 175.3 227.6 Z" fill="#8C98A4" filter="url(#lift-arctic-loon)"/></g>
   <g clip-path="url(#bodyclip-arctic-loon)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#1E2126" filter="url(#lift-arctic-loon)"/></g>
   <g clip-path="url(#bodyclip-arctic-loon)" fill="#F4EFE6" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#22262B" filter="url(#lift-arctic-loon)"/>
+  <path d="M 262.7 276.7 C 315.8 267.1 372.5 281.8 397.5 323.5 C 400.1 336.0 387.5 353.6 361.5 359.2 C 312.7 367.5 259.0 356.8 247.0 324.5 C 236.5 301.4 245.2 279.4 262.1 276.4 Z" fill="#22262B" filter="url(#lift-arctic-loon)"/>
   <g fill="#F4EFE6" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-arctic-loon)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#2A2E33"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#64748B" opacity="0.55"/></g>
+  <g filter="url(#lift-arctic-loon)"><path d="M 197.5 196.6 L 138.2 203.7 C 124.3 207.2 125.2 219.8 140.9 221.7 L 196.3 218.1 Z" fill="#2A2E33"/><path d="M 195.4 194.5 L 141.5 203.8 C 133.6 206.0 130.2 209.8 141.0 212.5 L 196.4 210.7 Z" fill="#64748B" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="7.5" fill="#B82E28"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

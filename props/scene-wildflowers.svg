@@ -5,8 +5,8 @@
     </filter>
   </defs>
   <g filter="url(#prop-scene-wildflowers)">
-    <path d="M 212 456 Q 190 368 164 316 M 240 456 Q 232 360 226 294 M 268 456 Q 278 364 292 302 M 298 456 Q 322 374 348 326" stroke="#3E6E46" stroke-width="8" stroke-linecap="round" fill="none"/>
-    <path d="M 222 456 Q 198 410 176 384 M 288 456 Q 312 406 336 382" stroke="#528658" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M 214.0 455.8 Q 189.4 366.0 163.5 320.2 M 244.3 451.7 Q 234.0 360.0 228.4 290.4 M 265.4 460.4 Q 278.3 366.8 289.8 300.4 M 293.2 452.8 Q 323.3 372.1 349.0 321.2" stroke="#3E6E46" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M 220.4 458.2 Q 199.5 405.0 180.0 387.3 M 292.0 452.0 Q 308.3 406.5 335.2 387.3" stroke="#528658" stroke-width="7" stroke-linecap="round" fill="none"/>
     <circle cx="164" cy="312" r="16" fill="#F2C94C"/><circle cx="164" cy="312" r="6" fill="#8C5A2B"/>
     <circle cx="226" cy="290" r="15" fill="#C4A1E0"/><circle cx="226" cy="290" r="5.5" fill="#FACC15"/>
     <circle cx="292" cy="298" r="16" fill="#F49BB8"/><circle cx="292" cy="298" r="6" fill="#FACC15"/>

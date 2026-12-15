@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-stellers-jay">
-      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+      <path d="M 260.2 125.1 C 277.7 155.4 285.6 172.7 295.0 194.9 C 337.2 218.1 367.7 264.5 365.9 317.1 C 365.0 369.8 319.6 392.8 264.2 389.2 C 212.2 387.6 190.6 345.3 195.2 295.6 C 197.0 255.0 205.8 222.9 213.0 193.6 C 226.4 165.2 242.5 144.1 260.9 125.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2A2E33" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1A3F7A" filter="url(#drop-stellers-jay)"/>
-  <path d="M 214 176 C 234 128, 282 110, 326 122 C 306 154, 294 180, 276 202 Z" fill="#282E36" filter="url(#drop-stellers-jay)"/>
-  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#265EA8" filter="url(#drop-stellers-jay)"/>
-  <g clip-path="url(#bodyclip-stellers-jay)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#2A3038" filter="url(#lift-stellers-jay)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1D4787" filter="url(#lift-stellers-jay)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#16294A" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-stellers-jay)"><polygon points="202,226 164,240 202,254" fill="#24282E"/><polygon points="202,226 164,240 202,240" fill="#5A6470" opacity="0.55"/></g>
+  <path d="M 330.1 329.2 L 429.5 400.2 L 405.2 426.0 L 306.8 357.6 Z" fill="#1A3F7A" filter="url(#drop-stellers-jay)"/>
+  <path d="M 214.4 177.8 C 234.7 127.2 281.4 108.0 325.0 121.8 C 305.3 155.6 293.5 181.0 277.1 200.8 Z" fill="#282E36" filter="url(#drop-stellers-jay)"/>
+  <path d="M 260.2 125.1 C 277.7 155.4 285.6 172.7 295.0 194.9 C 337.2 218.1 367.7 264.5 365.9 317.1 C 365.0 369.8 319.6 392.8 264.2 389.2 C 212.2 387.6 190.6 345.3 195.2 295.6 C 197.0 255.0 205.8 222.9 213.0 193.6 C 226.4 165.2 242.5 144.1 260.9 125.8 Z" fill="#265EA8" filter="url(#drop-stellers-jay)"/>
+  <g clip-path="url(#bodyclip-stellers-jay)"><path d="M 173.7 114.9 L 336.1 114.2 L 324.2 252.8 C 282.9 287.8 223.1 293.1 174.4 267.6 Z" fill="#2A3038" filter="url(#lift-stellers-jay)"/></g>
+  <path d="M 277.0 242.6 C 323.0 236.3 375.6 272.1 391.0 333.1 C 396.5 355.9 388.5 367.4 365.4 366.9 C 314.4 371.2 266.7 346.8 252.5 305.9 C 247.4 275.3 255.4 247.4 279.9 241.5 Z" fill="#1D4787" filter="url(#lift-stellers-jay)"/>
+  <path d="M 284.0 294.4 Q 329.8 286.2 365.6 303.4" stroke="#16294A" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-stellers-jay)"><polygon points="201.4,226.0 164.1,239.4 202.2,253.0" fill="#24282E"/><polygon points="201.4,226.3 164.5,239.4 202.7,240.5" fill="#5A6470" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

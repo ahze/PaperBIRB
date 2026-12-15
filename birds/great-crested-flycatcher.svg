@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-great-crested-flycatcher">
-      <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/>
+      <path d="M 262.3 124.1 C 278.0 155.2 287.6 170.5 294.1 196.1 C 339.9 221.7 368.7 266.8 367.7 317.0 C 363.8 368.7 319.5 393.3 266.3 390.7 C 214.3 386.8 193.4 345.2 192.6 293.4 C 197.2 253.2 202.6 221.2 213.0 193.6 C 225.5 165.1 242.8 145.7 261.9 125.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#B85C32" filter="url(#drop-great-crested-flycatcher)"/>
-  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#7D7858" filter="url(#drop-great-crested-flycatcher)"/>
+  <path d="M 329.2 328.1 L 428.4 402.9 L 402.2 424.1 L 308.8 358.1 Z" fill="#B85C32" filter="url(#drop-great-crested-flycatcher)"/>
+  <path d="M 262.3 124.1 C 278.0 155.2 287.6 170.5 294.1 196.1 C 339.9 221.7 368.7 266.8 367.7 317.0 C 363.8 368.7 319.5 393.3 266.3 390.7 C 214.3 386.8 193.4 345.2 192.6 293.4 C 197.2 253.2 202.6 221.2 213.0 193.6 C 225.5 165.1 242.8 145.7 261.9 125.6 Z" fill="#7D7858" filter="url(#drop-great-crested-flycatcher)"/>
   <g clip-path="url(#bodyclip-great-crested-flycatcher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F0CA48" filter="url(#lift-great-crested-flycatcher)"/></g>
   <g clip-path="url(#bodyclip-great-crested-flycatcher)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#8C969E" filter="url(#lift-great-crested-flycatcher)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#59543D" filter="url(#lift-great-crested-flycatcher)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#B85C32" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-great-crested-flycatcher)"><polygon points="200,230 158,239 200,247" fill="#383430"/><polygon points="200,230 158,239 200,238" fill="#78716C" opacity="0.55"/></g>
+  <path d="M 278.1 242.6 C 324.3 236.3 376.1 273.5 390.8 330.1 C 400.0 354.3 386.1 365.3 367.3 369.4 C 314.4 371.1 267.6 344.8 254.0 302.4 C 244.2 272.6 254.3 245.5 276.5 240.3 Z" fill="#59543D" filter="url(#lift-great-crested-flycatcher)"/>
+  <path d="M 285.1 292.0 Q 328.0 286.4 363.8 304.6" stroke="#B85C32" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-great-crested-flycatcher)"><polygon points="199.9,230.5 158.3,239.3 199.8,247.9" fill="#383430"/><polygon points="199.3,230.4 157.3,238.2 200.3,238.9" fill="#78716C" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

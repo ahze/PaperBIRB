@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g transform="translate(116 372)" filter="url(#prop-pumpkin)">
-    <path d="M 24 6 Q 26 -4 32 -2" stroke="#3D6B4A" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M 25.1 7.0 Q 24.8 -2.8 32.5 0.1" stroke="#3D6B4A" stroke-width="5" stroke-linecap="round" fill="none"/>
     <ellipse cx="14" cy="24" rx="12" ry="18" fill="#D95F18"/>
     <ellipse cx="34" cy="24" rx="12" ry="18" fill="#D95F18"/>
     <ellipse cx="24" cy="24" rx="13" ry="19" fill="#EA721C"/>

@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-pygmy-owl">
-      <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/>
+      <path d="M 257.5 138.8 C 313.1 138.6 342.2 177.1 346.5 238.3 C 354.5 305.9 336.7 379.0 280.5 393.6 C 227.1 403.1 177.9 370.8 175.2 307.6 C 171.3 247.8 187.1 137.2 255.0 139.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D9CEB8" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
-  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#4F3E2F" filter="url(#drop-northern-pygmy-owl)"/>
-  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#7A634E" filter="url(#drop-northern-pygmy-owl)"/>
-  <g clip-path="url(#bodyclip-northern-pygmy-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#F4EFE6" filter="url(#lift-northern-pygmy-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#7A634E" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
-  <g clip-path="url(#bodyclip-northern-pygmy-owl)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#4A3828" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4A3828" opacity="0.88"/></g>
+  <path d="M 294.0 353.1 L 359.0 417.0 L 326.0 426.9 L 269.7 371.6 Z" fill="#4F3E2F" filter="url(#drop-northern-pygmy-owl)"/>
+  <path d="M 257.5 138.8 C 313.1 138.6 342.2 177.1 346.5 238.3 C 354.5 305.9 336.7 379.0 280.5 393.6 C 227.1 403.1 177.9 370.8 175.2 307.6 C 171.3 247.8 187.1 137.2 255.0 139.0 Z" fill="#7A634E" filter="url(#drop-northern-pygmy-owl)"/>
+  <g clip-path="url(#bodyclip-northern-pygmy-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#F4EFE6" filter="url(#lift-northern-pygmy-owl)"/><path d="M 209.7 296.8 L 287.3 295.9 M 203.4 325.1 L 293.8 325.4 M 210.4 353.5 L 285.4 350.6" stroke="#7A634E" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-northern-pygmy-owl)"><path d="M 206.0 288.9 L 201.1 342.8 M 225.5 292.9 L 218.0 355.8 M 243.8 295.5 L 240.5 359.3 M 262.3 302.5 L 263.0 351.4" stroke="#4A3828" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4A3828" opacity="0.88"/></g>
   <g filter="url(#lift-northern-pygmy-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#E8E2D5"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#E8E2D5"/></g>
   <g clip-path="url(#bodyclip-northern-pygmy-owl)" fill="#E8DEC8" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#5C4938" filter="url(#lift-northern-pygmy-owl)"/>
+  <path d="M 284.7 245.8 C 329.8 249.7 358.6 291.3 354.3 352.5 C 349.1 374.9 333.8 382.1 307.2 381.6 C 276.1 373.9 262.9 330.5 265.2 283.3 C 269.0 261.8 272.9 245.9 284.9 246.3 Z" fill="#5C4938" filter="url(#lift-northern-pygmy-owl)"/>
   <g fill="#E8DEC8" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <polygon points="244,218 264,218 254,244" fill="#E5C454" filter="url(#lift-northern-pygmy-owl)"/>
+  <polygon points="243.7,217.4 263.2,218.6 253.0,243.7" fill="#E5C454" filter="url(#lift-northern-pygmy-owl)"/>
   <circle cx="226" cy="210" r="18" fill="#F2C424"/><circle cx="282" cy="210" r="18" fill="#F2C424"/>
   <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
 </svg>

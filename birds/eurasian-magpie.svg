@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-eurasian-magpie">
-      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+      <path d="M 235.4 160.2 C 274.7 155.6 303.9 179.8 321.3 217.7 C 355.5 247.2 377.4 292.3 371.2 336.3 C 362.6 377.8 315.2 394.7 262.1 386.9 C 218.5 380.0 193.5 344.0 196.4 293.5 C 197.8 249.4 205.5 168.7 237.5 161.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#1A332E" filter="url(#drop-eurasian-magpie)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#323842" filter="url(#drop-eurasian-magpie)"/>
+  <path d="M 337.5 319.8 L 439.3 390.3 L 413.8 421.5 L 314.1 352.2 Z" fill="#1A332E" filter="url(#drop-eurasian-magpie)"/>
+  <path d="M 235.4 160.2 C 274.7 155.6 303.9 179.8 321.3 217.7 C 355.5 247.2 377.4 292.3 371.2 336.3 C 362.6 377.8 315.2 394.7 262.1 386.9 C 218.5 380.0 193.5 344.0 196.4 293.5 C 197.8 249.4 205.5 168.7 237.5 161.6 Z" fill="#323842" filter="url(#drop-eurasian-magpie)"/>
   <g clip-path="url(#bodyclip-eurasian-magpie)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-eurasian-magpie)"/></g>
-  <g clip-path="url(#bodyclip-eurasian-magpie)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#1B1E24" filter="url(#lift-eurasian-magpie)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1B2E4A" filter="url(#lift-eurasian-magpie)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-eurasian-magpie)"><polygon points="198,224 144,238 198,252" fill="#1E2126"/><polygon points="198,224 144,238 198,238" fill="#5A6470" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-eurasian-magpie)"><path d="M 171.1 116.2 L 335.7 116.2 L 325.7 255.1 C 280.1 287.0 225.8 293.6 174.2 266.5 Z" fill="#1B1E24" filter="url(#lift-eurasian-magpie)"/></g>
+  <path d="M 277.1 240.2 C 325.4 234.8 377.5 270.8 391.9 332.0 C 398.5 354.3 387.2 367.9 366.8 367.0 C 317.2 372.0 264.0 344.4 252.2 305.4 C 246.9 272.9 253.7 246.2 278.9 243.2 Z" fill="#1B2E4A" filter="url(#lift-eurasian-magpie)"/>
+  <path d="M 283.2 293.8 Q 327.4 284.3 365.3 302.1" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-eurasian-magpie)"><polygon points="197.8,224.0 144.8,238.1 197.2,251.5" fill="#1E2126"/><polygon points="197.7,224.2 143.9,238.3 197.3,237.9" fill="#5A6470" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-connecticut-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.2 167.8 C 286.8 168.0 314.8 193.4 323.1 224.6 C 357.5 248.0 375.9 292.0 365.0 336.1 C 354.0 378.5 308.2 392.1 259.6 391.8 C 210.9 386.2 190.0 347.3 193.7 297.4 C 196.9 251.7 210.0 168.9 246.5 169.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D9948E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#525A30" filter="url(#drop-connecticut-warbler)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#788248" filter="url(#drop-connecticut-warbler)"/>
+  <path d="M 328.3 328.3 L 427.6 402.2 L 405.8 426.5 L 308.8 356.0 Z" fill="#525A30" filter="url(#drop-connecticut-warbler)"/>
+  <path d="M 249.2 167.8 C 286.8 168.0 314.8 193.4 323.1 224.6 C 357.5 248.0 375.9 292.0 365.0 336.1 C 354.0 378.5 308.2 392.1 259.6 391.8 C 210.9 386.2 190.0 347.3 193.7 297.4 C 196.9 251.7 210.0 168.9 246.5 169.4 Z" fill="#788248" filter="url(#drop-connecticut-warbler)"/>
   <g clip-path="url(#bodyclip-connecticut-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EBC228" filter="url(#lift-connecticut-warbler)"/></g>
-  <g clip-path="url(#bodyclip-connecticut-warbler)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#707B85" filter="url(#lift-connecticut-warbler)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#5C6536" filter="url(#lift-connecticut-warbler)"/>
-  <g filter="url(#lift-connecticut-warbler)"><polygon points="200,230 158,239 200,247" fill="#A68C80"/><polygon points="200,230 158,239 200,238" fill="#D9C4BA" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-connecticut-warbler)"><path d="M 173.9 117.5 L 337.1 114.0 L 327.7 253.6 C 282.3 287.5 222.9 290.5 173.2 269.6 Z" fill="#707B85" filter="url(#lift-connecticut-warbler)"/></g>
+  <path d="M 278.6 240.9 C 323.7 235.1 374.6 272.2 392.2 331.1 C 398.6 354.2 386.4 364.7 367.1 368.8 C 314.1 373.1 267.8 347.7 255.7 305.1 C 245.5 272.1 254.9 245.4 278.5 242.3 Z" fill="#5C6536" filter="url(#lift-connecticut-warbler)"/>
+  <g filter="url(#lift-connecticut-warbler)"><polygon points="199.4,229.4 157.4,239.6 199.3,247.2" fill="#A68C80"/><polygon points="200.3,229.4 158.1,239.8 199.9,238.4" fill="#D9C4BA" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F4F0E8"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,20 +7,20 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-boreal-owl">
-      <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/>
+      <path d="M 257.5 138.7 C 311.8 137.5 345.9 178.4 346.0 238.5 C 355.9 305.0 334.4 377.8 280.3 390.7 C 226.2 403.2 174.9 372.8 173.9 309.4 C 173.6 245.3 186.4 136.3 255.1 139.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#DFD4BE" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
-  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#3D2B1F" filter="url(#drop-boreal-owl)"/>
-  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#5E4534" filter="url(#drop-boreal-owl)"/>
-  <g clip-path="url(#bodyclip-boreal-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#EFE8DC" filter="url(#lift-boreal-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#5E4534" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
-  <g clip-path="url(#bodyclip-boreal-owl)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#6E503B" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#6E503B" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-boreal-owl)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#3D2B1F" filter="url(#lift-boreal-owl)"/></g>
+  <path d="M 295.0 353.1 L 359.1 416.6 L 326.4 427.8 L 266.7 370.0 Z" fill="#3D2B1F" filter="url(#drop-boreal-owl)"/>
+  <path d="M 257.5 138.7 C 311.8 137.5 345.9 178.4 346.0 238.5 C 355.9 305.0 334.4 377.8 280.3 390.7 C 226.2 403.2 174.9 372.8 173.9 309.4 C 173.6 245.3 186.4 136.3 255.1 139.1 Z" fill="#5E4534" filter="url(#drop-boreal-owl)"/>
+  <g clip-path="url(#bodyclip-boreal-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#EFE8DC" filter="url(#lift-boreal-owl)"/><path d="M 209.0 294.2 L 288.4 296.0 M 203.0 322.0 L 293.1 325.9 M 213.0 352.3 L 284.7 350.9" stroke="#5E4534" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-boreal-owl)"><path d="M 205.3 288.2 L 199.4 342.9 M 225.9 292.3 L 221.0 354.1 M 243.4 297.3 L 243.1 359.8 M 260.1 305.1 L 260.5 353.4" stroke="#6E503B" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#6E503B" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-boreal-owl)"><path d="M 174.9 116.3 L 331.2 116.9 L 321.3 225.4 C 281.0 240.3 222.9 240.5 177.6 224.2 Z" fill="#3D2B1F" filter="url(#lift-boreal-owl)"/></g>
   <g filter="url(#lift-boreal-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#F4EFE6"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#F4EFE6"/></g>
   <g clip-path="url(#bodyclip-boreal-owl)" fill="#F4EFE6" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#4A3527" filter="url(#lift-boreal-owl)"/>
+  <path d="M 283.0 244.0 C 326.4 246.5 358.4 291.5 352.8 350.1 C 349.4 374.3 333.1 383.4 306.2 380.5 C 279.4 372.5 263.6 331.3 265.1 285.2 C 269.2 258.3 271.1 244.5 284.6 247.1 Z" fill="#4A3527" filter="url(#lift-boreal-owl)"/>
   <g fill="#F4EFE6" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <polygon points="244,218 264,218 254,244" fill="#E5D48E" filter="url(#lift-boreal-owl)"/>
+  <polygon points="243.2,217.6 264.8,217.1 254.2,244.5" fill="#E5D48E" filter="url(#lift-boreal-owl)"/>
   <circle cx="226" cy="210" r="18" fill="#F2C92E"/><circle cx="282" cy="210" r="18" fill="#F2C92E"/>
   <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
 </svg>

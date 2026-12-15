@@ -4,7 +4,7 @@
       <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
     </filter>
   </defs>
-  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-twig)"/>
-  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-twig)"/>
-  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-twig)"/>
+  <path d="M 88.4 429.2 Q 239.2 403.6 429.4 420.0 L 418.3 442.9 Q 242.6 425.5 87.8 442.9 Z" fill="#6D5543" filter="url(#prop-branch-twig)"/>
+  <path d="M 116.0 427.7 Q 77.1 393.7 101.4 380.9 Q 137.5 391.5 120.8 422.2 Z" fill="#4D7C5A" filter="url(#prop-branch-twig)"/>
+  <path d="M 382.0 422.5 Q 412.8 386.0 434.3 402.5 Q 410.0 435.2 380.7 426.2 Z" fill="#3D6B4A" filter="url(#prop-branch-twig)"/>
 </svg>

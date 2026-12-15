@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-sargasso-shearwater">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 230.6 160.7 C 269.9 161.7 287.4 186.4 291.8 223.8 C 337.0 242.2 383.0 276.0 374.0 319.2 C 368.7 356.1 307.3 373.6 246.2 365.0 C 190.9 356.5 173.1 316.8 188.4 273.4 C 197.1 236.7 194.7 158.7 230.4 161.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D9A8A8" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#211D1B" filter="url(#drop-sargasso-shearwater)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#3E3835" filter="url(#drop-sargasso-shearwater)"/>
+  <path d="M 352.5 315.6 L 457.2 349.0 L 443.8 372.0 L 336.6 346.2 Z" fill="#211D1B" filter="url(#drop-sargasso-shearwater)"/>
+  <path d="M 230.6 160.7 C 269.9 161.7 287.4 186.4 291.8 223.8 C 337.0 242.2 383.0 276.0 374.0 319.2 C 368.7 356.1 307.3 373.6 246.2 365.0 C 190.9 356.5 173.1 316.8 188.4 273.4 C 197.1 236.7 194.7 158.7 230.4 161.9 Z" fill="#3E3835" filter="url(#drop-sargasso-shearwater)"/>
   <g clip-path="url(#bodyclip-sargasso-shearwater)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-sargasso-shearwater)"/></g>
   <g clip-path="url(#bodyclip-sargasso-shearwater)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#2E2926" filter="url(#lift-sargasso-shearwater)"/></g>
-  <g clip-path="url(#bodyclip-sargasso-shearwater)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#262220" filter="url(#lift-sargasso-shearwater)"/></g>
+  <g clip-path="url(#bodyclip-sargasso-shearwater)"><path d="M 176.4 114.1 L 330.8 115.7 L 318.2 225.4 C 281.2 241.1 224.1 241.5 175.0 224.6 Z" fill="#262220" filter="url(#lift-sargasso-shearwater)"/></g>
   <g clip-path="url(#bodyclip-sargasso-shearwater)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-sargasso-shearwater)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#1E1B19" filter="url(#lift-sargasso-shearwater)"/>
-  <g filter="url(#lift-sargasso-shearwater)"><polygon points="198,198 138,210 198,218" fill="#26292E"/><polygon points="198,198 138,210 198,208" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 267.8 244.9 C 324.5 237.0 391.6 265.2 425.8 322.8 C 431.4 336.2 413.8 350.0 374.9 351.5 C 322.0 348.4 264.6 325.6 252.0 292.9 C 242.4 268.6 250.0 246.3 267.0 243.1 Z" fill="#1E1B19" filter="url(#lift-sargasso-shearwater)"/>
+  <g filter="url(#lift-sargasso-shearwater)"><polygon points="198.6,198.1 137.6,210.3 198.2,217.1" fill="#26292E"/><polygon points="197.1,198.6 137.8,210.6 197.5,207.8" fill="#64748B" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

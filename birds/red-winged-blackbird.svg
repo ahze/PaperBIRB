@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-red-winged-blackbird">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.0 169.7 C 286.5 167.6 313.3 190.2 324.8 224.9 C 356.7 248.0 372.3 294.0 362.8 335.3 C 352.2 378.8 308.3 393.7 260.7 389.9 C 209.4 387.7 188.4 349.5 195.5 296.2 C 194.0 249.2 208.9 170.6 247.9 167.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1A1D21" filter="url(#drop-red-winged-blackbird)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#343A42" filter="url(#drop-red-winged-blackbird)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#181B1F" filter="url(#lift-red-winged-blackbird)"/>
-  <g filter="url(#lift-red-winged-blackbird)"><path d="M 272 252 C 296 244, 326 256, 336 278 C 312 288, 284 286, 268 272 Z" fill="#E03C31"/><path d="M 274 274 Q 306 286 336 278" stroke="#F2C14E" stroke-width="8" stroke-linecap="round" fill="none"/></g>
-  <g filter="url(#lift-red-winged-blackbird)"><polygon points="202,226 164,240 202,254" fill="#2D3136"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 330.1 330.1 L 428.0 401.2 L 404.8 426.4 L 307.6 358.0 Z" fill="#1A1D21" filter="url(#drop-red-winged-blackbird)"/>
+  <path d="M 248.0 169.7 C 286.5 167.6 313.3 190.2 324.8 224.9 C 356.7 248.0 372.3 294.0 362.8 335.3 C 352.2 378.8 308.3 393.7 260.7 389.9 C 209.4 387.7 188.4 349.5 195.5 296.2 C 194.0 249.2 208.9 170.6 247.9 167.1 Z" fill="#343A42" filter="url(#drop-red-winged-blackbird)"/>
+  <path d="M 278.4 242.7 C 325.4 235.6 376.0 270.1 391.5 330.9 C 397.4 353.4 388.5 365.9 364.9 369.7 C 314.9 373.1 266.4 346.1 255.8 305.8 C 244.8 276.0 253.2 245.8 279.1 243.7 Z" fill="#181B1F" filter="url(#lift-red-winged-blackbird)"/>
+  <g filter="url(#lift-red-winged-blackbird)"><path d="M 272.8 251.9 C 294.8 243.1 324.9 255.2 334.7 279.8 C 310.8 289.8 285.8 286.2 267.9 273.3 Z" fill="#E03C31"/><path d="M 274.3 272.7 Q 304.2 287.7 337.3 276.6" stroke="#F2C14E" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+  <g filter="url(#lift-red-winged-blackbird)"><polygon points="202.1,225.9 164.5,240.7 201.6,253.4" fill="#2D3136"/><polygon points="202.8,226.9 164.3,239.8 202.4,239.5" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

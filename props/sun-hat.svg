@@ -6,7 +6,7 @@
   </defs>
   <g filter="url(#prop-sun-hat)">
     <ellipse cx="254" cy="176" rx="74" ry="13" fill="#E6C98C"/>
-    <path d="M 212 174 C 216 138, 292 138, 296 174 Z" fill="#D9B773"/>
+    <path d="M 212.8 174.4 C 216.6 136.1 293.0 137.8 296.7 173.7 Z" fill="#D9B773"/>
     <rect x="213" y="162" width="82" height="10" rx="3" fill="#2A8C82"/>
   </g>
 </svg>

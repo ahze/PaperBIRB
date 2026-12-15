@@ -4,12 +4,12 @@
       <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
     </filter>
   </defs>
-  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#6D5543" filter="url(#prop-branch-acorn)"/>
-  <path d="M 118 424 Q 82 396 106 376 Q 134 394 126 422 Z" fill="#4D7C5A" filter="url(#prop-branch-acorn)"/>
-  <path d="M 382 418 Q 416 388 434 406 Q 412 430 384 424 Z" fill="#3D6B4A" filter="url(#prop-branch-acorn)"/>
+  <path d="M 84.1 429.4 Q 240.2 401.0 428.2 417.8 L 427.1 433.9 Q 239.8 421.8 83.4 443.1 Z" fill="#6D5543" filter="url(#prop-branch-acorn)"/>
+  <path d="M 120.3 424.8 Q 79.4 397.9 110.2 371.6 Q 134.4 394.9 130.0 417.4 Z" fill="#4D7C5A" filter="url(#prop-branch-acorn)"/>
+  <path d="M 380.0 422.4 Q 415.2 385.3 436.8 406.9 Q 410.2 427.8 387.6 421.7 Z" fill="#3D6B4A" filter="url(#prop-branch-acorn)"/>
   <g transform="translate(342 384)" filter="url(#prop-branch-acorn)">
     <ellipse cx="14" cy="22" rx="11" ry="13" fill="#B87A44"/>
-    <path d="M 2 14 Q 14 4 26 14 L 24 20 Q 14 15 4 20 Z" fill="#6E4726"/>
+    <path d="M -2.6 16.1 Q 10.0 4.8 28.1 13.9 L 24.6 20.8 Q 19.2 12.5 4.3 25.2 Z" fill="#6E4726"/>
     <line x1="14" y1="7" x2="17" y2="1" stroke="#5A391E" stroke-width="3" stroke-linecap="round"/>
   </g>
 </svg>

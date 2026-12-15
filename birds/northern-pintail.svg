@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-northern-pintail">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 226.7 150.5 C 260.2 151.1 274.7 179.9 264.2 218.9 C 261.4 243.8 288.2 259.0 332.5 266.1 C 379.8 278.6 396.1 318.1 376.9 350.3 C 357.2 383.7 291.1 391.4 238.2 385.0 C 183.0 376.7 164.7 335.5 182.3 291.1 C 197.8 263.7 207.1 242.0 196.5 215.5 C 188.0 183.7 194.2 151.6 226.7 149.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#5A626B" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#2A2E33" filter="url(#drop-northern-pintail)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#A8A49B" filter="url(#drop-northern-pintail)"/>
+  <path d="M 358.0 311.0 L 435.2 292.9 L 422.8 331.8 L 348.8 352.7 Z" fill="#2A2E33" filter="url(#drop-northern-pintail)"/>
+  <path d="M 226.7 150.5 C 260.2 151.1 274.7 179.9 264.2 218.9 C 261.4 243.8 288.2 259.0 332.5 266.1 C 379.8 278.6 396.1 318.1 376.9 350.3 C 357.2 383.7 291.1 391.4 238.2 385.0 C 183.0 376.7 164.7 335.5 182.3 291.1 C 197.8 263.7 207.1 242.0 196.5 215.5 C 188.0 183.7 194.2 151.6 226.7 149.7 Z" fill="#A8A49B" filter="url(#drop-northern-pintail)"/>
   <g clip-path="url(#bodyclip-northern-pintail)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#F4EFE6" filter="url(#lift-northern-pintail)"/></g>
-  <g clip-path="url(#bodyclip-northern-pintail)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#5E402C" filter="url(#lift-northern-pintail)"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#6E6A62" filter="url(#lift-northern-pintail)"/>
-  <path d="M 284 326 Q 326 318 362 328" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
-  <g filter="url(#lift-northern-pintail)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#6E8296"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#A8B8C7" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-northern-pintail)"><path d="M 165.3 129.5 L 294.9 127.1 L 286.5 242.8 C 248.4 257.9 207.1 256.7 173.1 242.0 Z" fill="#5E402C" filter="url(#lift-northern-pintail)"/></g>
+  <path d="M 264.4 276.8 C 316.6 264.2 375.6 283.5 395.6 322.3 C 401.7 337.9 389.2 351.0 358.2 357.8 C 311.0 368.2 261.7 357.7 247.2 322.5 C 239.4 302.8 244.2 278.5 265.4 275.8 Z" fill="#6E6A62" filter="url(#lift-northern-pintail)"/>
+  <path d="M 285.2 324.3 Q 324.8 317.7 361.0 327.1" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-northern-pintail)"><path d="M 197.6 195.5 L 139.0 201.3 C 127.6 204.0 124.6 219.7 141.7 223.0 L 199.4 221.1 Z" fill="#6E8296"/><path d="M 195.3 197.9 L 140.6 200.0 C 133.5 203.5 130.6 212.8 142.2 210.5 L 197.1 210.7 Z" fill="#A8B8C7" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

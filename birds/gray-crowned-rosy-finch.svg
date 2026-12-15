@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-gray-crowned-rosy-finch">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.1 169.2 C 288.8 166.2 313.6 193.4 323.6 225.4 C 357.0 250.1 373.5 290.0 363.9 334.2 C 352.9 380.0 307.8 392.1 258.9 390.0 C 209.9 384.3 189.2 348.1 193.9 296.8 C 195.9 249.9 211.4 171.8 246.4 166.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2E2B2A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#45322A" filter="url(#drop-gray-crowned-rosy-finch)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#7D503C" filter="url(#drop-gray-crowned-rosy-finch)"/>
+  <path d="M 329.7 329.8 L 427.8 401.0 L 403.9 424.5 L 309.1 357.9 Z" fill="#45322A" filter="url(#drop-gray-crowned-rosy-finch)"/>
+  <path d="M 248.1 169.2 C 288.8 166.2 313.6 193.4 323.6 225.4 C 357.0 250.1 373.5 290.0 363.9 334.2 C 352.9 380.0 307.8 392.1 258.9 390.0 C 209.9 384.3 189.2 348.1 193.9 296.8 C 195.9 249.9 211.4 171.8 246.4 166.4 Z" fill="#7D503C" filter="url(#drop-gray-crowned-rosy-finch)"/>
   <g clip-path="url(#bodyclip-gray-crowned-rosy-finch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#9E5E5C" filter="url(#lift-gray-crowned-rosy-finch)"/></g>
   <g clip-path="url(#bodyclip-gray-crowned-rosy-finch)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#D46A7E" filter="url(#lift-gray-crowned-rosy-finch)"/></g>
-  <g clip-path="url(#bodyclip-gray-crowned-rosy-finch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#2A2C30" filter="url(#lift-gray-crowned-rosy-finch)"/></g>
+  <g clip-path="url(#bodyclip-gray-crowned-rosy-finch)"><path d="M 175.7 115.2 L 328.3 115.7 L 321.3 226.9 C 281.4 241.5 223.0 238.8 175.0 226.7 Z" fill="#2A2C30" filter="url(#lift-gray-crowned-rosy-finch)"/></g>
   <g clip-path="url(#bodyclip-gray-crowned-rosy-finch)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#9AA2AB" filter="url(#lift-gray-crowned-rosy-finch)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#5C3B2D" filter="url(#lift-gray-crowned-rosy-finch)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#D9758A" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-gray-crowned-rosy-finch)"><polygon points="202,226 164,240 202,254" fill="#4A4640"/><polygon points="202,226 164,240 202,240" fill="#8C8478" opacity="0.55"/></g>
+  <path d="M 279.9 241.1 C 325.3 234.8 374.0 273.5 390.8 331.7 C 397.9 356.0 389.4 364.9 365.6 369.5 C 315.7 373.3 265.7 345.7 253.7 302.1 C 246.5 272.6 253.2 244.3 277.9 241.1 Z" fill="#5C3B2D" filter="url(#lift-gray-crowned-rosy-finch)"/>
+  <path d="M 284.6 295.4 Q 327.2 286.7 362.9 305.1" stroke="#D9758A" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-gray-crowned-rosy-finch)"><polygon points="201.2,226.1 164.3,239.6 201.9,254.0" fill="#4A4640"/><polygon points="201.8,226.2 163.6,240.7 202.5,240.4" fill="#8C8478" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-mourning-dove">
-      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+      <path d="M 234.2 175.7 C 263.4 177.3 278.3 201.1 288.5 225.0 C 334.8 245.4 374.8 286.9 373.1 332.3 C 366.6 375.7 314.3 397.7 255.7 391.3 C 202.3 388.6 176.0 351.1 188.1 301.7 C 194.4 262.7 202.3 175.3 234.5 177.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C96A6A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#7D6A5A" filter="url(#drop-mourning-dove)"/>
-  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#B8A390" filter="url(#drop-mourning-dove)"/>
+  <path d="M 336.7 326.6 L 467.0 415.6 L 449.5 438.7 L 313.6 358.8 Z" fill="#7D6A5A" filter="url(#drop-mourning-dove)"/>
+  <path d="M 234.2 175.7 C 263.4 177.3 278.3 201.1 288.5 225.0 C 334.8 245.4 374.8 286.9 373.1 332.3 C 366.6 375.7 314.3 397.7 255.7 391.3 C 202.3 388.6 176.0 351.1 188.1 301.7 C 194.4 262.7 202.3 175.3 234.5 177.9 Z" fill="#B8A390" filter="url(#drop-mourning-dove)"/>
   <g clip-path="url(#bodyclip-mourning-dove)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D6C4B2" filter="url(#lift-mourning-dove)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F7B6A" filter="url(#lift-mourning-dove)"/>
-  <g filter="url(#lift-mourning-dove)"><polygon points="202,226 164,240 202,254" fill="#383430"/><polygon points="202,226 164,240 202,240" fill="#78716C" opacity="0.55"/></g>
+  <path d="M 277.2 241.1 C 324.4 237.7 374.2 272.1 391.0 330.3 C 398.2 353.8 388.7 365.2 366.7 366.8 C 316.9 373.3 264.2 344.1 254.4 305.8 C 246.8 273.9 253.4 245.7 276.3 243.6 Z" fill="#8F7B6A" filter="url(#lift-mourning-dove)"/>
+  <g filter="url(#lift-mourning-dove)"><polygon points="202.3,225.7 163.5,241.0 201.6,254.9" fill="#383430"/><polygon points="201.7,226.1 164.3,240.5 201.1,239.2" fill="#78716C" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#88B5D3"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

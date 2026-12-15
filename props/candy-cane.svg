@@ -5,8 +5,8 @@
     </filter>
   </defs>
   <g transform="translate(188 316) rotate(-10 14 98)" filter="url(#prop-candy-cane)">
-    <path d="M 14 98 L 14 26 C 14 4, 42 4, 42 26" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none"/>
-    <path d="M 14 98 L 14 26 C 14 4, 42 4, 42 26" stroke="#D9382E" stroke-width="11" stroke-dasharray="9 11" stroke-linecap="butt" fill="none"/>
+    <path d="M 12.2 98.7 L 16.1 26.9 C 12.7 4.9 43.7 5.8 42.1 26.2" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M 12.2 98.7 L 16.1 26.9 C 12.7 4.9 43.7 5.8 42.1 26.2" stroke="#D9382E" stroke-width="11" stroke-dasharray="9 11" stroke-linecap="butt" fill="none"/>
     <circle cx="14" cy="48" r="6" fill="#3D6B4A"/>
     <circle cx="22" cy="52" r="5" fill="#2E593B"/>
     <circle cx="17" cy="48" r="3.5" fill="#D9382E"/>

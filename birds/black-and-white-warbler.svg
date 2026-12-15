@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-black-and-white-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.5 167.8 C 289.2 164.4 315.7 191.9 323.2 226.0 C 358.9 250.7 372.6 292.8 364.6 337.8 C 354.7 380.0 309.0 394.2 261.3 390.7 C 211.8 384.6 189.6 347.5 195.8 297.8 C 196.8 248.5 210.2 171.9 247.2 166.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1A1D22" filter="url(#drop-black-and-white-warbler)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#F2EFE8" filter="url(#drop-black-and-white-warbler)"/>
-  <g clip-path="url(#bodyclip-black-and-white-warbler)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#22252A" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#22252A" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-black-and-white-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-black-and-white-warbler)"/></g>
-  <g clip-path="url(#bodyclip-black-and-white-warbler)"><path d="M 196 220 Q 242 204 292 220" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-black-and-white-warbler)"/><path d="M 194 234 Q 240 226 290 236" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1E2126" filter="url(#lift-black-and-white-warbler)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-black-and-white-warbler)"><polygon points="200,230 158,239 200,247" fill="#24282E"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 331.8 328.9 L 429.7 400.7 L 404.4 427.3 L 307.3 356.7 Z" fill="#1A1D22" filter="url(#drop-black-and-white-warbler)"/>
+  <path d="M 249.5 167.8 C 289.2 164.4 315.7 191.9 323.2 226.0 C 358.9 250.7 372.6 292.8 364.6 337.8 C 354.7 380.0 309.0 394.2 261.3 390.7 C 211.8 384.6 189.6 347.5 195.8 297.8 C 196.8 248.5 210.2 171.9 247.2 166.0 Z" fill="#F2EFE8" filter="url(#drop-black-and-white-warbler)"/>
+  <g clip-path="url(#bodyclip-black-and-white-warbler)"><path d="M 207.6 290.9 L 200.9 342.2 M 222.3 295.3 L 220.2 354.5 M 245.6 297.8 L 242.7 356.1 M 260.2 304.1 L 260.2 350.7" stroke="#22252A" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#22252A" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-black-and-white-warbler)"><path d="M 176.1 118.0 L 328.2 115.5 L 321.3 225.4 C 278.3 243.3 224.1 239.4 177.7 227.5 Z" fill="#1E2126" filter="url(#lift-black-and-white-warbler)"/></g>
+  <g clip-path="url(#bodyclip-black-and-white-warbler)"><path d="M 194.7 218.4 Q 243.4 205.0 293.2 221.7" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-black-and-white-warbler)"/><path d="M 194.2 235.9 Q 239.4 226.1 288.5 235.7" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 279.0 243.0 C 324.6 235.4 375.4 272.2 390.1 333.2 C 399.2 353.0 387.7 365.5 368.0 368.5 C 317.4 371.0 266.7 344.8 255.4 304.7 C 245.8 274.1 252.6 247.7 276.4 240.7 Z" fill="#1E2126" filter="url(#lift-black-and-white-warbler)"/>
+  <path d="M 282.1 293.0 Q 328.6 284.1 363.7 304.5" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-black-and-white-warbler)"><polygon points="200.0,230.2 157.4,239.4 200.6,246.7" fill="#24282E"/><polygon points="199.7,229.3 157.1,239.6 200.1,239.0" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

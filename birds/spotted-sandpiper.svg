@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-spotted-sandpiper">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 238.3 168.8 C 275.9 166.4 296.5 192.1 303.9 226.0 C 343.5 243.8 374.0 274.4 366.9 311.6 C 354.3 348.8 303.5 359.8 250.9 355.4 C 197.5 348.0 179.0 313.5 189.8 273.7 C 196.4 233.3 204.1 168.5 240.0 168.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C9B08A" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#594D3F" filter="url(#drop-spotted-sandpiper)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#8C7B66" filter="url(#drop-spotted-sandpiper)"/>
+  <path d="M 343.4 306.9 L 431.5 342.8 L 414.4 369.8 L 323.9 335.3 Z" fill="#594D3F" filter="url(#drop-spotted-sandpiper)"/>
+  <path d="M 238.3 168.8 C 275.9 166.4 296.5 192.1 303.9 226.0 C 343.5 243.8 374.0 274.4 366.9 311.6 C 354.3 348.8 303.5 359.8 250.9 355.4 C 197.5 348.0 179.0 313.5 189.8 273.7 C 196.4 233.3 204.1 168.5 240.0 168.4 Z" fill="#8C7B66" filter="url(#drop-spotted-sandpiper)"/>
   <g clip-path="url(#bodyclip-spotted-sandpiper)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-spotted-sandpiper)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-spotted-sandpiper)"/>
+  <path d="M 217.0 205.4 Q 251.4 191.8 289.2 204.3" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-spotted-sandpiper)"/>
   <g clip-path="url(#bodyclip-spotted-sandpiper)" fill="#2A2520" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#635647" filter="url(#lift-spotted-sandpiper)"/>
+  <path d="M 273.8 242.0 C 323.0 237.0 373.1 260.7 394.6 305.9 C 396.3 320.4 384.4 334.4 356.4 339.2 C 311.6 344.5 264.3 324.9 252.2 292.2 C 246.8 266.4 253.6 242.9 271.6 241.4 Z" fill="#635647" filter="url(#lift-spotted-sandpiper)"/>
   <g fill="#2A2520" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-spotted-sandpiper)"><polygon points="202,212 156,222 202,230" fill="#E58B4B"/><polygon points="202,212 156,222 202,221" fill="#22252A" opacity="0.55"/></g>
+  <g filter="url(#lift-spotted-sandpiper)"><polygon points="202.8,212.6 155.3,221.5 202.6,229.1" fill="#E58B4B"/><polygon points="201.7,212.6 155.7,222.8 201.8,221.9" fill="#22252A" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

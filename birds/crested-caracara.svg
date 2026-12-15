@@ -7,20 +7,20 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-crested-caracara">
-      <path d="M 242 140 C 284 140, 308 168, 316 206 C 350 242, 366 296, 354 344 C 340 386, 294 400, 248 390 C 202 380, 184 338, 190 282 C 194 234, 202 140, 242 140 Z"/>
+      <path d="M 241.8 140.5 C 282.6 138.9 306.9 168.4 314.9 207.7 C 351.0 243.3 366.2 297.3 352.0 344.6 C 341.1 387.8 294.3 399.2 249.7 388.9 C 203.7 378.9 185.2 336.9 190.3 280.6 C 192.5 232.1 203.2 138.1 241.8 139.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#EAB308" stroke-width="12" stroke-linecap="round"><line x1="248" y1="362" x2="242" y2="418"/><line x1="286" y1="362" x2="286" y2="418"/></g>
-  <path d="M 318 338 L 414 434 L 366 446 L 286 364 Z" fill="#F4EFE6" filter="url(#drop-crested-caracara)"/>
-  <path d="M 392 412 L 414 434 L 366 446 L 348 424 Z" fill="#1E2022"/>
-  <path d="M 214 176 C 234 128, 282 110, 326 122 C 306 154, 294 180, 276 202 Z" fill="#1E2126" filter="url(#drop-crested-caracara)"/>
-  <path d="M 242 140 C 284 140, 308 168, 316 206 C 350 242, 366 296, 354 344 C 340 386, 294 400, 248 390 C 202 380, 184 338, 190 282 C 194 234, 202 140, 242 140 Z" fill="#423D3A" filter="url(#drop-crested-caracara)"/>
-  <g clip-path="url(#bodyclip-crested-caracara)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#1E2022" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#1E2022" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-crested-caracara)"><path d="M 170 116 L 340 116 L 330 240 C 282 262, 224 264, 172 246 Z" fill="#F4EFE6" filter="url(#lift-crested-caracara)"/></g>
-  <g clip-path="url(#bodyclip-crested-caracara)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-crested-caracara)"/></g>
-  <path d="M 268 228 C 318 228, 362 276, 372 346 C 374 368, 358 378, 332 374 C 288 368, 254 328, 250 278 C 248 250, 254 228, 268 228 Z" fill="#262321" filter="url(#lift-crested-caracara)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-crested-caracara)"><path d="M 204 196 C 176 194, 154 206, 150 230 C 166 220, 184 222, 204 222 Z" fill="#8FA3B5"/><path d="M 204 196 C 180 194, 162 204, 154 218 C 172 212, 188 212, 204 210 Z" fill="#CBD5E1" opacity="0.55"/></g>
+  <path d="M 316.7 337.7 L 412.7 434.7 L 367.1 446.6 L 285.4 364.8 Z" fill="#F4EFE6" filter="url(#drop-crested-caracara)"/>
+  <path d="M 390.3 410.6 L 415.9 433.9 L 365.2 446.1 L 348.5 424.8 Z" fill="#1E2022"/>
+  <path d="M 215.2 176.2 C 232.9 129.3 281.8 111.5 327.7 121.8 C 305.2 154.4 295.7 180.8 274.2 201.5 Z" fill="#1E2126" filter="url(#drop-crested-caracara)"/>
+  <path d="M 241.8 140.5 C 282.6 138.9 306.9 168.4 314.9 207.7 C 351.0 243.3 366.2 297.3 352.0 344.6 C 341.1 387.8 294.3 399.2 249.7 388.9 C 203.7 378.9 185.2 336.9 190.3 280.6 C 192.5 232.1 203.2 138.1 241.8 139.4 Z" fill="#423D3A" filter="url(#drop-crested-caracara)"/>
+  <g clip-path="url(#bodyclip-crested-caracara)"><path d="M 204.5 291.0 L 198.7 342.9 M 223.8 294.8 L 221.0 355.6 M 245.6 294.6 L 243.3 356.0 M 260.3 304.5 L 260.1 350.6" stroke="#1E2022" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#1E2022" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-crested-caracara)"><path d="M 170.0 114.5 L 338.5 115.6 L 330.8 238.9 C 283.1 262.8 225.8 263.1 173.6 245.9 Z" fill="#F4EFE6" filter="url(#lift-crested-caracara)"/></g>
+  <g clip-path="url(#bodyclip-crested-caracara)"><path d="M 174.9 117.3 L 331.1 116.6 L 318.5 227.3 C 281.6 243.8 222.3 240.9 174.1 224.7 Z" fill="#1E2126" filter="url(#lift-crested-caracara)"/></g>
+  <path d="M 266.8 228.1 C 318.2 229.1 360.8 277.2 370.6 346.5 C 374.4 368.7 359.0 379.3 332.7 373.1 C 288.0 368.7 253.9 327.4 249.4 277.2 C 247.0 249.9 256.0 228.4 269.1 228.5 Z" fill="#262321" filter="url(#lift-crested-caracara)"/>
+  <path d="M 282.3 293.2 Q 328.8 286.4 365.8 304.6" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-crested-caracara)"><path d="M 203.1 197.2 C 174.2 192.1 155.4 208.0 148.5 230.3 C 167.9 219.4 182.1 222.2 205.7 221.2 Z" fill="#8FA3B5"/><path d="M 205.5 194.2 C 179.9 193.8 161.8 203.3 152.1 217.7 C 171.1 211.2 188.3 210.2 202.2 208.6 Z" fill="#CBD5E1" opacity="0.55"/></g>
   <circle cx="228" cy="202" r="11" fill="#E05228"/>
   <circle cx="228" cy="202" r="7.5" fill="#141414"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FAF7F0"/>
 </svg>

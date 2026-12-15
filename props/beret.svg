@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g filter="url(#prop-beret)">
-    <path d="M 198 176 C 204 142, 286 136, 306 168 C 312 178, 294 186, 250 184 C 218 184, 196 184, 198 176 Z" fill="#8B2635"/>
-    <path d="M 250 144 L 256 132" stroke="#5E1722" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 196.7 174.0 C 205.2 143.0 287.5 133.8 304.3 165.9 C 311.9 176.4 294.1 183.9 252.2 184.7 C 220.1 185.1 195.5 185.0 198.3 175.0 Z" fill="#8B2635"/>
+    <path d="M 248.5 142.4 L 256.2 131.6" stroke="#5E1722" stroke-width="5" stroke-linecap="round"/>
   </g>
 </svg>

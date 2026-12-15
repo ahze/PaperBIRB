@@ -5,9 +5,9 @@
     </filter>
   </defs>
   <g filter="url(#prop-detective-cap)">
-    <path d="M 212 180 C 216 142, 292 142, 296 180 Z" fill="#8B7355"/>
-    <path d="M 216 176 L 178 186 L 218 186 Z" fill="#6E5A42"/>
-    <path d="M 292 176 L 328 186 L 290 186 Z" fill="#6E5A42"/>
+    <path d="M 211.1 179.0 C 217.1 141.0 292.0 141.1 296.5 181.6 Z" fill="#8B7355"/>
+    <path d="M 215.2 174.5 L 177.8 186.7 L 216.9 186.7 Z" fill="#6E5A42"/>
+    <path d="M 290.1 175.3 L 326.4 184.4 L 291.6 184.6 Z" fill="#6E5A42"/>
     <circle cx="254" cy="146" r="5" fill="#4F3F2E"/>
   </g>
 </svg>

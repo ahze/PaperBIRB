@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-common-ground-dove">
-      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+      <path d="M 234.8 175.5 C 263.4 176.7 281.1 199.4 289.7 227.7 C 336.8 242.8 376.9 287.4 371.2 332.5 C 366.2 375.3 312.4 396.6 255.7 390.1 C 201.9 387.9 177.5 352.6 188.3 302.7 C 195.5 264.0 201.6 176.2 233.8 177.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D99494" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#4A4340" filter="url(#drop-common-ground-dove)"/>
-  <path d="M 432 392 L 468 416 L 448 438 L 412 414 Z" fill="#2A2624"/>
-  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#B8A298" filter="url(#drop-common-ground-dove)"/>
+  <path d="M 336.9 329.1 L 469.3 414.5 L 448.7 437.1 L 311.8 359.5 Z" fill="#4A4340" filter="url(#drop-common-ground-dove)"/>
+  <path d="M 432.2 391.1 L 468.2 417.5 L 448.3 437.7 L 413.7 413.3 Z" fill="#2A2624"/>
+  <path d="M 234.8 175.5 C 263.4 176.7 281.1 199.4 289.7 227.7 C 336.8 242.8 376.9 287.4 371.2 332.5 C 366.2 375.3 312.4 396.6 255.7 390.1 C 201.9 387.9 177.5 352.6 188.3 302.7 C 195.5 264.0 201.6 176.2 233.8 177.8 Z" fill="#B8A298" filter="url(#drop-common-ground-dove)"/>
   <g clip-path="url(#bodyclip-common-ground-dove)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D9C4BE" filter="url(#lift-common-ground-dove)"/></g>
   <g clip-path="url(#bodyclip-common-ground-dove)" fill="#78645C" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F7B72" filter="url(#lift-common-ground-dove)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#383230" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <path d="M 278.8 242.1 C 323.1 236.2 375.7 273.6 392.7 331.6 C 398.6 352.9 388.6 366.7 366.9 368.2 C 314.3 370.6 265.9 345.6 254.5 303.0 C 247.1 274.5 253.7 246.1 277.0 241.6 Z" fill="#8F7B72" filter="url(#lift-common-ground-dove)"/>
+  <path d="M 284.2 294.4 Q 326.6 286.7 364.2 304.8" stroke="#383230" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
   <g fill="#78645C" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-common-ground-dove)"><polygon points="202,226 164,240 202,254" fill="#E05238"/><polygon points="202,226 164,240 202,240" fill="#1E2022" opacity="0.55"/></g>
+  <g filter="url(#lift-common-ground-dove)"><polygon points="202.6,226.3 164.1,239.1 202.5,253.2" fill="#E05238"/><polygon points="201.9,225.3 163.9,239.4 202.7,240.2" fill="#1E2022" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

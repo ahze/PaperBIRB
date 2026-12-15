@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-least-flycatcher">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.3 166.2 C 289.2 167.3 313.3 192.1 322.1 227.7 C 357.7 251.0 374.8 293.0 364.8 336.0 C 355.8 376.4 308.9 392.5 261.6 388.3 C 211.7 385.1 189.8 349.0 195.9 297.3 C 194.1 248.6 210.6 170.9 247.9 169.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#52544A" filter="url(#drop-least-flycatcher)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#828575" filter="url(#drop-least-flycatcher)"/>
+  <path d="M 331.7 328.6 L 429.7 400.6 L 402.3 424.4 L 306.4 358.6 Z" fill="#52544A" filter="url(#drop-least-flycatcher)"/>
+  <path d="M 249.3 166.2 C 289.2 167.3 313.3 192.1 322.1 227.7 C 357.7 251.0 374.8 293.0 364.8 336.0 C 355.8 376.4 308.9 392.5 261.6 388.3 C 211.7 385.1 189.8 349.0 195.9 297.3 C 194.1 248.6 210.6 170.9 247.9 169.9 Z" fill="#828575" filter="url(#drop-least-flycatcher)"/>
   <g clip-path="url(#bodyclip-least-flycatcher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFECE4" filter="url(#lift-least-flycatcher)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#5A5C50" filter="url(#lift-least-flycatcher)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-least-flycatcher)"><polygon points="200,230 158,239 200,247" fill="#3B3834"/><polygon points="200,230 158,239 200,238" fill="#C99E78" opacity="0.55"/></g>
+  <path d="M 276.1 240.2 C 322.6 235.1 374.0 273.4 393.7 333.2 C 399.0 355.9 386.5 366.3 364.5 367.8 C 315.1 370.8 265.9 347.8 252.2 305.1 C 247.0 273.6 252.6 246.0 278.6 240.8 Z" fill="#5A5C50" filter="url(#lift-least-flycatcher)"/>
+  <path d="M 284.8 294.1 Q 328.4 286.3 362.8 305.9" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-least-flycatcher)"><polygon points="199.2,230.3 157.3,238.4 199.9,246.9" fill="#3B3834"/><polygon points="200.0,230.5 157.3,239.3 200.0,237.8" fill="#C99E78" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F4EFE6"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-pileated-woodpecker">
-      <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/>
+      <path d="M 243.7 147.2 C 285.7 146.2 312.9 176.0 323.7 224.7 C 342.9 267.6 353.9 319.8 335.7 356.1 C 316.7 390.7 271.3 397.6 236.1 380.9 C 204.7 363.8 197.1 322.9 202.0 271.1 C 203.7 223.2 210.5 146.3 243.5 148.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#191C20" filter="url(#drop-pileated-woodpecker)"/>
-  <path d="M 214 176 C 234 128, 282 110, 326 122 C 306 154, 294 180, 276 202 Z" fill="#D9382E" filter="url(#drop-pileated-woodpecker)"/>
-  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#343942" filter="url(#drop-pileated-woodpecker)"/>
-  <g clip-path="url(#bodyclip-pileated-woodpecker)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#D9382E" filter="url(#lift-pileated-woodpecker)"/></g>
-  <g clip-path="url(#bodyclip-pileated-woodpecker)"><path d="M 198 226 Q 246 232 292 276 L 280 296 Q 238 256 194 252 Z" fill="#F4EFE6" filter="url(#lift-pileated-woodpecker)"/><path d="M 200 242 Q 234 248 256 266" stroke="#D9382E" stroke-width="8" stroke-linecap="round" fill="none"/></g>
-  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#171A1E" filter="url(#lift-pileated-woodpecker)"/>
-  <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
-  <g filter="url(#lift-pileated-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#3B4046"/><polygon points="204,202 146,214 204,213" fill="#94A3B8" opacity="0.55"/></g>
+  <path d="M 327.7 336.9 L 386.2 436.5 L 353.6 443.3 L 303.4 357.2 Z" fill="#191C20" filter="url(#drop-pileated-woodpecker)"/>
+  <path d="M 215.3 174.1 C 235.4 126.0 283.0 109.0 327.1 121.5 C 307.3 154.1 295.1 178.4 277.3 201.5 Z" fill="#D9382E" filter="url(#drop-pileated-woodpecker)"/>
+  <path d="M 243.7 147.2 C 285.7 146.2 312.9 176.0 323.7 224.7 C 342.9 267.6 353.9 319.8 335.7 356.1 C 316.7 390.7 271.3 397.6 236.1 380.9 C 204.7 363.8 197.1 322.9 202.0 271.1 C 203.7 223.2 210.5 146.3 243.5 148.2 Z" fill="#343942" filter="url(#drop-pileated-woodpecker)"/>
+  <g clip-path="url(#bodyclip-pileated-woodpecker)"><path d="M 174.5 114.2 L 330.4 115.1 L 318.5 226.4 C 281.6 243.0 224.2 239.8 177.8 226.2 Z" fill="#D9382E" filter="url(#lift-pileated-woodpecker)"/></g>
+  <g clip-path="url(#bodyclip-pileated-woodpecker)"><path d="M 198.6 225.2 Q 244.4 230.1 292.8 274.5 L 278.4 297.1 Q 237.7 257.2 194.7 252.4 Z" fill="#F4EFE6" filter="url(#lift-pileated-woodpecker)"/><path d="M 202.0 241.6 Q 232.5 246.2 255.5 264.9" stroke="#D9382E" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+  <path d="M 268.3 227.1 C 308.1 226.3 344.6 266.9 348.3 331.5 C 349.1 352.6 337.4 362.3 313.5 362.7 C 277.9 357.9 250.3 325.9 248.3 281.7 C 245.5 249.3 250.0 229.4 269.0 227.7 Z" fill="#171A1E" filter="url(#lift-pileated-woodpecker)"/>
+  <path d="M 272.9 269.0 L 329.2 274.6 M 270.9 295.2 L 333.4 302.8 M 279.4 325.8 L 326.9 329.7" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
+  <g filter="url(#lift-pileated-woodpecker)"><polygon points="204.4,202.1 146.9,214.0 203.1,223.9" fill="#3B4046"/><polygon points="204.4,201.2 146.3,213.4 204.2,212.4" fill="#94A3B8" opacity="0.55"/></g>
   <circle cx="232" cy="208" r="11" fill="#EAB308"/>
   <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-ruddy-turnstone">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 241.2 166.4 C 276.6 170.0 298.3 190.2 306.0 225.1 C 343.0 245.9 372.7 274.5 367.1 312.0 C 357.8 347.9 305.4 358.0 248.4 355.6 C 198.5 348.6 178.8 314.8 190.9 270.4 C 197.2 233.3 204.3 166.1 241.6 168.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#E56B2E" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#3A322E" filter="url(#drop-ruddy-turnstone)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#C45A32" filter="url(#drop-ruddy-turnstone)"/>
+  <path d="M 343.4 307.3 L 431.8 343.0 L 412.1 367.5 L 324.4 335.2 Z" fill="#3A322E" filter="url(#drop-ruddy-turnstone)"/>
+  <path d="M 241.2 166.4 C 276.6 170.0 298.3 190.2 306.0 225.1 C 343.0 245.9 372.7 274.5 367.1 312.0 C 357.8 347.9 305.4 358.0 248.4 355.6 C 198.5 348.6 178.8 314.8 190.9 270.4 C 197.2 233.3 204.3 166.1 241.6 168.2 Z" fill="#C45A32" filter="url(#drop-ruddy-turnstone)"/>
   <g clip-path="url(#bodyclip-ruddy-turnstone)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-ruddy-turnstone)"/></g>
-  <g clip-path="url(#bodyclip-ruddy-turnstone)"><path d="M 184 296 Q 242 316 306 296" stroke="#1E2022" stroke-width="18" fill="none" stroke-linecap="round"/></g>
-  <g clip-path="url(#bodyclip-ruddy-turnstone)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#EFECE6" filter="url(#lift-ruddy-turnstone)"/></g>
-  <g clip-path="url(#bodyclip-ruddy-turnstone)"><path d="M 194 202 Q 240 186 290 202" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-ruddy-turnstone)"/><path d="M 192 216 Q 238 208 288 218" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#8F3D20" filter="url(#lift-ruddy-turnstone)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-ruddy-turnstone)"><polygon points="202,212 156,222 202,230" fill="#22252A"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-ruddy-turnstone)"><path d="M 184.4 297.6 Q 240.5 316.1 306.1 294.0" stroke="#1E2022" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-ruddy-turnstone)"><path d="M 176.7 117.8 L 331.0 114.8 L 319.6 226.2 C 281.3 243.4 225.4 241.3 174.7 226.0 Z" fill="#EFECE6" filter="url(#lift-ruddy-turnstone)"/></g>
+  <g clip-path="url(#bodyclip-ruddy-turnstone)"><path d="M 195.7 203.8 Q 241.4 187.7 288.2 202.6" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-ruddy-turnstone)"/><path d="M 191.6 215.0 Q 237.5 207.7 289.3 218.9" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 273.5 242.5 C 323.8 237.0 373.5 261.4 392.7 303.0 C 397.0 321.7 385.3 333.1 356.5 338.5 C 311.7 344.7 263.6 323.1 255.6 292.3 C 246.6 267.7 252.8 242.2 272.6 240.2 Z" fill="#8F3D20" filter="url(#lift-ruddy-turnstone)"/>
+  <path d="M 285.3 292.4 Q 329.9 285.5 363.2 304.5" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-ruddy-turnstone)"><polygon points="202.3,212.8 155.8,221.9 203.0,229.6" fill="#22252A"/><polygon points="201.1,212.0 155.1,223.0 202.3,221.6" fill="#64748B" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-chipping-sparrow">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.4 166.6 C 287.4 165.3 312.7 190.7 325.2 224.9 C 356.8 251.1 373.4 290.1 363.1 337.3 C 354.0 376.9 309.5 393.7 258.4 390.1 C 209.9 386.3 189.6 348.1 192.9 297.9 C 194.9 248.8 210.9 169.5 247.4 169.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#694F39" filter="url(#drop-chipping-sparrow)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E7E60" filter="url(#drop-chipping-sparrow)"/>
+  <path d="M 328.4 331.3 L 428.7 401.7 L 405.8 425.0 L 307.4 356.2 Z" fill="#694F39" filter="url(#drop-chipping-sparrow)"/>
+  <path d="M 248.4 166.6 C 287.4 165.3 312.7 190.7 325.2 224.9 C 356.8 251.1 373.4 290.1 363.1 337.3 C 354.0 376.9 309.5 393.7 258.4 390.1 C 209.9 386.3 189.6 348.1 192.9 297.9 C 194.9 248.8 210.9 169.5 247.4 169.4 Z" fill="#9E7E60" filter="url(#drop-chipping-sparrow)"/>
   <g clip-path="url(#bodyclip-chipping-sparrow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6E4DE" filter="url(#lift-chipping-sparrow)"/></g>
-  <g clip-path="url(#bodyclip-chipping-sparrow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#C44528" filter="url(#lift-chipping-sparrow)"/></g>
-  <g clip-path="url(#bodyclip-chipping-sparrow)"><path d="M 196 220 Q 242 204 292 220" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-chipping-sparrow)"/><path d="M 194 234 Q 240 226 290 236" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7A5D43" filter="url(#lift-chipping-sparrow)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#EFE8DC" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-chipping-sparrow)"><polygon points="202,226 164,240 202,254" fill="#383430"/><polygon points="202,226 164,240 202,240" fill="#78716C" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-chipping-sparrow)"><path d="M 177.2 117.6 L 328.9 116.2 L 322.0 227.4 C 279.9 243.9 223.7 241.6 175.9 228.0 Z" fill="#C44528" filter="url(#lift-chipping-sparrow)"/></g>
+  <g clip-path="url(#bodyclip-chipping-sparrow)"><path d="M 196.5 219.4 Q 241.2 202.7 290.7 221.5" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-chipping-sparrow)"/><path d="M 194.7 233.1 Q 241.5 225.1 291.4 237.4" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 278.7 242.6 C 323.6 237.1 376.5 271.5 393.5 331.0 C 397.6 353.7 386.7 367.8 364.3 368.5 C 316.7 373.4 266.5 344.9 253.1 304.7 C 245.5 276.0 252.5 245.5 277.6 242.2 Z" fill="#7A5D43" filter="url(#lift-chipping-sparrow)"/>
+  <path d="M 285.0 294.6 Q 327.4 287.8 365.1 305.4" stroke="#EFE8DC" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-chipping-sparrow)"><polygon points="202.2,226.2 163.1,240.5 202.6,254.1" fill="#383430"/><polygon points="201.6,226.6 164.8,239.9 202.5,240.3" fill="#78716C" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

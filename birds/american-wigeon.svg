@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-american-wigeon">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 226.8 148.8 C 258.4 149.1 275.6 181.6 267.0 218.7 C 263.4 241.2 289.8 259.9 333.0 268.3 C 380.9 280.2 394.4 317.6 374.0 354.0 C 356.4 382.2 290.5 392.4 239.1 382.8 C 183.7 375.8 167.6 335.4 184.1 293.2 C 196.9 262.2 209.8 244.9 198.9 212.6 C 186.2 186.0 194.8 148.5 226.9 152.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#6B7580" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#2B2E33" filter="url(#drop-american-wigeon)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#A66E5E" filter="url(#drop-american-wigeon)"/>
+  <path d="M 359.7 308.8 L 432.5 291.9 L 422.4 333.8 L 349.3 354.0 Z" fill="#2B2E33" filter="url(#drop-american-wigeon)"/>
+  <path d="M 226.8 148.8 C 258.4 149.1 275.6 181.6 267.0 218.7 C 263.4 241.2 289.8 259.9 333.0 268.3 C 380.9 280.2 394.4 317.6 374.0 354.0 C 356.4 382.2 290.5 392.4 239.1 382.8 C 183.7 375.8 167.6 335.4 184.1 293.2 C 196.9 262.2 209.8 244.9 198.9 212.6 C 186.2 186.0 194.8 148.5 226.9 152.0 Z" fill="#A66E5E" filter="url(#drop-american-wigeon)"/>
   <g clip-path="url(#bodyclip-american-wigeon)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#F4EFE6" filter="url(#lift-american-wigeon)"/></g>
   <g clip-path="url(#bodyclip-american-wigeon)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#22252A" filter="url(#lift-american-wigeon)"/></g>
-  <g clip-path="url(#bodyclip-american-wigeon)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#C9C2B6" filter="url(#lift-american-wigeon)"/></g>
-  <g clip-path="url(#bodyclip-american-wigeon)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#F4EFE6" filter="url(#lift-american-wigeon)"/></g>
+  <g clip-path="url(#bodyclip-american-wigeon)"><path d="M 163.0 129.7 L 297.3 128.9 L 284.6 240.4 C 246.1 254.1 204.4 255.5 173.5 242.9 Z" fill="#C9C2B6" filter="url(#lift-american-wigeon)"/></g>
+  <g clip-path="url(#bodyclip-american-wigeon)"><path d="M 174.5 115.9 L 328.2 116.2 L 319.4 224.4 C 279.4 241.6 225.2 241.6 176.5 225.0 Z" fill="#F4EFE6" filter="url(#lift-american-wigeon)"/></g>
   <g clip-path="url(#bodyclip-american-wigeon)"><ellipse cx="244" cy="184" rx="28" ry="22" fill="#246B47" filter="url(#lift-american-wigeon)"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#6B645C" filter="url(#lift-american-wigeon)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#F4EFE6" filter="url(#lift-american-wigeon)"/>
-  <g filter="url(#lift-american-wigeon)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#7D9AB5"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#22252A" opacity="0.55"/></g>
+  <path d="M 262.7 276.9 C 317.0 266.7 375.8 281.6 395.5 322.6 C 400.4 335.1 387.7 352.4 359.7 359.1 C 312.6 366.3 260.7 356.0 247.6 322.8 C 238.5 302.3 247.9 279.0 263.7 275.5 Z" fill="#6B645C" filter="url(#lift-american-wigeon)"/>
+  <path d="M 271.2 289.5 C 306.2 287.0 337.5 306.5 343.7 345.0 C 329.6 354.2 302.9 356.0 278.9 345.0 C 264.5 328.1 265.6 304.4 271.1 286.7 Z" fill="#F4EFE6" filter="url(#lift-american-wigeon)"/>
+  <g filter="url(#lift-american-wigeon)"><path d="M 196.9 195.2 L 139.0 201.4 C 126.2 207.1 125.1 219.1 138.8 221.3 L 199.9 219.9 Z" fill="#7D9AB5"/><path d="M 194.7 196.7 L 140.2 201.4 C 133.4 205.6 132.0 211.4 140.5 211.7 L 195.4 208.7 Z" fill="#22252A" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

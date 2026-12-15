@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-eastern-bluebird">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.8 168.6 C 288.5 165.0 314.0 193.5 324.1 227.0 C 358.9 248.6 373.0 290.1 365.8 336.0 C 354.4 378.3 306.2 393.5 259.9 391.0 C 209.6 385.2 188.7 348.9 192.9 297.4 C 195.6 249.0 209.8 169.9 248.4 166.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1B4378" filter="url(#drop-eastern-bluebird)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#2B6CB0" filter="url(#drop-eastern-bluebird)"/>
+  <path d="M 328.3 329.3 L 428.6 400.6 L 405.3 427.0 L 306.5 356.4 Z" fill="#1B4378" filter="url(#drop-eastern-bluebird)"/>
+  <path d="M 247.8 168.6 C 288.5 165.0 314.0 193.5 324.1 227.0 C 358.9 248.6 373.0 290.1 365.8 336.0 C 354.4 378.3 306.2 393.5 259.9 391.0 C 209.6 385.2 188.7 348.9 192.9 297.4 C 195.6 249.0 209.8 169.9 248.4 166.0 Z" fill="#2B6CB0" filter="url(#drop-eastern-bluebird)"/>
   <g clip-path="url(#bodyclip-eastern-bluebird)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D97736" filter="url(#lift-eastern-bluebird)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1E4E8C" filter="url(#lift-eastern-bluebird)"/>
-  <g filter="url(#lift-eastern-bluebird)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 280.0 243.5 C 325.3 236.8 374.3 273.9 391.5 331.6 C 397.5 352.9 386.1 368.0 364.5 368.8 C 315.2 371.7 266.0 346.5 255.7 302.3 C 245.7 275.4 255.7 246.9 279.6 241.6 Z" fill="#1E4E8C" filter="url(#lift-eastern-bluebird)"/>
+  <g filter="url(#lift-eastern-bluebird)"><polygon points="202.7,225.8 163.6,239.4 201.6,254.6" fill="#2A2E33"/><polygon points="202.9,226.3 164.8,239.7 202.5,240.4" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-sedge-wren">
-      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+      <path d="M 248.4 189.4 C 286.9 182.6 315.4 205.3 327.1 234.2 C 359.9 258.8 366.4 296.6 353.0 332.4 C 336.7 372.6 295.6 389.8 249.3 384.7 C 204.6 380.3 187.0 345.3 191.4 296.2 C 197.5 256.8 213.8 191.3 247.4 189.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#A68262" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#6E4B28" filter="url(#drop-sedge-wren)"/>
-  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#A87948" filter="url(#drop-sedge-wren)"/>
+  <path d="M 333.3 297.7 L 422.3 217.1 L 435.6 250.2 L 349.8 334.0 Z" fill="#6E4B28" filter="url(#drop-sedge-wren)"/>
+  <path d="M 248.4 189.4 C 286.9 182.6 315.4 205.3 327.1 234.2 C 359.9 258.8 366.4 296.6 353.0 332.4 C 336.7 372.6 295.6 389.8 249.3 384.7 C 204.6 380.3 187.0 345.3 191.4 296.2 C 197.5 256.8 213.8 191.3 247.4 189.7 Z" fill="#A87948" filter="url(#drop-sedge-wren)"/>
   <g clip-path="url(#bodyclip-sedge-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2E8D2" filter="url(#lift-sedge-wren)"/></g>
   <g clip-path="url(#bodyclip-sedge-wren)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#D49452" filter="url(#lift-sedge-wren)"/></g>
-  <g clip-path="url(#bodyclip-sedge-wren)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#7D542E" filter="url(#lift-sedge-wren)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-sedge-wren)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7D5630" filter="url(#lift-sedge-wren)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#E6CFA8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-sedge-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#C9A682" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-sedge-wren)"><path d="M 176.9 115.9 L 331.4 116.8 L 319.1 226.0 C 280.8 242.5 223.3 240.6 176.4 224.0 Z" fill="#7D542E" filter="url(#lift-sedge-wren)"/></g>
+  <path d="M 217.4 223.4 Q 253.1 209.2 293.0 221.0" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-sedge-wren)"/>
+  <path d="M 276.7 243.3 C 324.0 234.8 375.9 270.6 392.0 331.6 C 397.5 353.0 388.7 367.8 365.3 367.1 C 317.0 370.2 264.3 345.7 253.7 304.9 C 244.0 275.2 255.7 245.3 280.0 241.5 Z" fill="#7D5630" filter="url(#lift-sedge-wren)"/>
+  <path d="M 283.1 292.9 Q 328.1 285.6 365.0 302.9" stroke="#E6CFA8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-sedge-wren)"><polygon points="198.4,229.9 155.9,239.5 198.2,248.4" fill="#4A3F38"/><polygon points="197.7,230.2 155.2,240.9 198.8,239.2" fill="#C9A682" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

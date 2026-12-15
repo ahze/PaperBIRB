@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-brown-headed-cowbird">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.0 166.8 C 289.4 166.7 315.0 191.0 323.2 225.2 C 358.2 251.2 375.1 290.2 362.3 335.2 C 352.9 376.6 308.8 395.7 258.7 388.9 C 208.9 384.7 188.1 346.6 194.0 296.1 C 197.3 251.7 209.4 171.2 248.0 167.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1A1E24" filter="url(#drop-brown-headed-cowbird)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#384049" filter="url(#drop-brown-headed-cowbird)"/>
-  <g clip-path="url(#bodyclip-brown-headed-cowbird)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#6E4932" filter="url(#lift-brown-headed-cowbird)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1D2228" filter="url(#lift-brown-headed-cowbird)"/>
-  <g filter="url(#lift-brown-headed-cowbird)"><polygon points="204,220 158,240 204,260" fill="#24282E"/><polygon points="204,220 158,240 204,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 328.1 328.4 L 427.2 400.9 L 402.3 424.4 L 307.7 357.9 Z" fill="#1A1E24" filter="url(#drop-brown-headed-cowbird)"/>
+  <path d="M 247.0 166.8 C 289.4 166.7 315.0 191.0 323.2 225.2 C 358.2 251.2 375.1 290.2 362.3 335.2 C 352.9 376.6 308.8 395.7 258.7 388.9 C 208.9 384.7 188.1 346.6 194.0 296.1 C 197.3 251.7 209.4 171.2 248.0 167.9 Z" fill="#384049" filter="url(#drop-brown-headed-cowbird)"/>
+  <g clip-path="url(#bodyclip-brown-headed-cowbird)"><path d="M 172.6 116.8 L 337.7 114.6 L 326.2 252.9 C 282.3 289.9 223.8 290.9 174.7 268.8 Z" fill="#6E4932" filter="url(#lift-brown-headed-cowbird)"/></g>
+  <path d="M 277.9 241.0 C 322.3 235.3 375.7 270.5 393.7 333.7 C 399.7 354.2 389.4 367.6 367.5 366.9 C 316.1 370.4 266.1 348.0 252.9 303.8 C 245.0 275.7 256.0 246.0 278.4 240.6 Z" fill="#1D2228" filter="url(#lift-brown-headed-cowbird)"/>
+  <g filter="url(#lift-brown-headed-cowbird)"><polygon points="204.6,220.0 158.6,240.0 203.0,259.4" fill="#24282E"/><polygon points="204.1,220.9 157.7,240.1 204.5,239.5" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

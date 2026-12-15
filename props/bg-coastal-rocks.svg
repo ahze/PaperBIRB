@@ -6,8 +6,8 @@
   </defs>
   <g filter="url(#prop-bg-coastal-rocks)">
     <ellipse cx="264" cy="432" rx="200" ry="20" fill="#3B6E8C"/>
-    <path d="M 102 428 Q 146 376 214 396 Q 266 382 324 400 Q 378 378 422 428 Z" fill="#6F7880"/>
-    <path d="M 136 428 Q 214 400 318 408 Q 370 404 404 428 Z" fill="#848E96"/>
-    <path d="M 118 414 Q 104 374 92 346 M 132 412 Q 128 378 136 352 M 392 414 Q 406 374 418 348" stroke="#8C9B6E" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+    <path d="M 100.7 428.8 Q 149.4 376.7 212.4 393.7 Q 269.7 386.4 324.0 396.6 Q 373.6 378.0 417.6 424.6 Z" fill="#6F7880"/>
+    <path d="M 130.7 431.3 Q 213.6 396.0 321.0 411.4 Q 372.5 403.3 408.9 428.9 Z" fill="#848E96"/>
+    <path d="M 115.4 409.6 Q 100.8 373.0 88.4 347.6 M 136.4 408.1 Q 127.9 381.2 139.0 351.8 M 391.7 417.6 Q 411.1 378.2 415.5 344.8" stroke="#8C9B6E" stroke-width="4.5" stroke-linecap="round" fill="none"/>
   </g>
 </svg>

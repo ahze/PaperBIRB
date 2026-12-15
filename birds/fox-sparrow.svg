@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-fox-sparrow">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.6 168.4 C 288.3 167.9 313.1 190.9 323.7 225.7 C 358.9 250.0 374.4 290.8 363.4 337.8 C 355.2 376.0 309.6 393.9 259.6 390.1 C 211.1 387.9 190.0 346.0 193.1 297.3 C 195.1 248.2 209.3 171.9 248.3 168.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#9E7264" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#B2492A" filter="url(#drop-fox-sparrow)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9C4F32" filter="url(#drop-fox-sparrow)"/>
+  <path d="M 329.7 330.6 L 426.3 402.1 L 405.8 425.7 L 307.4 358.0 Z" fill="#B2492A" filter="url(#drop-fox-sparrow)"/>
+  <path d="M 248.6 168.4 C 288.3 167.9 313.1 190.9 323.7 225.7 C 358.9 250.0 374.4 290.8 363.4 337.8 C 355.2 376.0 309.6 393.9 259.6 390.1 C 211.1 387.9 190.0 346.0 193.1 297.3 C 195.1 248.2 209.3 171.9 248.3 168.5 Z" fill="#9C4F32" filter="url(#drop-fox-sparrow)"/>
   <g clip-path="url(#bodyclip-fox-sparrow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2EDE4" filter="url(#lift-fox-sparrow)"/></g>
-  <g clip-path="url(#bodyclip-fox-sparrow)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#8F4026" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#8F4026" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-fox-sparrow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#7D7068" filter="url(#lift-fox-sparrow)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7D3D26" filter="url(#lift-fox-sparrow)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#E6D5C3" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-fox-sparrow)"><polygon points="202,226 164,240 202,254" fill="#5E544C"/><polygon points="202,226 164,240 202,240" fill="#E5B842" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-fox-sparrow)"><path d="M 205.1 290.1 L 201.5 346.0 M 223.7 292.1 L 220.1 355.0 M 243.6 294.5 L 241.4 356.2 M 260.7 304.0 L 261.6 350.6" stroke="#8F4026" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#8F4026" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-fox-sparrow)"><path d="M 177.8 117.1 L 330.8 115.2 L 321.4 225.8 C 280.1 243.7 223.2 238.3 174.7 226.0 Z" fill="#7D7068" filter="url(#lift-fox-sparrow)"/></g>
+  <path d="M 277.2 240.1 C 323.9 235.4 374.4 273.4 392.3 331.0 C 399.8 352.9 389.9 366.6 366.0 369.1 C 315.4 371.4 266.7 344.9 252.6 302.1 C 246.8 272.1 255.0 245.1 277.6 243.4 Z" fill="#7D3D26" filter="url(#lift-fox-sparrow)"/>
+  <path d="M 283.4 292.6 Q 327.0 284.8 364.2 302.4" stroke="#E6D5C3" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-fox-sparrow)"><polygon points="202.7,225.7 163.6,240.7 201.7,253.5" fill="#5E544C"/><polygon points="202.1,226.7 163.8,240.7 202.4,240.9" fill="#E5B842" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

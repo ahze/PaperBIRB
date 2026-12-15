@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-clarks-nutcracker">
-      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+      <path d="M 235.5 160.5 C 273.8 156.5 305.8 181.8 319.4 216.3 C 356.0 246.3 379.1 292.8 368.1 337.7 C 362.9 377.2 313.0 394.9 263.5 387.9 C 218.2 376.3 192.8 340.3 195.2 292.3 C 197.5 248.5 207.4 168.3 237.0 164.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2A2E33" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#262B30" filter="url(#drop-clarks-nutcracker)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#A8AEB4" filter="url(#drop-clarks-nutcracker)"/>
+  <path d="M 337.0 321.8 L 439.8 391.5 L 414.6 420.7 L 315.5 352.0 Z" fill="#262B30" filter="url(#drop-clarks-nutcracker)"/>
+  <path d="M 235.5 160.5 C 273.8 156.5 305.8 181.8 319.4 216.3 C 356.0 246.3 379.1 292.8 368.1 337.7 C 362.9 377.2 313.0 394.9 263.5 387.9 C 218.2 376.3 192.8 340.3 195.2 292.3 C 197.5 248.5 207.4 168.3 237.0 164.0 Z" fill="#A8AEB4" filter="url(#drop-clarks-nutcracker)"/>
   <g clip-path="url(#bodyclip-clarks-nutcracker)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#DFDCD4" filter="url(#lift-clarks-nutcracker)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#2B3036" filter="url(#lift-clarks-nutcracker)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#F2EDE4" filter="url(#lift-clarks-nutcracker)"/>
-  <g filter="url(#lift-clarks-nutcracker)"><polygon points="198,224 144,238 198,252" fill="#262A30"/><polygon points="198,224 144,238 198,238" fill="#5E6873" opacity="0.55"/></g>
+  <path d="M 277.5 240.6 C 322.9 234.3 376.6 271.7 391.9 332.1 C 399.9 353.7 387.5 364.6 364.4 368.5 C 315.0 371.4 264.1 344.9 252.0 302.5 C 246.5 275.3 255.7 247.5 278.9 243.7 Z" fill="#2B3036" filter="url(#lift-clarks-nutcracker)"/>
+  <path d="M 271.4 288.4 C 306.2 284.7 336.4 308.3 343.4 344.3 C 330.6 356.8 302.6 357.3 281.7 345.9 C 266.8 328.8 266.0 303.4 273.6 289.9 Z" fill="#F2EDE4" filter="url(#lift-clarks-nutcracker)"/>
+  <g filter="url(#lift-clarks-nutcracker)"><polygon points="198.8,224.2 144.8,237.2 197.6,251.8" fill="#262A30"/><polygon points="198.5,224.9 144.5,237.7 197.8,238.1" fill="#5E6873" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

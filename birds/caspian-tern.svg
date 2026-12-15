@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-caspian-tern">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 233.8 160.5 C 267.8 158.3 286.9 187.9 290.4 223.1 C 336.8 243.0 381.2 276.3 376.0 316.8 C 369.2 359.9 307.3 372.2 247.5 365.4 C 191.6 356.2 173.8 319.8 187.8 272.5 C 198.0 234.1 197.0 159.6 231.2 161.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#22252A" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 474 342 L 412 352 L 462 384 L 336 346 Z" fill="#DCE2E8" filter="url(#drop-caspian-tern)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-caspian-tern)"/>
-  <g clip-path="url(#bodyclip-caspian-tern)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-caspian-tern)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#A4B0BA" filter="url(#lift-caspian-tern)"/>
-  <g filter="url(#lift-caspian-tern)"><polygon points="198,198 124,208 198,215" fill="#D93B28"/><polygon points="198,198 124,208 198,206" fill="#F47264" opacity="0.55"/></g>
+  <path d="M 352.0 315.0 L 475.0 343.8 L 413.9 353.9 L 461.9 382.8 L 335.8 345.9 Z" fill="#DCE2E8" filter="url(#drop-caspian-tern)"/>
+  <path d="M 233.8 160.5 C 267.8 158.3 286.9 187.9 290.4 223.1 C 336.8 243.0 381.2 276.3 376.0 316.8 C 369.2 359.9 307.3 372.2 247.5 365.4 C 191.6 356.2 173.8 319.8 187.8 272.5 C 198.0 234.1 197.0 159.6 231.2 161.9 Z" fill="#F4EFE6" filter="url(#drop-caspian-tern)"/>
+  <g clip-path="url(#bodyclip-caspian-tern)"><path d="M 174.2 114.4 L 328.4 115.5 L 319.9 226.1 C 279.8 242.7 225.9 238.4 176.8 225.8 Z" fill="#1E2126" filter="url(#lift-caspian-tern)"/></g>
+  <path d="M 265.4 245.2 C 324.3 239.4 390.7 262.0 424.7 323.2 C 431.9 336.5 411.9 348.7 377.3 350.0 C 319.4 348.4 263.5 327.6 252.0 291.7 C 243.9 268.0 249.7 244.0 266.7 242.3 Z" fill="#A4B0BA" filter="url(#lift-caspian-tern)"/>
+  <g filter="url(#lift-caspian-tern)"><polygon points="197.1,198.8 123.9,208.1 197.7,215.2" fill="#D93B28"/><polygon points="198.2,198.1 123.8,208.2 197.1,205.3" fill="#F47264" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

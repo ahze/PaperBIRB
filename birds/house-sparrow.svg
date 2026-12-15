@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-house-sparrow">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 246.9 168.0 C 289.2 164.2 315.7 194.0 324.8 225.0 C 357.2 248.1 372.9 293.2 365.8 337.2 C 352.7 377.1 307.7 394.4 259.0 388.7 C 209.5 387.5 188.3 348.9 192.1 294.6 C 194.9 249.3 209.3 170.5 249.5 168.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#69432B" filter="url(#drop-house-sparrow)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E6B47" filter="url(#drop-house-sparrow)"/>
+  <path d="M 329.8 328.0 L 429.0 402.2 L 402.4 426.5 L 309.3 358.1 Z" fill="#69432B" filter="url(#drop-house-sparrow)"/>
+  <path d="M 246.9 168.0 C 289.2 164.2 315.7 194.0 324.8 225.0 C 357.2 248.1 372.9 293.2 365.8 337.2 C 352.7 377.1 307.7 394.4 259.0 388.7 C 209.5 387.5 188.3 348.9 192.1 294.6 C 194.9 249.3 209.3 170.5 249.5 168.1 Z" fill="#9E6B47" filter="url(#drop-house-sparrow)"/>
   <g clip-path="url(#bodyclip-house-sparrow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6E0D6" filter="url(#lift-house-sparrow)"/></g>
-  <g clip-path="url(#bodyclip-house-sparrow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#6E767E" filter="url(#lift-house-sparrow)"/></g>
+  <g clip-path="url(#bodyclip-house-sparrow)"><path d="M 176.0 117.8 L 328.1 117.4 L 320.2 226.2 C 278.2 242.7 225.5 238.9 174.4 224.0 Z" fill="#6E767E" filter="url(#lift-house-sparrow)"/></g>
   <g clip-path="url(#bodyclip-house-sparrow)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#7D3F26" filter="url(#lift-house-sparrow)"/></g>
   <g clip-path="url(#bodyclip-house-sparrow)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-house-sparrow)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#7A4E31" filter="url(#lift-house-sparrow)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#EFE8DC" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-house-sparrow)"><polygon points="204,220 158,240 204,260" fill="#24272B"/><polygon points="204,220 158,240 204,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 276.0 240.3 C 325.4 236.2 374.4 270.1 392.6 332.9 C 400.0 355.1 388.9 367.2 367.2 367.3 C 315.9 372.6 266.2 344.7 255.5 303.9 C 244.2 273.0 255.7 246.2 279.1 242.5 Z" fill="#7A4E31" filter="url(#lift-house-sparrow)"/>
+  <path d="M 285.0 292.1 Q 328.4 287.0 362.6 303.9" stroke="#EFE8DC" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-house-sparrow)"><polygon points="204.8,219.3 157.4,240.1 203.6,259.3" fill="#24272B"/><polygon points="203.8,220.1 158.9,240.7 204.8,240.5" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

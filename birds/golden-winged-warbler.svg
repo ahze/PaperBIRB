@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-golden-winged-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.1 168.8 C 287.4 166.4 313.8 190.1 322.1 226.6 C 356.8 249.4 374.3 290.8 364.5 337.9 C 353.0 378.0 306.9 393.0 259.5 388.8 C 208.2 385.9 188.2 346.7 193.3 294.1 C 196.8 251.6 208.8 170.5 246.8 168.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3A3E42" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#5C656E" filter="url(#drop-golden-winged-warbler)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F0ECE4"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8E98A3" filter="url(#drop-golden-winged-warbler)"/>
+  <path d="M 329.0 331.4 L 427.2 400.7 L 403.5 425.4 L 307.8 357.3 Z" fill="#5C656E" filter="url(#drop-golden-winged-warbler)"/>
+  <path d="M 403.4 385.5 L 428.0 400.1 L 403.7 427.5 L 380.2 410.7 Z" fill="#F0ECE4"/>
+  <path d="M 249.1 168.8 C 287.4 166.4 313.8 190.1 322.1 226.6 C 356.8 249.4 374.3 290.8 364.5 337.9 C 353.0 378.0 306.9 393.0 259.5 388.8 C 208.2 385.9 188.2 346.7 193.3 294.1 C 196.8 251.6 208.8 170.5 246.8 168.1 Z" fill="#8E98A3" filter="url(#drop-golden-winged-warbler)"/>
   <g clip-path="url(#bodyclip-golden-winged-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F0ECE4" filter="url(#lift-golden-winged-warbler)"/></g>
-  <g clip-path="url(#bodyclip-golden-winged-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#F2C924" filter="url(#lift-golden-winged-warbler)"/></g>
+  <g clip-path="url(#bodyclip-golden-winged-warbler)"><path d="M 174.2 116.5 L 331.2 114.7 L 321.4 225.5 C 280.9 243.5 223.5 239.7 175.4 226.5 Z" fill="#F2C924" filter="url(#lift-golden-winged-warbler)"/></g>
   <g clip-path="url(#bodyclip-golden-winged-warbler)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#24282E" filter="url(#lift-golden-winged-warbler)"/></g>
   <g clip-path="url(#bodyclip-golden-winged-warbler)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-golden-winged-warbler)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#69737D" filter="url(#lift-golden-winged-warbler)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#F2C924" filter="url(#lift-golden-winged-warbler)"/>
-  <g filter="url(#lift-golden-winged-warbler)"><polygon points="200,230 158,239 200,247" fill="#262A30"/><polygon points="200,230 158,239 200,238" fill="#5E6873" opacity="0.55"/></g>
+  <path d="M 276.6 243.0 C 323.8 234.5 375.6 271.4 391.7 330.5 C 397.1 353.0 390.0 367.9 365.7 368.9 C 314.8 371.2 265.9 346.2 252.0 305.5 C 246.3 272.6 254.5 245.6 277.6 241.1 Z" fill="#69737D" filter="url(#lift-golden-winged-warbler)"/>
+  <path d="M 273.3 287.9 C 305.8 285.4 338.5 309.1 345.4 345.7 C 328.1 354.1 302.3 358.6 281.2 345.8 C 264.3 331.7 262.8 302.1 272.9 289.9 Z" fill="#F2C924" filter="url(#lift-golden-winged-warbler)"/>
+  <g filter="url(#lift-golden-winged-warbler)"><polygon points="200.6,229.3 158.6,239.3 200.7,248.0" fill="#262A30"/><polygon points="200.3,229.2 157.8,239.4 200.0,238.0" fill="#5E6873" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

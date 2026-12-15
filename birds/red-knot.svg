@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-red-knot">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 240.6 167.4 C 274.9 168.3 300.0 193.4 302.5 224.6 C 344.9 245.8 373.3 275.4 367.7 310.4 C 356.6 347.3 305.3 360.2 249.2 354.3 C 199.4 347.0 179.0 312.3 191.4 272.4 C 197.6 233.5 205.4 169.5 239.9 166.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#4D594A" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#54504A" filter="url(#drop-red-knot)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#C46042" filter="url(#drop-red-knot)"/>
+  <path d="M 341.4 309.4 L 430.1 343.7 L 413.8 366.9 L 323.9 335.5 Z" fill="#54504A" filter="url(#drop-red-knot)"/>
+  <path d="M 240.6 167.4 C 274.9 168.3 300.0 193.4 302.5 224.6 C 344.9 245.8 373.3 275.4 367.7 310.4 C 356.6 347.3 305.3 360.2 249.2 354.3 C 199.4 347.0 179.0 312.3 191.4 272.4 C 197.6 233.5 205.4 169.5 239.9 166.6 Z" fill="#C46042" filter="url(#drop-red-knot)"/>
   <g clip-path="url(#bodyclip-red-knot)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D47254" filter="url(#lift-red-knot)"/></g>
   <g clip-path="url(#bodyclip-red-knot)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F4EFE6" filter="url(#lift-red-knot)"/></g>
-  <g clip-path="url(#bodyclip-red-knot)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#4F4B46" filter="url(#lift-red-knot)"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#5E5A54" filter="url(#lift-red-knot)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#D9D2C5" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-red-knot)"><polygon points="202,212 156,222 202,230" fill="#22252A"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-red-knot)"><path d="M 176.4 114.7 L 330.4 114.2 L 319.3 226.3 C 281.7 241.4 224.7 239.8 177.8 228.0 Z" fill="#4F4B46" filter="url(#lift-red-knot)"/></g>
+  <path d="M 272.7 243.3 C 323.6 237.1 375.1 261.5 394.3 305.5 C 398.0 318.5 384.9 335.2 358.4 336.5 C 309.0 345.6 263.0 324.6 252.7 290.4 C 249.4 266.0 255.6 243.4 272.9 242.0 Z" fill="#5E5A54" filter="url(#lift-red-knot)"/>
+  <path d="M 282.3 292.4 Q 330.0 285.1 364.0 305.7" stroke="#D9D2C5" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-red-knot)"><polygon points="202.5,212.8 156.5,221.0 202.8,229.7" fill="#22252A"/><polygon points="202.8,211.6 156.9,222.1 202.6,220.7" fill="#64748B" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

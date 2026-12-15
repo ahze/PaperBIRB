@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-chestnut-backed-chickadee">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 246.7 168.6 C 288.3 165.6 314.4 193.4 325.1 225.6 C 356.6 248.4 373.0 293.8 363.0 334.9 C 353.7 379.7 306.9 392.5 258.6 391.5 C 210.2 384.2 192.0 349.5 192.8 295.2 C 194.6 251.8 210.2 170.2 246.4 168.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#4A5259" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#423833" filter="url(#drop-chestnut-backed-chickadee)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E4A2E" filter="url(#drop-chestnut-backed-chickadee)"/>
+  <path d="M 331.9 328.3 L 427.6 400.5 L 405.4 424.8 L 309.3 358.3 Z" fill="#423833" filter="url(#drop-chestnut-backed-chickadee)"/>
+  <path d="M 246.7 168.6 C 288.3 165.6 314.4 193.4 325.1 225.6 C 356.6 248.4 373.0 293.8 363.0 334.9 C 353.7 379.7 306.9 392.5 258.6 391.5 C 210.2 384.2 192.0 349.5 192.8 295.2 C 194.6 251.8 210.2 170.2 246.4 168.3 Z" fill="#9E4A2E" filter="url(#drop-chestnut-backed-chickadee)"/>
   <g clip-path="url(#bodyclip-chestnut-backed-chickadee)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2EDE4" filter="url(#lift-chestnut-backed-chickadee)"/></g>
   <g clip-path="url(#bodyclip-chestnut-backed-chickadee)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#A65032" filter="url(#lift-chestnut-backed-chickadee)"/></g>
-  <g clip-path="url(#bodyclip-chestnut-backed-chickadee)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#2A221F" filter="url(#lift-chestnut-backed-chickadee)"/></g>
+  <g clip-path="url(#bodyclip-chestnut-backed-chickadee)"><path d="M 176.8 116.6 L 329.7 116.7 L 318.4 227.9 C 281.5 240.6 222.5 239.0 174.8 225.0 Z" fill="#2A221F" filter="url(#lift-chestnut-backed-chickadee)"/></g>
   <g clip-path="url(#bodyclip-chestnut-backed-chickadee)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-chestnut-backed-chickadee)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#4F443E" filter="url(#lift-chestnut-backed-chickadee)"/>
-  <g filter="url(#lift-chestnut-backed-chickadee)"><polygon points="202,226 164,240 202,254" fill="#252729"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 276.0 241.0 C 322.6 236.6 375.2 273.7 391.9 330.2 C 396.8 355.9 388.7 366.0 365.9 368.8 C 315.7 372.6 265.0 344.6 255.1 306.0 C 247.4 274.5 253.3 245.6 277.7 240.6 Z" fill="#4F443E" filter="url(#lift-chestnut-backed-chickadee)"/>
+  <g filter="url(#lift-chestnut-backed-chickadee)"><polygon points="202.0,226.3 163.1,240.7 202.8,253.2" fill="#252729"/><polygon points="202.5,226.6 164.2,239.1 202.7,240.2" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

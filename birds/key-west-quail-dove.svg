@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-key-west-quail-dove">
-      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+      <path d="M 233.2 175.3 C 262.5 176.7 278.4 201.8 289.7 227.4 C 334.4 244.0 377.2 285.7 372.2 331.8 C 365.3 374.1 312.9 396.3 256.9 391.7 C 201.6 389.8 177.9 353.6 188.3 300.8 C 197.5 265.3 203.0 177.2 234.2 174.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D46A6A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#692B18" filter="url(#drop-key-west-quail-dove)"/>
-  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#A84B2C" filter="url(#drop-key-west-quail-dove)"/>
+  <path d="M 335.1 327.7 L 466.7 415.9 L 446.1 439.8 L 310.7 356.7 Z" fill="#692B18" filter="url(#drop-key-west-quail-dove)"/>
+  <path d="M 233.2 175.3 C 262.5 176.7 278.4 201.8 289.7 227.4 C 334.4 244.0 377.2 285.7 372.2 331.8 C 365.3 374.1 312.9 396.3 256.9 391.7 C 201.6 389.8 177.9 353.6 188.3 300.8 C 197.5 265.3 203.0 177.2 234.2 174.7 Z" fill="#A84B2C" filter="url(#drop-key-west-quail-dove)"/>
   <g clip-path="url(#bodyclip-key-west-quail-dove)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8D8CC" filter="url(#lift-key-west-quail-dove)"/></g>
-  <g clip-path="url(#bodyclip-key-west-quail-dove)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#8C3B24" filter="url(#lift-key-west-quail-dove)"/></g>
+  <g clip-path="url(#bodyclip-key-west-quail-dove)"><path d="M 177.2 114.9 L 329.4 115.1 L 319.5 226.8 C 280.1 242.7 222.0 239.0 178.0 225.4 Z" fill="#8C3B24" filter="url(#lift-key-west-quail-dove)"/></g>
   <g clip-path="url(#bodyclip-key-west-quail-dove)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#4D7C5A" filter="url(#lift-key-west-quail-dove)"/></g>
-  <g clip-path="url(#bodyclip-key-west-quail-dove)"><path d="M 196 220 Q 242 204 292 220" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-key-west-quail-dove)"/><path d="M 194 234 Q 240 226 290 236" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#78321C" filter="url(#lift-key-west-quail-dove)"/>
-  <g filter="url(#lift-key-west-quail-dove)"><polygon points="202,226 164,240 202,254" fill="#C94238"/><polygon points="202,226 164,240 202,240" fill="#E8948C" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-key-west-quail-dove)"><path d="M 194.0 218.9 Q 240.5 206.0 291.7 219.9" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-key-west-quail-dove)"/><path d="M 193.8 233.8 Q 238.1 224.7 291.8 235.2" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 276.1 240.9 C 325.7 237.8 374.9 273.1 390.7 330.2 C 399.8 352.7 389.9 364.5 367.6 366.6 C 314.5 372.6 266.0 345.6 252.0 302.6 C 244.5 273.1 255.8 245.1 279.5 242.6 Z" fill="#78321C" filter="url(#lift-key-west-quail-dove)"/>
+  <g filter="url(#lift-key-west-quail-dove)"><polygon points="203.0,226.6 163.1,239.2 201.7,253.7" fill="#C94238"/><polygon points="202.1,225.4 163.3,239.8 201.3,240.5" fill="#E8948C" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

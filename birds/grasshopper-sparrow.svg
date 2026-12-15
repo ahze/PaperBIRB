@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-grasshopper-sparrow">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.0 169.9 C 289.5 164.9 313.6 193.9 324.5 225.9 C 357.7 248.6 375.6 292.5 363.6 337.2 C 355.8 378.4 307.2 395.3 258.4 391.8 C 210.1 384.6 190.3 349.5 195.3 297.6 C 194.2 249.6 210.1 171.0 249.6 168.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#66523C" filter="url(#drop-grasshopper-sparrow)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#9E8466" filter="url(#drop-grasshopper-sparrow)"/>
+  <path d="M 329.5 329.6 L 426.5 400.7 L 404.9 424.7 L 308.8 356.7 Z" fill="#66523C" filter="url(#drop-grasshopper-sparrow)"/>
+  <path d="M 249.0 169.9 C 289.5 164.9 313.6 193.9 324.5 225.9 C 357.7 248.6 375.6 292.5 363.6 337.2 C 355.8 378.4 307.2 395.3 258.4 391.8 C 210.1 384.6 190.3 349.5 195.3 297.6 C 194.2 249.6 210.1 171.0 249.6 168.5 Z" fill="#9E8466" filter="url(#drop-grasshopper-sparrow)"/>
   <g clip-path="url(#bodyclip-grasshopper-sparrow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6CFA8" filter="url(#lift-grasshopper-sparrow)"/></g>
-  <g clip-path="url(#bodyclip-grasshopper-sparrow)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#5E4B38" filter="url(#lift-grasshopper-sparrow)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#735C44" filter="url(#lift-grasshopper-sparrow)"/>
-  <g filter="url(#lift-grasshopper-sparrow)"><polygon points="202,226 164,240 202,254" fill="#9E8C84"/><polygon points="202,226 164,240 202,240" fill="#D9C4BC" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-grasshopper-sparrow)"><path d="M 174.6 116.5 L 329.0 117.5 L 321.6 224.4 C 279.2 242.9 224.4 238.6 174.6 227.2 Z" fill="#5E4B38" filter="url(#lift-grasshopper-sparrow)"/></g>
+  <path d="M 278.5 243.0 C 325.5 235.4 374.7 270.9 390.2 331.6 C 396.8 352.8 388.1 365.5 366.6 368.1 C 317.4 372.2 267.6 345.2 254.7 304.9 C 245.9 274.6 253.7 245.5 278.0 240.5 Z" fill="#735C44" filter="url(#lift-grasshopper-sparrow)"/>
+  <g filter="url(#lift-grasshopper-sparrow)"><polygon points="202.2,226.3 164.6,240.8 201.4,253.0" fill="#9E8C84"/><polygon points="201.7,226.7 164.4,240.0 202.2,239.9" fill="#D9C4BC" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F4EFE6"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

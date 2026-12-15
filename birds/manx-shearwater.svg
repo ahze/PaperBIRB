@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-manx-shearwater">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 230.0 161.9 C 268.8 161.0 287.7 187.9 288.2 223.7 C 334.4 242.4 380.2 276.9 374.5 317.9 C 369.7 358.7 306.8 373.5 244.6 362.8 C 190.0 357.2 173.3 317.4 186.3 273.2 C 196.2 235.2 195.0 159.8 231.3 158.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C9A8A8" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#1A1E24" filter="url(#drop-manx-shearwater)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#353C45" filter="url(#drop-manx-shearwater)"/>
+  <path d="M 354.0 314.9 L 456.3 349.6 L 442.8 372.7 L 336.9 344.1 Z" fill="#1A1E24" filter="url(#drop-manx-shearwater)"/>
+  <path d="M 230.0 161.9 C 268.8 161.0 287.7 187.9 288.2 223.7 C 334.4 242.4 380.2 276.9 374.5 317.9 C 369.7 358.7 306.8 373.5 244.6 362.8 C 190.0 357.2 173.3 317.4 186.3 273.2 C 196.2 235.2 195.0 159.8 231.3 158.4 Z" fill="#353C45" filter="url(#drop-manx-shearwater)"/>
   <g clip-path="url(#bodyclip-manx-shearwater)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-manx-shearwater)"/></g>
   <g clip-path="url(#bodyclip-manx-shearwater)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F4EFE6" filter="url(#lift-manx-shearwater)"/></g>
-  <g clip-path="url(#bodyclip-manx-shearwater)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2228" filter="url(#lift-manx-shearwater)"/></g>
+  <g clip-path="url(#bodyclip-manx-shearwater)"><path d="M 177.0 116.3 L 328.9 114.0 L 318.9 226.4 C 278.8 240.6 223.8 239.2 177.5 225.2 Z" fill="#1E2228" filter="url(#lift-manx-shearwater)"/></g>
   <g clip-path="url(#bodyclip-manx-shearwater)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-manx-shearwater)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#191C22" filter="url(#lift-manx-shearwater)"/>
-  <g filter="url(#lift-manx-shearwater)"><polygon points="198,198 138,210 198,218" fill="#22252A"/><polygon points="198,198 138,210 198,208" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 264.8 243.9 C 323.0 238.2 391.8 262.7 422.4 321.5 C 428.9 336.2 411.6 348.9 376.6 351.3 C 321.2 351.2 265.6 326.7 248.5 290.6 C 242.7 267.4 248.0 245.7 267.0 245.5 Z" fill="#191C22" filter="url(#lift-manx-shearwater)"/>
+  <g filter="url(#lift-manx-shearwater)"><polygon points="198.2,197.8 138.3,209.1 198.0,217.2" fill="#22252A"/><polygon points="199.0,198.9 138.1,210.8 197.8,208.5" fill="#64748B" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

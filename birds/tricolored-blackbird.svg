@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-tricolored-blackbird">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.4 168.3 C 287.4 165.7 315.6 194.0 325.0 225.1 C 359.9 251.4 374.2 293.6 364.8 336.7 C 353.6 378.6 309.4 394.2 260.2 391.1 C 211.9 384.0 191.3 347.2 194.8 296.8 C 197.0 248.7 208.8 169.1 246.2 167.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#282C32" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1C2026" filter="url(#drop-tricolored-blackbird)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#343C46" filter="url(#drop-tricolored-blackbird)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#191C22" filter="url(#lift-tricolored-blackbird)"/>
-  <g filter="url(#lift-tricolored-blackbird)"><path d="M 272 252 C 296 244, 326 256, 336 278 C 312 288, 284 286, 268 272 Z" fill="#D93228"/><path d="M 274 274 Q 306 286 336 278" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" fill="none"/></g>
-  <g filter="url(#lift-tricolored-blackbird)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 328.4 331.7 L 426.6 401.4 L 405.5 424.7 L 309.2 356.2 Z" fill="#1C2026" filter="url(#drop-tricolored-blackbird)"/>
+  <path d="M 247.4 168.3 C 287.4 165.7 315.6 194.0 325.0 225.1 C 359.9 251.4 374.2 293.6 364.8 336.7 C 353.6 378.6 309.4 394.2 260.2 391.1 C 211.9 384.0 191.3 347.2 194.8 296.8 C 197.0 248.7 208.8 169.1 246.2 167.9 Z" fill="#343C46" filter="url(#drop-tricolored-blackbird)"/>
+  <path d="M 277.1 243.4 C 325.8 235.3 376.4 273.0 393.7 332.9 C 399.9 355.4 387.2 365.3 365.9 367.5 C 314.4 373.1 264.3 345.0 252.7 303.8 C 247.1 274.3 253.4 246.7 279.4 242.4 Z" fill="#191C22" filter="url(#lift-tricolored-blackbird)"/>
+  <g filter="url(#lift-tricolored-blackbird)"><path d="M 270.6 250.3 C 294.9 245.0 326.0 257.2 335.1 279.0 C 310.1 287.1 283.4 284.5 266.7 272.5 Z" fill="#D93228"/><path d="M 273.4 274.7 Q 305.1 284.1 334.9 276.8" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+  <g filter="url(#lift-tricolored-blackbird)"><polygon points="202.4,226.3 164.9,239.5 202.7,253.9" fill="#2A2E33"/><polygon points="201.8,226.9 164.3,239.8 202.1,240.3" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

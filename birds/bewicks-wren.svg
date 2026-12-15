@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-bewicks-wren">
-      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+      <path d="M 248.8 187.9 C 284.3 185.7 313.9 206.7 327.5 236.0 C 358.7 256.5 369.2 295.4 352.4 333.4 C 336.6 370.7 292.3 388.7 251.2 382.3 C 205.1 380.0 187.1 346.6 193.4 297.8 C 194.6 258.5 213.3 191.6 246.8 189.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#7A6252" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#5C4636" filter="url(#drop-bewicks-wren)"/>
-  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#8C6E58" filter="url(#drop-bewicks-wren)"/>
+  <path d="M 332.1 297.3 L 422.4 218.5 L 435.2 251.6 L 346.7 332.5 Z" fill="#5C4636" filter="url(#drop-bewicks-wren)"/>
+  <path d="M 248.8 187.9 C 284.3 185.7 313.9 206.7 327.5 236.0 C 358.7 256.5 369.2 295.4 352.4 333.4 C 336.6 370.7 292.3 388.7 251.2 382.3 C 205.1 380.0 187.1 346.6 193.4 297.8 C 194.6 258.5 213.3 191.6 246.8 189.0 Z" fill="#8C6E58" filter="url(#drop-bewicks-wren)"/>
   <g clip-path="url(#bodyclip-bewicks-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFECE4" filter="url(#lift-bewicks-wren)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-bewicks-wren)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#69503E" filter="url(#lift-bewicks-wren)"/>
-  <g filter="url(#lift-bewicks-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#948478" opacity="0.55"/></g>
+  <path d="M 218.0 225.2 Q 254.9 209.8 293.8 224.0" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-bewicks-wren)"/>
+  <path d="M 276.2 242.8 C 322.0 235.4 376.8 272.6 392.0 330.7 C 398.4 352.8 387.1 365.2 367.1 370.0 C 316.3 370.4 265.2 346.7 254.0 305.0 C 247.5 272.0 252.6 244.2 276.9 243.2 Z" fill="#69503E" filter="url(#lift-bewicks-wren)"/>
+  <g filter="url(#lift-bewicks-wren)"><polygon points="197.5,229.4 155.5,239.2 197.7,247.9" fill="#4A3F38"/><polygon points="198.6,230.1 156.7,240.3 197.3,238.5" fill="#948478" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

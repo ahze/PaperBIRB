@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-barred-owl">
-      <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/>
+      <path d="M 257.1 138.3 C 312.4 136.9 345.1 177.0 347.9 238.8 C 354.9 305.5 334.2 378.4 280.8 392.7 C 225.8 402.2 177.5 372.3 175.9 306.5 C 173.3 245.9 188.7 139.1 257.0 136.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
-  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#5E422B" filter="url(#drop-barred-owl)"/>
-  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#8C6849" filter="url(#drop-barred-owl)"/>
-  <g clip-path="url(#bodyclip-barred-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#E6D9C3" filter="url(#lift-barred-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#8C6849" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <path d="M 294.4 352.3 L 362.0 415.3 L 324.6 429.7 L 266.2 371.2 Z" fill="#5E422B" filter="url(#drop-barred-owl)"/>
+  <path d="M 257.1 138.3 C 312.4 136.9 345.1 177.0 347.9 238.8 C 354.9 305.5 334.2 378.4 280.8 392.7 C 225.8 402.2 177.5 372.3 175.9 306.5 C 173.3 245.9 188.7 139.1 257.0 136.9 Z" fill="#8C6849" filter="url(#drop-barred-owl)"/>
+  <g clip-path="url(#bodyclip-barred-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#E6D9C3" filter="url(#lift-barred-owl)"/><path d="M 207.5 297.2 L 287.8 297.0 M 201.5 324.0 L 294.1 325.1 M 210.2 350.3 L 284.4 353.0" stroke="#8C6849" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
   <g filter="url(#lift-barred-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#EFE6D5"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#EFE6D5"/></g>
-  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#6E4F35" filter="url(#lift-barred-owl)"/>
-  <polygon points="244,218 264,218 254,244" fill="#E5B84B" filter="url(#lift-barred-owl)"/>
+  <path d="M 283.7 244.3 C 329.3 249.1 357.3 293.1 354.4 351.9 C 350.4 375.0 333.1 385.9 309.3 381.3 C 276.5 373.1 262.3 330.1 264.7 284.2 C 267.1 261.0 271.3 247.9 282.1 244.3 Z" fill="#6E4F35" filter="url(#lift-barred-owl)"/>
+  <polygon points="243.1,217.5 263.9,218.4 254.3,243.2" fill="#E5B84B" filter="url(#lift-barred-owl)"/>
   <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
 </svg>

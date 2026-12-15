@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-mountain-plover">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 240.6 169.0 C 275.2 169.7 298.4 190.8 305.1 224.6 C 344.7 244.4 374.5 274.3 367.8 312.5 C 356.6 349.3 304.6 358.3 248.4 354.1 C 196.7 347.7 179.1 313.1 188.2 270.4 C 197.0 232.7 203.6 169.2 239.8 167.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#B8A378" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#735F48" filter="url(#drop-mountain-plover)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#A88F72" filter="url(#drop-mountain-plover)"/>
+  <path d="M 343.1 309.7 L 432.4 343.8 L 412.4 368.3 L 323.8 337.5 Z" fill="#735F48" filter="url(#drop-mountain-plover)"/>
+  <path d="M 240.6 169.0 C 275.2 169.7 298.4 190.8 305.1 224.6 C 344.7 244.4 374.5 274.3 367.8 312.5 C 356.6 349.3 304.6 358.3 248.4 354.1 C 196.7 347.7 179.1 313.1 188.2 270.4 C 197.0 232.7 203.6 169.2 239.8 167.9 Z" fill="#A88F72" filter="url(#drop-mountain-plover)"/>
   <g clip-path="url(#bodyclip-mountain-plover)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2EBE0" filter="url(#lift-mountain-plover)"/></g>
-  <g clip-path="url(#bodyclip-mountain-plover)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#24272B" filter="url(#lift-mountain-plover)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-mountain-plover)"/>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#856E54" filter="url(#lift-mountain-plover)"/>
-  <g filter="url(#lift-mountain-plover)"><polygon points="202,212 156,222 202,230" fill="#22252A"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-mountain-plover)"><path d="M 174.5 115.3 L 328.7 114.8 L 319.8 224.3 C 281.4 241.4 223.9 241.7 175.4 224.8 Z" fill="#24272B" filter="url(#lift-mountain-plover)"/></g>
+  <path d="M 217.0 204.3 Q 253.8 191.9 291.8 203.6" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-mountain-plover)"/>
+  <path d="M 273.7 241.8 C 320.9 237.3 375.7 261.7 395.8 305.5 C 396.2 320.1 386.0 335.8 357.6 337.8 C 309.9 345.2 263.7 324.5 255.8 290.9 C 248.9 267.7 252.5 242.4 273.1 242.9 Z" fill="#856E54" filter="url(#lift-mountain-plover)"/>
+  <g filter="url(#lift-mountain-plover)"><polygon points="202.9,211.0 156.5,221.8 201.6,229.1" fill="#22252A"/><polygon points="201.7,211.8 156.4,222.9 201.1,221.2" fill="#64748B" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

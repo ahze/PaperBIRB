@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-louisiana-waterthrush">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 248.7 167.9 C 289.3 164.4 315.2 193.6 323.3 226.5 C 359.6 248.1 375.3 290.1 362.3 335.6 C 355.5 376.1 309.7 394.2 259.3 388.3 C 210.6 386.1 191.8 347.4 195.6 295.9 C 195.0 251.1 209.7 170.2 247.0 167.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D9948C" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4A3E32" filter="url(#drop-louisiana-waterthrush)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#7D6B58" filter="url(#drop-louisiana-waterthrush)"/>
+  <path d="M 328.2 331.2 L 427.5 400.2 L 405.0 427.5 L 309.7 359.7 Z" fill="#4A3E32" filter="url(#drop-louisiana-waterthrush)"/>
+  <path d="M 248.7 167.9 C 289.3 164.4 315.2 193.6 323.3 226.5 C 359.6 248.1 375.3 290.1 362.3 335.6 C 355.5 376.1 309.7 394.2 259.3 388.3 C 210.6 386.1 191.8 347.4 195.6 295.9 C 195.0 251.1 209.7 170.2 247.0 167.4 Z" fill="#7D6B58" filter="url(#drop-louisiana-waterthrush)"/>
   <g clip-path="url(#bodyclip-louisiana-waterthrush)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-louisiana-waterthrush)"/></g>
-  <g clip-path="url(#bodyclip-louisiana-waterthrush)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#4A3E32" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4A3E32" opacity="0.88"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-louisiana-waterthrush)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#54473A" filter="url(#lift-louisiana-waterthrush)"/>
-  <g filter="url(#lift-louisiana-waterthrush)"><polygon points="200,230 158,239 200,247" fill="#383430"/><polygon points="200,230 158,239 200,238" fill="#8C7D70" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-louisiana-waterthrush)"><path d="M 206.4 289.7 L 201.8 345.2 M 223.3 295.0 L 218.3 356.8 M 243.0 296.5 L 240.5 360.0 M 262.8 304.0 L 262.4 351.5" stroke="#4A3E32" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4A3E32" opacity="0.88"/></g>
+  <path d="M 219.7 222.6 Q 252.2 206.1 292.7 222.6" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-louisiana-waterthrush)"/>
+  <path d="M 280.0 243.0 C 323.6 234.0 376.5 271.1 391.9 332.7 C 397.7 353.0 386.4 366.6 366.8 368.0 C 315.2 372.6 266.6 347.0 254.0 305.9 C 244.3 272.2 255.3 247.9 278.9 243.6 Z" fill="#54473A" filter="url(#lift-louisiana-waterthrush)"/>
+  <g filter="url(#lift-louisiana-waterthrush)"><polygon points="199.5,229.7 157.8,238.2 200.8,248.0" fill="#383430"/><polygon points="199.1,229.9 158.0,238.8 200.6,238.8" fill="#8C7D70" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

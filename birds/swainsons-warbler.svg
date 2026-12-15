@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-swainsons-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.6 168.2 C 289.3 166.3 315.1 193.7 325.1 224.8 C 358.0 250.5 374.1 293.7 364.7 334.5 C 353.4 377.1 307.3 394.7 261.4 388.9 C 208.2 385.0 191.4 349.5 193.5 296.2 C 195.8 250.3 209.5 171.8 248.7 168.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#D49E92" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#57432F" filter="url(#drop-swainsons-warbler)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#7D6346" filter="url(#drop-swainsons-warbler)"/>
+  <path d="M 331.9 328.6 L 426.9 402.2 L 404.6 426.8 L 307.9 357.4 Z" fill="#57432F" filter="url(#drop-swainsons-warbler)"/>
+  <path d="M 247.6 168.2 C 289.3 166.3 315.1 193.7 325.1 224.8 C 358.0 250.5 374.1 293.7 364.7 334.5 C 353.4 377.1 307.3 394.7 261.4 388.9 C 208.2 385.0 191.4 349.5 193.5 296.2 C 195.8 250.3 209.5 171.8 248.7 168.3 Z" fill="#7D6346" filter="url(#drop-swainsons-warbler)"/>
   <g clip-path="url(#bodyclip-swainsons-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8DEC6" filter="url(#lift-swainsons-warbler)"/></g>
-  <g clip-path="url(#bodyclip-swainsons-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#8C4C2C" filter="url(#lift-swainsons-warbler)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-swainsons-warbler)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#634D36" filter="url(#lift-swainsons-warbler)"/>
-  <g filter="url(#lift-swainsons-warbler)"><polygon points="200,230 158,239 200,247" fill="#8E7A6E"/><polygon points="200,230 158,239 200,238" fill="#C4B2A6" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-swainsons-warbler)"><path d="M 177.5 117.9 L 331.5 116.9 L 318.1 226.4 C 279.3 240.8 224.0 239.5 175.6 228.0 Z" fill="#8C4C2C" filter="url(#lift-swainsons-warbler)"/></g>
+  <path d="M 218.4 223.0 Q 254.9 209.1 293.5 220.4" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-swainsons-warbler)"/>
+  <path d="M 276.3 243.8 C 324.9 234.7 376.9 273.3 392.9 332.9 C 396.3 353.2 387.8 365.8 364.1 369.2 C 314.3 371.3 267.0 344.4 255.9 304.2 C 248.0 275.6 252.9 248.0 277.3 240.9 Z" fill="#634D36" filter="url(#lift-swainsons-warbler)"/>
+  <g filter="url(#lift-swainsons-warbler)"><polygon points="199.7,229.9 158.6,238.5 200.8,246.7" fill="#8E7A6E"/><polygon points="199.4,229.2 157.9,238.0 200.7,238.1" fill="#C4B2A6" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

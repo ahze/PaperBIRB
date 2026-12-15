@@ -7,20 +7,20 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-chestnut-collared-longspur">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 246.8 167.4 C 289.7 166.4 312.3 191.5 325.4 226.2 C 358.7 249.8 372.5 292.2 362.6 336.8 C 355.9 377.0 308.1 393.8 258.5 388.9 C 211.6 387.0 189.4 349.9 194.1 295.9 C 195.1 248.1 208.3 170.8 247.0 167.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#3E3834" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3A3D42" filter="url(#drop-chestnut-collared-longspur)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F2EDE4"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8E755C" filter="url(#drop-chestnut-collared-longspur)"/>
+  <path d="M 328.1 331.5 L 428.7 401.5 L 403.5 426.6 L 308.4 358.3 Z" fill="#3A3D42" filter="url(#drop-chestnut-collared-longspur)"/>
+  <path d="M 405.5 385.7 L 428.5 403.3 L 404.3 424.4 L 382.4 411.1 Z" fill="#F2EDE4"/>
+  <path d="M 246.8 167.4 C 289.7 166.4 312.3 191.5 325.4 226.2 C 358.7 249.8 372.5 292.2 362.6 336.8 C 355.9 377.0 308.1 393.8 258.5 388.9 C 211.6 387.0 189.4 349.9 194.1 295.9 C 195.1 248.1 208.3 170.8 247.0 167.1 Z" fill="#8E755C" filter="url(#drop-chestnut-collared-longspur)"/>
   <g clip-path="url(#bodyclip-chestnut-collared-longspur)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#24282E" filter="url(#lift-chestnut-collared-longspur)"/></g>
-  <g clip-path="url(#bodyclip-chestnut-collared-longspur)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#24282E" filter="url(#lift-chestnut-collared-longspur)"/></g>
+  <g clip-path="url(#bodyclip-chestnut-collared-longspur)"><path d="M 177.7 116.1 L 330.2 115.1 L 318.4 227.6 C 279.2 242.0 223.8 239.7 176.4 226.6 Z" fill="#24282E" filter="url(#lift-chestnut-collared-longspur)"/></g>
   <g clip-path="url(#bodyclip-chestnut-collared-longspur)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F2CA38" filter="url(#lift-chestnut-collared-longspur)"/></g>
   <g clip-path="url(#bodyclip-chestnut-collared-longspur)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#A84426" filter="url(#lift-chestnut-collared-longspur)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-chestnut-collared-longspur)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#6B5642" filter="url(#lift-chestnut-collared-longspur)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#DFD3C2" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-chestnut-collared-longspur)"><polygon points="202,226 164,240 202,254" fill="#5E6A75"/><polygon points="202,226 164,240 202,240" fill="#9BA7B2" opacity="0.55"/></g>
+  <path d="M 216.2 222.3 Q 254.3 207.9 290.7 222.2" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-chestnut-collared-longspur)"/>
+  <path d="M 276.9 243.6 C 325.7 235.4 374.4 272.9 393.7 331.8 C 399.2 353.1 388.4 367.6 366.8 367.2 C 316.5 372.4 264.8 344.7 252.3 302.4 C 245.2 275.1 253.4 246.4 277.4 240.7 Z" fill="#6B5642" filter="url(#lift-chestnut-collared-longspur)"/>
+  <path d="M 285.0 295.7 Q 326.2 286.7 362.3 304.4" stroke="#DFD3C2" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-chestnut-collared-longspur)"><polygon points="202.8,226.0 164.9,240.1 201.1,254.5" fill="#5E6A75"/><polygon points="201.5,226.2 164.5,239.8 202.4,240.7" fill="#9BA7B2" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

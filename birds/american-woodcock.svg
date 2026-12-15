@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-american-woodcock">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 238.2 168.1 C 276.6 168.2 299.5 191.9 303.4 224.9 C 343.2 245.8 373.2 273.5 365.5 311.5 C 357.8 348.1 303.6 359.2 250.4 355.8 C 197.9 348.2 179.4 314.3 188.1 270.3 C 199.6 234.6 205.9 166.9 239.1 166.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C99486" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#694229" filter="url(#drop-american-woodcock)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#A8704A" filter="url(#drop-american-woodcock)"/>
+  <path d="M 340.9 307.2 L 433.5 345.0 L 415.6 366.2 L 323.6 335.5 Z" fill="#694229" filter="url(#drop-american-woodcock)"/>
+  <path d="M 238.2 168.1 C 276.6 168.2 299.5 191.9 303.4 224.9 C 343.2 245.8 373.2 273.5 365.5 311.5 C 357.8 348.1 303.6 359.2 250.4 355.8 C 197.9 348.2 179.4 314.3 188.1 270.3 C 199.6 234.6 205.9 166.9 239.1 166.3 Z" fill="#A8704A" filter="url(#drop-american-woodcock)"/>
   <g clip-path="url(#bodyclip-american-woodcock)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6A873" filter="url(#lift-american-woodcock)"/></g>
-  <g clip-path="url(#bodyclip-american-woodcock)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#2E2620" filter="url(#lift-american-woodcock)"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#784C30" filter="url(#lift-american-woodcock)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#D9B896" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-american-woodcock)"><polygon points="202,212 156,222 202,230" fill="#B8846E"/><polygon points="202,212 156,222 202,221" fill="#DFB8A4" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-american-woodcock)"><path d="M 176.9 117.0 L 330.9 115.8 L 321.8 225.7 C 281.3 242.3 223.4 238.1 177.6 227.1 Z" fill="#2E2620" filter="url(#lift-american-woodcock)"/></g>
+  <path d="M 273.6 240.2 C 321.3 239.2 375.2 261.6 395.5 303.5 C 396.7 319.1 384.4 335.5 360.0 339.6 C 311.9 345.8 265.7 324.6 253.5 291.9 C 248.7 269.1 255.1 244.7 271.9 241.1 Z" fill="#784C30" filter="url(#lift-american-woodcock)"/>
+  <path d="M 283.2 295.3 Q 326.0 285.9 366.0 303.6" stroke="#D9B896" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-american-woodcock)"><polygon points="201.6,212.7 156.6,221.9 202.2,229.8" fill="#B8846E"/><polygon points="202.6,211.6 155.1,221.3 202.1,220.9" fill="#DFB8A4" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

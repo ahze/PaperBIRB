@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-western-wood-pewee">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.0 166.5 C 289.0 164.9 312.5 192.7 325.3 228.0 C 358.3 249.6 375.4 292.6 365.4 334.9 C 355.7 376.4 307.4 392.4 259.4 391.1 C 208.9 385.9 189.5 346.4 193.7 297.2 C 197.2 248.9 211.5 171.5 249.6 169.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#34383C" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#42453D" filter="url(#drop-western-wood-pewee)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#6E7266" filter="url(#drop-western-wood-pewee)"/>
+  <path d="M 331.8 330.4 L 429.4 401.5 L 404.3 425.2 L 309.9 356.4 Z" fill="#42453D" filter="url(#drop-western-wood-pewee)"/>
+  <path d="M 247.0 166.5 C 289.0 164.9 312.5 192.7 325.3 228.0 C 358.3 249.6 375.4 292.6 365.4 334.9 C 355.7 376.4 307.4 392.4 259.4 391.1 C 208.9 385.9 189.5 346.4 193.7 297.2 C 197.2 248.9 211.5 171.5 249.6 169.0 Z" fill="#6E7266" filter="url(#drop-western-wood-pewee)"/>
   <g clip-path="url(#bodyclip-western-wood-pewee)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DCDAC8" filter="url(#lift-western-wood-pewee)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#4A4D44" filter="url(#lift-western-wood-pewee)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#B8B6A4" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-western-wood-pewee)"><polygon points="200,230 158,239 200,247" fill="#2E3236"/><polygon points="200,230 158,239 200,238" fill="#C98C5B" opacity="0.55"/></g>
+  <path d="M 276.3 240.7 C 324.7 234.3 374.6 271.4 392.2 331.7 C 399.8 355.6 389.5 365.1 364.4 366.4 C 315.6 372.5 267.2 344.6 252.3 302.5 C 246.9 272.4 254.5 247.4 277.4 240.5 Z" fill="#4A4D44" filter="url(#lift-western-wood-pewee)"/>
+  <path d="M 282.6 294.4 Q 329.5 284.2 364.0 304.4" stroke="#B8B6A4" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-western-wood-pewee)"><polygon points="199.2,230.1 157.6,238.1 199.7,246.7" fill="#2E3236"/><polygon points="200.5,230.8 157.8,239.0 200.9,238.9" fill="#C98C5B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

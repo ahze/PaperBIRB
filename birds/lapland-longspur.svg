@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-lapland-longspur">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.6 170.0 C 287.7 165.3 313.8 192.9 322.1 225.9 C 359.5 249.0 375.8 293.2 365.8 335.1 C 353.0 376.1 308.4 395.8 259.0 392.0 C 209.3 386.5 190.6 349.8 194.3 295.0 C 196.0 249.7 211.5 170.6 248.8 168.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#363230" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3A3430" filter="url(#drop-lapland-longspur)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#EFECE6"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8C6E52" filter="url(#drop-lapland-longspur)"/>
+  <path d="M 328.5 329.1 L 429.9 400.9 L 405.0 427.0 L 307.3 357.2 Z" fill="#3A3430" filter="url(#drop-lapland-longspur)"/>
+  <path d="M 403.6 382.4 L 427.8 401.0 L 402.8 425.9 L 383.2 412.0 Z" fill="#EFECE6"/>
+  <path d="M 247.6 170.0 C 287.7 165.3 313.8 192.9 322.1 225.9 C 359.5 249.0 375.8 293.2 365.8 335.1 C 353.0 376.1 308.4 395.8 259.0 392.0 C 209.3 386.5 190.6 349.8 194.3 295.0 C 196.0 249.7 211.5 170.6 248.8 168.7 Z" fill="#8C6E52" filter="url(#drop-lapland-longspur)"/>
   <g clip-path="url(#bodyclip-lapland-longspur)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F0EAE0" filter="url(#lift-lapland-longspur)"/></g>
-  <g clip-path="url(#bodyclip-lapland-longspur)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#24272C" filter="url(#lift-lapland-longspur)"/></g>
+  <g clip-path="url(#bodyclip-lapland-longspur)"><path d="M 172.8 116.5 L 338.0 114.3 L 325.4 253.4 C 283.5 287.2 222.3 293.3 173.8 266.3 Z" fill="#24272C" filter="url(#lift-lapland-longspur)"/></g>
   <g clip-path="url(#bodyclip-lapland-longspur)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#B54A28" filter="url(#lift-lapland-longspur)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-lapland-longspur)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#694F39" filter="url(#lift-lapland-longspur)"/>
-  <g filter="url(#lift-lapland-longspur)"><polygon points="202,226 164,240 202,254" fill="#E5B42E"/><polygon points="202,226 164,240 202,240" fill="#F7DC79" opacity="0.55"/></g>
+  <path d="M 216.0 225.2 Q 253.4 210.0 293.5 221.0" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-lapland-longspur)"/>
+  <path d="M 279.1 242.2 C 323.1 235.4 378.0 272.0 391.5 330.3 C 396.2 355.0 386.0 365.1 367.5 368.9 C 314.9 370.1 264.1 346.2 254.9 303.6 C 246.0 272.2 255.1 247.5 278.4 243.5 Z" fill="#694F39" filter="url(#lift-lapland-longspur)"/>
+  <g filter="url(#lift-lapland-longspur)"><polygon points="202.2,225.4 163.7,239.7 202.1,253.7" fill="#E5B42E"/><polygon points="201.3,226.1 164.2,239.2 202.2,239.6" fill="#F7DC79" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

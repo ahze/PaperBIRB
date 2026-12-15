@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-ancient-murrelet">
-      <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/>
+      <path d="M 246.8 145.8 C 283.1 146.1 306.0 174.5 317.8 217.4 C 343.2 262.8 354.8 327.6 335.7 371.7 C 316.5 403.5 266.8 407.9 222.0 392.5 C 188.7 380.6 182.5 327.9 194.2 268.7 C 202.6 222.7 211.7 145.5 246.0 144.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#8C9BA8" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
-  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#38444F" filter="url(#drop-ancient-murrelet)"/>
-  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#687B8C" filter="url(#drop-ancient-murrelet)"/>
+  <path d="M 324.6 351.9 L 378.0 377.8 L 364.0 400.9 L 309.5 378.4 Z" fill="#38444F" filter="url(#drop-ancient-murrelet)"/>
+  <path d="M 246.8 145.8 C 283.1 146.1 306.0 174.5 317.8 217.4 C 343.2 262.8 354.8 327.6 335.7 371.7 C 316.5 403.5 266.8 407.9 222.0 392.5 C 188.7 380.6 182.5 327.9 194.2 268.7 C 202.6 222.7 211.7 145.5 246.0 144.3 Z" fill="#687B8C" filter="url(#drop-ancient-murrelet)"/>
   <g clip-path="url(#bodyclip-ancient-murrelet)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-ancient-murrelet)"/></g>
-  <g clip-path="url(#bodyclip-ancient-murrelet)"><path d="M 176 126 L 324 126 L 316 232 C 272 248, 220 248, 180 234 Z" fill="#22262C" filter="url(#lift-ancient-murrelet)"/></g>
+  <g clip-path="url(#bodyclip-ancient-murrelet)"><path d="M 174.2 126.2 L 324.0 127.8 L 315.9 230.1 C 271.0 248.6 219.6 248.5 180.5 235.3 Z" fill="#22262C" filter="url(#lift-ancient-murrelet)"/></g>
   <g clip-path="url(#bodyclip-ancient-murrelet)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#E6ECEF" filter="url(#lift-ancient-murrelet)"/></g>
-  <path d="M 214 190 Q 250 174 288 188" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-ancient-murrelet)"/>
-  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#4E5F6E" filter="url(#lift-ancient-murrelet)"/>
-  <g filter="url(#lift-ancient-murrelet)"><polygon points="202,190 150,204 202,216" fill="#E6D8B8"/><polygon points="202,190 150,204 202,203" fill="#F4EFE6" opacity="0.55"/></g>
+  <path d="M 215.2 189.8 Q 250.2 175.5 286.1 186.1" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-ancient-murrelet)"/>
+  <path d="M 265.5 234.7 C 309.4 235.5 343.3 282.6 349.8 346.8 C 346.1 370.4 330.0 381.1 304.3 374.4 C 267.1 372.0 239.4 332.8 240.7 280.4 C 239.2 253.8 248.1 235.9 264.7 237.5 Z" fill="#4E5F6E" filter="url(#lift-ancient-murrelet)"/>
+  <g filter="url(#lift-ancient-murrelet)"><polygon points="201.9,189.4 149.3,203.3 202.6,216.4" fill="#E6D8B8"/><polygon points="202.1,189.2 150.9,203.9 202.7,202.4" fill="#F4EFE6" opacity="0.55"/></g>
   <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

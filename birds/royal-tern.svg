@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-royal-tern">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 231.1 159.1 C 266.2 160.1 285.1 187.9 289.5 222.5 C 336.5 242.3 382.8 277.5 375.9 318.5 C 367.7 357.0 309.9 372.9 247.3 365.1 C 191.3 355.3 174.5 319.8 187.0 270.9 C 199.7 234.9 196.2 161.3 233.6 161.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#22252A" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 474 342 L 412 352 L 462 384 L 336 346 Z" fill="#DCE2E8" filter="url(#drop-royal-tern)"/>
-  <path d="M 214 176 C 234 128, 282 110, 326 122 C 306 154, 294 180, 276 202 Z" fill="#1E2126" filter="url(#drop-royal-tern)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-royal-tern)"/>
-  <g clip-path="url(#bodyclip-royal-tern)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-royal-tern)"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#AAB6C0" filter="url(#lift-royal-tern)"/>
-  <g filter="url(#lift-royal-tern)"><polygon points="198,198 124,208 198,215" fill="#EA6A1A"/><polygon points="198,198 124,208 198,206" fill="#F59E0B" opacity="0.55"/></g>
+  <path d="M 352.0 316.0 L 473.6 342.0 L 412.2 353.5 L 461.6 383.5 L 337.5 344.1 Z" fill="#DCE2E8" filter="url(#drop-royal-tern)"/>
+  <path d="M 215.3 174.4 C 233.9 127.5 281.2 109.5 326.6 123.9 C 305.4 152.9 292.2 179.9 275.0 200.8 Z" fill="#1E2126" filter="url(#drop-royal-tern)"/>
+  <path d="M 231.1 159.1 C 266.2 160.1 285.1 187.9 289.5 222.5 C 336.5 242.3 382.8 277.5 375.9 318.5 C 367.7 357.0 309.9 372.9 247.3 365.1 C 191.3 355.3 174.5 319.8 187.0 270.9 C 199.7 234.9 196.2 161.3 233.6 161.3 Z" fill="#F4EFE6" filter="url(#drop-royal-tern)"/>
+  <g clip-path="url(#bodyclip-royal-tern)"><path d="M 176.7 114.2 L 330.7 118.0 L 319.5 224.6 C 279.4 243.0 225.5 239.0 175.1 228.0 Z" fill="#1E2126" filter="url(#lift-royal-tern)"/></g>
+  <path d="M 267.1 245.3 C 324.9 239.6 389.3 265.3 423.6 322.9 C 430.0 338.7 413.1 349.7 376.5 351.2 C 319.2 348.8 262.7 325.7 248.4 290.0 C 242.3 269.4 247.0 244.7 266.0 242.4 Z" fill="#AAB6C0" filter="url(#lift-royal-tern)"/>
+  <g filter="url(#lift-royal-tern)"><polygon points="198.4,197.5 124.8,207.5 197.7,215.7" fill="#EA6A1A"/><polygon points="197.4,197.3 124.3,208.0 198.8,206.2" fill="#F59E0B" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

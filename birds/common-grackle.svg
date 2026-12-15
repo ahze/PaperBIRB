@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-common-grackle">
-      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+      <path d="M 235.1 160.2 C 274.1 154.6 302.3 178.9 318.8 219.0 C 356.8 249.5 377.1 293.1 370.6 338.6 C 361.3 377.8 315.9 392.7 264.6 385.5 C 217.0 376.3 191.2 341.6 197.1 294.0 C 197.9 249.0 206.2 168.4 236.1 160.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#241E29" filter="url(#drop-common-grackle)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#4C4057" filter="url(#drop-common-grackle)"/>
-  <g clip-path="url(#bodyclip-common-grackle)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#243D66" filter="url(#lift-common-grackle)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#2B2430" filter="url(#lift-common-grackle)"/>
-  <g filter="url(#lift-common-grackle)"><polygon points="198,224 144,238 198,252" fill="#1E2126"/><polygon points="198,224 144,238 198,238" fill="#5A6470" opacity="0.55"/></g>
+  <path d="M 336.9 318.2 L 439.0 393.6 L 412.8 420.8 L 315.7 350.5 Z" fill="#241E29" filter="url(#drop-common-grackle)"/>
+  <path d="M 235.1 160.2 C 274.1 154.6 302.3 178.9 318.8 219.0 C 356.8 249.5 377.1 293.1 370.6 338.6 C 361.3 377.8 315.9 392.7 264.6 385.5 C 217.0 376.3 191.2 341.6 197.1 294.0 C 197.9 249.0 206.2 168.4 236.1 160.8 Z" fill="#4C4057" filter="url(#drop-common-grackle)"/>
+  <g clip-path="url(#bodyclip-common-grackle)"><path d="M 170.3 116.2 L 336.0 116.8 L 327.1 255.4 C 283.9 286.9 223.8 292.2 173.8 268.5 Z" fill="#243D66" filter="url(#lift-common-grackle)"/></g>
+  <path d="M 278.8 241.5 C 325.6 235.1 374.7 273.1 390.2 332.1 C 397.4 353.3 388.2 364.6 367.2 369.2 C 317.0 372.9 264.2 347.7 252.3 302.5 C 247.8 273.3 253.6 247.1 276.7 240.8 Z" fill="#2B2430" filter="url(#lift-common-grackle)"/>
+  <g filter="url(#lift-common-grackle)"><polygon points="197.4,224.6 144.7,238.8 198.6,252.9" fill="#1E2126"/><polygon points="197.4,223.5 143.3,238.4 197.3,237.1" fill="#5A6470" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F2CA38"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

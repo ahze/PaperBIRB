@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-greater-sage-grouse">
-      <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z"/>
+      <path d="M 212.4 161.1 C 239.1 162.2 249.3 187.4 242.1 215.4 C 239.1 241.4 271.0 254.1 315.2 266.1 C 367.6 279.1 385.8 321.1 365.7 357.1 C 342.3 391.0 285.9 402.8 231.9 389.0 C 184.3 378.0 167.3 337.7 183.7 288.4 C 193.6 254.5 203.6 237.5 191.0 210.6 C 178.8 187.6 184.6 163.4 212.1 160.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#5E646B" stroke-width="11" stroke-linecap="round"><line x1="248" y1="364" x2="242" y2="422"/><line x1="282" y1="364" x2="284" y2="422"/></g>
-  <path d="M 314 278 C 362 162, 466 190, 464 304 C 462 368, 396 392, 326 362 Z" fill="#3A3530" filter="url(#drop-greater-sage-grouse)"/>
-  <path d="M 212 162 C 240 162, 248 186, 242 216 C 240 242, 272 254, 316 266 C 366 280, 384 322, 364 358 C 344 392, 284 402, 232 390 C 184 378, 166 336, 182 290 C 194 256, 202 238, 190 212 C 180 186, 184 162, 212 162 Z" fill="#857B6E" filter="url(#drop-greater-sage-grouse)"/>
+  <path d="M 315.1 278.9 C 361.2 163.8 466.8 191.5 466.0 302.1 C 462.3 368.5 396.0 390.8 325.7 361.7 Z" fill="#3A3530" filter="url(#drop-greater-sage-grouse)"/>
+  <path d="M 212.4 161.1 C 239.1 162.2 249.3 187.4 242.1 215.4 C 239.1 241.4 271.0 254.1 315.2 266.1 C 367.6 279.1 385.8 321.1 365.7 357.1 C 342.3 391.0 285.9 402.8 231.9 389.0 C 184.3 378.0 167.3 337.7 183.7 288.4 C 193.6 254.5 203.6 237.5 191.0 210.6 C 178.8 187.6 184.6 163.4 212.1 160.3 Z" fill="#857B6E" filter="url(#drop-greater-sage-grouse)"/>
   <g clip-path="url(#bodyclip-greater-sage-grouse)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#1E2126" filter="url(#lift-greater-sage-grouse)"/></g>
-  <g clip-path="url(#bodyclip-greater-sage-grouse)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#F2EDE4" filter="url(#lift-greater-sage-grouse)"/></g>
-  <g clip-path="url(#bodyclip-greater-sage-grouse)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#6E665C" filter="url(#lift-greater-sage-grouse)"/></g>
+  <g clip-path="url(#bodyclip-greater-sage-grouse)"><path d="M 164.6 129.2 L 297.7 128.3 L 285.1 242.3 C 247.0 254.1 206.1 254.6 172.8 241.9 Z" fill="#F2EDE4" filter="url(#lift-greater-sage-grouse)"/></g>
+  <g clip-path="url(#bodyclip-greater-sage-grouse)"><path d="M 177.6 117.6 L 329.5 116.1 L 320.8 224.3 C 281.4 243.3 224.9 238.6 175.6 226.7 Z" fill="#6E665C" filter="url(#lift-greater-sage-grouse)"/></g>
   <g clip-path="url(#bodyclip-greater-sage-grouse)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#2A2724" filter="url(#lift-greater-sage-grouse)"/></g>
-  <path d="M 260 272 C 312 264, 364 286, 380 332 C 384 350, 368 366, 338 370 C 292 376, 246 356, 238 320 C 232 294, 242 276, 260 272 Z" fill="#5C544B" filter="url(#lift-greater-sage-grouse)"/>
-  <g filter="url(#lift-greater-sage-grouse)"><polygon points="188,196 154,206 188,214" fill="#24272B"/><polygon points="188,196 154,206 188,205" fill="#64748B" opacity="0.55"/></g>
-  <path d="M 192 214 C 178 228, 178 248, 190 256 C 202 256, 206 236, 202 216 Z" fill="#D9C438" filter="url(#lift-greater-sage-grouse)"/>
+  <path d="M 260.2 272.2 C 312.4 264.0 363.7 284.5 380.2 333.9 C 382.2 351.8 367.5 364.7 339.4 370.8 C 292.7 375.9 247.5 354.2 238.2 320.3 C 231.3 294.7 241.2 274.0 261.4 271.2 Z" fill="#5C544B" filter="url(#lift-greater-sage-grouse)"/>
+  <g filter="url(#lift-greater-sage-grouse)"><polygon points="188.8,196.6 155.0,205.2 188.9,213.3" fill="#24272B"/><polygon points="188.4,196.6 153.8,206.3 188.7,205.0" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 191.4 213.7 C 176.1 229.5 177.5 247.2 188.9 256.4 C 200.5 255.9 204.3 235.8 200.7 217.0 Z" fill="#D9C438" filter="url(#lift-greater-sage-grouse)"/>
   <circle cx="208" cy="196" r="11" fill="#EAB308"/>
   <circle cx="208" cy="196" r="7.5" fill="#141414"/><circle cx="205.5" cy="193.5" r="2.6" fill="#FAF7F0"/>
 </svg>

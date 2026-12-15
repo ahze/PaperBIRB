@@ -7,18 +7,18 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-palm-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.9 167.2 C 288.9 164.4 315.8 192.0 325.3 224.3 C 356.0 249.5 375.9 294.0 365.1 335.0 C 355.2 376.2 306.9 395.5 258.7 388.0 C 211.8 384.4 188.7 346.0 194.2 294.7 C 195.6 250.8 211.0 171.0 248.1 168.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#524A32" filter="url(#drop-palm-warbler)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#857852" filter="url(#drop-palm-warbler)"/>
+  <path d="M 330.3 330.9 L 429.6 401.7 L 402.3 425.4 L 308.9 356.8 Z" fill="#524A32" filter="url(#drop-palm-warbler)"/>
+  <path d="M 249.9 167.2 C 288.9 164.4 315.8 192.0 325.3 224.3 C 356.0 249.5 375.9 294.0 365.1 335.0 C 355.2 376.2 306.9 395.5 258.7 388.0 C 211.8 384.4 188.7 346.0 194.2 294.7 C 195.6 250.8 211.0 171.0 248.1 168.2 Z" fill="#857852" filter="url(#drop-palm-warbler)"/>
   <g clip-path="url(#bodyclip-palm-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F0C834" filter="url(#lift-palm-warbler)"/></g>
   <g clip-path="url(#bodyclip-palm-warbler)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F2C424" filter="url(#lift-palm-warbler)"/></g>
-  <g clip-path="url(#bodyclip-palm-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#B84628" filter="url(#lift-palm-warbler)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-palm-warbler)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#5B5238" filter="url(#lift-palm-warbler)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#DFD6BE" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-palm-warbler)"><polygon points="200,230 158,239 200,247" fill="#2E3236"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-palm-warbler)"><path d="M 175.6 114.3 L 331.8 117.1 L 319.3 227.5 C 279.5 241.7 223.0 240.7 177.5 225.3 Z" fill="#B84628" filter="url(#lift-palm-warbler)"/></g>
+  <path d="M 219.0 224.2 Q 254.5 208.5 292.1 223.5" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-palm-warbler)"/>
+  <path d="M 279.9 243.2 C 323.8 235.4 374.5 273.0 391.8 331.6 C 397.2 352.2 388.9 366.2 367.0 367.2 C 314.2 373.7 267.6 346.5 254.9 305.7 C 244.0 274.5 254.2 245.4 276.2 243.1 Z" fill="#5B5238" filter="url(#lift-palm-warbler)"/>
+  <path d="M 283.1 293.0 Q 327.5 286.4 362.5 305.4" stroke="#DFD6BE" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-palm-warbler)"><polygon points="200.0,229.4 157.7,238.8 199.4,247.6" fill="#2E3236"/><polygon points="199.7,229.7 157.4,239.5 200.5,237.0" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

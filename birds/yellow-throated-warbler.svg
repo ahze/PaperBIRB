@@ -7,20 +7,20 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-yellow-throated-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.4 167.2 C 288.6 165.2 314.2 192.9 324.6 226.8 C 359.1 248.3 372.7 290.4 364.4 334.0 C 356.0 377.6 308.0 392.0 260.4 388.3 C 210.1 384.7 189.5 348.3 195.8 296.8 C 196.6 248.9 209.8 168.1 248.6 167.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#363A3E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4A5560" filter="url(#drop-yellow-throated-warbler)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F4F0E8"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#75828E" filter="url(#drop-yellow-throated-warbler)"/>
+  <path d="M 331.5 331.6 L 427.8 400.7 L 404.9 425.8 L 306.9 357.1 Z" fill="#4A5560" filter="url(#drop-yellow-throated-warbler)"/>
+  <path d="M 402.4 385.2 L 426.0 403.7 L 405.0 427.7 L 383.4 411.1 Z" fill="#F4F0E8"/>
+  <path d="M 247.4 167.2 C 288.6 165.2 314.2 192.9 324.6 226.8 C 359.1 248.3 372.7 290.4 364.4 334.0 C 356.0 377.6 308.0 392.0 260.4 388.3 C 210.1 384.7 189.5 348.3 195.8 296.8 C 196.6 248.9 209.8 168.1 248.6 167.1 Z" fill="#75828E" filter="url(#drop-yellow-throated-warbler)"/>
   <g clip-path="url(#bodyclip-yellow-throated-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4F0E8" filter="url(#lift-yellow-throated-warbler)"/></g>
-  <g clip-path="url(#bodyclip-yellow-throated-warbler)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#262A30" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#262A30" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-yellow-throated-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#262A30" filter="url(#lift-yellow-throated-warbler)"/></g>
+  <g clip-path="url(#bodyclip-yellow-throated-warbler)"><path d="M 204.1 291.5 L 199.7 342.6 M 225.9 294.2 L 220.1 356.3 M 244.7 294.4 L 242.5 358.0 M 263.0 304.9 L 263.3 350.1" stroke="#262A30" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#262A30" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-yellow-throated-warbler)"><path d="M 175.0 117.2 L 329.4 117.9 L 320.8 227.8 C 281.1 243.6 225.2 239.5 176.6 226.1 Z" fill="#262A30" filter="url(#lift-yellow-throated-warbler)"/></g>
   <g clip-path="url(#bodyclip-yellow-throated-warbler)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F2C924" filter="url(#lift-yellow-throated-warbler)"/></g>
-  <g clip-path="url(#bodyclip-yellow-throated-warbler)"><path d="M 196 220 Q 242 204 292 220" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-yellow-throated-warbler)"/><path d="M 194 234 Q 240 226 290 236" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#56626E" filter="url(#lift-yellow-throated-warbler)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4F0E8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-yellow-throated-warbler)"><polygon points="200,230 158,239 200,247" fill="#2B3036"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-yellow-throated-warbler)"><path d="M 194.2 219.4 Q 240.4 202.6 291.2 219.4" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-yellow-throated-warbler)"/><path d="M 193.7 234.7 Q 240.0 226.0 290.2 236.9" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 279.9 243.9 C 322.6 234.9 377.4 271.1 393.2 331.1 C 399.8 355.9 388.0 365.8 364.8 368.3 C 317.7 372.9 267.0 346.7 255.1 304.6 C 247.3 272.2 255.2 244.4 279.0 240.9 Z" fill="#56626E" filter="url(#lift-yellow-throated-warbler)"/>
+  <path d="M 284.1 292.1 Q 327.0 287.4 362.9 304.5" stroke="#F4F0E8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-yellow-throated-warbler)"><polygon points="200.8,229.6 157.2,239.0 199.8,246.2" fill="#2B3036"/><polygon points="200.3,229.7 157.9,238.7 199.5,238.6" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

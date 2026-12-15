@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-canada-jay">
-      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+      <path d="M 235.7 161.2 C 274.1 154.7 303.9 179.6 320.6 218.1 C 356.2 247.9 379.1 293.5 368.7 339.5 C 362.5 377.9 314.8 393.5 265.0 385.7 C 217.9 378.9 193.7 340.6 194.7 293.5 C 197.6 249.1 204.5 169.0 237.4 163.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2A2E33" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#5D656E" filter="url(#drop-canada-jay)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#889098" filter="url(#drop-canada-jay)"/>
+  <path d="M 336.9 320.5 L 437.5 390.2 L 412.5 420.9 L 315.1 353.7 Z" fill="#5D656E" filter="url(#drop-canada-jay)"/>
+  <path d="M 235.7 161.2 C 274.1 154.7 303.9 179.6 320.6 218.1 C 356.2 247.9 379.1 293.5 368.7 339.5 C 362.5 377.9 314.8 393.5 265.0 385.7 C 217.9 378.9 193.7 340.6 194.7 293.5 C 197.6 249.1 204.5 169.0 237.4 163.3 Z" fill="#889098" filter="url(#drop-canada-jay)"/>
   <g clip-path="url(#bodyclip-canada-jay)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DFDCD6" filter="url(#lift-canada-jay)"/></g>
   <g clip-path="url(#bodyclip-canada-jay)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#EDEAE2" filter="url(#lift-canada-jay)"/></g>
   <g clip-path="url(#bodyclip-canada-jay)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#3E444C" filter="url(#lift-canada-jay)"/></g>
   <g clip-path="url(#bodyclip-canada-jay)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#EDEAE2" filter="url(#lift-canada-jay)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#69717A" filter="url(#lift-canada-jay)"/>
-  <g filter="url(#lift-canada-jay)"><polygon points="198,224 144,238 198,252" fill="#2D3136"/><polygon points="198,224 144,238 198,238" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 279.7 242.3 C 323.5 237.7 374.1 273.2 390.0 331.5 C 399.1 353.1 389.4 366.4 367.0 368.9 C 316.5 374.0 268.0 344.1 253.7 305.2 C 244.7 274.4 252.2 247.4 276.9 242.8 Z" fill="#69717A" filter="url(#lift-canada-jay)"/>
+  <g filter="url(#lift-canada-jay)"><polygon points="198.6,223.9 145.0,237.2 197.1,251.2" fill="#2D3136"/><polygon points="198.6,224.2 143.2,238.1 198.6,237.9" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

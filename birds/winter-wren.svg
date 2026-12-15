@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-winter-wren">
-      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+      <path d="M 246.2 187.6 C 288.0 183.2 314.2 206.9 327.1 235.2 C 359.0 259.5 368.7 297.0 354.0 332.1 C 336.0 373.8 294.6 387.7 248.2 385.4 C 205.6 378.3 184.3 346.0 192.1 299.6 C 196.3 257.9 212.1 192.3 249.8 186.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#59341E" filter="url(#drop-winter-wren)"/>
-  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#8C5432" filter="url(#drop-winter-wren)"/>
+  <path d="M 333.0 294.4 L 424.7 218.6 L 433.4 251.5 L 347.0 332.4 Z" fill="#59341E" filter="url(#drop-winter-wren)"/>
+  <path d="M 246.2 187.6 C 288.0 183.2 314.2 206.9 327.1 235.2 C 359.0 259.5 368.7 297.0 354.0 332.1 C 336.0 373.8 294.6 387.7 248.2 385.4 C 205.6 378.3 184.3 346.0 192.1 299.6 C 196.3 257.9 212.1 192.3 249.8 186.2 Z" fill="#8C5432" filter="url(#drop-winter-wren)"/>
   <g clip-path="url(#bodyclip-winter-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#B88660" filter="url(#lift-winter-wren)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-winter-wren)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#633A22" filter="url(#lift-winter-wren)"/>
-  <g filter="url(#lift-winter-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#85756B" opacity="0.55"/></g>
+  <path d="M 216.9 223.1 Q 254.5 209.6 293.4 221.8" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-winter-wren)"/>
+  <path d="M 277.0 241.8 C 325.3 234.5 374.4 273.7 390.8 332.0 C 396.0 353.3 386.8 364.6 367.7 368.2 C 317.3 370.1 264.7 347.5 255.9 304.8 C 245.5 275.8 253.8 244.5 277.8 243.1 Z" fill="#633A22" filter="url(#lift-winter-wren)"/>
+  <g filter="url(#lift-winter-wren)"><polygon points="197.2,230.0 155.7,239.2 198.5,247.7" fill="#4A3F38"/><polygon points="198.4,230.0 155.9,240.0 197.8,239.4" fill="#85756B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-eurasian-collared-dove">
-      <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/>
+      <path d="M 233.7 177.6 C 264.1 177.8 279.4 199.7 291.8 224.1 C 335.1 244.9 377.6 286.4 371.5 333.2 C 365.9 375.0 313.6 397.6 254.7 392.3 C 201.7 386.7 179.5 351.2 186.3 303.6 C 197.4 265.0 203.3 177.2 233.6 176.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C96A6A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#968A7B" filter="url(#drop-eurasian-collared-dove)"/>
-  <path d="M 432 392 L 468 416 L 448 438 L 412 414 Z" fill="#F4EFE6"/>
-  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#CFC2B2" filter="url(#drop-eurasian-collared-dove)"/>
+  <path d="M 335.2 328.7 L 469.9 414.1 L 449.1 437.6 L 312.5 357.6 Z" fill="#968A7B" filter="url(#drop-eurasian-collared-dove)"/>
+  <path d="M 431.5 392.9 L 469.2 414.8 L 449.0 438.8 L 413.2 413.1 Z" fill="#F4EFE6"/>
+  <path d="M 233.7 177.6 C 264.1 177.8 279.4 199.7 291.8 224.1 C 335.1 244.9 377.6 286.4 371.5 333.2 C 365.9 375.0 313.6 397.6 254.7 392.3 C 201.7 386.7 179.5 351.2 186.3 303.6 C 197.4 265.0 203.3 177.2 233.6 176.9 Z" fill="#CFC2B2" filter="url(#drop-eurasian-collared-dove)"/>
   <g clip-path="url(#bodyclip-eurasian-collared-dove)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6DCD0" filter="url(#lift-eurasian-collared-dove)"/></g>
-  <g clip-path="url(#bodyclip-eurasian-collared-dove)"><path d="M 190 268 Q 234 282 278 268" stroke="#1E2022" stroke-width="11" fill="none" stroke-linecap="round"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#A89B8C" filter="url(#lift-eurasian-collared-dove)"/>
-  <g filter="url(#lift-eurasian-collared-dove)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-eurasian-collared-dove)"><path d="M 191.1 268.4 Q 232.8 282.6 278.6 266.4" stroke="#1E2022" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <path d="M 279.9 241.9 C 324.3 236.8 377.7 272.8 392.6 333.2 C 399.3 353.5 389.3 365.5 367.1 368.5 C 315.8 371.3 266.6 344.3 253.7 302.9 C 245.9 272.0 255.4 248.0 276.7 243.5 Z" fill="#A89B8C" filter="url(#lift-eurasian-collared-dove)"/>
+  <g filter="url(#lift-eurasian-collared-dove)"><polygon points="201.9,226.5 163.2,240.5 201.4,254.5" fill="#2A2E33"/><polygon points="201.7,226.8 164.2,240.8 201.6,240.8" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

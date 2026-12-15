@@ -7,14 +7,14 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-chimney-swift">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 246.5 167.8 C 289.3 166.7 315.9 190.5 325.8 226.3 C 359.4 250.8 374.0 292.3 363.1 337.9 C 354.9 377.0 306.4 392.9 259.8 391.6 C 208.1 385.8 189.3 346.3 196.0 297.5 C 194.3 248.4 208.2 171.2 249.6 167.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#36322E" filter="url(#drop-chimney-swift)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#5C5650" filter="url(#drop-chimney-swift)"/>
+  <path d="M 329.8 328.7 L 426.6 400.4 L 402.7 425.1 L 306.5 356.0 Z" fill="#36322E" filter="url(#drop-chimney-swift)"/>
+  <path d="M 246.5 167.8 C 289.3 166.7 315.9 190.5 325.8 226.3 C 359.4 250.8 374.0 292.3 363.1 337.9 C 354.9 377.0 306.4 392.9 259.8 391.6 C 208.1 385.8 189.3 346.3 196.0 297.5 C 194.3 248.4 208.2 171.2 249.6 167.7 Z" fill="#5C5650" filter="url(#drop-chimney-swift)"/>
   <g clip-path="url(#bodyclip-chimney-swift)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#8C857D" filter="url(#lift-chimney-swift)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3B3733" filter="url(#lift-chimney-swift)"/>
-  <g filter="url(#lift-chimney-swift)"><polygon points="200,230 158,239 200,247" fill="#24272B"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 277.1 241.2 C 323.2 235.1 377.2 271.8 392.9 332.8 C 399.9 352.3 387.1 364.2 364.6 368.6 C 315.0 373.4 266.8 344.5 255.9 303.7 C 245.9 274.8 254.5 244.4 276.0 241.7 Z" fill="#3B3733" filter="url(#lift-chimney-swift)"/>
+  <g filter="url(#lift-chimney-swift)"><polygon points="199.4,230.3 157.6,238.3 200.0,246.4" fill="#24272B"/><polygon points="200.8,229.9 158.2,238.1 200.7,237.3" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

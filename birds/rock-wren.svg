@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-rock-wren">
-      <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/>
+      <path d="M 248.2 189.6 C 287.4 185.0 312.9 206.7 325.3 234.6 C 358.5 256.2 368.6 296.8 352.4 333.4 C 337.8 371.8 294.2 386.2 250.1 383.0 C 205.8 379.2 185.0 347.3 191.4 298.2 C 194.3 257.8 210.4 190.2 249.8 188.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#4A423C" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#6B5F52" filter="url(#drop-rock-wren)"/>
-  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#998B7D" filter="url(#drop-rock-wren)"/>
+  <path d="M 330.4 294.1 L 425.4 219.5 L 433.9 251.0 L 347.4 333.6 Z" fill="#6B5F52" filter="url(#drop-rock-wren)"/>
+  <path d="M 248.2 189.6 C 287.4 185.0 312.9 206.7 325.3 234.6 C 358.5 256.2 368.6 296.8 352.4 333.4 C 337.8 371.8 294.2 386.2 250.1 383.0 C 205.8 379.2 185.0 347.3 191.4 298.2 C 194.3 257.8 210.4 190.2 249.8 188.6 Z" fill="#998B7D" filter="url(#drop-rock-wren)"/>
   <g clip-path="url(#bodyclip-rock-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EAE4D8" filter="url(#lift-rock-wren)"/></g>
   <g clip-path="url(#bodyclip-rock-wren)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#C99A72" filter="url(#lift-rock-wren)"/></g>
-  <g clip-path="url(#bodyclip-rock-wren)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#8C7E70" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#8C7E70" opacity="0.88"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-rock-wren)"/>
+  <g clip-path="url(#bodyclip-rock-wren)"><path d="M 204.1 291.0 L 201.5 345.8 M 222.9 293.9 L 219.1 357.7 M 243.1 295.4 L 242.2 359.5 M 261.7 304.7 L 262.7 352.2" stroke="#8C7E70" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#8C7E70" opacity="0.88"/></g>
+  <path d="M 219.6 222.7 Q 253.1 209.1 293.3 222.9" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-rock-wren)"/>
   <g clip-path="url(#bodyclip-rock-wren)" fill="#DCD4C6" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#786B5E" filter="url(#lift-rock-wren)"/>
+  <path d="M 277.3 241.9 C 325.6 236.7 375.9 270.6 391.8 332.8 C 399.0 355.3 386.9 365.4 366.3 368.1 C 316.1 373.2 265.2 346.8 253.5 303.3 C 245.3 275.5 252.3 247.6 276.5 242.7 Z" fill="#786B5E" filter="url(#lift-rock-wren)"/>
   <g fill="#DCD4C6" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-rock-wren)"><polygon points="198,230 156,240 198,248" fill="#4A423C"/><polygon points="198,230 156,240 198,239" fill="#9C8E82" opacity="0.55"/></g>
+  <g filter="url(#lift-rock-wren)"><polygon points="198.3,229.1 156.3,239.3 198.1,247.6" fill="#4A423C"/><polygon points="197.8,229.4 156.8,239.3 198.7,239.2" fill="#9C8E82" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

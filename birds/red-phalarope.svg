@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-red-phalarope">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 239.5 166.7 C 276.3 167.2 299.9 192.2 305.3 224.7 C 344.6 244.3 372.5 275.5 365.9 310.8 C 356.3 346.3 304.5 358.4 249.1 352.7 C 199.0 348.8 179.1 313.9 188.9 273.2 C 198.9 233.9 205.3 168.9 239.7 167.0 Z"/>
     </clipPath>
   </defs>
   <g stroke="#9AA358" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#3D3630" filter="url(#drop-red-phalarope)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#B8422E" filter="url(#drop-red-phalarope)"/>
+  <path d="M 340.2 309.3 L 433.6 345.5 L 412.2 368.0 L 322.0 337.2 Z" fill="#3D3630" filter="url(#drop-red-phalarope)"/>
+  <path d="M 239.5 166.7 C 276.3 167.2 299.9 192.2 305.3 224.7 C 344.6 244.3 372.5 275.5 365.9 310.8 C 356.3 346.3 304.5 358.4 249.1 352.7 C 199.0 348.8 179.1 313.9 188.9 273.2 C 198.9 233.9 205.3 168.9 239.7 167.0 Z" fill="#B8422E" filter="url(#drop-red-phalarope)"/>
   <g clip-path="url(#bodyclip-red-phalarope)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#C44C36" filter="url(#lift-red-phalarope)"/></g>
-  <g clip-path="url(#bodyclip-red-phalarope)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2126" filter="url(#lift-red-phalarope)"/></g>
+  <g clip-path="url(#bodyclip-red-phalarope)"><path d="M 177.8 116.6 L 329.2 114.2 L 320.5 226.4 C 279.9 240.2 224.1 238.9 175.0 224.0 Z" fill="#1E2126" filter="url(#lift-red-phalarope)"/></g>
   <g clip-path="url(#bodyclip-red-phalarope)"><ellipse cx="222" cy="208" rx="18" ry="26" transform="rotate(-18 222 208)" fill="#F4EFE6" filter="url(#lift-red-phalarope)"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#4A4036" filter="url(#lift-red-phalarope)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#E6D2A8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-red-phalarope)"><polygon points="202,212 156,222 202,230" fill="#EAB308"/><polygon points="202,212 156,222 202,221" fill="#1E2022" opacity="0.55"/></g>
+  <path d="M 273.5 240.7 C 320.2 239.7 375.7 260.5 393.0 306.0 C 397.5 321.2 384.3 334.8 358.7 337.6 C 309.9 343.4 262.1 323.2 252.1 292.9 C 246.4 266.8 254.4 245.5 272.1 241.0 Z" fill="#4A4036" filter="url(#lift-red-phalarope)"/>
+  <path d="M 285.2 294.0 Q 330.0 285.6 362.9 305.0" stroke="#E6D2A8" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-red-phalarope)"><polygon points="201.2,211.9 155.7,221.1 201.3,229.2" fill="#EAB308"/><polygon points="202.1,212.9 156.0,222.2 202.8,220.4" fill="#1E2022" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

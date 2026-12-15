@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-green-winged-teal">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 225.9 150.5 C 259.8 148.6 275.9 178.2 266.4 219.3 C 261.9 241.4 288.0 259.7 332.8 267.6 C 381.1 281.1 395.6 318.5 375.9 351.9 C 356.6 384.7 293.0 392.9 239.2 382.1 C 185.0 376.7 167.2 335.4 183.1 293.8 C 196.1 261.0 208.1 242.3 196.6 213.6 C 187.2 185.0 192.3 150.2 227.4 151.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#5A626B" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#383D42" filter="url(#drop-green-winged-teal)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#969A9C" filter="url(#drop-green-winged-teal)"/>
+  <path d="M 358.8 310.9 L 435.9 291.9 L 423.4 333.3 L 347.1 353.4 Z" fill="#383D42" filter="url(#drop-green-winged-teal)"/>
+  <path d="M 225.9 150.5 C 259.8 148.6 275.9 178.2 266.4 219.3 C 261.9 241.4 288.0 259.7 332.8 267.6 C 381.1 281.1 395.6 318.5 375.9 351.9 C 356.6 384.7 293.0 392.9 239.2 382.1 C 185.0 376.7 167.2 335.4 183.1 293.8 C 196.1 261.0 208.1 242.3 196.6 213.6 C 187.2 185.0 192.3 150.2 227.4 151.3 Z" fill="#969A9C" filter="url(#drop-green-winged-teal)"/>
   <g clip-path="url(#bodyclip-green-winged-teal)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#E6D2B8" filter="url(#lift-green-winged-teal)"/></g>
-  <g clip-path="url(#bodyclip-green-winged-teal)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#8C3B28" filter="url(#lift-green-winged-teal)"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#5E6469" filter="url(#lift-green-winged-teal)"/>
-  <path d="M 284 326 Q 326 318 362 328" stroke="#247A4B" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
-  <g filter="url(#lift-green-winged-teal)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#2A2E33"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-green-winged-teal)"><path d="M 165.3 128.0 L 296.6 128.1 L 287.9 242.6 C 249.6 254.2 207.5 257.9 172.9 240.3 Z" fill="#8C3B28" filter="url(#lift-green-winged-teal)"/></g>
+  <path d="M 262.3 275.2 C 316.9 267.0 372.9 282.9 395.2 323.4 C 401.0 336.4 387.7 350.4 360.6 359.9 C 311.6 369.4 261.3 354.1 247.5 324.7 C 238.7 303.3 247.6 280.6 265.8 276.1 Z" fill="#5E6469" filter="url(#lift-green-winged-teal)"/>
+  <path d="M 285.1 326.4 Q 324.1 319.3 363.4 327.0" stroke="#247A4B" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-green-winged-teal)"><path d="M 196.2 195.1 L 136.1 201.7 C 125.5 204.2 125.3 220.9 139.9 223.2 L 199.6 221.7 Z" fill="#2A2E33"/><path d="M 194.5 197.9 L 138.0 202.0 C 132.7 204.8 133.2 209.8 140.1 212.8 L 194.6 209.4 Z" fill="#64748B" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

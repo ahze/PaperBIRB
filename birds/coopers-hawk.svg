@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-coopers-hawk">
-      <path d="M 242 140 C 284 140, 308 168, 316 206 C 350 242, 366 296, 354 344 C 340 386, 294 400, 248 390 C 202 380, 184 338, 190 282 C 194 234, 202 140, 242 140 Z"/>
+      <path d="M 240.8 138.3 C 285.0 140.6 308.2 166.6 317.6 205.5 C 349.3 243.8 367.0 296.7 352.0 342.5 C 340.7 385.7 294.7 400.8 248.3 389.6 C 201.3 378.2 182.7 337.3 190.0 283.2 C 193.2 232.8 201.0 138.4 241.4 141.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#EAB308" stroke-width="12" stroke-linecap="round"><line x1="248" y1="362" x2="242" y2="418"/><line x1="286" y1="362" x2="286" y2="418"/></g>
-  <path d="M 318 338 L 414 434 L 366 446 L 286 364 Z" fill="#4A545E" filter="url(#drop-coopers-hawk)"/>
-  <path d="M 392 412 L 414 434 L 366 446 L 348 424 Z" fill="#F4EFE6"/>
-  <path d="M 242 140 C 284 140, 308 168, 316 206 C 350 242, 366 296, 354 344 C 340 386, 294 400, 248 390 C 202 380, 184 338, 190 282 C 194 234, 202 140, 242 140 Z" fill="#5C6875" filter="url(#drop-coopers-hawk)"/>
+  <path d="M 319.7 337.6 L 414.7 435.0 L 367.0 444.7 L 287.9 365.7 Z" fill="#4A545E" filter="url(#drop-coopers-hawk)"/>
+  <path d="M 391.6 411.1 L 413.7 433.2 L 364.7 444.5 L 346.2 423.2 Z" fill="#F4EFE6"/>
+  <path d="M 240.8 138.3 C 285.0 140.6 308.2 166.6 317.6 205.5 C 349.3 243.8 367.0 296.7 352.0 342.5 C 340.7 385.7 294.7 400.8 248.3 389.6 C 201.3 378.2 182.7 337.3 190.0 283.2 C 193.2 232.8 201.0 138.4 241.4 141.6 Z" fill="#5C6875" filter="url(#drop-coopers-hawk)"/>
   <g clip-path="url(#bodyclip-coopers-hawk)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E6B594" filter="url(#lift-coopers-hawk)"/></g>
-  <g clip-path="url(#bodyclip-coopers-hawk)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#B85A32" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#B85A32" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-coopers-hawk)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#2C343D" filter="url(#lift-coopers-hawk)"/></g>
-  <path d="M 268 228 C 318 228, 362 276, 372 346 C 374 368, 358 378, 332 374 C 288 368, 254 328, 250 278 C 248 250, 254 228, 268 228 Z" fill="#3D4752" filter="url(#lift-coopers-hawk)"/>
-  <g filter="url(#lift-coopers-hawk)"><path d="M 204 196 C 176 194, 154 206, 150 230 C 166 220, 184 222, 204 222 Z" fill="#2A2E33"/><path d="M 204 196 C 180 194, 162 204, 154 218 C 172 212, 188 212, 204 210 Z" fill="#EAB308" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-coopers-hawk)"><path d="M 204.1 291.3 L 199.5 345.9 M 225.2 293.1 L 221.2 357.7 M 242.0 298.0 L 240.9 356.7 M 263.2 304.5 L 262.6 351.6" stroke="#B85A32" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#B85A32" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-coopers-hawk)"><path d="M 174.0 115.5 L 329.2 117.9 L 319.1 225.2 C 278.0 241.0 222.5 239.9 176.4 226.6 Z" fill="#2C343D" filter="url(#lift-coopers-hawk)"/></g>
+  <path d="M 268.1 229.0 C 318.3 229.5 361.7 274.8 370.2 346.0 C 372.2 366.5 358.3 378.9 332.8 373.1 C 286.4 366.3 254.3 328.2 249.3 277.1 C 248.7 248.0 252.8 228.0 268.7 229.5 Z" fill="#3D4752" filter="url(#lift-coopers-hawk)"/>
+  <g filter="url(#lift-coopers-hawk)"><path d="M 204.4 194.1 C 177.3 192.6 152.5 204.3 150.4 228.1 C 165.3 219.9 182.2 223.9 204.6 222.1 Z" fill="#2A2E33"/><path d="M 205.8 194.9 C 178.8 193.6 161.4 205.5 155.1 219.7 C 172.0 210.2 188.5 213.8 205.4 208.5 Z" fill="#EAB308" opacity="0.55"/></g>
   <circle cx="228" cy="202" r="7.5" fill="#D9382E"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FAF7F0"/>
 </svg>

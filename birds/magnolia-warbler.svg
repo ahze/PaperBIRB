@@ -7,19 +7,19 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-magnolia-warbler">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 246.9 169.3 C 288.3 166.7 313.3 192.7 325.9 227.6 C 357.1 248.9 374.3 292.2 362.2 334.9 C 354.3 379.4 306.3 393.7 261.9 388.9 C 209.8 386.4 191.6 347.7 195.6 295.3 C 196.1 250.2 210.7 169.3 246.6 166.7 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1D2126" filter="url(#drop-magnolia-warbler)"/>
-  <path d="M 404 384 L 428 402 L 404 426 L 382 410 Z" fill="#F4EFE6"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#343B42" filter="url(#drop-magnolia-warbler)"/>
+  <path d="M 328.5 329.9 L 426.2 400.7 L 405.0 427.5 L 308.2 359.3 Z" fill="#1D2126" filter="url(#drop-magnolia-warbler)"/>
+  <path d="M 405.3 385.8 L 428.7 403.5 L 402.3 424.5 L 380.8 411.7 Z" fill="#F4EFE6"/>
+  <path d="M 246.9 169.3 C 288.3 166.7 313.3 192.7 325.9 227.6 C 357.1 248.9 374.3 292.2 362.2 334.9 C 354.3 379.4 306.3 393.7 261.9 388.9 C 209.8 386.4 191.6 347.7 195.6 295.3 C 196.1 250.2 210.7 169.3 246.6 166.7 Z" fill="#343B42" filter="url(#drop-magnolia-warbler)"/>
   <g clip-path="url(#bodyclip-magnolia-warbler)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2CA24" filter="url(#lift-magnolia-warbler)"/></g>
-  <g clip-path="url(#bodyclip-magnolia-warbler)"><path d="M 206 290 L 200 344 M 224 294 L 220 356 M 244 296 L 242 358 M 262 304 L 262 352" stroke="#1E2126" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#1E2126" opacity="0.88"/></g>
-  <g clip-path="url(#bodyclip-magnolia-warbler)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#697682" filter="url(#lift-magnolia-warbler)"/></g>
-  <g clip-path="url(#bodyclip-magnolia-warbler)"><path d="M 192 224 Q 234 212 276 228 L 270 246 Q 230 236 190 248 Z" fill="#1A1918" filter="url(#lift-magnolia-warbler)"/><path d="M 198 222 Q 236 210 274 224" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1B1F24" filter="url(#lift-magnolia-warbler)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-magnolia-warbler)"><polygon points="200,230 158,239 200,247" fill="#24272B"/><polygon points="200,230 158,239 200,238" fill="#64748B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-magnolia-warbler)"><path d="M 205.0 289.8 L 201.7 344.6 M 224.2 293.2 L 220.4 356.6 M 244.8 297.5 L 240.4 359.1 M 263.6 303.7 L 263.3 351.8" stroke="#1E2126" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#1E2126" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-magnolia-warbler)"><path d="M 177.1 118.0 L 331.9 115.5 L 320.3 227.9 C 279.6 240.1 223.5 238.6 174.4 226.3 Z" fill="#697682" filter="url(#lift-magnolia-warbler)"/></g>
+  <g clip-path="url(#bodyclip-magnolia-warbler)"><path d="M 191.8 222.4 Q 232.8 213.5 274.0 227.0 L 268.7 244.1 Q 230.2 237.7 188.1 248.1 Z" fill="#1A1918" filter="url(#lift-magnolia-warbler)"/><path d="M 199.5 223.1 Q 236.2 210.7 276.0 224.4" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 276.9 242.9 C 323.0 234.3 377.2 271.5 393.3 331.6 C 396.5 353.8 387.4 364.6 367.8 370.0 C 317.8 372.2 264.7 347.8 254.1 303.1 C 245.6 275.6 252.9 244.6 279.4 241.0 Z" fill="#1B1F24" filter="url(#lift-magnolia-warbler)"/>
+  <path d="M 284.6 294.2 Q 327.6 286.4 363.5 302.0" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-magnolia-warbler)"><polygon points="200.5,230.9 157.1,238.6 199.2,246.8" fill="#24272B"/><polygon points="200.0,229.3 158.2,238.4 200.4,238.1" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

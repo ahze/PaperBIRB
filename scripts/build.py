@@ -12,7 +12,10 @@ Reads species.json and props.json and writes:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import math
+import re
 import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -177,6 +180,128 @@ def resolve_anchors(sp: dict[str, Any]) -> dict[str, list[int]]:
             raise ValueError(f"Out-of-bounds anchor {k!r} for {sp.get('slug')!r}: [{x}, {y}]")
         merged[k] = [x, y]
     return merged
+
+
+def _hc_rng(seed: str, idx: int) -> float:
+    """Deterministic float in [-1.0, 1.0] for reproducible hand-cut paper wobble."""
+    h = hashlib.sha256(f"{seed}:{idx}".encode("utf-8")).digest()
+    return (int.from_bytes(h[:4], "big") / 0xFFFFFFFF) * 2.0 - 1.0
+
+
+def _hc_circle_path(cx: float, cy: float, r: float, seed: str, amp: float) -> str:
+    """Convert a geometric circle into an organic scissor-cut closed Bezier path."""
+    n = 10 if r > 44 else 8
+    pts = []
+    for i in range(n):
+        ang = (2.0 * math.pi * i) / n + _hc_rng(seed, i * 3) * (0.12 if amp > 4 else 0.07)
+        rad_jit = 1.0 + _hc_rng(seed, i * 3 + 1) * (amp / max(r, 18.0))
+        pts.append((cx + r * rad_jit * math.cos(ang), cy + r * rad_jit * math.sin(ang)))
+    d = []
+    for i in range(n):
+        p0 = pts[i]
+        p1 = pts[(i + 1) % n]
+        mx, my = (p0[0] + p1[0]) / 2.0, (p0[1] + p1[1]) / 2.0
+        if i == 0:
+            prev = pts[-1]
+            d.append(f"M {(prev[0] + p0[0]) / 2.0:.1f} {(prev[1] + p0[1]) / 2.0:.1f}")
+        d.append(f"Q {p0[0]:.1f} {p0[1]:.1f} {mx:.1f} {my:.1f}")
+    d.append("Z")
+    return " ".join(d)
+
+
+def _hc_polygon_points(pts_str: str, seed: str, amp: float, subdivide: bool) -> str:
+    """Break razor-straight polygon edges into gently hand-snipped edges."""
+    raw = [p.strip() for p in pts_str.strip().split() if "," in p]
+    pts = [tuple(map(float, p.split(","))) for p in raw]
+    out = []
+    for i, (x0, y0) in enumerate(pts):
+        out.append((x0 + _hc_rng(seed, i * 5) * amp, y0 + _hc_rng(seed, i * 5 + 1) * amp))
+        if subdivide:
+            x1, y1 = pts[(i + 1) % len(pts)]
+            if math.hypot(x1 - x0, y1 - y0) > 48:
+                mx = (x0 + x1) / 2.0 + _hc_rng(seed, i * 5 + 2) * (amp * 0.8)
+                my = (y0 + y1) / 2.0 + _hc_rng(seed, i * 5 + 3) * (amp * 0.8)
+                out.append((mx, my))
+    return " ".join(f"{x:.1f},{y:.1f}" for x, y in out)
+
+
+def _hc_path_d(d_str: str, seed: str, amp: float) -> str:
+    """Gently perturb SVG path coordinates while preserving arc flags and structure."""
+    tokens = re.findall(r"[A-Za-z]|[-+]?\d*\.?\d+", d_str)
+    out = []
+    idx = 0
+    cmd = ""
+    i = 0
+    while i < len(tokens):
+        t = tokens[i]
+        if t.isalpha():
+            cmd = t
+            out.append(t)
+            i += 1
+            continue
+        if cmd in ("M", "L", "T", "Q", "C", "S") and i + 1 < len(tokens) and not tokens[i + 1].isalpha():
+            x = float(tokens[i]) + _hc_rng(seed, idx * 2) * amp
+            y = float(tokens[i + 1]) + _hc_rng(seed, idx * 2 + 1) * amp
+            out.append(f"{x:.1f}")
+            out.append(f"{y:.1f}")
+            idx += 1
+            i += 2
+            continue
+        out.append(t)
+        i += 1
+    return " ".join(out)
+
+
+def apply_handcut(svg_text: str, slug: str, amp: float, *, is_bird: bool) -> str:
+    """Apply deterministic hand-cut cardstock imperfections to an SVG."""
+    counter = [0]
+
+    def repl_circle(m: re.Match[str]) -> str:
+        tag = m.group(0)
+        r_m = re.search(r'r="([\d.]+)"', tag)
+        cx_m = re.search(r'cx="([\d.]+)"', tag)
+        cy_m = re.search(r'cy="([\d.]+)"', tag)
+        if not (r_m and cx_m and cy_m):
+            return tag
+        r = float(r_m.group(1))
+        # Preserve crisp eyes, eye rings, berries, sparkles, and small blossoms
+        if r <= 18.0:
+            return tag
+        cx, cy = float(cx_m.group(1)), float(cy_m.group(1))
+        counter[0] += 1
+        d = _hc_circle_path(cx, cy, r, f"{slug}:c{counter[0]}", amp * (1.25 if r > 45 else 0.9))
+        attrs = re.sub(r'\s*(cx|cy|r)="[^"]*"', "", tag)
+        return re.sub(r"^<circle\b", f'<path d="{d}"', attrs)
+
+    def repl_poly(m: re.Match[str]) -> str:
+        tag = m.group(0)
+        pts_m = re.search(r'points="([^"]+)"', tag)
+        if not pts_m:
+            return tag
+        counter[0] += 1
+        new_pts = _hc_polygon_points(
+            pts_m.group(1),
+            f"{slug}:p{counter[0]}",
+            amp * (0.35 if is_bird else 1.05),
+            subdivide=not is_bird,
+        )
+        return tag.replace(pts_m.group(1), new_pts)
+
+    def repl_path(m: re.Match[str]) -> str:
+        tag = m.group(0)
+        d_m = re.search(r'd="([^"]+)"', tag)
+        if not d_m:
+            return tag
+        d_orig = d_m.group(1)
+        # Hash original path string so body and matching <clipPath> wobble identically
+        path_seed = f"{slug}:{hashlib.sha256(d_orig.encode('utf-8')).hexdigest()[:8]}"
+        new_d = _hc_path_d(d_orig, path_seed, amp * (0.72 if is_bird else 0.85))
+        return tag.replace(d_orig, new_d)
+
+    out = re.sub(r"<circle\b[^>]*/>", repl_circle, svg_text)
+    out = re.sub(r"<polygon\b[^>]*/>", repl_poly, out)
+    out = re.sub(r"<path\b[^>]*/>", repl_path, out)
+    return out
 
 
 def _branch_base(fid: str) -> str:
@@ -854,7 +979,7 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
     else:
         raise ValueError(f"Unknown prop slug: {slug}")
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="{fid}" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
@@ -863,6 +988,8 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
   {body}
 </svg>
 """
+    prop_amp = 6.2 if prop.get("category") in ("natural", "backdrop", "scenery") else 2.6
+    return apply_handcut(svg, slug, prop_amp, is_bird=False)
 
 
 def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
@@ -1757,7 +1884,7 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
 def render_bird_svg(sp: dict[str, Any]) -> str:
     sid = sp["slug"]
     layers_svg, body_path = _bird_layers(sp, sid)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <filter id="drop-{sid}" x="-15%" y="-15%" width="135%" height="135%">
       <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
@@ -1772,6 +1899,7 @@ def render_bird_svg(sp: dict[str, Any]) -> str:
   {layers_svg}
 </svg>
 """
+    return apply_handcut(svg, sid, 2.8, is_bird=True)
 
 
 def _build_html_pages(
@@ -1933,8 +2061,45 @@ def _build_html_pages(
   body.size-64 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }}
   body.size-64 .bird-grid .meta span {{ display: none; }}
   body.size-64 .bird-grid .meta strong {{ font-size: 12px; }}
-  .card {{ background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 14px; }}
+  .card {{
+    background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 14px;
+    cursor: zoom-in; transition: transform 0.14s ease, border-color 0.14s ease;
+  }}
+  .card:hover {{ transform: translateY(-2px); border-color: rgba(255,255,255,0.24); }}
+  body.cream .card:hover {{ border-color: rgba(34,26,20,0.28); }}
   body.size-64 .bird-card {{ padding: 8px; border-radius: 12px; }}
+
+  /* Click-to-zoom Lightbox */
+  .lightbox {{
+    position: fixed; inset: 0; z-index: 1000;
+    background: rgba(10, 14, 12, 0.84); backdrop-filter: blur(6px);
+    display: none; align-items: center; justify-content: center; padding: 20px;
+  }}
+  .lightbox.open {{ display: flex; }}
+  .lb-panel {{
+    background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+    padding: 20px; width: min(92vw, 560px); max-height: 92vh;
+    display: flex; flex-direction: column; gap: 14px;
+    box-shadow: 0 28px 70px rgba(0,0,0,0.55);
+  }}
+  .lb-stage {{
+    position: relative; width: 100%; aspect-ratio: 1;
+    background: var(--stage); border-radius: 18px; padding: 14px; overflow: hidden;
+  }}
+  .lb-stage.flipped .bird-layer,
+  .lb-stage.flipped .prop-layer,
+  .lb-stage.flipped .show-layer {{ transform: scaleX(-1); }}
+  .lb-stage svg, .lb-stage img {{ width: 100%; height: 100%; display: block; }}
+  .lb-bar {{ display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }}
+  .lb-title {{ display: flex; flex-direction: column; gap: 2px; }}
+  .lb-title strong {{ font-family: Georgia, serif; font-size: 22px; }}
+  .lb-title span {{ font-family: Georgia, serif; font-style: italic; font-size: 13px; color: var(--muted); }}
+  .lb-actions {{ display: flex; gap: 8px; align-items: center; }}
+  .lb-btn {{
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    padding: 7px 13px; border-radius: 999px; font-size: 13px; cursor: pointer;
+  }}
+  .lb-btn:hover {{ filter: brightness(1.12); }}
   .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
   .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
   .bird-layer {{ z-index: 2; }}
@@ -2237,7 +2402,77 @@ python3 scripts/validate.py</code></pre>
       const pick = opts[Math.floor(Math.random() * opts.length)];
       if (pick) setPropBird(pick.dataset.slug);
     }}
+
+    // Click-to-zoom lightbox for all bird & prop cards
+    let lbCards = [];
+    let lbIndex = -1;
+    function openLightbox(card) {{
+      const grid = card.closest('.grid');
+      lbCards = Array.from(grid.querySelectorAll('.card')).filter(c => c.style.display !== 'none');
+      lbIndex = lbCards.indexOf(card);
+      renderLightbox();
+      document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }}
+    function renderLightbox() {{
+      const card = lbCards[lbIndex];
+      if (!card) return;
+      const stage = card.querySelector('.stage');
+      const lbStage = document.getElementById('lb-stage');
+      lbStage.classList.remove('flipped');
+      // Namespace cloned inline SVG IDs so drop-shadows and clipPaths never collide
+      lbStage.innerHTML = stage.innerHTML
+        .replace(/id="([^"]+)"/g, 'id="lb-$1"')
+        .replace(/url\\(#([^)]+)\\)/g, 'url(#lb-$1)');
+      const strong = card.querySelector('.meta strong');
+      const span = card.querySelector('.meta span');
+      document.getElementById('lb-name').textContent = strong ? strong.textContent : '';
+      document.getElementById('lb-sub').textContent = span ? span.textContent : '';
+    }}
+    function closeLightbox() {{
+      document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
+    }}
+    function stepLightbox(delta) {{
+      if (!lbCards.length) return;
+      lbIndex = (lbIndex + delta + lbCards.length) % lbCards.length;
+      renderLightbox();
+    }}
+    function flipLightbox() {{
+      document.getElementById('lb-stage').classList.toggle('flipped');
+    }}
+    document.addEventListener('click', (e) => {{
+      const card = e.target.closest('.card');
+      if (card && !e.target.closest('#lightbox')) {{
+        openLightbox(card);
+      }}
+    }});
+    document.addEventListener('keydown', (e) => {{
+      const lb = document.getElementById('lightbox');
+      if (!lb || !lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+    }});
   </script>
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-panel">
+      <div class="lb-stage" id="lb-stage"></div>
+      <div class="lb-bar">
+        <div class="lb-title">
+          <strong id="lb-name"></strong>
+          <span id="lb-sub"></span>
+        </div>
+        <div class="lb-actions">
+          <button class="lb-btn" type="button" onclick="stepLightbox(-1)" aria-label="Previous">←</button>
+          <button class="lb-btn" type="button" onclick="stepLightbox(1)" aria-label="Next">→</button>
+          <button class="lb-btn" type="button" onclick="flipLightbox()">Flip</button>
+          <button class="lb-btn" type="button" onclick="document.body.classList.toggle('cream')">Paper</button>
+          <button class="lb-btn" type="button" onclick="closeLightbox()" aria-label="Close">✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
 """

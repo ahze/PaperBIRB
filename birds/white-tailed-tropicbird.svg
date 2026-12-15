@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-white-tailed-tropicbird">
-      <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z"/>
+      <path d="M 231.9 161.2 C 269.1 159.5 284.8 186.4 290.8 222.6 C 337.8 242.0 381.9 277.6 375.3 317.5 C 368.1 358.5 308.3 371.1 247.4 365.2 C 191.4 356.1 174.6 316.5 186.9 273.7 C 199.5 237.4 194.5 161.3 233.9 160.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#C4B898" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
-  <path d="M 352 316 L 456 348 L 442 374 L 336 346 Z" fill="#E8E4DA" filter="url(#drop-white-tailed-tropicbird)"/>
-  <path d="M 232 160 C 268 160, 286 186, 290 222 C 336 244, 382 276, 376 318 C 368 358, 308 372, 246 364 C 192 356, 174 318, 188 272 C 198 236, 196 160, 232 160 Z" fill="#F4EFE6" filter="url(#drop-white-tailed-tropicbird)"/>
-  <g clip-path="url(#bodyclip-white-tailed-tropicbird)"><path d="M 186 188 Q 232 172 282 188" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-white-tailed-tropicbird)"/><path d="M 184 202 Q 230 194 280 204" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
-  <path d="M 266 244 C 324 238, 390 264, 424 322 C 430 338, 412 350, 376 350 C 320 350, 264 326, 250 292 C 242 268, 248 246, 266 244 Z" fill="#E2DDD2" filter="url(#lift-white-tailed-tropicbird)"/>
-  <path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" fill="#1E2126" opacity="0.95"/>
-  <g filter="url(#lift-white-tailed-tropicbird)"><polygon points="198,198 138,210 198,218" fill="#F29E1D"/><polygon points="198,198 138,210 198,208" fill="#FDE047" opacity="0.55"/></g>
+  <path d="M 352.2 314.6 L 456.3 346.6 L 443.5 375.3 L 334.3 345.0 Z" fill="#E8E4DA" filter="url(#drop-white-tailed-tropicbird)"/>
+  <path d="M 231.9 161.2 C 269.1 159.5 284.8 186.4 290.8 222.6 C 337.8 242.0 381.9 277.6 375.3 317.5 C 368.1 358.5 308.3 371.1 247.4 365.2 C 191.4 356.1 174.6 316.5 186.9 273.7 C 199.5 237.4 194.5 161.3 233.9 160.4 Z" fill="#F4EFE6" filter="url(#drop-white-tailed-tropicbird)"/>
+  <g clip-path="url(#bodyclip-white-tailed-tropicbird)"><path d="M 184.1 189.0 Q 232.8 171.7 281.5 189.8" stroke="#F4EFE6" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-white-tailed-tropicbird)"/><path d="M 183.5 200.6 Q 230.4 194.8 279.4 203.3" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+  <path d="M 265.5 244.0 C 322.6 236.2 388.1 263.9 425.7 321.9 C 429.3 336.1 413.0 349.4 374.4 348.3 C 320.3 349.4 263.7 324.5 250.5 293.0 C 241.6 267.5 246.3 244.3 264.9 244.0 Z" fill="#E2DDD2" filter="url(#lift-white-tailed-tropicbird)"/>
+  <path d="M 379.6 290.7 C 403.3 302.7 419.4 315.1 423.8 326.0 C 428.6 337.0 413.3 348.1 381.1 349.3 C 377.9 331.6 374.9 307.1 376.1 290.0 Z" fill="#1E2126" opacity="0.95"/>
+  <g filter="url(#lift-white-tailed-tropicbird)"><polygon points="197.4,198.1 137.7,209.7 198.5,217.4" fill="#F29E1D"/><polygon points="197.7,198.7 137.5,210.4 198.6,207.9" fill="#FDE047" opacity="0.55"/></g>
   <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
 </svg>

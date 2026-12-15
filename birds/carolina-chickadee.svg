@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-carolina-chickadee">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 247.9 169.8 C 288.7 165.2 314.5 190.5 324.6 227.6 C 356.1 249.3 373.3 290.4 363.7 334.4 C 353.6 376.9 309.3 396.0 258.5 388.9 C 211.6 385.1 189.9 346.2 193.3 297.7 C 197.1 249.6 208.3 171.4 249.0 166.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#5D6468" filter="url(#drop-carolina-chickadee)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8B9396" filter="url(#drop-carolina-chickadee)"/>
+  <path d="M 330.2 331.2 L 427.1 403.7 L 404.6 425.9 L 308.9 357.5 Z" fill="#5D6468" filter="url(#drop-carolina-chickadee)"/>
+  <path d="M 247.9 169.8 C 288.7 165.2 314.5 190.5 324.6 227.6 C 356.1 249.3 373.3 290.4 363.7 334.4 C 353.6 376.9 309.3 396.0 258.5 388.9 C 211.6 385.1 189.9 346.2 193.3 297.7 C 197.1 249.6 208.3 171.4 249.0 166.2 Z" fill="#8B9396" filter="url(#drop-carolina-chickadee)"/>
   <g clip-path="url(#bodyclip-carolina-chickadee)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFEAE0" filter="url(#lift-carolina-chickadee)"/></g>
-  <g clip-path="url(#bodyclip-carolina-chickadee)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2022" filter="url(#lift-carolina-chickadee)"/></g>
+  <g clip-path="url(#bodyclip-carolina-chickadee)"><path d="M 176.8 117.5 L 328.4 116.5 L 321.7 225.6 C 278.5 242.8 225.6 241.3 177.8 227.2 Z" fill="#1E2022" filter="url(#lift-carolina-chickadee)"/></g>
   <g clip-path="url(#bodyclip-carolina-chickadee)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-carolina-chickadee)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#6D7578" filter="url(#lift-carolina-chickadee)"/>
-  <g filter="url(#lift-carolina-chickadee)"><polygon points="202,226 164,240 202,254" fill="#252729"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 277.7 241.8 C 325.3 236.2 377.7 270.8 393.9 330.9 C 396.7 353.8 388.4 366.7 365.9 368.4 C 316.8 372.4 264.9 344.9 253.1 303.3 C 244.5 275.5 256.0 247.1 279.8 241.4 Z" fill="#6D7578" filter="url(#lift-carolina-chickadee)"/>
+  <g filter="url(#lift-carolina-chickadee)"><polygon points="202.7,225.2 163.4,240.4 201.8,253.7" fill="#252729"/><polygon points="201.2,226.6 163.4,239.2 202.2,239.4" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-hairy-woodpecker">
-      <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/>
+      <path d="M 245.0 146.1 C 283.3 149.8 313.6 177.9 322.8 222.0 C 344.6 266.8 351.7 318.8 334.8 357.7 C 319.2 392.5 271.4 397.9 236.8 381.6 C 202.6 365.9 196.4 322.1 200.7 269.0 C 203.9 220.9 211.0 149.1 243.1 148.9 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#1A1D21" filter="url(#drop-hairy-woodpecker)"/>
-  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#F4EFE6" filter="url(#drop-hairy-woodpecker)"/>
-  <g clip-path="url(#bodyclip-hairy-woodpecker)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1C1F22" filter="url(#lift-hairy-woodpecker)"/></g>
+  <path d="M 326.0 338.0 L 386.3 437.9 L 352.5 443.8 L 301.2 357.9 Z" fill="#1A1D21" filter="url(#drop-hairy-woodpecker)"/>
+  <path d="M 245.0 146.1 C 283.3 149.8 313.6 177.9 322.8 222.0 C 344.6 266.8 351.7 318.8 334.8 357.7 C 319.2 392.5 271.4 397.9 236.8 381.6 C 202.6 365.9 196.4 322.1 200.7 269.0 C 203.9 220.9 211.0 149.1 243.1 148.9 Z" fill="#F4EFE6" filter="url(#drop-hairy-woodpecker)"/>
+  <g clip-path="url(#bodyclip-hairy-woodpecker)"><path d="M 175.1 115.2 L 328.8 116.9 L 318.1 227.1 C 279.3 242.9 223.7 238.4 176.7 227.1 Z" fill="#1C1F22" filter="url(#lift-hairy-woodpecker)"/></g>
   <g clip-path="url(#bodyclip-hairy-woodpecker)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#D9382E" filter="url(#lift-hairy-woodpecker)"/></g>
-  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#202328" filter="url(#lift-hairy-woodpecker)"/>
-  <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
-  <g filter="url(#lift-hairy-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#32373D"/><polygon points="204,202 146,214 204,213" fill="#94A3B8" opacity="0.55"/></g>
+  <path d="M 266.6 226.5 C 308.1 227.5 343.4 269.0 349.6 332.1 C 348.7 352.1 337.4 362.3 315.9 361.5 C 276.7 356.7 248.4 326.1 249.9 278.6 C 246.0 248.3 250.8 226.0 267.0 227.0 Z" fill="#202328" filter="url(#lift-hairy-woodpecker)"/>
+  <path d="M 273.4 269.7 L 327.4 272.9 M 271.7 296.5 L 332.6 300.1 M 279.5 325.7 L 325.1 327.4" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
+  <g filter="url(#lift-hairy-woodpecker)"><polygon points="204.6,201.6 146.3,213.4 203.2,224.7" fill="#32373D"/><polygon points="204.2,202.9 146.1,214.8 203.8,213.4" fill="#94A3B8" opacity="0.55"/></g>
   <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FAF7F0"/>
 </svg>

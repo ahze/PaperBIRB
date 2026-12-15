@@ -7,20 +7,20 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-virginia-rail">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 240.3 169.5 C 276.6 166.1 296.9 192.9 303.8 226.4 C 344.5 242.0 373.1 274.8 365.9 312.3 C 354.6 347.2 302.1 359.0 249.4 354.3 C 197.1 347.4 180.0 315.6 190.7 273.4 C 199.2 232.1 205.3 166.4 239.4 167.3 Z"/>
     </clipPath>
   </defs>
   <g stroke="#B86A54" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#4A3628" filter="url(#drop-virginia-rail)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#B35432" filter="url(#drop-virginia-rail)"/>
+  <path d="M 340.7 309.0 L 432.2 344.6 L 415.0 369.7 L 325.6 338.0 Z" fill="#4A3628" filter="url(#drop-virginia-rail)"/>
+  <path d="M 240.3 169.5 C 276.6 166.1 296.9 192.9 303.8 226.4 C 344.5 242.0 373.1 274.8 365.9 312.3 C 354.6 347.2 302.1 359.0 249.4 354.3 C 197.1 347.4 180.0 315.6 190.7 273.4 C 199.2 232.1 205.3 166.4 239.4 167.3 Z" fill="#B35432" filter="url(#drop-virginia-rail)"/>
   <g clip-path="url(#bodyclip-virginia-rail)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#C46542" filter="url(#lift-virginia-rail)"/></g>
   <g clip-path="url(#bodyclip-virginia-rail)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#383430" filter="url(#lift-virginia-rail)"/></g>
-  <g clip-path="url(#bodyclip-virginia-rail)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#6E7B87" filter="url(#lift-virginia-rail)"/></g>
-  <path d="M 216 206 Q 252 190 290 204" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-virginia-rail)"/>
+  <g clip-path="url(#bodyclip-virginia-rail)"><path d="M 170.6 114.3 L 335.7 117.4 L 327.7 254.1 C 281.7 286.5 225.8 293.4 174.4 266.5 Z" fill="#6E7B87" filter="url(#lift-virginia-rail)"/></g>
+  <path d="M 217.5 206.1 Q 250.3 190.9 289.0 203.9" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-virginia-rail)"/>
   <g clip-path="url(#bodyclip-virginia-rail)" fill="#F4EFE6" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#5E4230" filter="url(#lift-virginia-rail)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#A85838" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <path d="M 272.8 244.0 C 322.3 236.1 372.2 260.6 392.0 303.3 C 396.3 318.6 384.2 333.2 359.6 337.1 C 312.0 345.9 264.7 325.4 253.2 293.9 C 249.3 267.3 256.0 243.2 273.6 242.1 Z" fill="#5E4230" filter="url(#lift-virginia-rail)"/>
+  <path d="M 282.7 293.8 Q 327.1 285.1 362.7 302.4" stroke="#A85838" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
   <g fill="#F4EFE6" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
-  <g filter="url(#lift-virginia-rail)"><polygon points="204,220 124,236 204,250" fill="#D95838"/><polygon points="204,220 124,236 204,235" fill="#2A2E33" opacity="0.55"/></g>
+  <g filter="url(#lift-virginia-rail)"><polygon points="203.5,220.7 124.2,236.9 204.8,250.5" fill="#D95838"/><polygon points="204.6,220.3 123.4,235.4 204.1,234.3" fill="#2A2E33" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#D9382E"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

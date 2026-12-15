@@ -5,7 +5,7 @@
     </filter>
   </defs>
   <g filter="url(#prop-crown)">
-    <polygon points="214,178 218,134 238,154 254,126 270,154 290,134 294,178" fill="#EAB308"/>
+    <polygon points="211.7,177.4 218.5,133.7 239.1,155.3 253.0,125.0 267.6,154.3 291.1,132.1 292.9,179.0 254.4,179.0" fill="#EAB308"/>
     <rect x="214" y="170" width="80" height="12" rx="4" fill="#CA8A04"/>
     <circle cx="254" cy="162" r="5.5" fill="#D9382E"/>
     <circle cx="232" cy="164" r="4" fill="#2563EB"/>

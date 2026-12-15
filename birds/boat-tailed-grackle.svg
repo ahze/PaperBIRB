@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-boat-tailed-grackle">
-      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+      <path d="M 234.5 160.9 C 272.1 157.1 304.5 181.6 319.6 218.7 C 357.8 247.3 378.6 292.1 370.6 336.0 C 363.0 379.5 314.3 392.4 264.3 384.8 C 218.8 379.7 191.0 343.7 197.4 291.7 C 199.8 249.3 206.4 166.3 235.0 161.8 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#191F2B" filter="url(#drop-boat-tailed-grackle)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#323B4F" filter="url(#drop-boat-tailed-grackle)"/>
-  <g clip-path="url(#bodyclip-boat-tailed-grackle)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#243554" filter="url(#lift-boat-tailed-grackle)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1B212E" filter="url(#lift-boat-tailed-grackle)"/>
-  <g filter="url(#lift-boat-tailed-grackle)"><polygon points="198,224 144,238 198,252" fill="#1E2126"/><polygon points="198,224 144,238 198,238" fill="#5A6470" opacity="0.55"/></g>
+  <path d="M 336.0 321.2 L 438.3 391.4 L 414.4 419.4 L 314.7 351.8 Z" fill="#191F2B" filter="url(#drop-boat-tailed-grackle)"/>
+  <path d="M 234.5 160.9 C 272.1 157.1 304.5 181.6 319.6 218.7 C 357.8 247.3 378.6 292.1 370.6 336.0 C 363.0 379.5 314.3 392.4 264.3 384.8 C 218.8 379.7 191.0 343.7 197.4 291.7 C 199.8 249.3 206.4 166.3 235.0 161.8 Z" fill="#323B4F" filter="url(#drop-boat-tailed-grackle)"/>
+  <g clip-path="url(#bodyclip-boat-tailed-grackle)"><path d="M 171.8 115.4 L 337.7 114.9 L 325.5 255.1 C 283.2 288.0 224.2 292.3 175.1 268.4 Z" fill="#243554" filter="url(#lift-boat-tailed-grackle)"/></g>
+  <path d="M 279.8 243.1 C 323.2 235.2 377.4 272.9 391.2 331.7 C 398.0 352.3 389.9 365.6 366.6 367.6 C 316.5 370.8 264.2 346.2 252.2 305.7 C 246.7 274.7 253.7 247.1 279.6 240.3 Z" fill="#1B212E" filter="url(#lift-boat-tailed-grackle)"/>
+  <g filter="url(#lift-boat-tailed-grackle)"><polygon points="198.6,224.7 143.8,237.8 198.7,252.7" fill="#1E2126"/><polygon points="198.3,224.0 143.7,237.8 198.1,237.9" fill="#5A6470" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#EAB308"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

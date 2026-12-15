@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-white-breasted-nuthatch">
-      <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/>
+      <path d="M 249.0 169.7 C 289.6 164.2 312.1 193.0 325.1 226.4 C 356.3 248.7 374.4 292.6 364.0 336.8 C 352.4 379.4 307.0 394.8 260.9 389.9 C 211.8 385.2 191.8 346.5 194.8 294.0 C 195.0 250.8 210.2 171.4 247.1 166.1 Z"/>
     </clipPath>
   </defs>
   <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#4A5C6B" filter="url(#drop-white-breasted-nuthatch)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#6C8396" filter="url(#drop-white-breasted-nuthatch)"/>
+  <path d="M 332.0 328.1 L 429.5 400.7 L 402.1 425.9 L 309.5 356.9 Z" fill="#4A5C6B" filter="url(#drop-white-breasted-nuthatch)"/>
+  <path d="M 249.0 169.7 C 289.6 164.2 312.1 193.0 325.1 226.4 C 356.3 248.7 374.4 292.6 364.0 336.8 C 352.4 379.4 307.0 394.8 260.9 389.9 C 211.8 385.2 191.8 346.5 194.8 294.0 C 195.0 250.8 210.2 171.4 247.1 166.1 Z" fill="#6C8396" filter="url(#drop-white-breasted-nuthatch)"/>
   <g clip-path="url(#bodyclip-white-breasted-nuthatch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-white-breasted-nuthatch)"/></g>
-  <g clip-path="url(#bodyclip-white-breasted-nuthatch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2226" filter="url(#lift-white-breasted-nuthatch)"/></g>
+  <g clip-path="url(#bodyclip-white-breasted-nuthatch)"><path d="M 176.4 114.9 L 330.0 114.9 L 321.3 227.3 C 278.4 241.2 222.5 240.8 176.0 225.7 Z" fill="#1E2226" filter="url(#lift-white-breasted-nuthatch)"/></g>
   <g clip-path="url(#bodyclip-white-breasted-nuthatch)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-white-breasted-nuthatch)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#566B7D" filter="url(#lift-white-breasted-nuthatch)"/>
-  <g filter="url(#lift-white-breasted-nuthatch)"><polygon points="202,226 164,240 202,254" fill="#363B40"/><polygon points="202,226 164,240 202,240" fill="#94A3B8" opacity="0.55"/></g>
+  <path d="M 279.8 240.4 C 323.9 237.1 375.0 270.3 391.4 331.0 C 397.4 353.9 389.3 366.9 365.4 368.2 C 317.2 372.9 265.9 345.6 254.5 302.1 C 244.2 273.2 254.2 246.9 278.8 242.4 Z" fill="#566B7D" filter="url(#lift-white-breasted-nuthatch)"/>
+  <g filter="url(#lift-white-breasted-nuthatch)"><polygon points="202.6,226.8 164.7,240.4 202.6,254.7" fill="#363B40"/><polygon points="201.6,226.7 163.8,240.2 201.9,240.8" fill="#94A3B8" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

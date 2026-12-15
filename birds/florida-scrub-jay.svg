@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-florida-scrub-jay">
-      <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z"/>
+      <path d="M 237.1 161.8 C 275.3 155.8 302.4 178.2 321.6 216.9 C 356.6 246.0 376.7 295.9 369.4 337.6 C 363.5 377.2 314.2 394.4 262.3 386.0 C 219.7 378.1 190.7 340.1 197.5 291.1 C 197.2 246.5 205.7 168.1 235.9 160.2 Z"/>
     </clipPath>
   </defs>
   <g stroke="#2A2E33" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 320 L 438 392 L 414 420 L 314 352 Z" fill="#264F8A" filter="url(#drop-florida-scrub-jay)"/>
-  <path d="M 236 162 C 274 156, 304 180, 320 218 C 356 248, 378 294, 370 338 C 362 378, 314 394, 264 386 C 218 378, 192 342, 196 292 C 198 248, 206 168, 236 162 Z" fill="#3B74BF" filter="url(#drop-florida-scrub-jay)"/>
+  <path d="M 336.1 318.4 L 437.9 390.2 L 414.4 420.0 L 312.5 353.6 Z" fill="#264F8A" filter="url(#drop-florida-scrub-jay)"/>
+  <path d="M 237.1 161.8 C 275.3 155.8 302.4 178.2 321.6 216.9 C 356.6 246.0 376.7 295.9 369.4 337.6 C 363.5 377.2 314.2 394.4 262.3 386.0 C 219.7 378.1 190.7 340.1 197.5 291.1 C 197.2 246.5 205.7 168.1 235.9 160.2 Z" fill="#3B74BF" filter="url(#drop-florida-scrub-jay)"/>
   <g clip-path="url(#bodyclip-florida-scrub-jay)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DFDCD8" filter="url(#lift-florida-scrub-jay)"/></g>
-  <g clip-path="url(#bodyclip-florida-scrub-jay)"><path d="M 190 242 Q 234 256 278 242" stroke="#356DB5" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-florida-scrub-jay)"><path d="M 189.5 243.1 Q 234.1 254.7 278.0 240.9" stroke="#356DB5" stroke-width="11" fill="none" stroke-linecap="round"/></g>
   <g clip-path="url(#bodyclip-florida-scrub-jay)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#EDEAE4" filter="url(#lift-florida-scrub-jay)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-florida-scrub-jay)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#2B5999" filter="url(#lift-florida-scrub-jay)"/>
-  <g filter="url(#lift-florida-scrub-jay)"><polygon points="198,224 144,238 198,252" fill="#2A2E33"/><polygon points="198,224 144,238 198,238" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 218.1 223.2 Q 254.5 206.5 293.0 223.4" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-florida-scrub-jay)"/>
+  <path d="M 278.8 243.3 C 323.7 236.2 376.8 272.6 393.3 334.0 C 399.2 354.0 388.5 366.3 365.7 369.7 C 316.6 372.5 265.3 347.7 255.3 302.6 C 244.0 274.4 255.6 246.8 277.2 242.3 Z" fill="#2B5999" filter="url(#lift-florida-scrub-jay)"/>
+  <g filter="url(#lift-florida-scrub-jay)"><polygon points="198.0,223.4 144.4,237.5 197.3,251.6" fill="#2A2E33"/><polygon points="197.2,224.7 144.0,237.9 197.9,237.1" fill="#64748B" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
 </svg>

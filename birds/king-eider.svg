@@ -7,17 +7,17 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-king-eider">
-      <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/>
+      <path d="M 226.9 148.7 C 261.4 150.5 274.7 179.1 264.8 217.5 C 263.1 243.8 287.5 259.6 331.2 267.9 C 379.4 281.5 397.9 316.9 374.0 353.1 C 354.8 383.0 293.6 391.1 238.0 382.1 C 182.2 375.8 167.0 335.3 182.9 292.5 C 194.3 263.4 206.2 245.0 199.3 214.4 C 189.7 183.1 193.0 151.3 226.4 151.5 Z"/>
     </clipPath>
   </defs>
   <g stroke="#E5982B" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
-  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#1B1F25" filter="url(#drop-king-eider)"/>
-  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#333B46" filter="url(#drop-king-eider)"/>
+  <path d="M 357.2 308.2 L 432.4 290.4 L 423.6 332.2 L 347.8 353.8 Z" fill="#1B1F25" filter="url(#drop-king-eider)"/>
+  <path d="M 226.9 148.7 C 261.4 150.5 274.7 179.1 264.8 217.5 C 263.1 243.8 287.5 259.6 331.2 267.9 C 379.4 281.5 397.9 316.9 374.0 353.1 C 354.8 383.0 293.6 391.1 238.0 382.1 C 182.2 375.8 167.0 335.3 182.9 292.5 C 194.3 263.4 206.2 245.0 199.3 214.4 C 189.7 183.1 193.0 151.3 226.4 151.5 Z" fill="#333B46" filter="url(#drop-king-eider)"/>
   <g clip-path="url(#bodyclip-king-eider)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#F4EFE6" filter="url(#lift-king-eider)"/></g>
-  <g clip-path="url(#bodyclip-king-eider)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#9CC4A6" filter="url(#lift-king-eider)"/></g>
-  <g clip-path="url(#bodyclip-king-eider)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#7A9EC4" filter="url(#lift-king-eider)"/></g>
-  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#444E5C" filter="url(#lift-king-eider)"/>
-  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#F4EFE6" filter="url(#lift-king-eider)"/>
-  <g filter="url(#lift-king-eider)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#D94426"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#F59E0B" opacity="0.55"/></g>
+  <g clip-path="url(#bodyclip-king-eider)"><path d="M 164.3 128.7 L 296.8 127.1 L 285.5 240.7 C 249.9 254.1 204.0 255.2 173.3 242.9 Z" fill="#9CC4A6" filter="url(#lift-king-eider)"/></g>
+  <g clip-path="url(#bodyclip-king-eider)"><path d="M 176.5 114.9 L 331.4 117.3 L 320.3 224.9 C 278.0 240.8 225.9 240.3 176.7 227.0 Z" fill="#7A9EC4" filter="url(#lift-king-eider)"/></g>
+  <path d="M 262.6 276.7 C 315.0 264.8 375.1 283.2 395.8 323.2 C 402.0 337.8 386.6 353.9 362.0 358.6 C 313.2 369.0 260.9 354.3 247.4 326.0 C 237.6 301.3 246.7 278.4 265.8 277.6 Z" fill="#444E5C" filter="url(#lift-king-eider)"/>
+  <path d="M 271.3 286.2 C 306.1 286.2 337.7 307.6 344.3 343.7 C 328.9 355.2 304.4 356.8 278.8 343.3 C 267.1 330.6 265.0 304.7 270.7 289.9 Z" fill="#F4EFE6" filter="url(#lift-king-eider)"/>
+  <g filter="url(#lift-king-eider)"><path d="M 195.0 197.0 L 136.4 203.9 C 126.4 206.0 126.5 221.7 139.6 220.4 L 197.2 220.9 Z" fill="#D94426"/><path d="M 196.6 196.6 L 138.2 200.8 C 132.3 204.1 133.9 210.1 141.7 211.9 L 197.8 210.8 Z" fill="#F59E0B" opacity="0.55"/></g>
   <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
 </svg>

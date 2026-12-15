@@ -7,15 +7,15 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-sanderling">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 240.0 168.7 C 274.1 167.4 299.9 193.0 302.8 225.9 C 342.9 242.6 375.7 272.5 364.8 310.7 C 357.6 346.7 304.2 359.3 248.3 355.6 C 197.1 347.6 181.2 315.0 188.0 272.8 C 197.3 234.6 204.3 167.2 241.8 167.6 Z"/>
     </clipPath>
   </defs>
   <g stroke="#22252A" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#7D7B75" filter="url(#drop-sanderling)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#C9C5BC" filter="url(#drop-sanderling)"/>
+  <path d="M 342.5 308.7 L 430.2 343.1 L 415.8 369.8 L 323.9 336.0 Z" fill="#7D7B75" filter="url(#drop-sanderling)"/>
+  <path d="M 240.0 168.7 C 274.1 167.4 299.9 193.0 302.8 225.9 C 342.9 242.6 375.7 272.5 364.8 310.7 C 357.6 346.7 304.2 359.3 248.3 355.6 C 197.1 347.6 181.2 315.0 188.0 272.8 C 197.3 234.6 204.3 167.2 241.8 167.6 Z" fill="#C9C5BC" filter="url(#drop-sanderling)"/>
   <g clip-path="url(#bodyclip-sanderling)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-sanderling)"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#8C8A84" filter="url(#lift-sanderling)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-sanderling)"><polygon points="202,212 156,222 202,230" fill="#22252A"/><polygon points="202,212 156,222 202,221" fill="#64748B" opacity="0.55"/></g>
+  <path d="M 272.1 240.1 C 323.9 236.9 375.7 261.8 396.0 305.0 C 398.1 318.5 384.5 335.3 359.5 339.1 C 311.9 342.6 265.9 323.4 254.6 290.9 C 246.4 268.8 254.3 243.0 273.4 243.8 Z" fill="#8C8A84" filter="url(#lift-sanderling)"/>
+  <path d="M 282.6 293.4 Q 328.1 286.5 365.4 302.8" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-sanderling)"><polygon points="201.9,212.3 155.3,221.8 201.8,230.4" fill="#22252A"/><polygon points="201.3,211.3 155.4,221.4 202.6,221.3" fill="#64748B" opacity="0.55"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>

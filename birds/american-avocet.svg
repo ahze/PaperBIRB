@@ -7,16 +7,16 @@
       <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
     </filter>
     <clipPath id="bodyclip-american-avocet">
-      <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/>
+      <path d="M 241.7 169.7 C 277.5 166.3 299.6 190.4 304.5 226.3 C 342.8 242.5 374.9 276.0 364.5 312.1 C 354.5 348.8 303.6 358.2 250.8 354.3 C 199.5 347.4 179.8 313.6 189.2 272.9 C 196.4 233.6 205.6 166.4 240.6 167.4 Z"/>
     </clipPath>
   </defs>
   <g stroke="#78A2C4" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
-  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#E6E2DA" filter="url(#drop-american-avocet)"/>
-  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#F4EFE6" filter="url(#drop-american-avocet)"/>
+  <path d="M 341.6 308.4 L 433.9 344.1 L 414.8 369.9 L 324.0 334.8 Z" fill="#E6E2DA" filter="url(#drop-american-avocet)"/>
+  <path d="M 241.7 169.7 C 277.5 166.3 299.6 190.4 304.5 226.3 C 342.8 242.5 374.9 276.0 364.5 312.1 C 354.5 348.8 303.6 358.2 250.8 354.3 C 199.5 347.4 179.8 313.6 189.2 272.9 C 196.4 233.6 205.6 166.4 240.6 167.4 Z" fill="#F4EFE6" filter="url(#drop-american-avocet)"/>
   <g clip-path="url(#bodyclip-american-avocet)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-american-avocet)"/></g>
-  <g clip-path="url(#bodyclip-american-avocet)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#D97A4A" filter="url(#lift-american-avocet)"/></g>
-  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#1E2126" filter="url(#lift-american-avocet)"/>
-  <path d="M 284 294 Q 328 286 364 304" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-american-avocet)"><path d="M 202 214 C 168 216, 136 212, 114 196 C 136 218, 168 228, 202 228 Z" fill="#4A525D"/><path d="M 202 214 C 170 216, 140 212, 118 198 C 142 214, 172 221, 202 220 Z" fill="#6F7986" opacity="0.50"/></g>
+  <g clip-path="url(#bodyclip-american-avocet)"><path d="M 174.0 114.4 L 336.6 117.9 L 325.6 252.2 C 283.6 289.8 224.9 292.6 172.6 268.1 Z" fill="#D97A4A" filter="url(#lift-american-avocet)"/></g>
+  <path d="M 273.0 241.5 C 323.6 237.5 373.7 258.4 394.1 305.1 C 396.6 318.3 387.3 334.6 359.6 339.8 C 308.1 344.0 264.2 325.0 253.6 292.1 C 246.7 269.5 254.0 242.8 272.0 242.0 Z" fill="#1E2126" filter="url(#lift-american-avocet)"/>
+  <path d="M 283.5 294.8 Q 328.7 287.8 364.2 304.7" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-american-avocet)"><path d="M 201.4 213.1 C 166.7 214.4 135.5 212.1 113.6 197.2 C 135.0 216.5 166.8 229.7 201.2 227.4 Z" fill="#4A525D"/><path d="M 201.1 215.5 C 168.2 214.7 139.8 211.4 119.3 196.5 C 143.8 214.9 173.0 221.1 202.2 219.6 Z" fill="#6F7986" opacity="0.50"/></g>
   <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
 </svg>
