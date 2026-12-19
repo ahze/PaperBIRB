@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-yellow-crowned-parakeet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-yellow-crowned-parakeet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-yellow-crowned-parakeet">
+      <path d="M 243.4 135.9 C 288.4 134.1 314.0 167.3 321.8 207.6 C 349.6 246.8 361.2 302.7 344.7 350.2 C 327.0 388.1 283.4 399.5 241.0 387.7 C 198.1 376.7 184.5 333.9 193.5 276.1 C 194.0 241.7 195.2 198.7 206.1 167.9 C 214.1 147.4 227.5 134.4 245.7 134.1 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#66625C" stroke-width="11" stroke-linecap="round"><line x1="246" y1="364" x2="240" y2="418"/><line x1="280" y1="364" x2="282" y2="418"/></g>
+  <path d="M 318.1 328.7 L 424.6 445.9 L 384.6 457.8 L 287.4 358.1 Z" fill="#266634" filter="url(#drop-yellow-crowned-parakeet)"/>
+  <path d="M 243.4 135.9 C 288.4 134.1 314.0 167.3 321.8 207.6 C 349.6 246.8 361.2 302.7 344.7 350.2 C 327.0 388.1 283.4 399.5 241.0 387.7 C 198.1 376.7 184.5 333.9 193.5 276.1 C 194.0 241.7 195.2 198.7 206.1 167.9 C 214.1 147.4 227.5 134.4 245.7 134.1 Z" fill="#3C924C" filter="url(#drop-yellow-crowned-parakeet)"/>
+  <g clip-path="url(#bodyclip-yellow-crowned-parakeet)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#56AB5E" filter="url(#lift-yellow-crowned-parakeet)"/></g>
+  <g clip-path="url(#bodyclip-yellow-crowned-parakeet)"><path d="M 187.9 123.6 L 318.2 124.0 L 310.0 184.8 C 270.3 192.0 227.6 189.1 192.2 181.5 Z" fill="#EAB308" filter="url(#lift-yellow-crowned-parakeet)"/></g>
+  <path d="M 266.1 229.3 C 315.9 227.2 354.7 274.0 364.2 344.2 C 366.7 368.7 351.5 382.4 324.2 377.6 C 283.7 367.7 251.7 326.8 248.7 279.7 C 249.7 247.8 252.9 226.3 267.5 227.6 Z" fill="#2C743C" filter="url(#lift-yellow-crowned-parakeet)"/>
+  <path d="M 274.7 299.3 Q 313.6 292.9 347.3 309.4" stroke="#2E6DB4" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-yellow-crowned-parakeet)"><path d="M 201.0 214.0 C 186.5 211.1 178.4 220.8 181.5 231.7 C 191.0 233.3 196.9 229.2 203.8 224.4 Z" fill="#9CA8B2"/><path d="M 205.5 188.2 C 172.4 187.6 149.1 205.6 153.9 240.4 C 164.1 225.4 178.6 215.6 204.0 216.8 Z" fill="#9CA8B2"/><path d="M 205.3 191.4 C 175.8 189.6 156.4 203.7 154.6 229.6 C 169.8 211.7 184.8 203.7 204.1 204.7 Z" fill="#D4DCE2" opacity="0.50"/></g>
+  <circle cx="228" cy="196" r="11" fill="#D94A2B"/>
+  <circle cx="228" cy="196" r="7.5" fill="#141414"/><circle cx="225.5" cy="193.5" r="2.6" fill="#FAF7F0"/>
+</svg>

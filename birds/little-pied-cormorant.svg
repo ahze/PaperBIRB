@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-little-pied-cormorant" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-little-pied-cormorant" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-little-pied-cormorant">
+      <path d="M 229.3 135.0 C 263.3 134.6 275.4 159.4 269.2 193.1 C 267.8 220.8 294.0 238.4 337.9 255.3 C 384.0 270.2 406.0 314.5 385.7 350.1 C 362.6 386.8 297.1 396.2 241.9 385.8 C 186.7 376.1 173.5 335.6 197.8 285.1 C 214.8 246.2 229.1 221.1 208.6 197.7 C 191.9 177.3 197.6 134.1 229.9 133.8 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#262A30" stroke-width="11" stroke-linecap="round"><line x1="254" y1="368" x2="248" y2="420"/><line x1="288" y1="368" x2="290" y2="420"/><line x1="234" y1="420" x2="262" y2="420"/><line x1="276" y1="420" x2="304" y2="420"/></g>
+  <path d="M 364.9 318.4 L 443.3 334.6 L 429.0 365.7 L 353.3 349.0 Z" fill="#1C2026" filter="url(#drop-little-pied-cormorant)"/>
+  <path d="M 229.3 135.0 C 263.3 134.6 275.4 159.4 269.2 193.1 C 267.8 220.8 294.0 238.4 337.9 255.3 C 384.0 270.2 406.0 314.5 385.7 350.1 C 362.6 386.8 297.1 396.2 241.9 385.8 C 186.7 376.1 173.5 335.6 197.8 285.1 C 214.8 246.2 229.1 221.1 208.6 197.7 C 191.9 177.3 197.6 134.1 229.9 133.8 Z" fill="#30363E" filter="url(#drop-little-pied-cormorant)"/>
+  <g clip-path="url(#bodyclip-little-pied-cormorant)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2EFE6" filter="url(#lift-little-pied-cormorant)"/></g>
+  <g clip-path="url(#bodyclip-little-pied-cormorant)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F2EFE6" filter="url(#lift-little-pied-cormorant)"/></g>
+  <path d="M 269.6 254.7 C 325.6 249.7 385.6 272.5 407.0 321.8 C 414.7 336.1 394.6 352.2 367.9 355.7 C 313.0 362.0 258.7 347.0 248.1 311.5 C 243.1 284.8 248.4 259.0 268.0 254.8 Z" fill="#1E2228" filter="url(#lift-little-pied-cormorant)"/>
+  <g filter="url(#lift-little-pied-cormorant)"><path d="M 199.8 167.3 L 113.4 177.2 C 104.4 178.0 109.4 192.0 117.6 189.4 L 201.6 189.7 Z" fill="#E5A832"/><path d="M 198.8 166.1 L 117.5 175.4 C 108.6 177.5 111.6 183.6 121.7 183.8 L 199.4 178.6 Z" fill="#F7D070" opacity="0.55"/></g>
+  <circle cx="216" cy="174" r="7.5" fill="#141414"/><circle cx="213.5" cy="171.5" r="2.6" fill="#FAF7F0"/>
+</svg>

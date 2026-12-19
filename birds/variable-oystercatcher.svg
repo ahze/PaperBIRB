@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-variable-oystercatcher" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-variable-oystercatcher" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-variable-oystercatcher">
+      <path d="M 239.7 166.9 C 276.0 166.0 299.8 190.9 304.2 227.6 C 343.7 243.2 374.1 274.8 365.5 312.1 C 356.7 349.8 304.8 361.3 248.5 355.7 C 196.1 349.8 179.4 314.6 189.6 272.3 C 196.7 233.1 203.0 167.6 238.3 166.4 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D48A84" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 342.3 309.1 L 432.9 343.9 L 415.4 367.9 L 323.6 336.4 Z" fill="#1B2026" filter="url(#drop-variable-oystercatcher)"/>
+  <path d="M 239.7 166.9 C 276.0 166.0 299.8 190.9 304.2 227.6 C 343.7 243.2 374.1 274.8 365.5 312.1 C 356.7 349.8 304.8 361.3 248.5 355.7 C 196.1 349.8 179.4 314.6 189.6 272.3 C 196.7 233.1 203.0 167.6 238.3 166.4 Z" fill="#323840" filter="url(#drop-variable-oystercatcher)"/>
+  <path d="M 273.4 243.1 C 320.5 236.8 374.5 260.2 392.9 302.1 C 399.6 320.0 387.5 334.9 357.4 338.8 C 311.7 343.5 262.5 325.9 253.3 293.3 C 247.3 269.8 254.7 245.1 271.6 241.8 Z" fill="#1E2228" filter="url(#lift-variable-oystercatcher)"/>
+  <g filter="url(#lift-variable-oystercatcher)"><polygon points="204.0,219.7 124.4,236.0 204.4,249.8" fill="#E04828"/><polygon points="204.1,221.0 124.2,236.5 204.2,234.4" fill="#F59E42" opacity="0.55"/></g>
+  <circle cx="226" cy="214" r="11" fill="#D94432"/>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

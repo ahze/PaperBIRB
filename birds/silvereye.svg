@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-silvereye" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-silvereye" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-silvereye">
+      <path d="M 247.4 167.5 C 287.7 168.0 314.2 194.0 323.0 224.5 C 359.4 248.9 374.5 290.6 365.5 334.9 C 353.7 377.7 307.5 393.4 261.4 388.7 C 209.0 387.5 189.4 347.8 195.2 297.6 C 196.7 251.4 208.5 171.1 249.6 166.4 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330.4 331.8 L 428.1 402.7 L 402.7 426.5 L 308.5 356.4 Z" fill="#546332" filter="url(#drop-silvereye)"/>
+  <path d="M 247.4 167.5 C 287.7 168.0 314.2 194.0 323.0 224.5 C 359.4 248.9 374.5 290.6 365.5 334.9 C 353.7 377.7 307.5 393.4 261.4 388.7 C 209.0 387.5 189.4 347.8 195.2 297.6 C 196.7 251.4 208.5 171.1 249.6 166.4 Z" fill="#889E44" filter="url(#drop-silvereye)"/>
+  <g clip-path="url(#bodyclip-silvereye)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D8D4C8" filter="url(#lift-silvereye)"/></g>
+  <g clip-path="url(#bodyclip-silvereye)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#C69A72" filter="url(#lift-silvereye)"/></g>
+  <path d="M 278.1 242.4 C 325.4 237.5 375.5 271.0 391.6 331.3 C 398.4 355.0 388.2 367.4 364.9 369.2 C 315.2 371.6 266.9 346.4 254.8 302.1 C 246.9 273.9 255.8 245.8 279.4 241.5 Z" fill="#697B3A" filter="url(#lift-silvereye)"/>
+  <path d="M 285.0 293.5 Q 329.1 284.4 364.2 303.4" stroke="#8E99A2" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-silvereye)"><polygon points="199.7,230.8 158.8,239.5 199.6,247.1" fill="#46423E"/><polygon points="200.6,230.4 157.4,239.9 199.6,237.6" fill="#86807A" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#F4EFE6"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

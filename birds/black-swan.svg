@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-black-swan" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-black-swan" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-black-swan">
+      <path d="M 227.0 148.9 C 260.8 151.3 275.5 180.6 266.7 218.2 C 261.0 242.1 287.6 257.1 330.2 267.7 C 380.6 280.3 396.2 318.9 375.7 352.0 C 356.6 385.3 291.1 393.1 236.2 385.0 C 183.8 375.5 164.3 337.6 185.7 294.0 C 198.0 260.4 207.2 245.1 198.9 214.0 C 189.1 185.2 195.2 148.9 227.7 152.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#262A30" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 359.6 310.4 L 433.4 291.2 L 422.1 330.8 L 349.9 351.4 Z" fill="#1B1F25" filter="url(#drop-black-swan)"/>
+  <path d="M 227.0 148.9 C 260.8 151.3 275.5 180.6 266.7 218.2 C 261.0 242.1 287.6 257.1 330.2 267.7 C 380.6 280.3 396.2 318.9 375.7 352.0 C 356.6 385.3 291.1 393.1 236.2 385.0 C 183.8 375.5 164.3 337.6 185.7 294.0 C 198.0 260.4 207.2 245.1 198.9 214.0 C 189.1 185.2 195.2 148.9 227.7 152.0 Z" fill="#343A42" filter="url(#drop-black-swan)"/>
+  <path d="M 265.2 275.2 C 316.6 265.6 375.5 282.4 395.1 321.6 C 400.8 336.6 386.6 351.1 359.0 359.3 C 310.7 368.5 258.5 357.3 246.6 323.2 C 237.4 301.8 244.1 278.5 262.7 277.2 Z" fill="#1C2026" filter="url(#lift-black-swan)"/>
+  <path d="M 283.2 327.6 Q 327.7 317.3 360.0 327.5" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-black-swan)"><path d="M 195.4 194.8 L 136.6 201.1 C 124.7 205.6 126.8 221.9 142.0 223.0 L 197.8 219.3 Z" fill="#D93B32"/><path d="M 195.0 196.1 L 139.1 200.8 C 131.5 205.9 132.4 212.2 140.1 209.4 L 196.8 208.9 Z" fill="#F4EFE6" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="11" fill="#D93B32"/>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

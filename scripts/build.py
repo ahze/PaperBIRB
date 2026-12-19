@@ -17,6 +17,7 @@ import json
 import math
 import re
 import shutil
+import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
@@ -127,6 +128,54 @@ ARCHETYPE_ANCHORS: dict[str, dict[str, list[int]]] = {
         "neck": [244, 238],
         "feet": [268, 420],
     },
+    "kiwi": {
+        "crown": [196, 212],
+        "eye": [190, 244],
+        "neck": [224, 272],
+        "feet": [278, 422],
+    },
+    "parrot": {
+        "crown": [246, 136],
+        "eye": [228, 196],
+        "neck": [244, 254],
+        "feet": [262, 418],
+    },
+    "kakapo": {
+        "crown": [242, 148],
+        "eye": [224, 204],
+        "neck": [246, 266],
+        "feet": [268, 420],
+    },
+    "takahe": {
+        "crown": [228, 150],
+        "eye": [216, 188],
+        "neck": [234, 240],
+        "feet": [270, 424],
+    },
+    "weka": {
+        "crown": [220, 172],
+        "eye": [214, 204],
+        "neck": [232, 248],
+        "feet": [270, 422],
+    },
+    "falcon": {
+        "crown": [242, 114],
+        "eye": [222, 166],
+        "neck": [240, 222],
+        "feet": [262, 424],
+    },
+    "honeyeater": {
+        "crown": [244, 158],
+        "eye": [224, 206],
+        "neck": [242, 256],
+        "feet": [266, 418],
+    },
+    "penguin": {
+        "crown": [246, 134],
+        "eye": [228, 178],
+        "neck": [244, 230],
+        "feet": [264, 422],
+    },
 }
 
 VALID_MASKS = frozenset(
@@ -142,6 +191,11 @@ VALID_MASKS = frozenset(
         "jay_collar",
         "chickadee_cheek",
         "nuthatch_stripe",
+        "tui_tufts",
+        "kakapo_disc",
+        "hoiho_band",
+        "kaka_face",
+        "falcon_face",
     }
 )
 
@@ -157,6 +211,8 @@ VALID_BEAK_STYLES = frozenset(
         "puffin",
         "pouch",
         "crossbill",
+        "shield",
+        "nestor",
     }
 )
 
@@ -312,6 +368,53 @@ def _branch_base(fid: str) -> str:
     )
 
 
+def _fern_frond_svg(
+    p0: tuple[float, float],
+    p1: tuple[float, float],
+    p2: tuple[float, float],
+    n_pairs: int,
+    max_w: float,
+    leaf_color: str,
+    stem_color: str,
+    *,
+    opacity: float = 1.0,
+) -> str:
+    """Build a continuous arching cut-paper fern/palm frond silhouette with tapering paired pinnae."""
+    x0, y0 = p0
+    x1, y1 = p1
+    x2, y2 = p2
+    left_pts: list[tuple[float, float]] = []
+    right_pts: list[tuple[float, float]] = []
+    for i in range(n_pairs):
+        t = 0.14 + (0.80 * i) / max(n_pairs, 1)
+        mt = 1.0 - t
+        bx = mt * mt * x0 + 2 * mt * t * x1 + t * t * x2
+        by = mt * mt * y0 + 2 * mt * t * y1 + t * t * y2
+        tx = 2 * mt * (x1 - x0) + 2 * t * (x2 - x1)
+        ty = 2 * mt * (y1 - y0) + 2 * t * (y2 - y1)
+        mag = math.hypot(tx, ty) or 1.0
+        tx, ty = tx / mag, ty / mag
+        nx, ny = -ty, tx
+        env = math.sin(math.pi * min(1.0, (t - 0.04) / 0.96)) ** 0.7
+        w = max_w * (0.25 + 0.75 * env) * (1.06 - 0.52 * t)
+        rib = max(2.2, max_w * 0.10 * (1.0 - 0.5 * t))
+        step = max(3.5, (math.hypot(x2 - x0, y2 - y0) / max(n_pairs, 1)) * 0.34)
+        # Left pinna: tip -> notch back to rachis (previous notch serves as next base)
+        left_pts.append((bx - nx * w + tx * w * 0.44, by - ny * w + ty * w * 0.44))
+        left_pts.append((bx - nx * rib + tx * step * 0.65, by - ny * rib + ty * step * 0.65))
+        # Right pinna: mirrored (collected in order, reversed on descent)
+        right_pts.append((bx + nx * rib - tx * step * 0.65, by + ny * rib - ty * step * 0.65))
+        right_pts.append((bx + nx * w + tx * w * 0.44, by + ny * w + ty * w * 0.44))
+    poly = [(x0, y0)] + left_pts + [(x2, y2)] + list(reversed(right_pts))
+    d = "M " + " L ".join(f"{int(round(px))} {int(round(py))}" for px, py in poly) + " Z"
+    op_attr = f' opacity="{opacity:.2f}"' if opacity < 0.99 else ""
+    return (
+        f'    <path d="{d}" fill="{leaf_color}"{op_attr}/>\n'
+        f'    <path d="M {int(x0)} {int(y0)} Q {int(x1)} {int(y1)} {int(x2)} {int(y2)}" '
+        f'stroke="{stem_color}" stroke-width="3.2" stroke-linecap="round" fill="none"{op_attr}/>'
+    )
+
+
 def render_prop_svg(prop: dict[str, Any]) -> str:
     slug = prop["slug"]
     fid = f"prop-{slug}"
@@ -402,6 +505,70 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'    <circle cx="278" cy="450" r="6.5" fill="#60A5FA"/>\n'
             f'    <circle cx="344" cy="436" r="6.5" fill="#4ADE80"/>\n'
             f'    <circle cx="394" cy="444" r="6.5" fill="#FDBA74"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-kowhai":
+        body = (
+            f'<path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#634D3C" filter="url(#{fid})"/>\n'
+            f'  <g fill="#4D7C5A" filter="url(#{fid})">\n'
+            f'    <ellipse cx="102" cy="404" rx="10" ry="5" transform="rotate(-28 102 404)"/>\n'
+            f'    <ellipse cx="116" cy="396" rx="9" ry="4.5" transform="rotate(-14 116 396)"/>\n'
+            f'    <ellipse cx="394" cy="400" rx="10" ry="5" transform="rotate(20 394 400)"/>\n'
+            f'    <ellipse cx="410" cy="408" rx="9" ry="4.5" transform="rotate(32 410 408)"/>\n'
+            f"  </g>\n"
+            f'  <g filter="url(#{fid})">\n'
+            f'    <path d="M 122 426 C 110 442, 114 464, 126 472 C 134 456, 134 438, 130 424 Z" fill="#EAB308"/>\n'
+            f'    <path d="M 140 424 C 132 442, 138 462, 150 468 C 156 452, 154 434, 148 422 Z" fill="#F2C94C"/>\n'
+            f'    <path d="M 120 424 Q 134 416 148 424 L 144 432 Q 134 428 124 432 Z" fill="#8C7A2E"/>\n'
+            f'    <path d="M 366 420 C 356 438, 360 458, 372 466 C 380 450, 380 432, 374 418 Z" fill="#F2C94C"/>\n'
+            f'    <path d="M 384 422 C 378 440, 384 458, 396 464 C 402 448, 398 432, 392 420 Z" fill="#EAB308"/>\n'
+            f'    <path d="M 364 418 Q 378 412 394 420 L 390 428 Q 378 424 368 426 Z" fill="#8C7A2E"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-pohutukawa":
+        body = (
+            f'<path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5B4638" filter="url(#{fid})"/>\n'
+            f'  <g filter="url(#{fid})">\n'
+            f'    <ellipse cx="104" cy="414" rx="16" ry="8" transform="rotate(-24 104 414)" fill="#2F5940"/>\n'
+            f'    <ellipse cx="144" cy="414" rx="15" ry="7.5" transform="rotate(18 144 414)" fill="#3E6E4F"/>\n'
+            f'    <ellipse cx="364" cy="412" rx="15" ry="7.5" transform="rotate(-18 364 412)" fill="#3E6E4F"/>\n'
+            f'    <ellipse cx="406" cy="414" rx="16" ry="8" transform="rotate(22 406 414)" fill="#2F5940"/>\n'
+            f'    <g stroke="#C9342B" stroke-width="4" stroke-linecap="round">\n'
+            f'      <line x1="126" y1="414" x2="108" y2="386"/><line x1="126" y1="414" x2="120" y2="380"/><line x1="126" y1="414" x2="132" y2="380"/><line x1="126" y1="414" x2="144" y2="388"/>\n'
+            f'      <line x1="384" y1="410" x2="366" y2="382"/><line x1="384" y1="410" x2="378" y2="376"/><line x1="384" y1="410" x2="390" y2="376"/><line x1="384" y1="410" x2="402" y2="384"/>\n'
+            f"    </g>\n"
+            f'    <circle cx="126" cy="400" r="14" fill="#E03C31" opacity="0.88"/>\n'
+            f'    <circle cx="384" cy="396" r="14" fill="#E03C31" opacity="0.88"/>\n'
+            f'    <circle cx="114" cy="384" r="3" fill="#F2C94C"/><circle cx="126" cy="378" r="3" fill="#F2C94C"/><circle cx="138" cy="384" r="3" fill="#F2C94C"/>\n'
+            f'    <circle cx="372" cy="380" r="3" fill="#F2C94C"/><circle cx="384" cy="374" r="3" fill="#F2C94C"/><circle cx="396" cy="380" r="3" fill="#F2C94C"/>\n'
+            f"  </g>"
+        )
+    elif slug == "branch-flax":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 116 428 Q 84 344 58 256 Q 92 318 134 426 Z" fill="#3D6B4A"/>\n'
+            f'    <path d="M 132 426 Q 112 348 96 276 Q 124 334 150 424 Z" fill="#4E7F54"/>\n'
+            f'    <path d="M 396 426 Q 428 340 454 252 Q 420 316 378 424 Z" fill="#3D6B4A"/>\n'
+            f'    <path d="M 380 424 Q 400 348 416 276 Q 388 334 362 422 Z" fill="#4E7F54"/>\n'
+            f'    <path d="M 102 426 Q 92 320 82 224 M 410 424 Q 420 318 430 222" stroke="#4D392E" stroke-width="5" stroke-linecap="round" fill="none"/>\n'
+            f'    <path d="M 82 254 C 66 248, 62 234, 72 228 C 80 232, 86 242, 84 252 Z M 80 226 C 68 214, 72 200, 84 202 C 92 210, 90 220, 82 226 Z" fill="#B84028"/>\n'
+            f'    <path d="M 430 252 C 446 246, 450 232, 440 226 C 432 230, 426 240, 428 250 Z M 432 224 C 444 212, 440 198, 428 200 C 420 208, 422 218, 430 224 Z" fill="#D4662C"/>\n'
+            f"  </g>\n"
+            f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#634D3C" filter="url(#{fid})"/>'
+        )
+    elif slug == "branch-miro":
+        body = (
+            f'<path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5D4636" filter="url(#{fid})"/>\n'
+            f'  <g filter="url(#{fid})">\n'
+            f'    <path d="M 118 422 Q 86 404 72 378 Q 100 384 126 416 Z" fill="#2B543C"/>\n'
+            f'    <path d="M 136 418 Q 124 388 134 366 Q 152 384 148 416 Z" fill="#3B6E4E"/>\n'
+            f'    <path d="M 384 418 Q 416 398 434 374 Q 406 382 376 414 Z" fill="#2B543C"/>\n'
+            f'    <path d="M 366 416 Q 378 386 368 364 Q 350 382 354 414 Z" fill="#3B6E4E"/>\n'
+            f'    <ellipse cx="114" cy="404" rx="7.5" ry="9" fill="#B82942"/>\n'
+            f'    <ellipse cx="132" cy="410" rx="7" ry="8.5" fill="#D44258"/>\n'
+            f'    <ellipse cx="378" cy="402" rx="7.5" ry="9" fill="#B82942"/>\n'
+            f'    <ellipse cx="394" cy="408" rx="7" ry="8.5" fill="#D44258"/>\n'
+            f'    <circle cx="112" cy="400" r="2.2" fill="#F4C8D0"/><circle cx="376" cy="398" r="2.2" fill="#F4C8D0"/>\n'
             f"  </g>"
         )
     elif slug == "water-ripples":
@@ -580,6 +747,29 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'  </g>\n'
             f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#4E3F35" filter="url(#{fid})"/>'
         )
+    elif slug == "bg-silver-fern":
+        f_left_silver = _fern_frond_svg((152, 424), (144, 344), (104, 266), 6, 22, "#C4D1C8", "#8FA396", opacity=0.90)
+        f_right_silver = _fern_frond_svg((360, 424), (368, 344), (408, 266), 6, 22, "#C4D1C8", "#8FA396", opacity=0.90)
+        f_left_green = _fern_frond_svg((132, 426), (112, 320), (54, 228), 8, 28, "#26543A", "#3B7050")
+        f_right_green = _fern_frond_svg((380, 426), (400, 320), (458, 228), 8, 28, "#26543A", "#3B7050")
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f"{f_left_silver}\n{f_right_silver}\n{f_left_green}\n{f_right_green}\n"
+            f'    <path d="M 164 422 Q 166 382 182 372 C 194 366, 200 382, 188 388 C 180 392, 176 382, 182 378" stroke="#4D825D" stroke-width="6" stroke-linecap="round" fill="none"/>\n'
+            f'  </g>\n'
+            f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#5E4939" filter="url(#{fid})"/>'
+        )
+    elif slug == "bg-nikau-palm":
+        n_left = _fern_frond_svg((134, 426), (116, 290), (52, 178), 8, 34, "#2F6644", "#4A825C")
+        n_right = _fern_frond_svg((378, 426), (396, 290), (460, 178), 8, 34, "#2F6644", "#4A825C")
+        n_top_l = _fern_frond_svg((154, 424), (162, 314), (126, 224), 6, 24, "#427D56", "#5A946E", opacity=0.88)
+        n_top_r = _fern_frond_svg((358, 424), (350, 314), (386, 224), 6, 24, "#427D56", "#5A946E", opacity=0.88)
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f"{n_top_l}\n{n_top_r}\n{n_left}\n{n_right}\n"
+            f'  </g>\n'
+            f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#634E3C" filter="url(#{fid})"/>'
+        )
     elif slug == "scene-pine-tree":
         body = (
             f'<g filter="url(#{fid})">\n'
@@ -693,6 +883,40 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'    <path d="M 116 308 C 86 308, 74 274, 96 254 C 102 214, 152 194, 190 214 C 218 176, 286 176, 314 218 C 358 212, 398 242, 392 282 C 398 300, 384 308, 362 308 Z" fill="#E8E4DA"/>\n'
             f'    <path d="M 148 332 C 122 332, 114 302, 134 286 C 144 252, 192 242, 224 258 C 254 228, 312 232, 336 268 C 372 266, 404 290, 398 318 C 396 328, 382 332, 364 332 Z" fill="#F2EFE6" opacity="0.92"/>\n'
             f'  </g>'
+        )
+    elif slug == "scene-silver-fern":
+        f1 = _fern_frond_svg((254, 456), (222, 314), (170, 176), 7, 32, "#C4D1C8", "#8FA396", opacity=0.92)
+        f2 = _fern_frond_svg((250, 456), (190, 336), (86, 238), 8, 34, "#244F38", "#3B6E50")
+        f3 = _fern_frond_svg((262, 456), (322, 336), (426, 238), 8, 34, "#2B5E42", "#437B5A")
+        f4 = _fern_frond_svg((258, 456), (288, 318), (344, 188), 7, 28, "#346D4D", "#4D8866")
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f"{f1}\n{f2}\n{f3}\n{f4}\n"
+            f'    <path d="M 256 456 Q 252 372 268 322 C 278 294, 308 304, 298 328 C 290 342, 272 334, 280 318" stroke="#4D825D" stroke-width="10" stroke-linecap="round" fill="none"/>\n'
+            f"  </g>"
+        )
+    elif slug == "scene-cabbage-tree":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 244 464 L 246 286 L 266 286 L 270 464 Z" fill="#7A6552"/>\n'
+            f'    <path d="M 254 304 L 194 218 L 210 210 L 260 288 Z" fill="#6E5A48"/>\n'
+            f'    <path d="M 256 300 L 316 206 L 332 214 L 264 294 Z" fill="#7A6552"/>\n'
+            f'    <g fill="#4A7A4E">\n'
+            f'      <path d="M 196 214 Q 134 196 108 214 Q 146 218 196 220 Z"/>\n'
+            f'      <path d="M 198 212 Q 148 164 134 140 Q 168 170 202 212 Z"/>\n'
+            f'      <path d="M 202 210 Q 196 144 206 118 Q 214 156 208 210 Z"/>\n'
+            f'      <path d="M 206 212 Q 248 168 270 156 Q 242 184 208 218 Z"/>\n'
+            f'      <path d="M 198 220 Q 154 240 132 266 Q 168 248 202 224 Z"/>\n'
+            f"    </g>\n"
+            f'    <g fill="#5B8E5A">\n'
+            f'      <path d="M 322 210 Q 384 190 410 208 Q 372 212 322 216 Z"/>\n'
+            f'      <path d="M 320 208 Q 368 158 384 134 Q 350 166 316 208 Z"/>\n'
+            f'      <path d="M 316 206 Q 318 140 308 114 Q 302 152 310 206 Z"/>\n'
+            f'      <path d="M 314 210 Q 272 164 252 154 Q 278 182 312 214 Z"/>\n'
+            f'      <path d="M 322 216 Q 366 238 388 262 Q 352 244 318 220 Z"/>\n'
+            f"    </g>\n"
+            f'    <circle cx="204" cy="214" r="10" fill="#3B6440"/><circle cx="318" cy="210" r="10" fill="#3B6440"/>\n'
+            f"  </g>"
         )
     elif slug == "music-notes":
         body = (
@@ -1107,6 +1331,74 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f'<line x1="276" y1="420" x2="304" y2="420"/>'
             f"</g>"
         )
+    elif arch == "kiwi":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="13" stroke-linecap="round">'
+            f'<line x1="262" y1="362" x2="254" y2="422"/>'
+            f'<line x1="302" y1="362" x2="304" y2="422"/>'
+            f'<line x1="234" y1="422" x2="266" y2="422"/>'
+            f'<line x1="286" y1="422" x2="318" y2="422"/>'
+            f"</g>"
+        )
+    elif arch == "parrot":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="11" stroke-linecap="round">'
+            f'<line x1="246" y1="364" x2="240" y2="418"/>'
+            f'<line x1="280" y1="364" x2="282" y2="418"/>'
+            f"</g>"
+        )
+    elif arch == "kakapo":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="13" stroke-linecap="round">'
+            f'<line x1="248" y1="372" x2="244" y2="420"/>'
+            f'<line x1="288" y1="372" x2="290" y2="420"/>'
+            f'<line x1="228" y1="420" x2="258" y2="420"/>'
+            f'<line x1="274" y1="420" x2="304" y2="420"/>'
+            f"</g>"
+        )
+    elif arch == "takahe":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="15" stroke-linecap="round">'
+            f'<line x1="252" y1="360" x2="246" y2="424"/>'
+            f'<line x1="294" y1="360" x2="296" y2="424"/>'
+            f'<line x1="228" y1="424" x2="260" y2="424"/>'
+            f'<line x1="280" y1="424" x2="312" y2="424"/>'
+            f"</g>"
+        )
+    elif arch == "weka":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="13" stroke-linecap="round">'
+            f'<line x1="252" y1="364" x2="246" y2="422"/>'
+            f'<line x1="292" y1="364" x2="294" y2="422"/>'
+            f'<line x1="228" y1="422" x2="260" y2="422"/>'
+            f'<line x1="278" y1="422" x2="310" y2="422"/>'
+            f"</g>"
+        )
+    elif arch == "falcon":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="11" stroke-linecap="round">'
+            f'<line x1="242" y1="366" x2="236" y2="424"/>'
+            f'<line x1="282" y1="366" x2="284" y2="424"/>'
+            f'<line x1="220" y1="424" x2="250" y2="424"/>'
+            f'<line x1="270" y1="424" x2="300" y2="424"/>'
+            f"</g>"
+        )
+    elif arch == "honeyeater":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="9.5" stroke-linecap="round">'
+            f'<line x1="256" y1="358" x2="246" y2="418"/>'
+            f'<line x1="288" y1="358" x2="284" y2="418"/>'
+            f"</g>"
+        )
+    elif arch == "penguin":
+        parts.append(
+            f'<g stroke="{legs}" stroke-width="11" stroke-linecap="round">'
+            f'<line x1="248" y1="386" x2="244" y2="422"/>'
+            f'<line x1="282" y1="386" x2="284" y2="422"/>'
+            f'<line x1="228" y1="422" x2="258" y2="422"/>'
+            f'<line x1="270" y1="422" x2="300" y2="422"/>'
+            f"</g>"
+        )
     else:
         parts.append(
             f'<g stroke="{legs}" stroke-width="10" stroke-linecap="round">'
@@ -1169,6 +1461,49 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             )
         else:
             parts.append(f'<path d="M 366 318 L 444 336 L 430 364 L 352 350 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+    elif arch == "kiwi":
+        # Kiwis are tailless flightless birds — omit tail cutout
+        pass
+    elif arch == "parrot":
+        parts.append(f'<path d="M 318 330 L 424 446 L 386 456 L 288 358 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+        if tail_tip:
+            parts.append(f'<path d="M 392 412 L 424 446 L 386 456 L 358 422 Z" fill="{tail_tip}"/>')
+    elif arch == "kakapo":
+        # Short, broad, drooping brush-like ground-parrot tail
+        parts.append(f'<path d="M 330 340 L 408 400 L 376 418 L 304 370 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+    elif arch == "takahe":
+        # Short cocked rail tail with prominent fluffy white undertail puff
+        parts.append(f'<path d="M 356 296 L 418 264 L 422 298 L 358 334 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+        if undertail:
+            parts.append(
+                f'<path d="M 342 320 C 374 316, 404 306, 420 296 C 414 334, 382 362, 336 356 Z" '
+                f'fill="{undertail}" filter="url(#lift-{sid})"/>'
+            )
+    elif arch == "weka":
+        # Stubby cocked flightless rail tail
+        parts.append(f'<path d="M 356 300 L 416 270 L 420 302 L 356 334 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+    elif arch == "falcon":
+        # Long, narrow, straight-edged athletic falcon tail
+        parts.append(f'<path d="M 326 322 L 434 456 L 390 468 L 292 350 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+        if tail_tip:
+            parts.append(f'<path d="M 404 420 L 434 456 L 390 468 L 364 434 Z" fill="{tail_tip}"/>')
+    elif arch == "honeyeater":
+        # Sleek long broad sweeping honeyeater tail
+        parts.append(f'<path d="M 326 322 L 450 416 L 418 442 L 298 354 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+        if tail_tip:
+            parts.append(f'<path d="M 420 394 L 450 416 L 418 442 L 390 420 Z" fill="{tail_tip}"/>')
+    elif arch == "penguin":
+        parts.append(f'<path d="M 318 364 L 368 400 L 350 416 L 302 386 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
+    elif tail_style == "fanned":
+        fan_accent = tail_tip or "#F4EFE6"
+        parts.append(
+            f'<g filter="url(#drop-{sid})">'
+            f'<path d="M 320 308 L 434 176 C 470 218, 480 284, 454 344 L 318 352 Z" fill="{fan_accent}"/>'
+            f'<path d="M 324 316 L 456 218 C 464 236, 468 256, 468 274 L 324 332 Z" fill="{tail}"/>'
+            f'<path d="M 324 334 L 464 294 C 460 310, 456 324, 448 338 L 322 348 Z" fill="{tail}"/>'
+            f'<path d="M 322 310 L 434 178 C 442 188, 448 198, 452 208 L 326 322 Z" fill="{tail}" opacity="0.88"/>'
+            f"</g>"
+        )
     elif tail_style == "forked":
         parts.append(
             f'<path d="M 326 328 L 464 386 L 394 388 L 446 436 L 304 358 Z" fill="{tail}" filter="url(#drop-{sid})"/>'
@@ -1298,6 +1633,60 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "C 186 376, 174 334, 196 286 C 214 248, 228 220, 208 196 "
             "C 192 178, 196 134, 230 134 Z"
         )
+    elif arch == "kiwi":
+        # Forward-leaning tapered head & sloping neck rising into a high rounded tailless back
+        body_path = (
+            "M 192 214 C 216 212, 234 220, 260 202 C 304 176, 368 192, 392 252 "
+            "C 406 294, 394 344, 354 374 C 318 396, 260 396, 224 372 "
+            "C 190 350, 178 310, 174 274 C 170 244, 172 216, 192 214 Z"
+        )
+    elif arch == "parrot":
+        body_path = (
+            "M 244 136 C 288 136, 314 166, 322 208 C 350 246, 362 302, 344 352 "
+            "C 328 388, 282 400, 240 388 C 198 376, 184 334, 192 278 "
+            "C 196 242, 196 198, 206 168 C 214 146, 226 136, 244 136 Z"
+        )
+    elif arch == "kakapo":
+        # Heavy, squat, rotund ground owl-parrot with wide puffy lower cheeks/jowls
+        body_path = (
+            "M 240 148 C 296 148, 328 178, 344 226 C 378 264, 388 326, 364 368 "
+            "C 340 400, 282 404, 226 392 C 174 380, 162 332, 174 278 "
+            "C 178 258, 164 238, 170 212 C 176 184, 198 148, 240 148 Z"
+        )
+    elif arch == "takahe":
+        # Chunky heavy-bodied flightless giant rail: thick neck, massive rounded barrel torso
+        body_path = (
+            "M 226 150 C 260 150, 276 174, 278 206 C 324 214, 376 246, 386 296 "
+            "C 394 342, 354 384, 288 386 C 222 388, 174 354, 178 298 "
+            "C 180 260, 194 234, 194 206 C 194 176, 198 150, 226 150 Z"
+        )
+    elif arch == "weka":
+        # Plump hen-sized flightless forest rail: forward-sloping neck into full rounded pear torso
+        body_path = (
+            "M 218 172 C 250 170, 268 192, 276 222 C 324 230, 372 262, 380 314 "
+            "C 386 356, 344 388, 282 388 C 220 388, 176 356, 182 302 "
+            "C 186 266, 194 238, 192 208 C 190 184, 196 174, 218 172 Z"
+        )
+    elif arch == "falcon":
+        # Proud, angular, broad-shouldered athletic raptor: flat brow, tapered waist, tall stance
+        body_path = (
+            "M 234 114 C 276 112, 302 134, 312 172 C 354 202, 372 256, 356 318 "
+            "C 340 364, 294 388, 246 382 C 198 374, 178 326, 184 264 "
+            "C 188 220, 194 180, 198 150 C 202 126, 212 116, 234 114 Z"
+        )
+    elif arch == "honeyeater":
+        # Sleek athletic NZ honeyeater (Tui, Bellbird): longer neck, streamlined chest & back
+        body_path = (
+            "M 242 158 C 280 158, 302 184, 310 220 C 344 248, 364 292, 354 338 "
+            "C 342 374, 298 388, 254 382 C 210 376, 192 338, 198 286 "
+            "C 202 246, 206 160, 242 158 Z"
+        )
+    elif arch == "penguin":
+        body_path = (
+            "M 244 134 C 280 134, 302 162, 308 202 C 334 250, 344 316, 330 374 "
+            "C 318 402, 270 408, 224 398 C 186 388, 176 336, 188 272 "
+            "C 196 226, 206 196, 208 168 C 210 144, 222 134, 244 134 Z"
+        )
     else:
         body_path = (
             "M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 "
@@ -1329,6 +1718,12 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'<ellipse cx="236" cy="334" rx="84" ry="62" fill="{belly}" filter="url(#lift-{sid})"/>'
                 f"</g>"
             )
+        elif arch == "penguin":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="222" cy="316" rx="64" ry="102" fill="{belly}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
         else:
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
@@ -1343,10 +1738,17 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f"</g>"
         )
 
-    if undertail:
+    if undertail and arch not in ("takahe", "falcon"):
         parts.append(
             f'<g clip-path="url(#bodyclip-{sid})">'
             f'<ellipse cx="326" cy="368" rx="42" ry="28" fill="{undertail}" filter="url(#lift-{sid})"/>'
+            f"</g>"
+        )
+    elif undertail and arch == "falcon":
+        # Feathered rufous falcon "trousers" (thighs)
+        parts.append(
+            f'<g clip-path="url(#bodyclip-{sid})">'
+            f'<path d="M 206 332 C 238 334, 284 338, 314 354 L 304 396 L 210 392 Z" fill="{undertail}" filter="url(#lift-{sid})"/>'
             f"</g>"
         )
 
@@ -1360,10 +1762,31 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         )
 
     if hood:
-        if arch == "hawk":
+        if arch in ("hawk", "parrot", "kakapo"):
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
                 f'<path d="M 170 116 L 340 116 L 330 240 C 282 262, 224 264, 172 246 Z" '
+                f'fill="{hood}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        elif arch == "falcon":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 174 106 L 336 106 L 324 214 C 280 228, 226 226, 180 212 Z" '
+                f'fill="{hood}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        elif arch == "takahe":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 170 132 L 302 132 L 292 244 C 254 262, 208 260, 174 242 Z" '
+                f'fill="{hood}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        elif arch == "honeyeater":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 176 132 L 324 132 L 316 244 C 276 268, 222 268, 178 248 Z" '
                 f'fill="{hood}" filter="url(#lift-{sid})"/>'
                 f"</g>"
             )
@@ -1448,6 +1871,20 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'fill="{cap}" filter="url(#lift-{sid})"/>'
                 f"</g>"
             )
+        elif arch == "parrot":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 188 124 L 318 124 L 310 184 C 272 194, 226 190, 192 182 Z" '
+                f'fill="{cap}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        elif arch == "penguin":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 192 122 L 312 122 L 304 176 C 268 184, 228 182, 196 174 Z" '
+                f'fill="{cap}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
         else:
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
@@ -1482,6 +1919,12 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
                 f'<ellipse cx="244" cy="184" rx="28" ry="22" fill="{nape}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        elif arch == "parrot":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="300" cy="212" rx="28" ry="20" fill="{nape}" filter="url(#lift-{sid})"/>'
                 f"</g>"
             )
         else:
@@ -1567,6 +2010,57 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'<path d="M {194 + dx} {234 + dy} Q {240 + dx} {226 + dy} {290 + dx} {236 + dy}" stroke="#1E2022" stroke-width="9" stroke-linecap="round" fill="none"/>'
                 f"</g>"
             )
+        elif mask == "tui_tufts":
+            # Lacy silvery-white filamentous neck collar + prominent twin curled white poi at throat
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 244 214 Q 278 220 310 236 M 240 226 Q 274 234 314 250 '
+                f'M 236 238 Q 270 246 312 262 M 246 248 Q 278 256 306 270" '
+                f'stroke="#E6ECEF" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.78"/>'
+                f"</g>"
+                f'<g filter="url(#lift-{sid})">'
+                f'<circle cx="195" cy="256" r="12.5" fill="#F6F2E8"/>'
+                f'<circle cx="211" cy="264" r="11.5" fill="#ECE6D8"/>'
+                f'<path d="M 188 254 Q 196 248 202 256 M 205 262 Q 213 256 218 264" stroke="#D2CCB8" stroke-width="2" fill="none" stroke-linecap="round"/>'
+                f"</g>"
+            )
+        elif mask == "kakapo_disc":
+            # Lush, extra-wide puffy owl-parrot cheeks/jowls + radiating sensory vibrissae
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 222 162 C 266 162, 286 196, 278 234 C 272 262, 240 272, 208 264 '
+                f'C 172 256, 158 228, 168 196 C 176 172, 196 162, 222 162 Z" fill="#B2C076" filter="url(#lift-{sid})"/>'
+                f'<ellipse cx="228" cy="226" rx="38" ry="30" fill="#CBD596" opacity="0.72"/>'
+                f"</g>"
+                f'<g stroke="#5C6832" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.84">'
+                f'<path d="M 192 204 Q 170 198 154 196"/>'
+                f'<path d="M 190 216 Q 168 218 152 224"/>'
+                f'<path d="M 196 228 Q 176 238 164 250"/>'
+                f"</g>"
+            )
+        elif mask == "falcon_face":
+            # Pale buff cheek framed by fierce dark falcon malar tear-stripe & strong brow
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<ellipse cx="232" cy="184" rx="36" ry="26" fill="#E6D2AE" filter="url(#lift-{sid})"/>'
+                f'<path d="M 188 156 Q 222 148 258 158" stroke="#24201E" stroke-width="9" stroke-linecap="round" fill="none"/>'
+                f'<path d="M 218 172 L 212 214" stroke="#24201E" stroke-width="11" stroke-linecap="round"/>'
+                f"</g>"
+            )
+        elif mask == "kaka_face":
+            # Smooth ash-gray Kaka crown/forehead + warm golden-amber ear/cheek patch
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 194 130 L 310 130 C 304 164, 286 184, 256 184 C 228 184, 206 186, 192 178 Z" fill="#CCC6B8" filter="url(#lift-{sid})"/>'
+                f'<ellipse cx="250" cy="212" rx="20" ry="14" transform="rotate(-12 250 212)" fill="#C98938" opacity="0.92"/>'
+                f"</g>"
+            )
+        elif mask == "hoiho_band":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 194 184 Q 246 168 308 186 L 306 202 Q 248 186 196 198 Z" fill="#EBD96B" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
         elif arch == "owl":
             parts.append(
                 f'<g filter="url(#lift-{sid})">'
@@ -1647,12 +2141,87 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             "M 268 256 C 324 250, 384 274, 408 320 C 414 338, 396 352, 366 356 "
             "C 314 364, 260 346, 248 310 C 242 284, 250 258, 268 256 Z"
         )
+    elif arch == "kiwi":
+        # Layered shaggy hair-like kiwi feather cloak (NOT a smooth flying wing oval)
+        wing_path = (
+            "M 252 206 C 304 186, 366 208, 388 264 C 398 302, 384 344, 344 364 "
+            "C 312 378, 266 372, 240 342 C 218 314, 222 248, 252 206 Z"
+        )
+    elif arch == "parrot":
+        wing_path = (
+            "M 268 228 C 314 226, 356 274, 366 346 C 368 370, 352 382, 326 376 "
+            "C 284 366, 252 326, 250 278 C 248 248, 254 228, 268 228 Z"
+        )
+    elif arch == "kakapo":
+        # Short, rounded stubby flightless wing hugged closely to barrel torso
+        wing_path = (
+            "M 274 238 C 320 238, 364 274, 366 330 C 364 358, 338 372, 304 368 "
+            "C 266 362, 244 326, 246 280 C 248 252, 258 238, 274 238 Z"
+        )
+    elif arch == "takahe":
+        # Short rounded flightless rail wing over chunky torso
+        wing_path = (
+            "M 264 224 C 318 220, 374 252, 384 306 C 386 334, 364 352, 328 352 "
+            "C 280 352, 244 320, 242 276 C 240 246, 248 226, 264 224 Z"
+        )
+    elif arch == "weka":
+        # Short rounded flightless Weka wing nestled over plump chestnut body
+        wing_path = (
+            "M 264 240 C 314 234, 366 264, 374 316 C 376 342, 354 358, 318 356 "
+            "C 276 354, 244 324, 242 284 C 240 256, 248 242, 264 240 Z"
+        )
+    elif arch == "falcon":
+        # Long, sharp, pointed swept falcon wing extending past the rump
+        wing_path = (
+            "M 268 196 C 324 200, 378 264, 410 368 C 388 384, 344 374, 304 344 "
+            "C 264 312, 246 258, 250 212 C 252 200, 258 196, 268 196 Z"
+        )
+    elif arch == "honeyeater":
+        # Sleek elongated folded honeyeater wing
+        wing_path = (
+            "M 272 228 C 318 226, 370 264, 388 326 C 394 348, 382 362, 358 362 "
+            "C 308 364, 260 334, 250 290 C 244 260, 252 230, 272 228 Z"
+        )
+    elif arch == "penguin":
+        wing_path = (
+            "M 274 228 C 300 232, 324 278, 338 358 C 340 372, 328 380, 314 370 "
+            "C 288 348, 264 300, 258 252 C 256 236, 262 226, 274 228 Z"
+        )
     else:
         wing_path = (
             "M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 "
             "C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z"
         )
     parts.append(f'<path d="{wing_path}" fill="{wing}" filter="url(#lift-{sid})"/>')
+    if arch == "kiwi":
+        # Hair-like shaggy kiwi plumage texture lines across the feather cloak
+        parts.append(
+            f'<g stroke="{speckles or body}" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.58">'
+            f'<path d="M 270 232 Q 306 236 346 254"/>'
+            f'<path d="M 256 264 Q 304 270 362 292"/>'
+            f'<path d="M 254 298 Q 304 306 362 326"/>'
+            f'<path d="M 268 332 Q 308 340 348 352"/>'
+            f"</g>"
+        )
+    elif arch == "kakapo":
+        # Distinctive mottled dark moss barring across Kakapo's short flightless wing
+        parts.append(
+            f'<g stroke="{speckles or "#2C3818"}" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.62">'
+            f'<path d="M 272 266 Q 306 260 336 272"/>'
+            f'<path d="M 266 294 Q 306 288 346 302"/>'
+            f'<path d="M 270 322 Q 308 318 346 330"/>'
+            f'<path d="M 284 348 Q 312 346 338 352"/>'
+            f"</g>"
+        )
+    elif arch == "weka":
+        # Bold mottled chestnut-umber feather streaks across plump Weka wing
+        parts.append(
+            f'<g stroke="{speckles or "#3A2416"}" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.56">'
+            f'<path d="M 270 264 Q 308 268 342 282"/>'
+            f'<path d="M 262 292 Q 306 298 354 312"/>'
+            f'<path d="M 268 322 Q 308 328 348 338"/>'
+            f"</g>"
+        )
 
     if epaulet:
         ep_main, ep_trim = epaulet
@@ -1684,6 +2253,21 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             parts.append(
                 f'<path d="M 378 290 C 402 302, 418 314, 424 324 C 428 338, 412 349, 380 350 C 378 330, 376 308, 378 290 Z" '
                 f'fill="{wing_bar}" opacity="0.95"/>'
+            )
+        elif arch == "parrot":
+            parts.append(
+                f'<path d="M 276 298 Q 314 292 346 308" stroke="{wing_bar}" stroke-width="10" '
+                f'stroke-linecap="round" fill="none" opacity="0.92"/>'
+            )
+        elif arch == "takahe":
+            parts.append(
+                f'<path d="M 264 236 C 296 226, 336 236, 354 262 C 324 274, 286 272, 258 256 Z" '
+                f'fill="{wing_bar}" opacity="0.92"/>'
+            )
+        elif arch == "honeyeater":
+            parts.append(
+                f'<path d="M 276 262 Q 308 256 332 272" stroke="{wing_bar}" stroke-width="9" '
+                f'stroke-linecap="round" fill="none" opacity="0.92"/>'
             )
         else:
             parts.append(
@@ -1730,6 +2314,79 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f'<g filter="url(#lift-{sid})">'
             f'<path d="M 200 166 L 114 176 C 106 180, 108 192, 118 190 L 200 188 Z" fill="{beak}"/>'
             f'<path d="M 200 166 L 116 176 C 110 178, 110 183, 120 182 L 200 178 Z" fill="{beak_hi}" opacity="0.55"/>'
+            f"</g>"
+        )
+    elif arch == "kiwi":
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 176 248 C 132 258, 90 276, 56 308 C 94 288, 136 272, 178 264 Z" fill="{beak}"/>'
+            f'<path d="M 176 248 C 134 258, 94 274, 60 302 C 98 282, 138 264, 176 256 Z" fill="{beak_hi}" opacity="0.55"/>'
+            f"</g>"
+            f'<g stroke="{speckles or "#4A2B18"}" stroke-width="2" stroke-linecap="round" opacity="0.65">'
+            f'<line x1="176" y1="250" x2="156" y2="242"/><line x1="174" y1="260" x2="154" y2="262"/>'
+            f"</g>"
+        )
+    elif arch == "parrot" and beak_style == "nestor":
+        # Long, sleek, deeply arched Nestor parrot upper mandible (Kea & Kaka)
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 200 210 C 186 212, 178 220, 184 228 C 192 230, 200 226, 204 220 Z" fill="{beak}"/>'
+            f'<path d="M 204 188 C 168 184, 140 206, 138 250 C 154 224, 172 212, 204 214 Z" fill="{beak}"/>'
+            f'<path d="M 204 188 C 172 186, 148 202, 144 234 C 160 212, 178 202, 204 202 Z" fill="{beak_hi}" opacity="0.48"/>'
+            f"</g>"
+        )
+    elif arch == "parrot":
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 202 212 C 186 212, 178 222, 182 232 C 190 234, 198 230, 204 224 Z" fill="{beak}"/>'
+            f'<path d="M 204 190 C 172 186, 148 206, 152 242 C 164 224, 178 216, 204 216 Z" fill="{beak}"/>'
+            f'<path d="M 204 190 C 176 188, 156 202, 154 228 C 168 210, 184 204, 204 204 Z" fill="{beak_hi}" opacity="0.50"/>'
+            f"</g>"
+        )
+    elif arch == "kakapo":
+        # Heavy blunt pale ivory parrot bill nestled into Kakapo's whiskered facial disc
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 204 202 C 178 198, 160 214, 166 240 C 178 234, 194 232, 206 226 Z" fill="{beak}"/>'
+            f'<path d="M 204 202 C 182 200, 166 212, 168 228 C 180 218, 194 214, 204 214 Z" fill="{beak_hi}" opacity="0.55"/>'
+            f"</g>"
+        )
+    elif arch == "takahe":
+        # Massive, deep-based triangular scarlet bill + broad frontal shield
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 224 156 C 204 158, 190 174, 188 190 L 132 210 L 194 228 L 204 202 C 216 190, 232 172, 224 156 Z" fill="{beak}"/>'
+            f'<path d="M 188 190 L 132 210 L 184 214 Z" fill="{beak_hi}" opacity="0.55"/>'
+            f"</g>"
+        )
+    elif arch == "falcon":
+        # Fierce hooked falcon beak with crisp yellow cere at base
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 198 160 C 166 158, 140 174, 138 202 C 156 188, 176 190, 198 190 Z" fill="{beak}"/>'
+            f'<path d="M 198 160 C 184 160, 176 168, 174 182 L 198 182 Z" fill="{beak_hi}"/>'
+            f"</g>"
+        )
+    elif arch == "honeyeater":
+        # Graceful gently decurved honeyeater nectar bill
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 204 202 C 174 200, 148 210, 132 230 C 154 218, 178 214, 204 218 Z" fill="{beak}"/>'
+            f'<path d="M 204 202 C 176 200, 152 210, 138 224 C 158 214, 180 209, 204 210 Z" fill="{beak_hi}" opacity="0.48"/>'
+            f"</g>"
+        )
+    elif beak_style == "shield" and arch == "shorebird":
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 222 184 C 210 186, 202 198, 200 212 L 152 224 L 202 236 L 210 218 C 218 208, 228 196, 222 184 Z" fill="{beak}"/>'
+            f'<path d="M 222 184 C 210 186, 202 198, 200 212 L 154 224 L 202 222 C 212 208, 224 196, 222 184 Z" fill="{beak_hi}" opacity="0.50"/>'
+            f"</g>"
+        )
+    elif beak_style == "decurved" and arch == "songbird":
+        parts.append(
+            f'<g filter="url(#lift-{sid})">'
+            f'<path d="M 202 228 C 178 228, 158 236, 144 250 C 162 242, 180 238, 202 242 Z" fill="{beak}"/>'
+            f'<path d="M 202 228 C 180 228, 162 236, 148 246 C 166 238, 182 234, 202 235 Z" fill="{beak_hi}" opacity="0.50"/>'
             f"</g>"
         )
     elif arch == "alcid" and beak_style == "puffin":
@@ -1818,6 +2475,12 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         elif arch == "alcid":
             beak_pts = "202,190 150,204 202,216"
             beak_hi_pts = "202,190 150,204 202,203"
+        elif arch == "penguin":
+            beak_pts = "208,176 150,188 208,198"
+            beak_hi_pts = "208,176 150,188 208,187"
+        elif arch == "weka":
+            beak_pts = "194,196 138,210 194,222"
+            beak_hi_pts = "194,196 138,210 194,209"
         else:
             beak_pts = "202,226 164,240 202,254"
             beak_hi_pts = "202,226 164,240 202,240"
@@ -1829,11 +2492,18 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             f"</g>"
         )
 
-    if wattle and arch == "gamebird":
-        parts.append(
-            f'<path d="M 192 214 C 178 228, 178 248, 190 256 C 202 256, 206 236, 202 216 Z" '
-            f'fill="{wattle}" filter="url(#lift-{sid})"/>'
-        )
+    if wattle:
+        if arch == "gamebird":
+            parts.append(
+                f'<path d="M 192 214 C 178 228, 178 248, 190 256 C 202 256, 206 236, 202 216 Z" '
+                f'fill="{wattle}" filter="url(#lift-{sid})"/>'
+            )
+        elif arch in ("crow", "songbird"):
+            # Teardrop fleshy gape wattle tucked beneath the bill corner (Kokako & Saddleback)
+            parts.append(
+                f'<path d="M 198 242 C 192 252, 194 268, 204 270 C 214 270, 214 256, 208 244 Z" '
+                f'fill="{wattle}" filter="url(#lift-{sid})"/>'
+            )
 
     # 7. Eye + catchlight
     if arch == "owl":
@@ -1869,6 +2539,22 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             ex, ey = 224, 198
         elif arch == "pelican":
             ex, ey = 216, 174
+        elif arch == "kiwi":
+            ex, ey = 190, 244
+        elif arch == "parrot":
+            ex, ey = 228, 196
+        elif arch == "kakapo":
+            ex, ey = 224, 204
+        elif arch == "takahe":
+            ex, ey = 216, 188
+        elif arch == "weka":
+            ex, ey = 214, 204
+        elif arch == "falcon":
+            ex, ey = 222, 166
+        elif arch == "honeyeater":
+            ex, ey = 224, 206
+        elif arch == "penguin":
+            ex, ey = 228, 178
         else:
             ex, ey = 228, 232
         if eye_ring:
@@ -2551,19 +3237,20 @@ def main() -> None:
         out_file.write_text(svg, encoding="utf-8")
         anchors = resolve_anchors(sp)
 
-        catalog.append(
-            {
-                "slug": sp["slug"],
-                "common_name": sp["common_name"],
-                "scientific_name": sp["scientific_name"],
-                "ebird_code": sp["ebird_code"],
-                "archetype": sp["archetype"],
-                "relative_scale": sp["relative_scale"],
-                "anchors": anchors,
-                "file": f"birds/{sp['slug']}.svg",
-                "license": "MIT",
-            }
-        )
+        entry: dict[str, Any] = {
+            "slug": sp["slug"],
+            "common_name": sp["common_name"],
+            "scientific_name": sp["scientific_name"],
+            "ebird_code": sp["ebird_code"],
+            "archetype": sp["archetype"],
+            "relative_scale": sp["relative_scale"],
+            "anchors": anchors,
+            "file": f"birds/{sp['slug']}.svg",
+            "license": "MIT",
+        }
+        if sp.get("maori_name"):
+            entry["maori_name"] = sp["maori_name"]
+        catalog.append(entry)
 
         # Pick deterministic habitat-compatible demo props for the preview gallery toggle
         back_layer = ""
@@ -2597,11 +3284,18 @@ def main() -> None:
             "</svg></div>"
         )
 
-        search_key = f"{sp['common_name']} {sp['scientific_name']} {sp['ebird_code']} {arch}".lower()
+        maori = sp.get("maori_name", "")
+        maori_ascii = unicodedata.normalize("NFKD", maori).encode("ascii", "ignore").decode("ascii") if maori else ""
+        search_key = f"{sp['common_name']} {maori} {maori_ascii} {sp['scientific_name']} {sp['ebird_code']} {arch}".lower()
+        display_name = (
+            f"{maori}" if maori and maori_ascii.lower() == sp["common_name"].lower()
+            else f"{maori} ({sp['common_name']})" if maori
+            else sp["common_name"]
+        )
         cards.append(
             f'<div class="card bird-card" data-arch="{arch}" data-search="{search_key}">'
             f'<div class="stage">{back_layer}<div class="bird-layer">{svg}</div>{front_layer}{anchor_dots}</div>'
-            f'<div class="meta"><strong>{sp["common_name"]}</strong>'
+            f'<div class="meta"><strong>{display_name}</strong>'
             f'<span>{sp["scientific_name"]} · {sp["ebird_code"]} · {arch} · {sp["relative_scale"]}</span></div>'
             f"</div>"
         )

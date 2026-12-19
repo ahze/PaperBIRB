@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-sacred-kingfisher" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-sacred-kingfisher" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-sacred-kingfisher">
+      <path d="M 249.1 166.4 C 287.6 167.8 314.1 192.9 325.0 225.7 C 357.4 250.9 373.9 292.7 365.9 335.1 C 353.6 378.1 306.6 394.9 262.0 388.3 C 211.2 385.7 188.9 348.3 192.8 298.0 C 197.9 251.4 209.0 170.1 249.8 167.6 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 331.8 328.3 L 429.0 402.9 L 404.5 427.6 L 308.4 359.3 Z" fill="#1C535C" filter="url(#drop-sacred-kingfisher)"/>
+  <path d="M 249.1 166.4 C 287.6 167.8 314.1 192.9 325.0 225.7 C 357.4 250.9 373.9 292.7 365.9 335.1 C 353.6 378.1 306.6 394.9 262.0 388.3 C 211.2 385.7 188.9 348.3 192.8 298.0 C 197.9 251.4 209.0 170.1 249.8 167.6 Z" fill="#2A7A78" filter="url(#drop-sacred-kingfisher)"/>
+  <g clip-path="url(#bodyclip-sacred-kingfisher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8CFA4" filter="url(#lift-sacred-kingfisher)"/></g>
+  <g clip-path="url(#bodyclip-sacred-kingfisher)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F2E4C8" filter="url(#lift-sacred-kingfisher)"/></g>
+  <g clip-path="url(#bodyclip-sacred-kingfisher)"><path d="M 191.5 224.8 Q 235.7 213.5 277.3 229.1 L 268.4 246.5 Q 231.0 234.4 190.0 246.7 Z" fill="#1A1918" filter="url(#lift-sacred-kingfisher)"/><path d="M 197.6 221.9 Q 234.6 210.2 273.9 222.3" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 278.1 243.9 C 322.4 237.8 377.9 270.2 392.2 330.5 C 398.9 352.1 386.8 366.4 365.0 369.9 C 317.2 371.3 264.8 346.8 255.2 303.4 C 247.9 275.0 253.0 247.5 279.4 242.3 Z" fill="#1E5D64" filter="url(#lift-sacred-kingfisher)"/>
+  <g filter="url(#lift-sacred-kingfisher)"><polygon points="204.5,219.6 124.5,235.3 204.6,249.4" fill="#262B30"/><polygon points="203.4,219.0 124.5,235.4 203.6,235.8" fill="#68727C" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-south-island-takahe" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-south-island-takahe" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-south-island-takahe">
+      <path d="M 226.8 151.6 C 260.2 149.5 275.7 174.4 276.6 206.5 C 323.6 213.1 374.6 244.2 387.3 297.5 C 392.3 340.3 353.0 383.3 288.3 384.4 C 220.8 387.6 175.6 354.7 178.0 296.3 C 178.6 258.2 192.1 232.8 192.5 207.6 C 195.0 175.7 197.9 148.7 225.5 150.5 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C9483B" stroke-width="15" stroke-linecap="round"><line x1="252" y1="360" x2="246" y2="424"/><line x1="294" y1="360" x2="296" y2="424"/><line x1="228" y1="424" x2="260" y2="424"/><line x1="280" y1="424" x2="312" y2="424"/></g>
+  <path d="M 356.0 295.9 L 418.2 263.8 L 422.3 298.8 L 357.5 333.0 Z" fill="#2B3F34" filter="url(#drop-south-island-takahe)"/>
+  <path d="M 341.5 320.6 C 374.5 315.7 405.0 304.8 419.4 296.8 C 413.3 335.5 382.0 361.9 334.1 356.7 Z" fill="#F4EFE6" filter="url(#lift-south-island-takahe)"/>
+  <path d="M 226.8 151.6 C 260.2 149.5 275.7 174.4 276.6 206.5 C 323.6 213.1 374.6 244.2 387.3 297.5 C 392.3 340.3 353.0 383.3 288.3 384.4 C 220.8 387.6 175.6 354.7 178.0 296.3 C 178.6 258.2 192.1 232.8 192.5 207.6 C 195.0 175.7 197.9 148.7 225.5 150.5 Z" fill="#1C607A" filter="url(#drop-south-island-takahe)"/>
+  <g clip-path="url(#bodyclip-south-island-takahe)"><path d="M 171.1 132.0 L 300.2 130.6 L 291.5 244.2 C 252.6 261.7 209.1 259.3 175.8 240.9 Z" fill="#1C3B78" filter="url(#lift-south-island-takahe)"/></g>
+  <path d="M 265.0 222.4 C 317.3 219.1 375.6 253.8 382.3 306.7 C 385.3 335.8 363.6 351.3 329.7 350.6 C 279.2 354.0 244.5 320.6 240.1 276.6 C 241.3 244.2 248.8 224.1 263.7 225.2 Z" fill="#4C7D38" filter="url(#lift-south-island-takahe)"/>
+  <path d="M 263.3 237.2 C 295.8 225.3 334.9 237.5 353.7 261.6 C 325.4 272.4 285.5 274.0 258.5 257.2 Z" fill="#23808E" opacity="0.92"/>
+  <g filter="url(#lift-south-island-takahe)"><path d="M 222.1 155.7 C 205.1 156.9 191.3 174.3 187.7 189.8 L 132.3 208.8 L 194.9 226.2 L 202.9 200.1 C 217.5 188.4 233.4 170.2 222.7 154.7 Z" fill="#D63229"/><path d="M 188.0 189.5 L 131.3 211.6 L 182.6 212.4 Z" fill="#F29A86" opacity="0.55"/></g>
+  <circle cx="216" cy="188" r="7.5" fill="#141414"/><circle cx="213.5" cy="185.5" r="2.6" fill="#FAF7F0"/>
+</svg>

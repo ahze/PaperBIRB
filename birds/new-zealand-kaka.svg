@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-new-zealand-kaka" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-new-zealand-kaka" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-new-zealand-kaka">
+      <path d="M 244.7 137.8 C 286.4 134.2 312.7 167.5 321.3 206.2 C 350.0 244.1 362.7 300.9 342.7 352.1 C 329.8 387.8 281.0 401.8 241.8 387.5 C 197.9 377.7 184.5 333.9 192.4 279.1 C 196.8 240.2 195.2 198.0 205.2 168.2 C 215.7 144.5 224.2 135.9 244.0 137.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#5A5046" stroke-width="11" stroke-linecap="round"><line x1="246" y1="364" x2="240" y2="418"/><line x1="280" y1="364" x2="282" y2="418"/></g>
+  <path d="M 319.8 328.0 L 425.2 445.8 L 385.3 457.4 L 288.2 357.6 Z" fill="#4A3628" filter="url(#drop-new-zealand-kaka)"/>
+  <path d="M 244.7 137.8 C 286.4 134.2 312.7 167.5 321.3 206.2 C 350.0 244.1 362.7 300.9 342.7 352.1 C 329.8 387.8 281.0 401.8 241.8 387.5 C 197.9 377.7 184.5 333.9 192.4 279.1 C 196.8 240.2 195.2 198.0 205.2 168.2 C 215.7 144.5 224.2 135.9 244.0 137.0 Z" fill="#6E523C" filter="url(#drop-new-zealand-kaka)"/>
+  <g clip-path="url(#bodyclip-new-zealand-kaka)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#7D5C42" filter="url(#lift-new-zealand-kaka)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-kaka)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#9E3028" filter="url(#lift-new-zealand-kaka)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-kaka)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#B0362A" filter="url(#lift-new-zealand-kaka)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-kaka)"><ellipse cx="300" cy="212" rx="28" ry="20" fill="#9E3028" filter="url(#lift-new-zealand-kaka)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-kaka)"><path d="M 193.3 129.9 L 309.4 131.0 C 302.0 165.4 287.9 184.6 257.4 183.2 C 228.5 185.1 204.5 187.5 193.4 176.3 Z" fill="#CCC6B8" filter="url(#lift-new-zealand-kaka)"/><ellipse cx="250" cy="212" rx="20" ry="14" transform="rotate(-12 250 212)" fill="#C98938" opacity="0.92"/></g>
+  <path d="M 267.8 226.6 C 315.6 225.6 356.9 275.1 365.7 345.0 C 369.0 368.0 352.6 381.9 327.6 376.4 C 282.0 367.1 253.6 327.0 249.0 279.0 C 248.3 250.0 252.8 228.4 269.4 227.9 Z" fill="#523B2B" filter="url(#lift-new-zealand-kaka)"/>
+  <path d="M 277.1 296.0 Q 312.4 292.8 347.9 307.4" stroke="#B8382C" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-new-zealand-kaka)"><path d="M 199.7 210.9 C 184.5 213.5 179.0 222.0 183.7 226.7 C 192.0 231.5 200.6 224.7 205.7 220.4 Z" fill="#46423E"/><path d="M 203.9 189.7 C 166.5 183.1 140.7 207.8 136.4 248.7 C 154.8 225.0 172.0 213.3 205.7 213.4 Z" fill="#46423E"/><path d="M 202.3 188.9 C 172.9 186.9 149.4 202.4 142.7 234.2 C 158.5 213.4 176.8 203.2 202.5 201.3 Z" fill="#847C74" opacity="0.48"/></g>
+  <circle cx="228" cy="196" r="7.5" fill="#141414"/><circle cx="225.5" cy="193.5" r="2.6" fill="#FAF7F0"/>
+</svg>

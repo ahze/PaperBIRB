@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-australasian-swamphen" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-australasian-swamphen" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-australasian-swamphen">
+      <path d="M 242.0 169.7 C 274.7 169.7 298.9 192.6 305.6 224.4 C 342.8 242.0 373.7 272.8 367.7 311.9 C 356.7 348.2 304.5 360.2 250.5 355.3 C 199.2 347.7 180.7 315.2 188.8 272.5 C 196.9 234.9 204.8 169.0 239.7 168.4 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C94E3E" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 343.2 307.1 L 430.6 343.1 L 412.5 368.3 L 324.3 338.0 Z" fill="#1A222C" filter="url(#drop-australasian-swamphen)"/>
+  <path d="M 242.0 169.7 C 274.7 169.7 298.9 192.6 305.6 224.4 C 342.8 242.0 373.7 272.8 367.7 311.9 C 356.7 348.2 304.5 360.2 250.5 355.3 C 199.2 347.7 180.7 315.2 188.8 272.5 C 196.9 234.9 204.8 169.0 239.7 168.4 Z" fill="#284B8C" filter="url(#drop-australasian-swamphen)"/>
+  <g clip-path="url(#bodyclip-australasian-swamphen)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F4EFE6" filter="url(#lift-australasian-swamphen)"/></g>
+  <path d="M 273.1 241.8 C 323.4 238.9 374.1 260.0 393.4 305.7 C 398.7 320.1 384.4 332.7 357.7 338.4 C 309.7 344.0 262.5 322.7 252.5 293.4 C 248.6 269.6 256.0 244.9 271.6 241.4 Z" fill="#1C2430" filter="url(#lift-australasian-swamphen)"/>
+  <g filter="url(#lift-australasian-swamphen)"><path d="M 221.8 184.7 C 209.0 186.0 201.9 197.7 200.3 212.5 L 152.7 222.4 L 201.3 235.1 L 210.5 218.8 C 219.6 208.8 229.2 197.9 222.5 184.4 Z" fill="#D9382E"/><path d="M 221.5 185.6 C 210.7 185.2 203.4 199.5 200.8 210.4 L 153.2 223.9 L 200.5 223.9 C 212.7 209.9 224.1 197.5 220.6 184.0 Z" fill="#F07060" opacity="0.50"/></g>
+  <circle cx="226" cy="214" r="11" fill="#D9382E"/>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

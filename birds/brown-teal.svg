@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-brown-teal" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-brown-teal" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-brown-teal">
+      <path d="M 227.6 148.0 C 261.1 149.4 274.2 178.5 264.6 219.2 C 263.0 240.7 286.4 256.2 333.3 268.9 C 380.5 281.3 396.0 318.1 377.9 350.9 C 354.7 385.0 290.0 390.4 236.3 382.1 C 184.7 375.7 166.1 337.8 184.8 291.0 C 197.9 261.1 207.4 242.9 197.3 212.6 C 186.9 185.1 194.2 149.2 224.7 148.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#5A524C" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 358.9 308.3 L 434.5 292.8 L 424.0 333.2 L 347.2 354.0 Z" fill="#482A1C" filter="url(#drop-brown-teal)"/>
+  <path d="M 227.6 148.0 C 261.1 149.4 274.2 178.5 264.6 219.2 C 263.0 240.7 286.4 256.2 333.3 268.9 C 380.5 281.3 396.0 318.1 377.9 350.9 C 354.7 385.0 290.0 390.4 236.3 382.1 C 184.7 375.7 166.1 337.8 184.8 291.0 C 197.9 261.1 207.4 242.9 197.3 212.6 C 186.9 185.1 194.2 149.2 224.7 148.0 Z" fill="#7C4830" filter="url(#drop-brown-teal)"/>
+  <g clip-path="url(#bodyclip-brown-teal)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#945B3E" filter="url(#lift-brown-teal)"/></g>
+  <g clip-path="url(#bodyclip-brown-teal)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F2EDE2" filter="url(#lift-brown-teal)"/></g>
+  <g clip-path="url(#bodyclip-brown-teal)"><path d="M 162.5 128.6 L 297.8 129.6 L 287.7 242.1 C 247.8 254.5 206.8 256.2 174.1 241.8 Z" fill="#2E4C3E" filter="url(#lift-brown-teal)"/></g>
+  <path d="M 264.9 277.8 C 316.5 265.7 373.4 283.8 394.6 321.0 C 402.9 334.4 389.9 350.7 359.4 359.8 C 312.3 368.7 261.6 355.7 246.5 323.1 C 236.4 303.3 246.3 281.0 264.2 275.5 Z" fill="#5C3624" filter="url(#lift-brown-teal)"/>
+  <g filter="url(#lift-brown-teal)"><path d="M 194.4 195.0 L 137.4 203.3 C 126.4 205.5 127.5 218.4 138.1 222.3 L 196.1 219.1 Z" fill="#4E5864"/><path d="M 194.8 195.8 L 138.8 200.8 C 131.5 204.9 131.1 209.3 142.6 209.8 L 195.1 209.8 Z" fill="#84909C" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="11" fill="#F4EFE6"/>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

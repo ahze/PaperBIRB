@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-silver-gull" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-silver-gull" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-silver-gull">
+      <path d="M 232.5 158.4 C 268.9 160.0 286.5 186.4 291.0 222.2 C 334.9 243.5 380.4 276.9 377.1 316.1 C 369.5 356.7 306.3 373.1 247.9 362.9 C 193.3 354.0 173.4 316.8 186.6 271.3 C 197.9 237.9 196.6 161.7 231.8 160.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D44238" stroke-width="9" stroke-linecap="round"><line x1="250" y1="354" x2="244" y2="418"/><line x1="284" y1="354" x2="286" y2="418"/><line x1="232" y1="418" x2="254" y2="418"/><line x1="274" y1="418" x2="296" y2="418"/></g>
+  <path d="M 351.4 314.4 L 457.0 346.3 L 440.5 374.5 L 337.8 344.6 Z" fill="#EAE6DC" filter="url(#drop-silver-gull)"/>
+  <path d="M 232.5 158.4 C 268.9 160.0 286.5 186.4 291.0 222.2 C 334.9 243.5 380.4 276.9 377.1 316.1 C 369.5 356.7 306.3 373.1 247.9 362.9 C 193.3 354.0 173.4 316.8 186.6 271.3 C 197.9 237.9 196.6 161.7 231.8 160.2 Z" fill="#F2EFE6" filter="url(#drop-silver-gull)"/>
+  <path d="M 264.9 245.1 C 323.2 239.3 389.3 265.0 423.3 323.2 C 431.8 337.6 411.2 351.2 377.9 348.3 C 319.7 351.8 262.1 325.7 249.9 290.2 C 242.3 268.8 248.5 246.9 267.6 243.2 Z" fill="#BAC4CC" filter="url(#lift-silver-gull)"/>
+  <path d="M 376.7 288.1 C 401.7 301.7 419.5 313.0 424.8 325.9 C 428.0 337.4 413.8 350.5 380.5 349.8 C 379.2 328.0 375.1 308.9 378.9 290.8 Z" fill="#24282E" opacity="0.95"/>
+  <g filter="url(#lift-silver-gull)"><polygon points="198.5,197.4 138.2,211.0 198.8,218.1" fill="#D93B32"/><polygon points="197.3,197.0 137.8,210.5 198.5,207.5" fill="#F07468" opacity="0.55"/></g>
+  <circle cx="218" cy="200" r="11" fill="#D93B32"/>
+  <circle cx="218" cy="200" r="7.5" fill="#141414"/><circle cx="215.5" cy="197.5" r="2.6" fill="#FAF7F0"/>
+</svg>

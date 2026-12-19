@@ -142,6 +142,65 @@
     ]
   },
   {
+    "slug": "branch-kowhai",
+    "name": "Kōwhai Blossom Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": [
+      "natural",
+      "spring"
+    ],
+    "contexts": [
+      "portrait"
+    ]
+  },
+  {
+    "slug": "branch-pohutukawa",
+    "name": "Pōhutukawa Blossom Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": [
+      "natural",
+      "summer",
+      "december"
+    ],
+    "contexts": [
+      "portrait"
+    ]
+  },
+  {
+    "slug": "branch-flax",
+    "name": "Harakeke (NZ Flax) Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": [
+      "natural",
+      "spring",
+      "summer"
+    ],
+    "contexts": [
+      "portrait"
+    ]
+  },
+  {
+    "slug": "branch-miro",
+    "name": "Miro Native Berry Branch",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "triggers": [
+      "natural",
+      "autumn",
+      "winter"
+    ],
+    "contexts": [
+      "portrait"
+    ]
+  },
+  {
     "slug": "water-ripples",
     "name": "Pond Water Ripples",
     "layer": "back",
@@ -153,7 +212,8 @@
       "shorebird",
       "gull",
       "alcid",
-      "pelican"
+      "pelican",
+      "penguin"
     ],
     "triggers": [
       "natural",
@@ -368,7 +428,8 @@
       "shorebird",
       "gull",
       "alcid",
-      "pelican"
+      "pelican",
+      "penguin"
     ],
     "triggers": [
       "natural",
@@ -388,6 +449,34 @@
       "natural",
       "night",
       "evening"
+    ],
+    "contexts": [
+      "portrait"
+    ]
+  },
+  {
+    "slug": "bg-silver-fern",
+    "name": "Silver Fern (Ponga) Backdrop",
+    "layer": "back",
+    "category": "backdrop",
+    "anchor": "feet",
+    "triggers": [
+      "natural",
+      "forest"
+    ],
+    "contexts": [
+      "portrait"
+    ]
+  },
+  {
+    "slug": "bg-nikau-palm",
+    "name": "Nīkau Palm Fronds Backdrop",
+    "layer": "back",
+    "category": "backdrop",
+    "anchor": "feet",
+    "triggers": [
+      "natural",
+      "forest"
     ],
     "contexts": [
       "portrait"
@@ -1048,6 +1137,36 @@
       "sky",
       "natural",
       "day"
+    ]
+  },
+  {
+    "slug": "scene-silver-fern",
+    "name": "Cut-Paper Silver Fern (Ponga)",
+    "layer": "back",
+    "category": "scenery",
+    "anchor": "none",
+    "contexts": [
+      "shadowbox"
+    ],
+    "triggers": [
+      "scenery",
+      "ground",
+      "natural"
+    ]
+  },
+  {
+    "slug": "scene-cabbage-tree",
+    "name": "Tī Kōuka (NZ Cabbage Tree)",
+    "layer": "back",
+    "category": "scenery",
+    "anchor": "none",
+    "contexts": [
+      "shadowbox"
+    ],
+    "triggers": [
+      "scenery",
+      "ground",
+      "natural"
     ]
   }
 ]

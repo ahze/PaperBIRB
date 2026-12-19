@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-pied-stilt" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-pied-stilt" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-pied-stilt">
+      <path d="M 239.3 166.7 C 274.4 167.7 297.8 193.4 305.5 224.1 C 343.4 243.0 375.2 273.4 365.5 312.9 C 357.1 348.9 304.6 359.1 250.7 355.3 C 198.5 347.9 178.8 313.2 191.0 273.4 C 199.1 232.1 202.5 166.1 239.9 168.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D96C78" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 343.4 308.6 L 433.9 342.7 L 412.9 366.2 L 322.6 334.2 Z" fill="#D8D4CA" filter="url(#drop-pied-stilt)"/>
+  <path d="M 239.3 166.7 C 274.4 167.7 297.8 193.4 305.5 224.1 C 343.4 243.0 375.2 273.4 365.5 312.9 C 357.1 348.9 304.6 359.1 250.7 355.3 C 198.5 347.9 178.8 313.2 191.0 273.4 C 199.1 232.1 202.5 166.1 239.9 168.2 Z" fill="#F2EFE6" filter="url(#drop-pied-stilt)"/>
+  <g clip-path="url(#bodyclip-pied-stilt)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#24282E" filter="url(#lift-pied-stilt)"/></g>
+  <path d="M 273.0 242.1 C 320.9 236.4 375.9 258.2 392.7 302.2 C 399.9 320.5 385.1 334.4 358.1 339.7 C 309.5 344.0 264.8 322.4 255.3 291.2 C 247.3 269.7 254.5 243.4 272.2 240.1 Z" fill="#22262C" filter="url(#lift-pied-stilt)"/>
+  <g filter="url(#lift-pied-stilt)"><polygon points="199.8,230.6 157.9,238.3 200.8,247.0" fill="#24282E"/><polygon points="199.7,230.9 158.1,238.4 200.6,238.1" fill="#5C646E" opacity="0.55"/></g>
+  <circle cx="226" cy="214" r="11" fill="#C43832"/>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

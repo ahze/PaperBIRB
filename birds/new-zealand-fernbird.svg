@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-new-zealand-fernbird" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-new-zealand-fernbird" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-new-zealand-fernbird">
+      <path d="M 247.6 168.6 C 288.8 167.0 315.4 190.7 323.8 226.5 C 359.0 248.2 374.6 292.3 362.0 334.9 C 355.5 377.5 307.8 395.3 259.4 388.8 C 208.1 387.7 191.6 347.2 194.3 294.2 C 197.3 249.5 209.4 168.6 249.2 169.4 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 331.9 329.2 L 426.0 402.9 L 405.0 426.8 L 308.3 356.8 Z" fill="#6C4226" filter="url(#drop-new-zealand-fernbird)"/>
+  <path d="M 247.6 168.6 C 288.8 167.0 315.4 190.7 323.8 226.5 C 359.0 248.2 374.6 292.3 362.0 334.9 C 355.5 377.5 307.8 395.3 259.4 388.8 C 208.1 387.7 191.6 347.2 194.3 294.2 C 197.3 249.5 209.4 168.6 249.2 169.4 Z" fill="#9A633C" filter="url(#drop-new-zealand-fernbird)"/>
+  <g clip-path="url(#bodyclip-new-zealand-fernbird)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8DEC8" filter="url(#lift-new-zealand-fernbird)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-fernbird)"><path d="M 208.0 290.1 L 201.2 342.7 M 223.9 292.2 L 219.8 357.2 M 243.1 296.1 L 243.5 359.3 M 263.6 305.4 L 260.2 352.1" stroke="#4A3628" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4A3628" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-fernbird)"><path d="M 175.3 117.6 L 328.3 115.3 L 318.2 224.8 C 279.8 240.7 222.8 238.2 175.1 226.3 Z" fill="#A8522E" filter="url(#lift-new-zealand-fernbird)"/></g>
+  <path d="M 217.7 224.6 Q 253.9 207.6 293.9 223.8" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-new-zealand-fernbird)"/>
+  <g clip-path="url(#bodyclip-new-zealand-fernbird)" fill="#3E2C20" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 276.4 240.0 C 324.9 236.3 376.9 272.4 393.4 331.4 C 399.2 355.7 388.0 364.4 367.9 369.8 C 315.7 372.7 266.0 344.1 253.1 302.0 C 246.1 273.8 253.3 246.3 277.2 243.3 Z" fill="#784A2C" filter="url(#lift-new-zealand-fernbird)"/>
+  <g fill="#3E2C20" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-new-zealand-fernbird)"><polygon points="200.8,229.8 157.3,238.1 200.1,246.5" fill="#4E443C"/><polygon points="200.9,230.0 158.7,239.1 200.1,237.7" fill="#8C7E72" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

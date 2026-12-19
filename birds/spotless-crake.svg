@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-spotless-crake" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-spotless-crake" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-spotless-crake">
+      <path d="M 241.3 166.3 C 274.3 168.2 300.0 192.6 306.0 225.3 C 342.0 246.0 373.2 273.8 366.4 312.8 C 355.4 347.9 305.8 361.5 248.9 353.1 C 198.0 348.8 181.4 315.3 190.2 272.8 C 199.1 234.7 205.0 169.6 239.5 166.6 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C95A52" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 343.5 309.7 L 430.5 345.5 L 413.7 367.3 L 322.3 337.7 Z" fill="#3A3230" filter="url(#drop-spotless-crake)"/>
+  <path d="M 241.3 166.3 C 274.3 168.2 300.0 192.6 306.0 225.3 C 342.0 246.0 373.2 273.8 366.4 312.8 C 355.4 347.9 305.8 361.5 248.9 353.1 C 198.0 348.8 181.4 315.3 190.2 272.8 C 199.1 234.7 205.0 169.6 239.5 166.6 Z" fill="#445262" filter="url(#drop-spotless-crake)"/>
+  <path d="M 273.4 243.1 C 323.1 236.9 375.8 260.7 392.6 305.6 C 399.3 319.8 384.1 334.1 357.0 336.9 C 311.1 344.1 262.3 325.2 254.2 293.2 C 248.4 269.2 255.5 245.8 270.9 242.0 Z" fill="#5E3B2C" filter="url(#lift-spotless-crake)"/>
+  <g filter="url(#lift-spotless-crake)"><polygon points="201.4,211.5 156.3,222.9 202.1,229.8" fill="#2C3036"/><polygon points="201.2,211.2 155.5,221.1 202.3,221.8" fill="#646C76" opacity="0.55"/></g>
+  <circle cx="226" cy="214" r="11" fill="#D9382E"/>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

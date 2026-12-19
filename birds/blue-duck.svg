@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-blue-duck" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-blue-duck" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-blue-duck">
+      <path d="M 226.0 149.1 C 259.4 150.3 273.4 178.1 267.9 218.0 C 263.3 240.3 286.3 256.7 331.5 266.2 C 378.7 280.6 394.8 318.0 377.9 350.4 C 356.2 382.4 293.5 391.5 236.8 383.5 C 185.9 376.4 167.0 337.0 183.9 293.9 C 194.1 261.9 206.5 242.0 198.2 213.5 C 186.4 182.2 193.6 148.3 225.3 151.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#4C565E" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 359.4 310.7 L 434.8 292.2 L 422.5 333.5 L 349.1 351.0 Z" fill="#364B5A" filter="url(#drop-blue-duck)"/>
+  <path d="M 226.0 149.1 C 259.4 150.3 273.4 178.1 267.9 218.0 C 263.3 240.3 286.3 256.7 331.5 266.2 C 378.7 280.6 394.8 318.0 377.9 350.4 C 356.2 382.4 293.5 391.5 236.8 383.5 C 185.9 376.4 167.0 337.0 183.9 293.9 C 194.1 261.9 206.5 242.0 198.2 213.5 C 186.4 182.2 193.6 148.3 225.3 151.0 Z" fill="#567286" filter="url(#drop-blue-duck)"/>
+  <g clip-path="url(#bodyclip-blue-duck)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#748C9C" filter="url(#lift-blue-duck)"/></g>
+  <g clip-path="url(#bodyclip-blue-duck)" fill="#9C4A32" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 262.3 275.8 C 316.9 264.9 374.4 281.4 397.4 323.6 C 404.0 336.5 386.8 350.2 361.0 356.4 C 312.5 367.7 258.3 354.4 247.1 323.2 C 238.3 300.6 246.5 281.8 265.5 274.1 Z" fill="#3D5566" filter="url(#lift-blue-duck)"/>
+  <g fill="#9C4A32" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-blue-duck)"><path d="M 197.8 194.3 L 139.1 200.7 C 127.5 206.3 125.6 218.1 138.4 221.2 L 197.7 218.2 Z" fill="#DFC2BC"/><path d="M 194.0 196.5 L 140.0 203.3 C 130.2 204.5 131.7 211.9 141.8 211.6 L 195.4 208.3 Z" fill="#F2E0DC" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="11" fill="#EAB308"/>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

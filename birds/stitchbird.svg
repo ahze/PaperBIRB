@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-stitchbird" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-stitchbird" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-stitchbird">
+      <path d="M 249.5 167.6 C 287.1 164.6 312.2 193.1 325.7 226.9 C 358.0 250.6 374.5 291.1 364.1 336.2 C 353.3 377.1 309.6 392.7 259.9 390.2 C 210.8 386.1 189.7 349.9 194.2 295.5 C 197.3 248.4 211.1 170.9 246.1 167.8 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 329.2 329.8 L 428.3 401.8 L 402.1 424.1 L 309.7 356.9 Z" fill="#34302A" filter="url(#drop-stitchbird)"/>
+  <path d="M 249.5 167.6 C 287.1 164.6 312.2 193.1 325.7 226.9 C 358.0 250.6 374.5 291.1 364.1 336.2 C 353.3 377.1 309.6 392.7 259.9 390.2 C 210.8 386.1 189.7 349.9 194.2 295.5 C 197.3 248.4 211.1 170.9 246.1 167.8 Z" fill="#7C6C54" filter="url(#drop-stitchbird)"/>
+  <g clip-path="url(#bodyclip-stitchbird)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D8D0BE" filter="url(#lift-stitchbird)"/></g>
+  <g clip-path="url(#bodyclip-stitchbird)"><path d="M 172.6 114.6 L 335.4 116.7 L 326.2 255.7 C 281.5 288.6 225.0 290.4 174.6 267.5 Z" fill="#24282E" filter="url(#lift-stitchbird)"/></g>
+  <g clip-path="url(#bodyclip-stitchbird)"><path d="M 182.1 296.5 Q 243.0 316.6 307.1 296.8" stroke="#EAB308" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-stitchbird)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-stitchbird)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
+  <path d="M 279.3 241.1 C 323.7 237.8 374.2 271.2 390.6 333.0 C 398.5 354.5 388.5 366.9 368.0 368.6 C 317.2 371.2 267.1 346.5 254.6 302.8 C 245.9 273.7 255.6 245.7 278.2 241.8 Z" fill="#4A4236" filter="url(#lift-stitchbird)"/>
+  <g filter="url(#lift-stitchbird)"><path d="M 271.8 250.7 C 296.0 244.5 325.5 256.0 336.1 277.6 C 311.9 287.4 284.3 284.1 266.8 270.6 Z" fill="#EAB308"/><path d="M 275.2 275.6 Q 307.2 285.1 337.3 277.1" stroke="#F4EFE6" stroke-width="8" stroke-linecap="round" fill="none"/></g>
+  <path d="M 283.6 294.8 Q 327.7 285.0 362.5 305.7" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-stitchbird)"><polygon points="199.3,230.2 158.0,239.6 200.0,247.2" fill="#262A30"/><polygon points="200.2,229.2 157.5,238.6 200.8,238.5" fill="#5E6670" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

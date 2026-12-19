@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-new-zealand-pipit" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-new-zealand-pipit" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-new-zealand-pipit">
+      <path d="M 246.8 167.6 C 286.5 167.9 313.2 190.5 325.4 224.5 C 358.0 252.0 374.9 292.9 363.4 337.7 C 352.8 379.5 307.7 395.6 261.1 390.7 C 208.2 385.2 188.3 347.1 195.1 295.5 C 197.9 248.8 210.0 170.6 248.8 168.7 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C49A78" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 331.6 330.9 L 426.0 403.5 L 404.5 427.7 L 308.5 357.3 Z" fill="#644E3A" filter="url(#drop-new-zealand-pipit)"/>
+  <path d="M 405.2 384.9 L 428.5 403.0 L 404.4 424.9 L 382.1 409.8 Z" fill="#F4EFE6"/>
+  <path d="M 246.8 167.6 C 286.5 167.9 313.2 190.5 325.4 224.5 C 358.0 252.0 374.9 292.9 363.4 337.7 C 352.8 379.5 307.7 395.6 261.1 390.7 C 208.2 385.2 188.3 347.1 195.1 295.5 C 197.9 248.8 210.0 170.6 248.8 168.7 Z" fill="#967C5E" filter="url(#drop-new-zealand-pipit)"/>
+  <g clip-path="url(#bodyclip-new-zealand-pipit)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFE6D4" filter="url(#lift-new-zealand-pipit)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-pipit)"><path d="M 204.2 289.0 L 200.9 345.8 M 225.9 293.8 L 218.4 356.9 M 245.2 297.4 L 241.5 359.6 M 261.7 304.1 L 260.5 351.7" stroke="#5A4634" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#5A4634" opacity="0.88"/></g>
+  <path d="M 219.0 225.7 Q 253.4 208.0 290.1 220.9" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-new-zealand-pipit)"/>
+  <path d="M 276.8 243.0 C 322.5 237.6 377.6 273.7 392.8 333.0 C 398.1 354.7 386.8 365.5 364.7 368.1 C 314.4 371.3 265.8 347.6 252.4 302.4 C 244.4 274.9 255.8 245.6 279.8 240.9 Z" fill="#765E46" filter="url(#lift-new-zealand-pipit)"/>
+  <g filter="url(#lift-new-zealand-pipit)"><polygon points="199.9,230.6 157.1,238.8 199.9,246.3" fill="#544A42"/><polygon points="199.8,230.2 157.6,238.5 199.0,238.8" fill="#94867A" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-north-island-kokako" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-north-island-kokako" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-north-island-kokako">
+      <path d="M 237.3 163.8 C 273.7 157.2 305.2 180.8 322.0 216.8 C 355.8 247.9 379.4 295.7 369.0 336.6 C 362.6 378.4 316.0 393.6 265.9 386.9 C 219.8 378.5 193.6 341.6 196.6 292.6 C 199.5 247.6 206.7 167.0 237.2 160.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336.0 319.6 L 437.5 391.8 L 414.0 419.2 L 314.9 350.3 Z" fill="#3A4652" filter="url(#drop-north-island-kokako)"/>
+  <path d="M 237.3 163.8 C 273.7 157.2 305.2 180.8 322.0 216.8 C 355.8 247.9 379.4 295.7 369.0 336.6 C 362.6 378.4 316.0 393.6 265.9 386.9 C 219.8 378.5 193.6 341.6 196.6 292.6 C 199.5 247.6 206.7 167.0 237.2 160.2 Z" fill="#5E6E7C" filter="url(#drop-north-island-kokako)"/>
+  <g clip-path="url(#bodyclip-north-island-kokako)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#728290" filter="url(#lift-north-island-kokako)"/></g>
+  <g clip-path="url(#bodyclip-north-island-kokako)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#1C2024" filter="url(#lift-north-island-kokako)"/></g>
+  <path d="M 278.9 242.1 C 322.9 236.5 377.9 271.5 393.1 333.3 C 396.5 354.9 389.0 364.4 368.0 367.8 C 317.7 371.1 267.2 347.3 256.0 303.6 C 247.4 274.3 252.3 246.1 278.9 243.1 Z" fill="#465460" filter="url(#lift-north-island-kokako)"/>
+  <g filter="url(#lift-north-island-kokako)"><polygon points="198.0,223.8 144.0,238.6 198.6,251.3" fill="#22262B"/><polygon points="198.8,223.9 143.9,237.4 198.1,237.4" fill="#5A626C" opacity="0.55"/></g>
+  <path d="M 199.7 240.4 C 193.9 252.4 195.0 267.2 206.0 268.9 C 214.5 270.4 214.4 254.5 206.3 242.0 Z" fill="#2563EB" filter="url(#lift-north-island-kokako)"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

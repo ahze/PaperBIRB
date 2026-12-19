@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-australasian-gannet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-australasian-gannet" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-australasian-gannet">
+      <path d="M 228.6 135.2 C 264.7 133.3 275.4 161.7 270.9 190.3 C 267.3 219.5 293.7 239.7 337.2 255.3 C 385.4 270.1 403.1 314.9 384.9 351.5 C 362.6 387.8 295.4 394.8 242.0 387.5 C 185.0 375.2 175.5 332.7 196.4 286.0 C 212.7 248.7 226.9 220.5 209.2 195.9 C 191.6 178.4 197.1 134.4 228.5 136.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#3A4046" stroke-width="11" stroke-linecap="round"><line x1="254" y1="368" x2="248" y2="420"/><line x1="288" y1="368" x2="290" y2="420"/><line x1="234" y1="420" x2="262" y2="420"/><line x1="276" y1="420" x2="304" y2="420"/></g>
+  <path d="M 365.5 317.8 L 445.7 334.0 L 430.9 363.5 L 351.9 349.7 Z" fill="#24282E" filter="url(#drop-australasian-gannet)"/>
+  <path d="M 228.6 135.2 C 264.7 133.3 275.4 161.7 270.9 190.3 C 267.3 219.5 293.7 239.7 337.2 255.3 C 385.4 270.1 403.1 314.9 384.9 351.5 C 362.6 387.8 295.4 394.8 242.0 387.5 C 185.0 375.2 175.5 332.7 196.4 286.0 C 212.7 248.7 226.9 220.5 209.2 195.9 C 191.6 178.4 197.1 134.4 228.5 136.0 Z" fill="#F2EFE6" filter="url(#drop-australasian-gannet)"/>
+  <g clip-path="url(#bodyclip-australasian-gannet)"><path d="M 176.8 114.7 L 304.3 117.3 L 293.9 219.0 C 254.1 232.6 211.4 231.5 176.7 216.1 Z" fill="#E2B454" filter="url(#lift-australasian-gannet)"/></g>
+  <path d="M 267.1 254.4 C 322.4 248.6 383.8 273.7 406.3 320.0 C 414.5 337.9 395.6 350.9 366.6 355.5 C 314.8 364.2 259.3 344.2 249.0 310.7 C 243.7 284.0 248.1 256.0 269.2 255.2 Z" fill="#E2DED2" filter="url(#lift-australasian-gannet)"/>
+  <path d="M 285.7 292.7 Q 329.0 284.3 365.7 302.5" stroke="#24282E" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-australasian-gannet)"><path d="M 200.5 164.3 L 113.0 175.4 C 106.8 179.9 107.7 192.1 117.3 189.6 L 200.7 187.1 Z" fill="#98A6B2"/><path d="M 200.7 166.0 L 115.9 174.8 C 111.6 178.6 110.1 184.1 121.0 182.1 L 200.6 177.9 Z" fill="#CCD6DE" opacity="0.55"/></g>
+  <circle cx="216" cy="174" r="11" fill="#3B78B8"/>
+  <circle cx="216" cy="174" r="7.5" fill="#141414"/><circle cx="213.5" cy="171.5" r="2.6" fill="#FAF7F0"/>
+</svg>

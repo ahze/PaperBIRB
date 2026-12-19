@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-masked-lapwing" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-masked-lapwing" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-masked-lapwing">
+      <path d="M 238.4 167.8 C 275.7 166.2 299.2 193.2 302.0 227.9 C 342.0 243.9 375.7 272.7 364.4 313.1 C 357.9 348.3 305.8 361.4 248.9 352.7 C 196.5 348.5 178.7 312.8 188.6 270.3 C 200.0 236.0 206.0 169.4 241.9 168.8 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#A85258" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 341.8 307.1 L 430.7 343.9 L 412.1 366.4 L 322.1 336.6 Z" fill="#22262C" filter="url(#drop-masked-lapwing)"/>
+  <path d="M 238.4 167.8 C 275.7 166.2 299.2 193.2 302.0 227.9 C 342.0 243.9 375.7 272.7 364.4 313.1 C 357.9 348.3 305.8 361.4 248.9 352.7 C 196.5 348.5 178.7 312.8 188.6 270.3 C 200.0 236.0 206.0 169.4 241.9 168.8 Z" fill="#8A7E64" filter="url(#drop-masked-lapwing)"/>
+  <g clip-path="url(#bodyclip-masked-lapwing)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-masked-lapwing)"/></g>
+  <g clip-path="url(#bodyclip-masked-lapwing)"><path d="M 177.7 114.7 L 329.5 114.1 L 321.0 224.7 C 278.9 242.8 224.5 238.9 175.4 225.6 Z" fill="#22262C" filter="url(#lift-masked-lapwing)"/></g>
+  <g clip-path="url(#bodyclip-masked-lapwing)"><ellipse cx="210" cy="228" rx="34" ry="34" fill="#EAB308" filter="url(#lift-masked-lapwing)"/></g>
+  <path d="M 273.1 240.4 C 320.7 237.8 375.9 261.7 395.4 306.0 C 399.8 319.7 386.9 333.7 359.6 339.8 C 308.8 343.5 265.3 325.9 255.4 293.6 C 247.0 267.3 254.5 243.5 270.4 242.2 Z" fill="#6E644E" filter="url(#lift-masked-lapwing)"/>
+  <g filter="url(#lift-masked-lapwing)"><polygon points="202.6,212.9 155.4,221.2 201.8,230.5" fill="#EAB308"/><polygon points="202.0,211.5 155.1,221.6 201.8,221.1" fill="#FDE047" opacity="0.55"/></g>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>
