@@ -2588,250 +2588,580 @@ def render_bird_svg(sp: dict[str, Any]) -> str:
     return apply_handcut(svg, sid, 2.8, is_bird=True)
 
 
+NZ_VISITOR_SLUGS = {
+    "masked-lapwing",
+    "song-thrush",
+    "australian-magpie",
+    "common-myna",
+    "eastern-rosella",
+    "common-chaffinch",
+    "european-greenfinch",
+    "yellowhammer",
+    "spotted-dove",
+    "welcome-swallow",
+}
+
+RAPTOR_ARCHS = {"owl", "hawk", "falcon"}
+WATER_ARCHS = {"duck", "heron", "shorebird", "gull", "pelican", "alcid", "penguin"}
+SONGBIRD_ARCHS = {"songbird", "crested", "wren", "honeyeater"}
+
+
+def _is_nz_species(sp: dict[str, Any]) -> bool:
+    return bool(sp.get("maori_name")) or sp["slug"] in NZ_VISITOR_SLUGS or sp["archetype"] in {
+        "kiwi",
+        "kakapo",
+        "takahe",
+        "weka",
+    }
+
+
+def _species_group(sp: dict[str, Any]) -> str:
+    arch = sp["archetype"]
+    if arch in RAPTOR_ARCHS:
+        return "raptors"
+    if arch in WATER_ARCHS:
+        return "water"
+    if arch in SONGBIRD_ARCHS:
+        return "songbirds"
+    return "woodland"
+
+
+def _build_shadowbox_svg(
+    scene_id: str,
+    title: str,
+    subtitle: str,
+    by_slug: dict[str, dict[str, Any]],
+    prop_svgs: dict[str, str],
+    placements: list[tuple[str, int, int, float, bool]],
+    scenery_items: list[tuple[str, int, int, float]],
+    branches_svg: str,
+) -> str:
+    placed = []
+    defs_extra = []
+    scenery_layers = []
+    for idx, (pslug, sx, sy, ssc) in enumerate(scenery_items):
+        raw = prop_svgs.get(pslug, "")
+        if not raw:
+            continue
+        ns_svg = raw.replace(f"prop-{pslug}", f"sb-{scene_id}-{idx}-{pslug}")
+        inner_start = ns_svg.find(">") + 1
+        inner_end = ns_svg.rfind("</svg>")
+        if inner_start > 0 and inner_end > inner_start:
+            scenery_layers.append(
+                f'<g transform="translate({sx}, {sy}) scale({ssc})">{ns_svg[inner_start:inner_end]}</g>'
+            )
+
+    for slug, x, y, sc, flip in placements:
+        sp = by_slug[slug]
+        sid = f"c-{scene_id}-{slug}"
+        inner, bpath = _bird_layers(sp, sid)
+        defs_extra.append(
+            f'<filter id="drop-{sid}" x="-15%" y="-15%" width="135%" height="135%">'
+            f'<feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter>'
+            f'<filter id="lift-{sid}" x="-15%" y="-15%" width="135%" height="135%">'
+            f'<feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter>'
+            f'<clipPath id="bodyclip-{sid}"><path d="{bpath}"/></clipPath>'
+        )
+        tf = f"translate({x + int(512 * sc)}, {y}) scale({-sc}, {sc})" if flip else f"translate({x}, {y}) scale({sc})"
+        placed.append(f'<g class="sb-bird" data-name="{sp["common_name"]}" transform="{tf}">{inner}</g>')
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" id="svg-{scene_id}">
+  <defs>
+    <filter id="bg-grain-{scene_id}" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
+    </filter>
+    <filter id="branch-drop-{scene_id}" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.32"/>
+    </filter>
+    {''.join(defs_extra)}
+  </defs>
+  <rect class="sb-bg" width="1280" height="800" fill="#18201d"/>
+  <rect class="sb-grain" width="1280" height="800" fill="#18201d" filter="url(#bg-grain-{scene_id})" opacity="0.34"/>
+  {''.join(scenery_layers)}
+  {branches_svg}
+  {''.join(placed)}
+  <text class="sb-title" x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="25" font-weight="700">{title}</text>
+  <text class="sb-sub" x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="17">{subtitle}</text>
+</svg>"""
+
+
 def _build_html_pages(
     catalog: list[dict[str, Any]],
     props_catalog: list[dict[str, Any]],
     cards: list[str],
-    prop_svgs: dict[str, str],
     arch_options: str,
-    collage_svg: str,
+    group_counts: dict[str, int],
+    shadowbox_scenes: dict[str, str],
     asset_prefix: str,
 ) -> tuple[str, str]:
-    default_sp = next((s for s in catalog if s["slug"] == "dark-eyed-junco"), catalog[0])
+    default_sp = next((s for s in catalog if s["slug"] == "northern-cardinal"), catalog[0])
     default_slug = default_sp["slug"]
+    water_demo_sp = next((s for s in catalog if s["slug"] == "mallard"), default_sp)
+    water_demo_slug = water_demo_sp["slug"]
     sorted_species = sorted(catalog, key=lambda s: s["common_name"])
+
     prop_bird_menu = "".join(
         f'<button type="button" class="bird-opt{" active" if s["slug"] == default_slug else ""}" '
-        f'data-slug="{s["slug"]}" data-label="{s["common_name"]} ({s["archetype"]})" '
+        f'data-slug="{s["slug"]}" data-arch="{s["archetype"]}" '
+        f'data-search="{s["common_name"].lower()} {s.get("maori_name", "").lower()} {s["ebird_code"]} {s["archetype"]}" '
+        f'data-label="{s["common_name"]} ({s["archetype"]})" '
         f'onclick="selectPropBird(\'{s["slug"]}\')">'
-        f'<img src="{asset_prefix}birds/{s["slug"]}.svg" alt="" loading="lazy">'
+        f'<img src="{asset_prefix}birds/{s["slug"]}.svg" alt="" loading="lazy" decoding="async">'
         f'<span><strong>{s["common_name"]}</strong> <em>({s["archetype"]})</em></span>'
         f"</button>"
         for s in sorted_species
     )
-    species_anchors_json = json.dumps({s["slug"]: s["anchors"] for s in catalog}, separators=(",", ":"))
+
+    studio_bird_opts = "".join(
+        f'<option value="{s["slug"]}"{" selected" if s["slug"] == default_slug else ""}>'
+        f'{s["common_name"]}{" · " + s["maori_name"] if s.get("maori_name") else ""} ({s["ebird_code"]})'
+        f"</option>"
+        for s in sorted_species
+    )
+    perch_props = [
+        p for p in props_catalog
+        if p["layer"] == "back" and p["category"] != "backdrop" and "portrait" in p.get("contexts", ["portrait"])
+    ]
+    backdrop_props = [p for p in props_catalog if p["category"] == "backdrop"]
+    front_props = [p for p in props_catalog if p["layer"] == "front"]
+
+    studio_back_opts = (
+        '<option value="">Pure Cutout (No Perch / Backdrop)</option>'
+        '<optgroup label="Portrait Backdrops">'
+        + "".join(f'<option value="{p["slug"]}">{p["name"]}</option>' for p in backdrop_props)
+        + '</optgroup><optgroup label="Perches &amp; Water Habitats">'
+        + "".join(
+            f'<option value="{p["slug"]}"{" selected" if p["slug"] == "branch-berries" else ""}>{p["name"]}</option>'
+            for p in perch_props
+        )
+        + "</optgroup>"
+    )
+    studio_front_opts = (
+        '<option value="">None</option>'
+        '<optgroup label="Weather &amp; Atmosphere">'
+        + "".join(
+            f'<option value="{p["slug"]}"{" selected" if p["slug"] == "snowflakes" else ""}>{p["name"]}</option>'
+            for p in front_props
+            if p["category"] in ("weather", "natural", "seasonal")
+        )
+        + '</optgroup><optgroup label="Fun Hats, Eyewear &amp; Props">'
+        + "".join(
+            f'<option value="{p["slug"]}">{p["name"]}</option>'
+            for p in front_props
+            if p["category"] == "fun"
+        )
+        + "</optgroup>"
+    )
+
+    species_meta_json = json.dumps(
+        {
+            s["slug"]: {
+                "n": s["common_name"],
+                "m": s.get("maori_name", ""),
+                "sci": s["scientific_name"],
+                "c": s["ebird_code"],
+                "a": s["archetype"],
+                "sc": s["relative_scale"],
+                "anc": s["anchors"],
+            }
+            for s in catalog
+        },
+        separators=(",", ":"),
+    )
+    props_meta_json = json.dumps(
+        {
+            p["slug"]: {
+                "n": p["name"],
+                "l": p["layer"],
+                "cat": p["category"],
+                "anc": p["anchor"],
+                "ctx": p.get("contexts", ["portrait"]),
+                "tr": p.get("triggers", []),
+                "ca": p.get("compatible_archetypes", []),
+            }
+            for p in props_catalog
+        },
+        separators=(",", ":"),
+    )
     canonical_anchors_json = json.dumps(CANONICAL_ANCHORS, separators=(",", ":"))
+
+    prop_cat_counts = {"all": len(props_catalog), "perch": 0, "backdrop": 0, "weather": 0, "fun": 0, "scenery": 0}
     prop_cards = []
     for p in props_catalog:
         slug = p["slug"]
         anc = p["anchor"]
-        p_svg = prop_svgs[slug].replace(f"prop-{slug}", f"show-prop-{slug}")
-        bird_img = f'<div class="bird-layer"><img class="prop-demo-bird" src="{asset_prefix}birds/{default_slug}.svg" alt="" style="width:100%;height:100%;display:block"></div>'
-        prop_div = f'<div class="show-layer {p["layer"]} prop-demo-overlay" data-anchor="{anc}">{p_svg}</div>'
-        stage_inner = f"{prop_div}{bird_img}" if p["layer"] == "back" else f"{bird_img}{prop_div}"
-        trig = ", ".join(p.get("triggers", []))
-        prop_cards.append(
-            f'<div class="card">'
-            f'<div class="stage">{stage_inner}</div>'
-            f'<div class="meta"><strong>{p["name"]}</strong>'
-            f'<span>{p["layer"]} · {anc} · {trig}</span></div>'
+        cat = p["category"]
+        contexts = p.get("contexts", ["portrait"])
+        is_scenery_only = contexts == ["shadowbox"] or cat == "scenery"
+        compat = p.get("compatible_archetypes", [])
+        is_water_only = bool(compat) and default_sp["archetype"] not in compat
+
+        if is_scenery_only:
+            ui_cat = "scenery"
+        elif cat == "backdrop":
+            ui_cat = "backdrop"
+        elif p["layer"] == "back":
+            ui_cat = "perch"
+        elif cat in ("weather", "natural") and p["layer"] == "front":
+            ui_cat = "weather"
+        else:
+            ui_cat = "fun"
+        prop_cat_counts[ui_cat] += 1
+
+        prop_img = (
+            f'<div class="show-layer {p["layer"]} prop-demo-overlay" data-anchor="{anc}">'
+            f'<img src="{asset_prefix}props/{slug}.svg" alt="{p["name"]}" loading="lazy" decoding="async">'
             f"</div>"
         )
+        if is_scenery_only:
+            stage_inner = prop_img
+            badge = "scenery"
+        else:
+            init_bird = water_demo_slug if is_water_only else default_slug
+            compat_attr = f' data-compat="{",".join(compat)}"' if compat else ""
+            dx = dy = 0
+            init_anc = water_demo_sp["anchors"] if is_water_only else default_sp["anchors"]
+            if anc in init_anc and anc in CANONICAL_ANCHORS:
+                dx = init_anc[anc][0] - CANONICAL_ANCHORS[anc][0]
+                dy = init_anc[anc][1] - CANONICAL_ANCHORS[anc][1]
+            tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
+            prop_img = (
+                f'<div class="show-layer {p["layer"]} prop-demo-overlay" data-anchor="{anc}"{compat_attr}{tf}>'
+                f'<img src="{asset_prefix}props/{slug}.svg" alt="{p["name"]}" loading="lazy" decoding="async">'
+                f"</div>"
+            )
+            bird_img = (
+                f'<div class="bird-layer">'
+                f'<img class="prop-demo-bird"{compat_attr} src="{asset_prefix}birds/{init_bird}.svg" alt="" loading="lazy" decoding="async">'
+                f"</div>"
+            )
+            stage_inner = f"{prop_img}{bird_img}" if p["layer"] == "back" else f"{bird_img}{prop_img}"
+            badge = f'{p["layer"]} · {anc}'
+
+        trig = ", ".join(p.get("triggers", []))
+        p_search = f'{p["name"]} {slug} {cat} {anc} {trig}'.lower()
+        prop_cards.append(
+            f'<div class="card prop-card" data-prop="{slug}" data-pcat="{ui_cat}" data-psearch="{p_search}">'
+            f'<div class="stage">{stage_inner}</div>'
+            f'<div class="meta">'
+            f'<div class="meta-top"><strong>{p["name"]}</strong><code class="code-pill">{badge}</code></div>'
+            f'<span>{trig or cat}</span>'
+            f"</div></div>"
+        )
+
+    init_back_dx = default_sp["anchors"]["feet"][0] - CANONICAL_ANCHORS["feet"][0]
+    init_back_dy = default_sp["anchors"]["feet"][1] - CANONICAL_ANCHORS["feet"][1]
+    init_back_tf = (
+        f"transform:translate({init_back_dx / 5.12:.2f}%,{init_back_dy / 5.12:.2f}%)"
+        if (init_back_dx or init_back_dy)
+        else ""
+    )
+
     index_html = f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="PaperBIRB — Paper Botanical &amp; Illustrated Repository of Birds. {len(catalog)} open-source stacked construction-paper SVG birds and {len(props_catalog)} composable cut-paper props for PerchFrame, BirdNET-Go, and e-ink displays.">
+<meta property="og:title" content="PaperBIRB — {len(catalog)} Open-Source Cut-Paper SVG Birds">
+<meta property="og:description" content="Stacked construction-paper SVG bird illustrations, portrait backdrops, perches, and weather/seasonal props for PerchFrame, BirdNET-Go, and e-ink displays.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paperbirb.perchframe.org/">
 <link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-dark.svg" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-light.svg" media="(prefers-color-scheme: light)">
 <title>PaperBIRB — Paper Botanical &amp; Illustrated Repository of Birds</title>
 <style>
   :root {{
-    --bg: #141a18;
-    --surface: #1c2421;
-    --card: #212a27;
-    --stage: #333e39;
-    --border: rgba(243, 239, 230, 0.10);
+    --bg: #121816;
+    --surface: #19211e;
+    --surface-2: #212b27;
+    --card: #1f2825;
+    --stage: #2d3833;
+    --border: rgba(243, 239, 230, 0.11);
     --text: #f3efe6;
-    --muted: #9aa7a1;
-    --accent: #4ade80;
-    --accent-bg: rgba(74, 222, 128, 0.14);
-    --code-bg: #101614;
+    --muted: #98a69f;
+    --accent: #52d987;
+    --accent-ink: #0b1710;
+    --accent-bg: rgba(82, 217, 135, 0.14);
+    --code-bg: #0f1412;
   }}
   body.cream {{
     --bg: #efe8da;
     --surface: #f7f2e7;
-    --card: #faf6ee;
-    --stage: #ebe3d3;
-    --border: rgba(28, 38, 32, 0.12);
-    --text: #1c2620;
-    --muted: #58665e;
-    --accent: #2a784e;
-    --accent-bg: rgba(42, 120, 78, 0.12);
-    --code-bg: #e7dfd0;
+    --surface-2: #ebe3d3;
+    --card: #fbf7ef;
+    --stage: #e8dfd0;
+    --border: rgba(28, 38, 32, 0.13);
+    --text: #1b251f;
+    --muted: #56645c;
+    --accent: #1f7a49;
+    --accent-ink: #faf6ee;
+    --accent-bg: rgba(31, 122, 73, 0.12);
+    --code-bg: #e5dccb;
   }}
   * {{ box-sizing: border-box; }}
-  html {{ scroll-behavior: smooth; }}
-  body {{ margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; line-height: 1.55; transition: background .2s, color .2s; }}
-  .wrap {{ max-width: 1320px; margin: 0 auto; padding: 0 28px 56px; }}
+  body {{
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.55; transition: background .18s ease, color .18s ease;
+  }}
+  .wrap {{ max-width: 1340px; margin: 0 auto; padding: 0 24px 64px; }}
   nav.topbar {{
-    position: sticky; top: 0; z-index: 20;
-    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-    background: color-mix(in srgb, var(--bg) 86%, transparent);
+    position: sticky; top: 0; z-index: 30;
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
     border-bottom: 1px solid var(--border);
   }}
   .topbar-inner {{
-    max-width: 1320px; margin: 0 auto; padding: 12px 28px;
-    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    max-width: 1340px; margin: 0 auto; padding: 11px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
   }}
-  .brand {{ display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }}
-  .brand img {{ width: 38px; height: 38px; border-radius: 10px; display: block; box-shadow: 0 4px 12px rgba(0,0,0,0.24); }}
-  .brand strong {{ font-family: Georgia, serif; font-size: 20px; letter-spacing: -0.01em; }}
+  .brand {{ display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--text); }}
+  .brand img {{ width: 36px; height: 36px; border-radius: 10px; display: block; box-shadow: 0 4px 12px rgba(0,0,0,0.24); }}
+  .brand strong {{ font-family: Georgia, "Iowan Old Style", serif; font-size: 20px; letter-spacing: -0.01em; }}
+  .brand-tag {{ font-size: 11.5px; color: var(--muted); font-weight: 600; padding-left: 8px; border-left: 1px solid var(--border); }}
+  @media (max-width: 640px) {{ .brand-tag {{ display: none; }} }}
   .logo-light {{ display: none !important; }}
   body.cream .logo-dark {{ display: none !important; }}
   body.cream .logo-light {{ display: block !important; }}
-  .nav-links {{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }}
-  .nav-links a.nav-text {{ color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600; padding: 6px 8px; border-radius: 8px; }}
-  .nav-links a.nav-text:hover {{ color: var(--text); }}
+  .nav-links {{ display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }}
+  .nav-links a.nav-text {{
+    color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600;
+    padding: 6px 9px; border-radius: 8px; transition: color .15s, background .15s;
+  }}
+  .nav-links a.nav-text:hover {{ color: var(--text); background: var(--surface); }}
   button, a.btn, input, select {{
     background: var(--card); color: var(--text); border: 1px solid var(--border);
-    border-radius: 10px; padding: 8px 14px; font-weight: 600; font-size: 13px; text-decoration: none;
+    border-radius: 10px; padding: 8px 13px; font-weight: 600; font-size: 13px;
+    text-decoration: none; font-family: inherit;
   }}
   button, a.btn, select {{ cursor: pointer; }}
-  button:hover, a.btn:hover {{ border-color: color-mix(in srgb, var(--text) 30%, transparent); }}
-  a.btn-primary {{ background: var(--accent); color: #0e1913; border-color: transparent; }}
-  body.cream a.btn-primary {{ color: #faf6ee; }}
-  input {{ min-width: 240px; font-weight: 500; }}
+  button:hover, a.btn:hover {{ border-color: color-mix(in srgb, var(--text) 32%, transparent); }}
+  a.btn-primary, button.btn-primary {{ background: var(--accent); color: var(--accent-ink); border-color: transparent; font-weight: 700; }}
+  a.btn-primary:hover, button.btn-primary:hover {{ filter: brightness(1.06); }}
 
-  /* Hero */
+  /* Hero + Interactive Paper Studio */
   .hero {{
-    margin-top: 30px; padding: 42px 38px;
+    margin-top: 26px; padding: 34px 36px;
     background: var(--surface); border: 1px solid var(--border); border-radius: 26px;
-    display: grid; grid-template-columns: auto 1fr; gap: 32px; align-items: center;
+    display: grid; grid-template-columns: 1.25fr minmax(300px, 380px); gap: 34px; align-items: center;
   }}
-  @media (max-width: 760px) {{
-    .hero {{ grid-template-columns: 1fr; padding: 28px 22px; text-align: center; justify-items: center; }}
-    .hero-actions, .stats {{ justify-content: center; }}
+  @media (max-width: 960px) {{
+    .hero {{ grid-template-columns: 1fr; padding: 26px 22px; }}
   }}
-  .hero-logo {{ width: 132px; height: 132px; border-radius: 28px; display: block; box-shadow: 0 18px 40px rgba(0,0,0,0.34); }}
+  .eyebrow-row {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }}
   .eyebrow {{
-    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--accent); background: var(--accent-bg); padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+    display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 800;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--accent); background: var(--accent-bg); padding: 4px 11px; border-radius: 999px;
   }}
-  .hero h1 {{ margin: 0; font-family: Georgia, serif; font-size: clamp(32px, 4.2vw, 46px); line-height: 1.08; }}
-  .hero .lead {{ margin: 12px 0 0; max-width: 68ch; color: var(--muted); font-size: 16px; }}
-  .stats {{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }}
+  .sister-pill {{
+    font-size: 12px; font-weight: 600; color: var(--muted); text-decoration: none;
+    padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--card);
+  }}
+  .sister-pill:hover {{ color: var(--text); border-color: var(--accent); }}
+  .hero h1 {{ margin: 0; font-family: Georgia, "Iowan Old Style", serif; font-size: clamp(32px, 4.2vw, 48px); line-height: 1.06; letter-spacing: -0.02em; }}
+  .hero .lead {{ margin: 12px 0 0; max-width: 64ch; color: var(--muted); font-size: 15.5px; line-height: 1.6; }}
+  .hero .lead a {{ color: var(--accent); text-decoration: none; font-weight: 700; }}
+  .hero .lead a:hover {{ text-decoration: underline; }}
+  .stats {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }}
   .stat {{
     background: var(--card); border: 1px solid var(--border); border-radius: 999px;
-    padding: 5px 12px; font-size: 12px; font-weight: 600; color: var(--text);
+    padding: 4px 12px; font-size: 12px; font-weight: 600; color: var(--text);
   }}
   .hero-actions {{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }}
 
-  /* Feature overview */
-  .pillars {{
-    margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;
+  /* Hero Studio Card */
+  .studio-box {{
+    background: var(--card); border: 1px solid var(--border); border-radius: 22px;
+    padding: 16px; display: flex; flex-direction: column; gap: 11px;
+    box-shadow: 0 18px 46px rgba(0,0,0,0.22);
   }}
+  .studio-head {{ display: flex; align-items: center; justify-content: space-between; gap: 8px; }}
+  .studio-head span {{ font-size: 11.5px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }}
+  .studio-stage {{
+    position: relative; width: 100%; aspect-ratio: 1;
+    background: var(--stage); border-radius: 16px; overflow: hidden;
+    border: 1px solid var(--border);
+  }}
+  .studio-stage .s-layer {{ position: absolute; inset: 10px; pointer-events: none; }}
+  .studio-stage .s-layer img, .studio-stage .s-layer svg {{ width: 100%; height: 100%; display: block; }}
+  .studio-stage.flipped .s-flip-wrap {{ transform: scaleX(-1); }}
+  .s-flip-wrap {{ position: absolute; inset: 0; transition: transform .18s ease; }}
+  .studio-controls {{ display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }}
+  .studio-controls select {{ width: 100%; padding: 7px 9px; font-size: 12px; border-radius: 9px; background: var(--surface); }}
+  .studio-controls select.full {{ grid-column: 1 / -1; }}
+  .studio-btns {{ display: flex; gap: 6px; flex-wrap: wrap; justify-content: space-between; }}
+  .studio-btns button, .studio-btns a.btn {{ flex: 1; padding: 7px 9px; font-size: 12px; text-align: center; white-space: nowrap; }}
+
+  /* Pillars */
+  .pillars {{
+    margin-top: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  }}
+  @media (max-width: 860px) {{ .pillars {{ grid-template-columns: 1fr; }} }}
   .pillar {{
     background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px;
   }}
   .pillar h3 {{ margin: 0 0 6px; font-family: Georgia, serif; font-size: 18px; }}
   .pillar p {{ margin: 0; font-size: 13.5px; color: var(--muted); }}
 
-  /* Section headings */
+  /* Section headings & Filter Bars */
   .section-head {{
-    margin: 48px 0 16px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px;
+    margin: 46px 0 14px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 14px;
   }}
   .section-head h2 {{ margin: 0; font-family: Georgia, serif; font-size: 28px; }}
   .section-head p {{ margin: 4px 0 0; color: var(--muted); font-size: 14px; }}
+
+  .pill-row {{ display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; align-items: center; }}
+  .filter-pill {{
+    padding: 6px 13px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+    background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+    transition: background .14s, color .14s, border-color .14s;
+  }}
+  .filter-pill:hover {{ color: var(--text); }}
+  .filter-pill.active {{ background: var(--accent); color: var(--accent-ink); border-color: transparent; }}
+
   .qc-bar {{
     display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
-    padding: 14px 16px; background: var(--surface); border: 1px solid var(--border);
-    border-radius: 16px; margin-bottom: 20px;
+    padding: 12px 14px; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; margin-bottom: 18px;
   }}
-  .count-note {{ font-size: 13px; color: var(--muted); margin-left: auto; }}
+  .search-wrap {{ position: relative; display: inline-flex; align-items: center; flex: 1; min-width: 230px; max-width: 340px; }}
+  .search-wrap input {{ width: 100%; padding-right: 32px; font-weight: 500; }}
+  .search-clear {{
+    position: absolute; right: 7px; border: 0; background: transparent; color: var(--muted);
+    padding: 2px 6px; font-size: 14px; display: none;
+  }}
+  .search-clear.show {{ display: block; }}
+  .seg {{
+    display: inline-flex; background: var(--code-bg); border: 1px solid var(--border);
+    border-radius: 11px; padding: 3px; gap: 2px;
+  }}
+  .seg button {{
+    border: 0; background: transparent; color: var(--muted); padding: 5px 10px;
+    border-radius: 8px; font-size: 12px; font-weight: 700;
+  }}
+  .seg button:hover {{ color: var(--text); }}
+  .seg button.active {{ background: var(--card); color: var(--text); box-shadow: 0 1px 4px rgba(0,0,0,0.22); }}
+  .count-note {{ font-size: 12.5px; color: var(--muted); margin-left: auto; font-weight: 600; }}
 
-  /* Grids & cards */
-  .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 20px; }}
-  body.size-128 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 14px; }}
-  body.size-64 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }}
-  body.size-64 .bird-grid .meta span {{ display: none; }}
+  .anchor-legend {{
+    display: none; align-items: center; gap: 12px; flex-wrap: wrap;
+    font-size: 12px; color: var(--muted); margin: -6px 0 14px 4px;
+  }}
+  body.show-anchors .anchor-legend {{ display: flex; }}
+  .al-dot {{ width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 5px; border: 1.5px solid #111; vertical-align: middle; }}
+
+  /* Grids & Cards */
+  .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px; }}
+  body.size-128 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(152px, 1fr)); gap: 13px; }}
+  body.size-64 .bird-grid {{ grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; }}
+  body.size-64 .bird-grid .meta span,
+  body.size-64 .bird-grid .code-pill,
+  body.size-64 .bird-grid .maori-tag {{ display: none; }}
   body.size-64 .bird-grid .meta strong {{ font-size: 12px; }}
   .card {{
-    background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 14px;
-    cursor: zoom-in; transition: transform 0.14s ease, border-color 0.14s ease;
+    background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 13px;
+    cursor: pointer; transition: transform 0.14s ease, border-color 0.14s ease;
+    display: flex; flex-direction: column;
   }}
-  .card:hover {{ transform: translateY(-2px); border-color: rgba(255,255,255,0.24); }}
-  body.cream .card:hover {{ border-color: rgba(34,26,20,0.28); }}
+  .card:hover {{ transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 48%, var(--border)); }}
   body.size-64 .bird-card {{ padding: 8px; border-radius: 12px; }}
 
-  /* Click-to-zoom Lightbox */
+  .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
+  .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
+  .bird-layer {{ z-index: 2; }}
+  .prop-perch, .prop-backdrop, .show-layer.back {{ z-index: 1; }}
+  .prop-front, .show-layer.front {{ z-index: 3; }}
+  .anchor-layer {{ z-index: 4; display: none; pointer-events: none; }}
+  body.show-anchors .anchor-layer {{ display: block; }}
+  .prop-perch, .prop-backdrop, .prop-front {{ display: none; }}
+  body.mode-perch .prop-perch {{ display: block; }}
+  body.mode-backdrop .prop-backdrop {{ display: block; }}
+  body.mode-fun .prop-perch, body.mode-fun .prop-front {{ display: block; }}
+  .stage img, .stage svg {{ width: 100%; height: 100%; display: block; }}
+
+  .meta {{ margin-top: 11px; display: flex; flex-direction: column; gap: 3px; }}
+  .meta-top {{ display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }}
+  .meta strong {{ font-family: Georgia, serif; font-size: 16.5px; line-height: 1.22; }}
+  .maori-tag {{ font-size: 12px; font-weight: 700; color: var(--accent); line-height: 1.2; }}
+  .code-pill {{
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px;
+    padding: 1px 6px; border-radius: 6px; background: var(--surface); color: var(--muted);
+    border: 1px solid var(--border); flex-shrink: 0;
+  }}
+  .meta span {{ font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }}
+
+  .empty-state {{
+    display: none; text-align: center; padding: 38px 20px; background: var(--surface);
+    border: 1px dashed var(--border); border-radius: 18px; color: var(--muted);
+  }}
+
+  /* Inspector Lightbox */
   .lightbox {{
     position: fixed; inset: 0; z-index: 1000;
-    background: rgba(10, 14, 12, 0.84); backdrop-filter: blur(6px);
-    display: none; align-items: center; justify-content: center; padding: 20px;
+    background: rgba(9, 13, 11, 0.84); backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px);
+    display: none; align-items: center; justify-content: center; padding: 18px;
   }}
   .lightbox.open {{ display: flex; }}
   .lb-panel {{
     background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
-    padding: 20px; width: min(92vw, 560px); max-height: 92vh;
-    display: flex; flex-direction: column; gap: 14px;
-    box-shadow: 0 28px 70px rgba(0,0,0,0.55);
+    padding: 22px; width: min(94vw, 820px); max-height: 92vh; overflow-y: auto;
+    display: grid; grid-template-columns: minmax(260px, 1fr) 1fr; gap: 22px;
+    box-shadow: 0 28px 72px rgba(0,0,0,0.58);
   }}
+  @media (max-width: 720px) {{
+    .lb-panel {{ grid-template-columns: 1fr; padding: 16px; gap: 14px; }}
+  }}
+  .lb-stage-col {{ display: flex; flex-direction: column; gap: 10px; }}
   .lb-stage {{
     position: relative; width: 100%; aspect-ratio: 1;
-    background: var(--stage); border-radius: 18px; padding: 14px; overflow: hidden;
+    background: var(--stage); border-radius: 18px; overflow: hidden; border: 1px solid var(--border);
   }}
-  .lb-stage.flipped .bird-layer,
-  .lb-stage.flipped .prop-layer,
-  .lb-stage.flipped .show-layer {{ transform: scaleX(-1); }}
-  .lb-stage svg, .lb-stage img {{ width: 100%; height: 100%; display: block; }}
-  .lb-bar {{ display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }}
-  .lb-title {{ display: flex; flex-direction: column; gap: 2px; }}
-  .lb-title strong {{ font-family: Georgia, serif; font-size: 22px; }}
-  .lb-title span {{ font-family: Georgia, serif; font-style: italic; font-size: 13px; color: var(--muted); }}
-  .lb-actions {{ display: flex; gap: 8px; align-items: center; }}
-  .lb-btn {{
-    background: var(--card); color: var(--text); border: 1px solid var(--border);
-    padding: 7px 13px; border-radius: 999px; font-size: 13px; cursor: pointer;
-  }}
-  .lb-btn:hover {{ filter: brightness(1.12); }}
-  .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
-  .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
-  .bird-layer {{ z-index: 2; }}
-  .prop-back, .show-layer.back {{ z-index: 1; }}
-  .prop-front, .show-layer.front {{ z-index: 3; }}
-  .anchor-layer {{ z-index: 4; display: none; pointer-events: none; }}
-  body.show-anchors .anchor-layer {{ display: block; }}
-  .prop-back, .prop-front {{ display: none; }}
-  body.props-natural .prop-back {{ display: block; }}
-  body.props-fun .prop-back, body.props-fun .prop-front {{ display: block; }}
-  .stage svg {{ width: 100%; height: 100%; display: block; }}
-  .meta {{ margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }}
-  .meta strong {{ font-family: Georgia, serif; font-size: 18px; }}
-  .meta span {{ font-family: Georgia, serif; font-style: italic; font-size: 12px; color: var(--muted); }}
+  .lb-stage .s-layer {{ position: absolute; inset: 12px; pointer-events: none; }}
+  .lb-stage .s-layer img, .lb-stage .s-layer svg {{ width: 100%; height: 100%; display: block; }}
+  .lb-stage.flipped .s-flip-wrap {{ transform: scaleX(-1); }}
+  .lb-quick {{ display: flex; gap: 6px; flex-wrap: wrap; }}
+  .lb-quick button {{ flex: 1; padding: 7px 10px; font-size: 12px; }}
 
-  /* Info panels (Use & Contribute) */
-  .two-col {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; margin-top: 48px; }}
-  .panel {{ background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 26px 28px; }}
-  .panel h2 {{ margin: 0 0 8px; font-family: Georgia, serif; font-size: 24px; }}
-  .panel p {{ margin: 0 0 14px; color: var(--muted); font-size: 14px; }}
-  .panel ol {{ margin: 0 0 16px; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }}
-  .panel li strong {{ color: var(--text); }}
-  pre {{
-    margin: 0 0 14px; padding: 14px 16px; border-radius: 12px;
-    background: var(--code-bg); border: 1px solid var(--border);
-    overflow-x: auto; font-size: 12.5px; line-height: 1.5;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text);
+  .lb-info-col {{ display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }}
+  .lb-head {{ display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }}
+  .lb-head h3 {{ margin: 0; font-family: Georgia, serif; font-size: 26px; line-height: 1.12; }}
+  .lb-maori {{ font-size: 14px; font-weight: 700; color: var(--accent); margin-top: 3px; }}
+  .lb-sci {{ font-family: Georgia, serif; font-style: italic; font-size: 14.5px; color: var(--muted); margin-top: 3px; }}
+  .lb-specs {{
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 11px 13px;
+    font-size: 12.5px;
   }}
-  code {{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }}
-  .inline-links {{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }}
+  .lb-specs div span {{ display: block; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 700; }}
+  .lb-specs div strong {{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; }}
+  .lb-dress {{ display: flex; flex-direction: column; gap: 7px; }}
+  .lb-dress label {{ font-size: 11.5px; font-weight: 700; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }}
+  .lb-dress select {{ width: 100%; padding: 7px 10px; font-size: 12.5px; }}
+  .lb-downloads {{ display: flex; flex-wrap: wrap; gap: 8px; }}
+  .lb-downloads a.btn, .lb-downloads button {{ flex: 1; text-align: center; padding: 8px 11px; font-size: 12.5px; white-space: nowrap; }}
+  .lb-nav {{ display: flex; justify-content: space-between; align-items: center; padding-top: 10px; border-top: 1px solid var(--border); gap: 8px; }}
 
-  /* Custom bird picker dropdown with tiny bird icons */
+  /* Searchable Bird Picker for Props */
   .bird-picker {{ position: relative; }}
   .bird-picker-btn {{
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 6px 12px 6px 7px; min-width: 245px; justify-content: space-between;
+    padding: 6px 12px 6px 7px; min-width: 240px; justify-content: space-between;
   }}
   .bird-picker-btn .bp-left {{ display: inline-flex; align-items: center; gap: 8px; }}
   .bird-picker-btn img {{ width: 26px; height: 26px; border-radius: 7px; background: var(--stage); padding: 2px; display: block; }}
   .bird-menu {{
     position: absolute; top: calc(100% + 6px); left: 0; z-index: 40;
-    width: 300px; max-height: 360px; overflow-y: auto;
+    width: 310px; max-height: 380px; display: none; flex-direction: column;
     background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-    box-shadow: 0 18px 44px rgba(0,0,0,0.45); padding: 6px; display: none;
+    box-shadow: 0 18px 44px rgba(0,0,0,0.45); padding: 8px; gap: 6px;
   }}
-  .bird-picker.open .bird-menu {{ display: block; }}
+  .bird-picker.open .bird-menu {{ display: flex; }}
+  .bird-menu input {{ width: 100%; min-width: 0; padding: 6px 10px; font-size: 12.5px; background: var(--surface); }}
+  .bird-menu-list {{ overflow-y: auto; max-height: 310px; display: flex; flex-direction: column; gap: 2px; }}
   .bird-opt {{
     width: 100%; display: flex; align-items: center; gap: 10px;
     padding: 6px 8px; border: 0; border-radius: 9px; background: transparent;
@@ -2841,6 +3171,24 @@ def _build_html_pages(
   .bird-opt.active {{ background: var(--accent-bg); }}
   .bird-opt img {{ width: 28px; height: 28px; border-radius: 7px; background: var(--stage); padding: 2px; flex-shrink: 0; display: block; }}
   .bird-opt em {{ font-style: normal; color: var(--muted); font-size: 12px; font-weight: 500; }}
+  .preset-chips {{ display: inline-flex; gap: 5px; flex-wrap: wrap; }}
+  .preset-chips button {{ padding: 6px 10px; font-size: 12px; border-radius: 999px; }}
+
+  /* Info panels (Use & Contribute) */
+  .two-col {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; margin-top: 48px; }}
+  .panel {{ background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 26px 28px; }}
+  .panel h2 {{ margin: 0 0 8px; font-family: Georgia, serif; font-size: 24px; }}
+  .panel p {{ margin: 0 0 14px; color: var(--muted); font-size: 14px; }}
+  .panel ol {{ margin: 0 0 16px; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }}
+  .panel li strong {{ color: var(--text); }}
+  pre {{
+    margin: 0 0 14px; padding: 13px 15px; border-radius: 12px;
+    background: var(--code-bg); border: 1px solid var(--border);
+    overflow-x: auto; font-size: 12.5px; line-height: 1.5;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text);
+  }}
+  code {{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }}
+  .inline-links {{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }}
 
   footer {{
     margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border);
@@ -2848,23 +3196,29 @@ def _build_html_pages(
     color: var(--muted); font-size: 13px;
   }}
   footer a {{ color: var(--text); text-decoration: none; font-weight: 600; }}
+  footer a:hover {{ color: var(--accent); }}
 </style>
 </head>
-<body class="props-fun">
+<body class="mode-perch">
+  <script>
+    if (localStorage.getItem('paperbirb-theme') === 'cream') document.body.classList.add('cream');
+  </script>
   <nav class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#">
         <img class="logo-dark" src="{asset_prefix}assets/icon-dark.svg" alt="PaperBIRB">
         <img class="logo-light" src="{asset_prefix}assets/icon-light.svg" alt="PaperBIRB">
         <strong>PaperBIRB</strong>
+        <span class="brand-tag">Cut-Paper Bird SVGs</span>
       </a>
       <div class="nav-links">
         <a class="nav-text" href="#flock">Flock ({len(catalog)})</a>
         <a class="nav-text" href="#props-showcase">Props ({len(props_catalog)})</a>
-        <a class="nav-text" href="#use">Use</a>
-        <a class="nav-text" href="#contribute">Contribute</a>
         <a class="nav-text" href="collage.html">Shadowbox</a>
-        <button onclick="document.body.classList.toggle('cream')">Charcoal / Cream</button>
+        <a class="nav-text" href="#use">Use API</a>
+        <a class="nav-text" href="#contribute">Contribute</a>
+        <a class="nav-text" href="https://perchframe.org" target="_blank" rel="noopener">PerchFrame ↗</a>
+        <button type="button" onclick="togglePaperTheme()" id="theme-btn">Charcoal / Cream</button>
         <a class="btn" href="https://github.com/ahze/PaperBIRB" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
@@ -2873,74 +3227,145 @@ def _build_html_pages(
   <div class="wrap">
     <section class="hero">
       <div>
-        <img class="hero-logo logo-dark" src="{asset_prefix}assets/icon-dark.svg" alt="PaperBIRB Logo">
-        <img class="hero-logo logo-light" src="{asset_prefix}assets/icon-light.svg" alt="PaperBIRB Logo">
-      </div>
-      <div>
-        <span class="eyebrow">Open-Source MIT SVG Library</span>
+        <div class="eyebrow-row">
+          <span class="eyebrow">Open-Source MIT SVG Library</span>
+          <a class="sister-pill" href="https://perchframe.org" target="_blank" rel="noopener">Built for PerchFrame ↗</a>
+        </div>
         <h1>PaperBIRB</h1>
         <p class="lead">
-          <strong>Paper Botanical &amp; Illustrated Repository of Birds</strong> — borderless, stacked construction-paper SVG bird illustrations and composable cut-paper props designed for <strong>PerchFrame</strong>, <strong>BirdNET-Go</strong> dashboards, e-ink displays, and natural-history shadowbox collages.
+          <strong>Paper Botanical &amp; Illustrated Repository of Birds</strong> — {len(catalog)} borderless, stacked construction-paper SVG bird illustrations across North America, Europe, and Aotearoa New Zealand, paired with {len(props_catalog)} composable perches, forest backdrops, and weather props for <a href="https://perchframe.org" target="_blank" rel="noopener">PerchFrame</a>, <strong>BirdNET-Go</strong>, and e-ink displays.
         </p>
         <div class="stats">
           <span class="stat">{len(catalog)} Species</span>
           <span class="stat">{len(props_catalog)} Composable Props</span>
-          <span class="stat">{len(ARCHETYPE_ANCHORS)} Archetypes</span>
+          <span class="stat">{len(ARCHETYPE_ANCHORS)} Body Archetypes</span>
+          <span class="stat">NA · Europe · Aotearoa NZ</span>
           <span class="stat">~2 KB per SVG</span>
-          <span class="stat">512×512 Transparent</span>
           <span class="stat">MIT License</span>
         </div>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#flock">Browse the Flock ↓</a>
-          <a class="btn" href="collage.html">1280×800 Shadowbox →</a>
+          <a class="btn btn-primary" href="#flock">Explore {len(catalog)} Birds ↓</a>
+          <a class="btn" href="collage.html">Interactive Shadowboxes →</a>
           <a class="btn" href="{asset_prefix}catalog.json">catalog.json</a>
           <a class="btn" href="#contribute">Contribute a Bird</a>
+        </div>
+      </div>
+
+      <div class="studio-box" aria-label="Interactive PaperBIRB Specimen Composer">
+        <div class="studio-head">
+          <span>Interactive Paper Studio</span>
+          <code class="code-pill" id="studio-code">norcar</code>
+        </div>
+        <div class="studio-stage" id="studio-stage">
+          <div class="s-flip-wrap">
+            <div class="s-layer" id="studio-back" style="{init_back_tf}">
+              <img id="studio-back-img" src="{asset_prefix}props/branch-berries.svg" alt="">
+            </div>
+            <div class="s-layer" id="studio-bird">
+              <img id="studio-bird-img" src="{asset_prefix}birds/{default_slug}.svg" alt="{default_sp["common_name"]}">
+            </div>
+            <div class="s-layer" id="studio-front">
+              <img id="studio-front-img" src="{asset_prefix}props/snowflakes.svg" alt="">
+            </div>
+            <div class="s-layer" id="studio-anchors" style="display:none"></div>
+          </div>
+        </div>
+        <div class="studio-controls">
+          <select id="studio-bird-sel" class="full" aria-label="Choose species" onchange="updateStudio()">{studio_bird_opts}</select>
+          <select id="studio-back-sel" aria-label="Choose backdrop or perch" onchange="updateStudio()">{studio_back_opts}</select>
+          <select id="studio-front-sel" aria-label="Choose front prop" onchange="updateStudio()">{studio_front_opts}</select>
+        </div>
+        <div class="studio-btns">
+          <button type="button" class="btn-primary" onclick="shuffleStudio()">Shuffle</button>
+          <button type="button" onclick="document.getElementById('studio-stage').classList.toggle('flipped')">Flip</button>
+          <button type="button" onclick="toggleStudioAnchors()" id="studio-anc-btn">Anchors</button>
+          <a class="btn" id="studio-dl" href="{asset_prefix}birds/{default_slug}.svg" download="{default_slug}.svg">⬇ SVG</a>
         </div>
       </div>
     </section>
 
     <section class="pillars" aria-label="Design highlights">
       <div class="pillar">
-        <h3>Stacked Construction-Paper Style</h3>
-        <p>Built from 5–9 matte dyed-cardstock layers with tight cut-edge shadows and bold Charley Harper silhouettes — razor-sharp on IPS displays and 6-color e-ink alike.</p>
+        <h3>Stacked Construction-Paper Tactility</h3>
+        <p>Every bird is cut from 5–9 matte dyed-cardstock layers with hand-cut paper edges, tight cut-edge shadows, and bold Charley Harper silhouettes — legible at 64px and crisp on 6-color e-ink.</p>
       </div>
       <div class="pillar">
-        <h3>Composable Props &amp; Anchor Grid</h3>
-        <p>Birds stay pure and borderless. Perch branches, pond habitats, weather effects, hats, and eyewear layer cleanly at runtime using per-species <code>crown</code>, <code>eye</code>, <code>neck</code>, and <code>feet</code> anchors.</p>
+        <h3>Composable Backdrops, Perches &amp; Props</h3>
+        <p>Birds stay pure and borderless. Native flora perches, woodland backdrops, pond ripples, rain umbrellas, and hats align automatically via per-species <code>crown</code>, <code>eye</code>, <code>neck</code>, and <code>feet</code> anchors.</p>
       </div>
       <div class="pillar">
-        <h3>BirdNET-Go &amp; eBird Native</h3>
-        <p>Every bird ships with exact eBird Clements <code>common_name</code>, <code>scientific_name</code>, 6-letter <code>ebird_code</code>, and <code>relative_scale</code> — ready to drop straight into live acoustic detection apps.</p>
+        <h3>BirdNET-Go, eBird &amp; Māori Taxonomy</h3>
+        <p>Indexed by exact eBird Clements <code>common_name</code>, <code>scientific_name</code>, 6-letter <code>ebird_code</code>, <code>maori_name</code> (Te Reo Māori), and <code>relative_scale</code> for zero-glue acoustic birding integration.</p>
       </div>
     </section>
 
     <div class="section-head" id="flock">
       <div>
         <h2>The Flock ({len(catalog)} Species)</h2>
-        <p>Toggle backdrops, props, anchor points, and thumbnail scales to inspect every bird live.</p>
+        <p>Click any bird to inspect anchors, try backdrops &amp; props live, copy its URL, or download the raw <code>512×512</code> SVG.</p>
       </div>
     </div>
+
+    <div class="pill-row" role="tablist" aria-label="Filter species by group">
+      <button type="button" class="filter-pill active" data-group="" onclick="setGroupFilter(this, '')">All ({len(catalog)})</button>
+      <button type="button" class="filter-pill" data-group="nz" onclick="setGroupFilter(this, 'nz')">Aotearoa / NZ ({group_counts["nz"]})</button>
+      <button type="button" class="filter-pill" data-group="songbirds" onclick="setGroupFilter(this, 'songbirds')">Songbirds &amp; Crested ({group_counts["songbirds"]})</button>
+      <button type="button" class="filter-pill" data-group="water" onclick="setGroupFilter(this, 'water')">Waterfowl &amp; Coast ({group_counts["water"]})</button>
+      <button type="button" class="filter-pill" data-group="raptors" onclick="setGroupFilter(this, 'raptors')">Owls &amp; Raptors ({group_counts["raptors"]})</button>
+      <button type="button" class="filter-pill" data-group="woodland" onclick="setGroupFilter(this, 'woodland')">Woodland &amp; Flightless ({group_counts["woodland"]})</button>
+    </div>
+
     <div class="qc-bar">
-      <input id="search" type="search" placeholder="Search species, scientific name, eBird code..." oninput="filterBirds()">
-      <select id="arch-filter" onchange="filterBirds()">
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Search bird, Māori, or eBird (/)" oninput="filterBirds()">
+        <button type="button" class="search-clear" id="search-clear" onclick="clearSearch()" aria-label="Clear search">✕</button>
+      </div>
+      <select id="arch-filter" aria-label="Filter by body archetype" onchange="filterBirds()">
         <option value="">All archetypes ({len(ARCHETYPE_ANCHORS)})</option>
         {arch_options}
       </select>
-      <button id="props-btn" onclick="cycleProps()">Props: Fun</button>
-      <button id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
-      <button id="size-btn" onclick="cycleSize()">Size: Full</button>
-      <span class="count-note" id="count-note">Showing {len(catalog)} of {len(catalog)} species</span>
+      <div class="seg" role="group" aria-label="Stage styling mode">
+        <button type="button" data-mode="cutout" onclick="setFlockMode('cutout')">Cutout</button>
+        <button type="button" class="active" data-mode="perch" onclick="setFlockMode('perch')">Perches</button>
+        <button type="button" data-mode="backdrop" onclick="setFlockMode('backdrop')">Backdrops</button>
+        <button type="button" data-mode="fun" onclick="setFlockMode('fun')">Weather &amp; Fun</button>
+      </div>
+      <button type="button" id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
+      <button type="button" id="size-btn" onclick="cycleSize()">Grid: Large</button>
+      <span class="count-note" id="count-note">Showing {len(catalog)} of {len(catalog)}</span>
     </div>
+
+    <div class="anchor-legend">
+      <strong>Anchor Grid (512×512):</strong>
+      <span><i class="al-dot" style="background:#FACC15"></i>Crown (hats/umbrellas)</span>
+      <span><i class="al-dot" style="background:#38BDF8"></i>Eye (glasses/monocle)</span>
+      <span><i class="al-dot" style="background:#FB7185"></i>Neck (scarves/bowties)</span>
+      <span><i class="al-dot" style="background:#4ADE80"></i>Feet (branches/backdrops/ponds)</span>
+    </div>
+
     <div class="grid bird-grid" id="bird-grid">{''.join(cards)}</div>
+    <div class="empty-state" id="bird-empty">
+      No species matched your filter. <button type="button" onclick="resetBirdFilters()" style="margin-left:8px">Reset filters</button>
+    </div>
 
     <div class="section-head" id="props-showcase">
       <div>
         <h2>Composable Cut-Paper Props ({len(props_catalog)})</h2>
-        <p>Back habitats (branches, ponds, marsh reeds) and front accessories layered on any bird with live anchor alignment.</p>
+        <p>Botanical perches, full portrait backdrops, weather effects, playful accessories, and standalone shadowbox scenery.</p>
       </div>
     </div>
+
+    <div class="pill-row" role="tablist" aria-label="Filter props by category">
+      <button type="button" class="filter-pill active" data-pcat="" onclick="setPropCat(this, '')">All ({prop_cat_counts["all"]})</button>
+      <button type="button" class="filter-pill" data-pcat="perch" onclick="setPropCat(this, 'perch')">Perches &amp; Water ({prop_cat_counts["perch"]})</button>
+      <button type="button" class="filter-pill" data-pcat="backdrop" onclick="setPropCat(this, 'backdrop')">Portrait Backdrops ({prop_cat_counts["backdrop"]})</button>
+      <button type="button" class="filter-pill" data-pcat="weather" onclick="setPropCat(this, 'weather')">Weather &amp; Atmosphere ({prop_cat_counts["weather"]})</button>
+      <button type="button" class="filter-pill" data-pcat="fun" onclick="setPropCat(this, 'fun')">Fun &amp; Seasonal ({prop_cat_counts["fun"]})</button>
+      <button type="button" class="filter-pill" data-pcat="scenery" onclick="setPropCat(this, 'scenery')">Shadowbox Scenery ({prop_cat_counts["scenery"]})</button>
+    </div>
+
     <div class="qc-bar">
-      <span style="font-size:13px;color:var(--muted);font-weight:600">Try props on:</span>
+      <span style="font-size:13px;color:var(--muted);font-weight:600">Preview portrait props on:</span>
       <div class="bird-picker" id="bird-picker">
         <button type="button" class="bird-picker-btn" id="bird-picker-btn" onclick="toggleBirdMenu(event)" aria-haspopup="listbox" aria-expanded="false">
           <span class="bp-left">
@@ -2949,31 +3374,43 @@ def _build_html_pages(
           </span>
           <span style="opacity:0.7">▾</span>
         </button>
-        <div class="bird-menu" id="bird-menu" role="listbox">{prop_bird_menu}</div>
+        <div class="bird-menu" id="bird-menu" role="listbox" onclick="event.stopPropagation()">
+          <input type="search" id="prop-bird-search" placeholder="Filter 536 species..." oninput="filterPropBirdMenu()">
+          <div class="bird-menu-list">{prop_bird_menu}</div>
+        </div>
       </div>
-      <button type="button" onclick="randomPropBird()">Random Bird</button>
+      <div class="preset-chips">
+        <button type="button" onclick="selectPropBird('northern-cardinal')">Cardinal</button>
+        <button type="button" onclick="selectPropBird('barred-owl')">Barred Owl</button>
+        <button type="button" onclick="selectPropBird('mallard')">Mallard</button>
+        <button type="button" onclick="selectPropBird('tui')">Tūī</button>
+        <button type="button" onclick="selectPropBird('kakapo')">Kākāpō</button>
+        <button type="button" onclick="randomPropBird()">Random</button>
+      </div>
+      <input id="prop-search" type="search" placeholder="Search props or triggers..." oninput="filterProps()" style="margin-left:auto;min-width:210px">
     </div>
     <div class="grid" id="prop-grid">{''.join(prop_cards)}</div>
 
     <section class="two-col">
       <div class="panel" id="use">
         <h2>Use PaperBIRB in Your App</h2>
-        <p>Fetch <code>catalog.json</code> directly from GitHub Pages (CORS enabled) or vendor the SVGs locally. Place the back prop, bird, and front prop inside one shared 512×512 stage so mirroring and scale apply together:</p>
+        <p>Fetch <code>catalog.json</code> directly from <code>paperbirb.perchframe.org</code> (CORS enabled) or vendor the SVGs locally. Place the back prop, bird, and front prop inside one shared <code>512×512</code> stage so mirroring and scale apply together:</p>
         <pre><code>GET https://paperbirb.perchframe.org/catalog.json
 GET https://paperbirb.perchframe.org/birds/northern-cardinal.svg
-GET https://paperbirb.perchframe.org/props/top-hat.svg</code></pre>
+GET https://paperbirb.perchframe.org/props/bg-silver-fern.svg</code></pre>
         <pre><code>const dx = sp.anchors[prop.anchor][0] - catalog.canonical_anchors[prop.anchor][0];
 const dy = sp.anchors[prop.anchor][1] - catalog.canonical_anchors[prop.anchor][1];
 propEl.style.transform = `translate(${{(dx / 5.12).toFixed(2)}}%, ${{(dy / 5.12).toFixed(2)}}%)`;</code></pre>
         <div class="inline-links">
           <a class="btn" href="{asset_prefix}catalog.json">Inspect catalog.json</a>
-          <a class="btn" href="https://github.com/ahze/PaperBIRB#consuming-catalogjson-mirroring-scale--anchors" target="_blank" rel="noopener">Full Usage Docs</a>
+          <a class="btn" href="https://perchframe.org/custom-art-packs/" target="_blank" rel="noopener">PerchFrame Custom Packs</a>
+          <a class="btn" href="https://github.com/ahze/PaperBIRB#consuming-catalogjson-mirroring-scale--anchors" target="_blank" rel="noopener">Full Docs</a>
         </div>
       </div>
 
       <div class="panel" id="contribute">
-        <h2>Contribute a Bird or Prop</h2>
-        <p>New species, regional flocks, habitat perches, and playful props are welcome — whether handcrafted by you or assisted by an AI coding agent.</p>
+        <h2>Contribute a Bird or Regional Flock</h2>
+        <p>New species, regional flocks, native flora perches, and seasonal props are welcome — whether handcrafted or built with an AI coding agent using the repo's built-in SVG skill.</p>
         <ol>
           <li><strong>Fork &amp; clone</strong> <code>github.com/ahze/PaperBIRB</code> and read <code>AGENTS.md</code> + <code>.agent/skills/paperbirb-svg/SKILL.md</code>.</li>
           <li><strong>Add your recipe</strong> to <code>species.json</code> (with verified eBird Clements taxonomy &amp; 6-letter code) or add a prop to <code>props.json</code> + <code>scripts/build.py</code>.</li>
@@ -2981,7 +3418,7 @@ propEl.style.transform = `translate(${{(dx / 5.12).toFixed(2)}}%, ${{(dy / 5.12)
             <pre style="margin-top:8px"><code>python3 scripts/build.py
 python3 scripts/validate.py</code></pre>
           </li>
-          <li><strong>Open a Pull Request</strong> — CI checks schema, matte palette rules, anchor bounds, unique SVG IDs, and deterministic rebuilds automatically.</li>
+          <li><strong>Open a Pull Request</strong> — CI checks schema, matte cardstock palette rules, anchor bounds, unique SVG IDs, and deterministic builds automatically.</li>
         </ol>
         <div class="inline-links">
           <a class="btn btn-primary" href="https://github.com/ahze/PaperBIRB/pulls" target="_blank" rel="noopener">Open a PR on GitHub</a>
@@ -2991,77 +3428,349 @@ python3 scripts/validate.py</code></pre>
     </section>
 
     <footer>
-      <span>PaperBIRB · MIT Licensed · Built for <strong>PerchFrame</strong>, BirdNET-Go &amp; e-ink displays</span>
-      <span><a href="{asset_prefix}catalog.json">catalog.json</a> · <a href="collage.html">Shadowbox</a> · <a href="https://github.com/ahze/PaperBIRB" target="_blank" rel="noopener">github.com/ahze/PaperBIRB</a></span>
+      <span>PaperBIRB · MIT Licensed · Sister project of <a href="https://perchframe.org" target="_blank" rel="noopener">PerchFrame</a></span>
+      <span><a href="{asset_prefix}catalog.json">catalog.json</a> · <a href="collage.html">Shadowboxes</a> · <a href="https://perchframe.org/demo/" target="_blank" rel="noopener">PerchFrame Live Demo</a> · <a href="https://github.com/ahze/PaperBIRB" target="_blank" rel="noopener">github.com/ahze/PaperBIRB</a></span>
     </footer>
   </div>
+
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-panel" role="dialog" aria-modal="true" aria-labelledby="lb-name">
+      <div class="lb-stage-col">
+        <div class="lb-stage" id="lb-stage">
+          <div class="s-flip-wrap">
+            <div class="s-layer" id="lb-back"></div>
+            <div class="s-layer" id="lb-bird"></div>
+            <div class="s-layer" id="lb-front"></div>
+            <div class="s-layer" id="lb-anchors" style="display:none"></div>
+          </div>
+        </div>
+        <div class="lb-quick">
+          <button type="button" onclick="document.getElementById('lb-stage').classList.toggle('flipped')">⇄ Flip</button>
+          <button type="button" id="lb-anc-btn" onclick="toggleLbAnchors()">⊕ Anchors</button>
+          <button type="button" onclick="togglePaperTheme()">Charcoal / Cream</button>
+        </div>
+      </div>
+      <div class="lb-info-col">
+        <div>
+          <div class="lb-head">
+            <div>
+              <h3 id="lb-name"></h3>
+              <div class="lb-maori" id="lb-maori"></div>
+              <div class="lb-sci" id="lb-sci"></div>
+            </div>
+            <button type="button" onclick="closeLightbox()" aria-label="Close">✕</button>
+          </div>
+          <div class="lb-specs" id="lb-specs" style="margin-top:12px"></div>
+          <div class="lb-dress" id="lb-dress" style="margin-top:12px">
+            <label>Backdrop / Perch
+              <select id="lb-back-sel" onchange="updateLbProps()">{studio_back_opts}</select>
+            </label>
+            <label>Weather / Accessory
+              <select id="lb-front-sel" onchange="updateLbProps()">{studio_front_opts}</select>
+            </label>
+          </div>
+        </div>
+        <div>
+          <div class="lb-downloads">
+            <a class="btn btn-primary" id="lb-dl" href="#" download>⬇ Download SVG</a>
+            <button type="button" id="lb-copy-url" onclick="copyLbAssetUrl()">Copy SVG URL</button>
+            <button type="button" id="lb-copy-link" onclick="copyLbShareLink()">Copy Link</button>
+          </div>
+          <div class="lb-nav" style="margin-top:12px">
+            <button type="button" onclick="stepLightbox(-1)">← Previous</button>
+            <span id="lb-pos" style="font-size:12px;color:var(--muted);font-weight:600"></span>
+            <button type="button" onclick="stepLightbox(1)">Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script>
-    const modes = ['fun', 'natural', 'off'];
-    let mi = 0;
-    function cycleProps() {{
-      mi = (mi + 1) % modes.length;
-      const m = modes[mi];
-      document.body.classList.remove('props-fun', 'props-natural');
-      if (m !== 'off') document.body.classList.add('props-' + m);
-      document.getElementById('props-btn').textContent = 'Props: ' + m.charAt(0).toUpperCase() + m.slice(1);
+    const ASSET_PREFIX = {json.dumps(asset_prefix)};
+    const CANONICAL_ANCHORS = {canonical_anchors_json};
+    const SPECIES_META = {species_meta_json};
+    const PROPS_META = {props_meta_json};
+    const WATER_DEMO_SLUG = {json.dumps(water_demo_slug)};
+
+    function togglePaperTheme() {{
+      const cream = document.body.classList.toggle('cream');
+      localStorage.setItem('paperbirb-theme', cream ? 'cream' : 'charcoal');
     }}
+
+    function anchorTransform(anchors, anchorName) {{
+      if (!anchorName || anchorName === 'none' || !anchors || !anchors[anchorName] || !CANONICAL_ANCHORS[anchorName]) return '';
+      const dx = anchors[anchorName][0] - CANONICAL_ANCHORS[anchorName][0];
+      const dy = anchors[anchorName][1] - CANONICAL_ANCHORS[anchorName][1];
+      return (dx || dy) ? `translate(${{(dx / 5.12).toFixed(2)}}%, ${{(dy / 5.12).toFixed(2)}}%)` : '';
+    }}
+
+    function anchorSvg(anchors) {{
+      if (!anchors) return '';
+      return `<svg viewBox="0 0 512 512">` +
+        `<circle cx="${{anchors.crown[0]}}" cy="${{anchors.crown[1]}}" r="8" fill="#FACC15" stroke="#111" stroke-width="2.5"/>` +
+        `<circle cx="${{anchors.eye[0]}}" cy="${{anchors.eye[1]}}" r="8" fill="#38BDF8" stroke="#111" stroke-width="2.5"/>` +
+        `<circle cx="${{anchors.neck[0]}}" cy="${{anchors.neck[1]}}" r="8" fill="#FB7185" stroke="#111" stroke-width="2.5"/>` +
+        `<circle cx="${{anchors.feet[0]}}" cy="${{anchors.feet[1]}}" r="8" fill="#4ADE80" stroke="#111" stroke-width="2.5"/>` +
+        `</svg>`;
+    }}
+
+    // Interactive Hero Paper Studio
+    const STUDIO_PRESETS = [
+      ['northern-cardinal', 'branch-berries', 'snowflakes'],
+      ['tui', 'branch-kowhai', 'music-notes'],
+      ['barred-owl', 'bg-moonlit-pines', 'round-glasses'],
+      ['kakapo', 'bg-silver-fern', 'party-hat'],
+      ['mallard', 'water-lilypad', 'raindrops'],
+      ['blue-jay', 'bg-autumn-woods', 'scarf'],
+      ['new-zealand-fantail', 'branch-pohutukawa', 'butterfly'],
+      ['atlantic-puffin', 'bg-coastal-rocks', 'top-hat'],
+      ['american-goldfinch', 'branch-sunflower', 'sunglasses'],
+      ['north-island-brown-kiwi', 'bg-nikau-palm', 'lantern']
+    ];
+    let studioPresetIdx = 0;
+    let studioAnchorsOn = false;
+
+    function updateStudio() {{
+      const slug = document.getElementById('studio-bird-sel').value;
+      const backSlug = document.getElementById('studio-back-sel').value;
+      const frontSlug = document.getElementById('studio-front-sel').value;
+      const sp = SPECIES_META[slug];
+      if (!sp) return;
+      document.getElementById('studio-code').textContent = sp.c;
+      const birdImg = document.getElementById('studio-bird-img');
+      birdImg.src = `${{ASSET_PREFIX}}birds/${{slug}}.svg`;
+      birdImg.alt = sp.n;
+      const dl = document.getElementById('studio-dl');
+      dl.href = `${{ASSET_PREFIX}}birds/${{slug}}.svg`;
+      dl.setAttribute('download', `${{slug}}.svg`);
+
+      const backWrap = document.getElementById('studio-back');
+      const backImg = document.getElementById('studio-back-img');
+      if (backSlug && PROPS_META[backSlug]) {{
+        backImg.src = `${{ASSET_PREFIX}}props/${{backSlug}}.svg`;
+        backWrap.style.display = '';
+        backWrap.style.transform = anchorTransform(sp.anc, PROPS_META[backSlug].anc);
+      }} else {{
+        backWrap.style.display = 'none';
+      }}
+
+      const frontWrap = document.getElementById('studio-front');
+      const frontImg = document.getElementById('studio-front-img');
+      if (frontSlug && PROPS_META[frontSlug]) {{
+        frontImg.src = `${{ASSET_PREFIX}}props/${{frontSlug}}.svg`;
+        frontWrap.style.display = '';
+        frontWrap.style.transform = anchorTransform(sp.anc, PROPS_META[frontSlug].anc);
+      }} else {{
+        frontWrap.style.display = 'none';
+      }}
+
+      const ancWrap = document.getElementById('studio-anchors');
+      ancWrap.innerHTML = studioAnchorsOn ? anchorSvg(sp.anc) : '';
+      ancWrap.style.display = studioAnchorsOn ? '' : 'none';
+    }}
+
+    function shuffleStudio() {{
+      studioPresetIdx = (studioPresetIdx + 1) % (STUDIO_PRESETS.length + 3);
+      let b, bk, fr;
+      if (studioPresetIdx < STUDIO_PRESETS.length) {{
+        [b, bk, fr] = STUDIO_PRESETS[studioPresetIdx];
+      }} else {{
+        const slugs = Object.keys(SPECIES_META);
+        b = slugs[Math.floor(Math.random() * slugs.length)];
+        const arch = SPECIES_META[b].a;
+        const backs = Object.keys(PROPS_META).filter(k => {{
+          const pm = PROPS_META[k];
+          return pm.l === 'back' && pm.ctx.includes('portrait') && (!pm.ca.length || pm.ca.includes(arch));
+        }});
+        const fronts = ['', ...Object.keys(PROPS_META).filter(k => PROPS_META[k].l === 'front')];
+        bk = backs[Math.floor(Math.random() * backs.length)] || '';
+        fr = fronts[Math.floor(Math.random() * fronts.length)] || '';
+      }}
+      if (SPECIES_META[b]) document.getElementById('studio-bird-sel').value = b;
+      document.getElementById('studio-back-sel').value = PROPS_META[bk] ? bk : '';
+      document.getElementById('studio-front-sel').value = PROPS_META[fr] ? fr : '';
+      updateStudio();
+    }}
+
+    function toggleStudioAnchors() {{
+      studioAnchorsOn = !studioAnchorsOn;
+      document.getElementById('studio-anc-btn').classList.toggle('btn-primary', studioAnchorsOn);
+      updateStudio();
+    }}
+
+    // Flock Filters & Modes
+    let activeGroup = '';
+    let extrasHydrated = false;
+    function hydrateCardExtras() {{
+      if (extrasHydrated) return;
+      extrasHydrated = true;
+      document.querySelectorAll('.bird-card').forEach(card => {{
+        const slug = card.dataset.slug;
+        const sp = SPECIES_META[slug];
+        if (!sp) return;
+        const stage = card.querySelector('.stage');
+        const bgSlug = card.dataset.bg;
+        if (bgSlug && PROPS_META[bgSlug]) {{
+          const d = document.createElement('div');
+          d.className = 'prop-layer prop-backdrop';
+          d.style.transform = anchorTransform(sp.anc, PROPS_META[bgSlug].anc);
+          d.innerHTML = `<img src="${{ASSET_PREFIX}}props/${{bgSlug}}.svg" alt="" loading="lazy" decoding="async">`;
+          stage.appendChild(d);
+        }}
+        const frSlug = card.dataset.front;
+        if (frSlug && PROPS_META[frSlug]) {{
+          const d = document.createElement('div');
+          d.className = 'prop-layer prop-front';
+          d.style.transform = anchorTransform(sp.anc, PROPS_META[frSlug].anc);
+          d.innerHTML = `<img src="${{ASSET_PREFIX}}props/${{frSlug}}.svg" alt="" loading="lazy" decoding="async">`;
+          stage.appendChild(d);
+        }}
+      }});
+    }}
+
+    function setFlockMode(mode) {{
+      if (mode === 'backdrop' || mode === 'fun') hydrateCardExtras();
+      document.body.classList.remove('mode-cutout', 'mode-perch', 'mode-backdrop', 'mode-fun');
+      document.body.classList.add('mode-' + mode);
+      document.querySelectorAll('.seg button[data-mode]').forEach(btn => {{
+        btn.classList.toggle('active', btn.dataset.mode === mode);
+      }});
+    }}
+
+    function syncArchetypeDropdown() {{
+      const sel = document.getElementById('arch-filter');
+      const prev = sel.value;
+      const counts = Object.create(null);
+      document.querySelectorAll('.bird-card').forEach(c => {{
+        const grpOk = !activeGroup || (activeGroup === 'nz' ? c.dataset.nz === '1' : c.dataset.grp === activeGroup);
+        if (grpOk) counts[c.dataset.arch] = (counts[c.dataset.arch] || 0) + 1;
+      }});
+      const names = Object.keys(counts).sort();
+      sel.innerHTML = `<option value="">All archetypes (${{names.length}})</option>` +
+        names.map(a => `<option value="${{a}}">${{a}} (${{counts[a]}})</option>`).join('');
+      sel.value = (prev && counts[prev]) ? prev : '';
+    }}
+
+    function setGroupFilter(btn, grp) {{
+      activeGroup = grp;
+      document.querySelectorAll('#flock ~ .pill-row [data-group]').forEach(b => b.classList.toggle('active', b === btn));
+      syncArchetypeDropdown();
+      filterBirds();
+    }}
+
+    let anchorsHydrated = false;
     function toggleAnchors() {{
+      if (!anchorsHydrated) {{
+        anchorsHydrated = true;
+        document.querySelectorAll('.bird-card').forEach(card => {{
+          const sp = SPECIES_META[card.dataset.slug];
+          if (!sp) return;
+          const d = document.createElement('div');
+          d.className = 'anchor-layer';
+          d.innerHTML = anchorSvg(sp.anc);
+          card.querySelector('.stage').appendChild(d);
+        }});
+      }}
       const on = document.body.classList.toggle('show-anchors');
       document.getElementById('anchors-btn').textContent = 'Anchors: ' + (on ? 'On' : 'Off');
     }}
+
     const sizes = ['', 'size-128', 'size-64'];
-    const sizeLabels = ['Full', '128px', '64px'];
+    const sizeLabels = ['Large', 'Medium', 'Compact'];
     let si = 0;
     function cycleSize() {{
       si = (si + 1) % sizes.length;
       document.body.classList.remove('size-128', 'size-64');
       if (sizes[si]) document.body.classList.add(sizes[si]);
-      document.getElementById('size-btn').textContent = 'Size: ' + sizeLabels[si];
+      document.getElementById('size-btn').textContent = 'Grid: ' + sizeLabels[si];
     }}
+
+    function clearSearch() {{
+      document.getElementById('search').value = '';
+      filterBirds();
+    }}
+
+    function resetBirdFilters() {{
+      document.getElementById('search').value = '';
+      document.getElementById('arch-filter').value = '';
+      const firstPill = document.querySelector('[data-group=""]');
+      if (firstPill) setGroupFilter(firstPill, '');
+      else filterBirds();
+    }}
+
     function filterBirds() {{
-      const q = document.getElementById('search').value.trim().toLowerCase();
+      const rawQ = document.getElementById('search').value;
+      document.getElementById('search-clear').classList.toggle('show', rawQ.length > 0);
+      const q = rawQ.trim().toLowerCase();
       const arch = document.getElementById('arch-filter').value;
       const all = document.querySelectorAll('.bird-card');
       let shown = 0;
       all.forEach(c => {{
-        const ok = (!arch || c.dataset.arch === arch) && (!q || c.dataset.search.includes(q));
+        const grpOk = !activeGroup || (activeGroup === 'nz' ? c.dataset.nz === '1' : c.dataset.grp === activeGroup);
+        const ok = grpOk && (!arch || c.dataset.arch === arch) && (!q || c.dataset.search.includes(q));
         c.style.display = ok ? '' : 'none';
         if (ok) shown++;
       }});
-      document.getElementById('count-note').textContent = `Showing ${{shown}} of ${{all.length}} species`;
+      document.getElementById('count-note').textContent = `Showing ${{shown}} of ${{all.length}}`;
+      document.getElementById('bird-empty').style.display = shown === 0 ? 'block' : 'none';
     }}
-    const ASSET_PREFIX = {json.dumps(asset_prefix)};
-    const CANONICAL_ANCHORS = {canonical_anchors_json};
-    const SPECIES_ANCHORS = {species_anchors_json};
+
+    // Props Showcase Filters & Bird Picker
+    let activePropCat = '';
+    let currentPropBird = {json.dumps(default_slug)};
+
+    function setPropCat(btn, cat) {{
+      activePropCat = cat;
+      btn.parentElement.querySelectorAll('.filter-pill').forEach(b => b.classList.toggle('active', b === btn));
+      filterProps();
+    }}
+
+    function filterProps() {{
+      const q = document.getElementById('prop-search').value.trim().toLowerCase();
+      document.querySelectorAll('.prop-card').forEach(c => {{
+        const ok = (!activePropCat || c.dataset.pcat === activePropCat) && (!q || c.dataset.psearch.includes(q));
+        c.style.display = ok ? '' : 'none';
+      }});
+    }}
+
     function toggleBirdMenu(e) {{
       e.stopPropagation();
       const picker = document.getElementById('bird-picker');
       const open = picker.classList.toggle('open');
       document.getElementById('bird-picker-btn').setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {{
+        const inp = document.getElementById('prop-bird-search');
+        if (inp) setTimeout(() => inp.focus(), 20);
+      }}
     }}
+
+    function filterPropBirdMenu() {{
+      const q = document.getElementById('prop-bird-search').value.trim().toLowerCase();
+      document.querySelectorAll('.bird-opt').forEach(o => {{
+        o.style.display = (!q || o.dataset.search.includes(q)) ? '' : 'none';
+      }});
+    }}
+
     document.addEventListener('click', () => {{
       const picker = document.getElementById('bird-picker');
       if (picker) picker.classList.remove('open');
     }});
-    document.addEventListener('keydown', e => {{
-      if (e.key === 'Escape') {{
-        const picker = document.getElementById('bird-picker');
-        if (picker) picker.classList.remove('open');
-      }}
-    }});
+
     function selectPropBird(slug) {{
       const picker = document.getElementById('bird-picker');
       if (picker) picker.classList.remove('open');
       setPropBird(slug);
     }}
+
     function setPropBird(slug) {{
-      const anchors = SPECIES_ANCHORS[slug];
-      if (!anchors) return;
+      const sp = SPECIES_META[slug];
+      if (!sp) return;
+      currentPropBird = slug;
       const src = `${{ASSET_PREFIX}}birds/${{slug}}.svg`;
       const thumb = document.getElementById('prop-bird-thumb');
       if (thumb) thumb.src = src;
-      const opts = document.querySelectorAll('.bird-opt');
-      opts.forEach(o => {{
+      document.querySelectorAll('.bird-opt').forEach(o => {{
         const match = o.dataset.slug === slug;
         o.classList.toggle('active', match);
         if (match) {{
@@ -3069,96 +3778,238 @@ python3 scripts/validate.py</code></pre>
           if (lbl) lbl.textContent = o.dataset.label;
         }}
       }});
+
       document.querySelectorAll('.prop-demo-bird').forEach(img => {{
-        img.src = src;
+        const compat = img.dataset.compat ? img.dataset.compat.split(',') : [];
+        const effSlug = (compat.length && !compat.includes(sp.a)) ? WATER_DEMO_SLUG : slug;
+        img.src = `${{ASSET_PREFIX}}birds/${{effSlug}}.svg`;
       }});
       document.querySelectorAll('.prop-demo-overlay').forEach(el => {{
         const anc = el.dataset.anchor;
-        if (anc && anchors[anc] && CANONICAL_ANCHORS[anc]) {{
-          const dx = anchors[anc][0] - CANONICAL_ANCHORS[anc][0];
-          const dy = anchors[anc][1] - CANONICAL_ANCHORS[anc][1];
-          el.style.transform = (dx || dy) ? `translate(${{(dx / 5.12).toFixed(2)}}%, ${{(dy / 5.12).toFixed(2)}}%)` : '';
-        }} else {{
-          el.style.transform = '';
-        }}
+        const compat = el.dataset.compat ? el.dataset.compat.split(',') : [];
+        const effSlug = (compat.length && !compat.includes(sp.a)) ? WATER_DEMO_SLUG : slug;
+        const effAnc = SPECIES_META[effSlug] ? SPECIES_META[effSlug].anc : sp.anc;
+        el.style.transform = anchorTransform(effAnc, anc);
       }});
     }}
+
     function randomPropBird() {{
-      const opts = Array.from(document.querySelectorAll('.bird-opt'));
-      const pick = opts[Math.floor(Math.random() * opts.length)];
-      if (pick) setPropBird(pick.dataset.slug);
+      const slugs = Object.keys(SPECIES_META);
+      setPropBird(slugs[Math.floor(Math.random() * slugs.length)]);
     }}
 
-    // Click-to-zoom lightbox for all bird & prop cards
+    // Specimen & Prop Lightbox Inspector
     let lbCards = [];
     let lbIndex = -1;
+    let lbMode = 'bird';
+    let lbSlug = '';
+    let lbAnchorsOn = false;
+
     function openLightbox(card) {{
       const grid = card.closest('.grid');
       lbCards = Array.from(grid.querySelectorAll('.card')).filter(c => c.style.display !== 'none');
       lbIndex = lbCards.indexOf(card);
-      renderLightbox();
+      lbMode = card.classList.contains('prop-card') ? 'prop' : 'bird';
+      renderLightbox(true);
       document.getElementById('lightbox').classList.add('open');
       document.body.style.overflow = 'hidden';
     }}
-    function renderLightbox() {{
+
+    function renderLightbox(resetProps) {{
       const card = lbCards[lbIndex];
       if (!card) return;
-      const stage = card.querySelector('.stage');
-      const lbStage = document.getElementById('lb-stage');
-      lbStage.classList.remove('flipped');
-      // Namespace cloned inline SVG IDs so drop-shadows and clipPaths never collide
-      lbStage.innerHTML = stage.innerHTML
-        .replace(/id="([^"]+)"/g, 'id="lb-$1"')
-        .replace(/url\\(#([^)]+)\\)/g, 'url(#lb-$1)');
-      const strong = card.querySelector('.meta strong');
-      const span = card.querySelector('.meta span');
-      document.getElementById('lb-name').textContent = strong ? strong.textContent : '';
-      document.getElementById('lb-sub').textContent = span ? span.textContent : '';
+      document.getElementById('lb-stage').classList.remove('flipped');
+      document.getElementById('lb-pos').textContent = `${{lbIndex + 1}} of ${{lbCards.length}}`;
+
+      if (lbMode === 'bird') {{
+        const slug = card.dataset.slug;
+        const sp = SPECIES_META[slug];
+        if (!sp) return;
+        lbSlug = slug;
+        history.replaceState(null, '', `#bird=${{slug}}`);
+        document.getElementById('lb-name').textContent = sp.n;
+        const maoriEl = document.getElementById('lb-maori');
+        maoriEl.textContent = sp.m ? `Te Reo Māori: ${{sp.m}}` : '';
+        maoriEl.style.display = sp.m ? '' : 'none';
+        document.getElementById('lb-sci').textContent = sp.sci;
+        document.getElementById('lb-specs').innerHTML =
+          `<div><span>eBird Code</span><strong>${{sp.c}}</strong></div>` +
+          `<div><span>Archetype</span><strong>${{sp.a}}</strong></div>` +
+          `<div><span>Relative Scale</span><strong>${{sp.sc}}×</strong></div>` +
+          `<div><span>Slug</span><strong>${{slug}}</strong></div>` +
+          `<div><span>Crown / Eye</span><strong>[${{sp.anc.crown}}] · [${{sp.anc.eye}}]</strong></div>` +
+          `<div><span>Neck / Feet</span><strong>[${{sp.anc.neck}}] · [${{sp.anc.feet}}]</strong></div>`;
+
+        document.getElementById('lb-dress').style.display = '';
+        document.getElementById('lb-anc-btn').style.display = '';
+        if (resetProps) {{
+          let defBack = '';
+          if (document.body.classList.contains('mode-backdrop')) defBack = card.dataset.bg || '';
+          else if (!document.body.classList.contains('mode-cutout')) defBack = card.dataset.perch || '';
+          const defFront = document.body.classList.contains('mode-fun') ? (card.dataset.front || '') : '';
+          document.getElementById('lb-back-sel').value = defBack;
+          document.getElementById('lb-front-sel').value = defFront;
+        }}
+        document.getElementById('lb-bird').innerHTML = `<img src="${{ASSET_PREFIX}}birds/${{slug}}.svg" alt="${{sp.n}}">`;
+        const dl = document.getElementById('lb-dl');
+        dl.href = `${{ASSET_PREFIX}}birds/${{slug}}.svg`;
+        dl.setAttribute('download', `${{slug}}.svg`);
+        dl.textContent = '⬇ Download Bird SVG';
+        updateLbProps();
+      }} else {{
+        const pslug = card.dataset.prop;
+        const pm = PROPS_META[pslug];
+        if (!pm) return;
+        lbSlug = pslug;
+        history.replaceState(null, '', `#prop=${{pslug}}`);
+        document.getElementById('lb-name').textContent = pm.n;
+        document.getElementById('lb-maori').style.display = 'none';
+        document.getElementById('lb-sci').textContent = `props/${{pslug}}.svg`;
+        document.getElementById('lb-specs').innerHTML =
+          `<div><span>Category</span><strong>${{pm.cat}}</strong></div>` +
+          `<div><span>Layer</span><strong>${{pm.l}}</strong></div>` +
+          `<div><span>Anchor</span><strong>${{pm.anc}}</strong></div>` +
+          `<div><span>Contexts</span><strong>${{pm.ctx.join(', ')}}</strong></div>` +
+          `<div style="grid-column:1/-1"><span>Triggers</span><strong>${{pm.tr.join(', ') || 'manual'}}</strong></div>`;
+        document.getElementById('lb-dress').style.display = 'none';
+        document.getElementById('lb-anc-btn').style.display = 'none';
+        document.getElementById('lb-anchors').style.display = 'none';
+
+        const isScenery = pm.ctx.length === 1 && pm.ctx[0] === 'shadowbox';
+        if (isScenery) {{
+          document.getElementById('lb-back').innerHTML = `<img src="${{ASSET_PREFIX}}props/${{pslug}}.svg" alt="${{pm.n}}">`;
+          document.getElementById('lb-back').style.transform = '';
+          document.getElementById('lb-bird').innerHTML = '';
+          document.getElementById('lb-front').innerHTML = '';
+        }} else {{
+          const sp = SPECIES_META[currentPropBird] || SPECIES_META[{json.dumps(default_slug)}];
+          const bSlug = (pm.ca.length && !pm.ca.includes(sp.a)) ? WATER_DEMO_SLUG : currentPropBird;
+          const bMeta = SPECIES_META[bSlug];
+          const tf = anchorTransform(bMeta.anc, pm.anc);
+          document.getElementById('lb-bird').innerHTML = `<img src="${{ASSET_PREFIX}}birds/${{bSlug}}.svg" alt="${{bMeta.n}}">`;
+          if (pm.l === 'back') {{
+            document.getElementById('lb-back').innerHTML = `<img src="${{ASSET_PREFIX}}props/${{pslug}}.svg" alt="${{pm.n}}">`;
+            document.getElementById('lb-back').style.transform = tf;
+            document.getElementById('lb-front').innerHTML = '';
+          }} else {{
+            document.getElementById('lb-back').innerHTML = '';
+            document.getElementById('lb-front').innerHTML = `<img src="${{ASSET_PREFIX}}props/${{pslug}}.svg" alt="${{pm.n}}">`;
+            document.getElementById('lb-front').style.transform = tf;
+          }}
+        }}
+        const dl = document.getElementById('lb-dl');
+        dl.href = `${{ASSET_PREFIX}}props/${{pslug}}.svg`;
+        dl.setAttribute('download', `${{pslug}}.svg`);
+        dl.textContent = '⬇ Download Prop SVG';
+      }}
     }}
+
+    function updateLbProps() {{
+      if (lbMode !== 'bird') return;
+      const sp = SPECIES_META[lbSlug];
+      if (!sp) return;
+      const backSlug = document.getElementById('lb-back-sel').value;
+      const frontSlug = document.getElementById('lb-front-sel').value;
+      const backEl = document.getElementById('lb-back');
+      if (backSlug && PROPS_META[backSlug]) {{
+        backEl.innerHTML = `<img src="${{ASSET_PREFIX}}props/${{backSlug}}.svg" alt="">`;
+        backEl.style.transform = anchorTransform(sp.anc, PROPS_META[backSlug].anc);
+      }} else {{
+        backEl.innerHTML = '';
+        backEl.style.transform = '';
+      }}
+      const frontEl = document.getElementById('lb-front');
+      if (frontSlug && PROPS_META[frontSlug]) {{
+        frontEl.innerHTML = `<img src="${{ASSET_PREFIX}}props/${{frontSlug}}.svg" alt="">`;
+        frontEl.style.transform = anchorTransform(sp.anc, PROPS_META[frontSlug].anc);
+      }} else {{
+        frontEl.innerHTML = '';
+        frontEl.style.transform = '';
+      }}
+      const ancEl = document.getElementById('lb-anchors');
+      ancEl.innerHTML = lbAnchorsOn ? anchorSvg(sp.anc) : '';
+      ancEl.style.display = lbAnchorsOn ? '' : 'none';
+    }}
+
+    function toggleLbAnchors() {{
+      lbAnchorsOn = !lbAnchorsOn;
+      document.getElementById('lb-anc-btn').classList.toggle('btn-primary', lbAnchorsOn);
+      updateLbProps();
+    }}
+
+    function flashBtn(id, label) {{
+      const btn = document.getElementById(id);
+      if (!btn) return;
+      const prev = btn.textContent;
+      btn.textContent = 'Copied ✓';
+      setTimeout(() => {{ btn.textContent = label || prev; }}, 1400);
+    }}
+
+    function copyLbAssetUrl() {{
+      const folder = lbMode === 'bird' ? 'birds' : 'props';
+      const url = new URL(`${{ASSET_PREFIX}}${{folder}}/${{lbSlug}}.svg`, window.location.href).href;
+      navigator.clipboard.writeText(url);
+      flashBtn('lb-copy-url', 'Copy SVG URL');
+    }}
+
+    function copyLbShareLink() {{
+      navigator.clipboard.writeText(window.location.href);
+      flashBtn('lb-copy-link', 'Copy Link');
+    }}
+
     function closeLightbox() {{
       document.getElementById('lightbox').classList.remove('open');
       document.body.style.overflow = '';
+      if (location.hash.startsWith('#bird=') || location.hash.startsWith('#prop=')) {{
+        history.replaceState(null, '', location.pathname + location.search);
+      }}
     }}
+
     function stepLightbox(delta) {{
       if (!lbCards.length) return;
       lbIndex = (lbIndex + delta + lbCards.length) % lbCards.length;
-      renderLightbox();
+      renderLightbox(true);
     }}
-    function flipLightbox() {{
-      document.getElementById('lb-stage').classList.toggle('flipped');
-    }}
+
     document.addEventListener('click', (e) => {{
       const card = e.target.closest('.card');
       if (card && !e.target.closest('#lightbox')) {{
         openLightbox(card);
       }}
     }});
+
     document.addEventListener('keydown', (e) => {{
       const lb = document.getElementById('lightbox');
-      if (!lb || !lb.classList.contains('open')) return;
-      if (e.key === 'Escape') closeLightbox();
-      else if (e.key === 'ArrowRight') stepLightbox(1);
-      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+      const isOpen = lb && lb.classList.contains('open');
+      if (isOpen) {{
+        if (e.key === 'Escape') closeLightbox();
+        else if (e.key === 'ArrowRight') stepLightbox(1);
+        else if (e.key === 'ArrowLeft') stepLightbox(-1);
+        return;
+      }}
+      if (e.key === 'Escape') {{
+        const picker = document.getElementById('bird-picker');
+        if (picker) picker.classList.remove('open');
+      }} else if (e.key === '/' && !['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) {{
+        e.preventDefault();
+        document.getElementById('search').focus();
+      }}
+    }});
+
+    // Open deep-linked #bird=<slug> or #prop=<slug> on load
+    window.addEventListener('DOMContentLoaded', () => {{
+      const h = location.hash;
+      if (h.startsWith('#bird=')) {{
+        const slug = decodeURIComponent(h.slice(6));
+        const card = document.querySelector(`.bird-card[data-slug="${{CSS.escape(slug)}}"]`);
+        if (card) openLightbox(card);
+      }} else if (h.startsWith('#prop=')) {{
+        const slug = decodeURIComponent(h.slice(6));
+        const card = document.querySelector(`.prop-card[data-prop="${{CSS.escape(slug)}}"]`);
+        if (card) openLightbox(card);
+      }}
     }});
   </script>
-  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
-    <div class="lb-panel">
-      <div class="lb-stage" id="lb-stage"></div>
-      <div class="lb-bar">
-        <div class="lb-title">
-          <strong id="lb-name"></strong>
-          <span id="lb-sub"></span>
-        </div>
-        <div class="lb-actions">
-          <button class="lb-btn" type="button" onclick="stepLightbox(-1)" aria-label="Previous">←</button>
-          <button class="lb-btn" type="button" onclick="stepLightbox(1)" aria-label="Next">→</button>
-          <button class="lb-btn" type="button" onclick="flipLightbox()">Flip</button>
-          <button class="lb-btn" type="button" onclick="document.body.classList.toggle('cream')">Paper</button>
-          <button class="lb-btn" type="button" onclick="closeLightbox()" aria-label="Close">✕</button>
-        </div>
-      </div>
-    </div>
-  </div>
 </body>
 </html>
 """
@@ -3169,17 +4020,119 @@ python3 scripts/validate.py</code></pre>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-dark.svg" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/svg+xml" href="{asset_prefix}assets/icon-light.svg" media="(prefers-color-scheme: light)">
-<title>PaperBIRB — 1280×800 Shadowbox Collage</title>
+<title>PaperBIRB — Interactive 1280×800 Shadowbox Gallery</title>
 <style>
-  body {{ margin: 0; padding: 24px; background: #0d1110; color: #f3efe6; font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; gap: 14px; }}
-  .frame {{ max-width: 1280px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 28px 80px rgba(0,0,0,0.7); border: 10px solid #1b1e1d; }}
-  svg {{ display: block; width: 100%; height: auto; }}
-  a {{ color: #4ade80; font-weight: 600; text-decoration: none; }}
+  :root {{
+    --bg: #101614; --surface: #19211e; --card: #212b27;
+    --border: rgba(243,239,230,0.12); --text: #f3efe6; --muted: #98a69f;
+    --accent: #52d987; --accent-ink: #0b1710;
+  }}
+  body.cream {{
+    --bg: #efe8da; --surface: #f7f2e7; --card: #fbf7ef;
+    --border: rgba(28,38,32,0.14); --text: #1b251f; --muted: #56645c;
+    --accent: #1f7a49; --accent-ink: #faf6ee;
+  }}
+  * {{ box-sizing: border-box; }}
+  body {{ margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; min-height: 100vh; transition: background .18s, color .18s; }}
+  nav.topbar {{
+    border-bottom: 1px solid var(--border); background: var(--surface);
+  }}
+  .topbar-inner {{
+    max-width: 1320px; margin: 0 auto; padding: 12px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  }}
+  .brand {{ display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }}
+  .brand img {{ width: 34px; height: 34px; border-radius: 9px; }}
+  .brand strong {{ font-family: Georgia, serif; font-size: 19px; }}
+  .logo-light {{ display: none !important; }}
+  body.cream .logo-dark {{ display: none !important; }}
+  body.cream .logo-light {{ display: block !important; }}
+  .controls {{
+    max-width: 1280px; margin: 22px auto 14px; padding: 0 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }}
+  .tabs {{ display: flex; gap: 8px; flex-wrap: wrap; }}
+  button, a.btn {{
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 999px; padding: 8px 15px; font-weight: 700; font-size: 13px;
+    cursor: pointer; text-decoration: none; font-family: inherit;
+  }}
+  button.active {{ background: var(--accent); color: var(--accent-ink); border-color: transparent; }}
+  .stage-wrap {{ max-width: 1320px; margin: 0 auto; padding: 0 20px 44px; }}
+  .frame {{
+    max-width: 1280px; margin: 0 auto; width: 100%; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 28px 80px rgba(0,0,0,0.48); border: 10px solid #222926;
+  }}
+  body.cream .frame {{ border-color: #d5c8b4; box-shadow: 0 24px 60px rgba(45,35,22,0.18); }}
+  .scene {{ display: none; }}
+  .scene.active {{ display: block; }}
+  .scene svg {{ display: block; width: 100%; height: auto; }}
+  body.cream .sb-bg, body.cream .sb-grain {{ fill: #efe7d6; }}
+  body.cream .sb-hill {{ fill: #dfd5c1; }}
+  body.cream .sb-title {{ fill: #1d2821; }}
+  body.cream .sb-sub {{ fill: #5b6960; }}
 </style>
 </head>
 <body>
-  <div><strong>PaperBIRB — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to {len(catalog)}-Bird Catalog</a></div>
-  <div class="frame">{collage_svg}</div>
+  <script>
+    if (localStorage.getItem('paperbirb-theme') === 'cream') document.body.classList.add('cream');
+  </script>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img class="logo-dark" src="{asset_prefix}assets/icon-dark.svg" alt="PaperBIRB">
+        <img class="logo-light" src="{asset_prefix}assets/icon-light.svg" alt="PaperBIRB">
+        <strong>PaperBIRB Shadowbox Gallery</strong>
+      </a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <a class="btn" href="index.html">← All {len(catalog)} Species</a>
+        <a class="btn" href="https://perchframe.org/demo/?view=shadowbox" target="_blank" rel="noopener">Live PerchFrame Shadowbox ↗</a>
+        <button type="button" onclick="toggleTheme()">Charcoal / Cream</button>
+      </div>
+    </div>
+  </nav>
+  <div class="controls">
+    <div class="tabs" role="tablist">
+      <button type="button" class="active" data-scene="na" onclick="showScene(this, 'na')">Backyard Oak (North America)</button>
+      <button type="button" data-scene="nz" onclick="showScene(this, 'nz')">Aotearoa Bush (New Zealand)</button>
+      <button type="button" data-scene="water" onclick="showScene(this, 'water')">Wetland &amp; Coast</button>
+    </div>
+    <button type="button" onclick="downloadCurrentSvg()">⬇ Download 1280×800 SVG</button>
+  </div>
+  <div class="stage-wrap">
+    <div class="frame">
+      <div class="scene active" id="scene-na">{shadowbox_scenes["na"]}</div>
+      <div class="scene" id="scene-nz">{shadowbox_scenes["nz"]}</div>
+      <div class="scene" id="scene-water">{shadowbox_scenes["water"]}</div>
+    </div>
+  </div>
+  <script>
+    let currentScene = 'na';
+    function toggleTheme() {{
+      const cream = document.body.classList.toggle('cream');
+      localStorage.setItem('paperbirb-theme', cream ? 'cream' : 'charcoal');
+    }}
+    function showScene(btn, id) {{
+      currentScene = id;
+      document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.scene').forEach(s => s.classList.toggle('active', s.id === 'scene-' + id));
+    }}
+    function downloadCurrentSvg() {{
+      const svg = document.querySelector('#scene-' + currentScene + ' svg').cloneNode(true);
+      if (document.body.classList.contains('cream')) {{
+        svg.querySelectorAll('.sb-bg, .sb-grain').forEach(el => el.setAttribute('fill', '#efe7d6'));
+        svg.querySelectorAll('.sb-hill').forEach(el => el.setAttribute('fill', '#dfd5c1'));
+        svg.querySelectorAll('.sb-title').forEach(el => el.setAttribute('fill', '#1d2821'));
+        svg.querySelectorAll('.sb-sub').forEach(el => el.setAttribute('fill', '#5b6960'));
+      }}
+      const blob = new Blob([new XMLSerializer().serializeToString(svg)], {{ type: 'image/svg+xml' }});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `paperbirb-shadowbox-${{currentScene}}.svg`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }}
+  </script>
 </body>
 </html>
 """
@@ -3223,13 +4176,95 @@ def main() -> None:
             prop_entry["compatible_archetypes"] = list(prop["compatible_archetypes"])
         props_catalog.append(prop_entry)
 
-    back_props = [
+    perch_props = [
         p for p in props_catalog
-        if p["layer"] == "back" and "portrait" in p.get("contexts", ["portrait"])
+        if p["layer"] == "back" and p["category"] != "backdrop" and "portrait" in p.get("contexts", ["portrait"])
     ]
-    fun_props = [p for p in props_catalog if p["layer"] == "front" and p["category"] in ("fun", "weather")]
+    nz_perches = [p for p in perch_props if p["slug"] in {"branch-kowhai", "branch-pohutukawa", "branch-flax", "branch-miro"}]
+    backdrop_props = [
+        p for p in props_catalog
+        if p["category"] == "backdrop" and "portrait" in p.get("contexts", ["portrait"])
+    ]
+    nz_backdrops = [p for p in backdrop_props if p["slug"] in {"bg-silver-fern", "bg-nikau-palm"}]
+    fun_props = [p for p in props_catalog if p["layer"] == "front" and p["category"] in ("fun", "weather", "seasonal")]
 
-    for idx, sp in enumerate(species_list):
+    def _build_bird_cards(asset_prefix: str) -> tuple[list[str], dict[str, int]]:
+        built_cards: list[str] = []
+        counts = {"nz": 0, "songbirds": 0, "water": 0, "raptors": 0, "woodland": 0}
+        for idx, sp in enumerate(species_list):
+            anchors = resolve_anchors(sp)
+            arch = sp["archetype"]
+            is_nz = _is_nz_species(sp)
+            grp = _species_group(sp)
+            counts[grp] += 1
+            if is_nz:
+                counts["nz"] += 1
+
+            water_perch = [p for p in perch_props if arch in p.get("compatible_archetypes", [])]
+            land_perch = [p for p in perch_props if not p.get("compatible_archetypes")]
+            if water_perch:
+                compat_perch = water_perch
+            elif is_nz and nz_perches:
+                compat_perch = nz_perches
+            else:
+                compat_perch = land_perch
+
+            perch_slug = ""
+            perch_layer = ""
+            if compat_perch:
+                bp = compat_perch[idx % len(compat_perch)]
+                perch_slug = bp["slug"]
+                dx = anchors["feet"][0] - CANONICAL_ANCHORS["feet"][0]
+                dy = anchors["feet"][1] - CANONICAL_ANCHORS["feet"][1]
+                tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
+                perch_layer = (
+                    f'<div class="prop-layer prop-perch"{tf}>'
+                    f'<img src="{asset_prefix}props/{perch_slug}.svg" alt="" loading="lazy" decoding="async">'
+                    f"</div>"
+                )
+
+            water_bg = [p for p in backdrop_props if arch in p.get("compatible_archetypes", [])]
+            land_bg = [p for p in backdrop_props if not p.get("compatible_archetypes")]
+            if water_bg:
+                compat_bg = water_bg
+            elif is_nz and nz_backdrops:
+                compat_bg = nz_backdrops
+            elif arch == "owl":
+                compat_bg = [p for p in land_bg if p["slug"] in {"bg-moonlit-pines", "bg-pine-grove", "bg-oak-canopy"}] or land_bg
+            else:
+                compat_bg = land_bg
+
+            bg_slug = compat_bg[idx % len(compat_bg)]["slug"] if compat_bg else ""
+            front_slug = fun_props[idx % len(fun_props)]["slug"] if fun_props else ""
+
+            maori = sp.get("maori_name", "")
+            maori_ascii = unicodedata.normalize("NFKD", maori).encode("ascii", "ignore").decode("ascii") if maori else ""
+            search_key = f"{sp['common_name']} {maori} {maori_ascii} {sp['scientific_name']} {sp['ebird_code']} {arch}".lower()
+            maori_html = (
+                f'<div class="maori-tag">{maori}</div>'
+                if maori and maori_ascii.lower() != sp["common_name"].lower()
+                else ""
+            )
+            title_text = maori if (maori and maori_ascii.lower() == sp["common_name"].lower()) else sp["common_name"]
+            bird_img = (
+                f'<div class="bird-layer">'
+                f'<img src="{asset_prefix}birds/{sp["slug"]}.svg" alt="{sp["common_name"]}" loading="lazy" decoding="async">'
+                f"</div>"
+            )
+            built_cards.append(
+                f'<div class="card bird-card" data-slug="{sp["slug"]}" data-arch="{arch}" data-grp="{grp}" '
+                f'data-nz="{"1" if is_nz else "0"}" data-perch="{perch_slug}" data-bg="{bg_slug}" '
+                f'data-front="{front_slug}" data-search="{search_key}">'
+                f'<div class="stage">{perch_layer}{bird_img}</div>'
+                f'<div class="meta">'
+                f'<div class="meta-top"><strong>{title_text}</strong><code class="code-pill">{sp["ebird_code"]}</code></div>'
+                f"{maori_html}"
+                f'<span>{sp["scientific_name"]} · {arch} · {sp["relative_scale"]}×</span>'
+                f"</div></div>"
+            )
+        return built_cards, counts
+
+    for sp in species_list:
         svg = render_bird_svg(sp)
         # Validate well-formed XML immediately
         ET.fromstring(svg)
@@ -3252,54 +4287,6 @@ def main() -> None:
             entry["maori_name"] = sp["maori_name"]
         catalog.append(entry)
 
-        # Pick deterministic habitat-compatible demo props for the preview gallery toggle
-        back_layer = ""
-        front_layer = ""
-        arch = sp["archetype"]
-        water_back = [p for p in back_props if arch in p.get("compatible_archetypes", [])]
-        land_back = [p for p in back_props if not p.get("compatible_archetypes")]
-        compat_back = water_back if water_back else land_back
-        if compat_back:
-            bp = compat_back[idx % len(compat_back)]
-            dx = anchors["feet"][0] - CANONICAL_ANCHORS["feet"][0]
-            dy = anchors["feet"][1] - CANONICAL_ANCHORS["feet"][1]
-            tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
-            back_layer = f'<div class="prop-layer prop-back"{tf}>{prop_svgs[bp["slug"]]}</div>'
-        if fun_props:
-            fp = fun_props[idx % len(fun_props)]
-            anc = fp["anchor"]
-            dx = dy = 0
-            if anc in anchors and anc in CANONICAL_ANCHORS:
-                dx = anchors[anc][0] - CANONICAL_ANCHORS[anc][0]
-                dy = anchors[anc][1] - CANONICAL_ANCHORS[anc][1]
-            tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
-            front_layer = f'<div class="prop-layer prop-front"{tf}>{prop_svgs[fp["slug"]]}</div>'
-
-        anchor_dots = (
-            '<div class="anchor-layer"><svg viewBox="0 0 512 512">'
-            f'<circle cx="{anchors["crown"][0]}" cy="{anchors["crown"][1]}" r="8" fill="#FACC15" stroke="#111" stroke-width="2.5"/>'
-            f'<circle cx="{anchors["eye"][0]}" cy="{anchors["eye"][1]}" r="8" fill="#38BDF8" stroke="#111" stroke-width="2.5"/>'
-            f'<circle cx="{anchors["neck"][0]}" cy="{anchors["neck"][1]}" r="8" fill="#FB7185" stroke="#111" stroke-width="2.5"/>'
-            f'<circle cx="{anchors["feet"][0]}" cy="{anchors["feet"][1]}" r="8" fill="#4ADE80" stroke="#111" stroke-width="2.5"/>'
-            "</svg></div>"
-        )
-
-        maori = sp.get("maori_name", "")
-        maori_ascii = unicodedata.normalize("NFKD", maori).encode("ascii", "ignore").decode("ascii") if maori else ""
-        search_key = f"{sp['common_name']} {maori} {maori_ascii} {sp['scientific_name']} {sp['ebird_code']} {arch}".lower()
-        display_name = (
-            f"{maori}" if maori and maori_ascii.lower() == sp["common_name"].lower()
-            else f"{maori} ({sp['common_name']})" if maori
-            else sp["common_name"]
-        )
-        cards.append(
-            f'<div class="card bird-card" data-arch="{arch}" data-search="{search_key}">'
-            f'<div class="stage">{back_layer}<div class="bird-layer">{svg}</div>{front_layer}{anchor_dots}</div>'
-            f'<div class="meta"><strong>{display_name}</strong>'
-            f'<span>{sp["scientific_name"]} · {sp["ebird_code"]} · {arch} · {sp["relative_scale"]}</span></div>'
-            f"</div>"
-        )
-
     (ROOT / "catalog.json").write_text(
         json.dumps(
             {
@@ -3314,74 +4301,111 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    arch_counts: dict[str, int] = {}
+    for s in species_list:
+        arch_counts[s["archetype"]] = arch_counts.get(s["archetype"], 0) + 1
     arch_options = "".join(
-        f'<option value="{a}">{a}</option>' for a in sorted({s["archetype"] for s in species_list})
+        f'<option value="{a}">{a} ({arch_counts[a]})</option>' for a in sorted(arch_counts)
     )
 
-    # 1280x800 shadowbox collage preview with 10 birds perched on 2 branches
+    # Interactive 1280x800 shadowbox collage scenes
     by_slug = {s["slug"]: s for s in species_list}
-    placements = [
-        ("barred-owl", 920, 62, 0.72, True),
-        ("blue-jay", 82, 118, 0.62, False),
-        ("northern-cardinal", 405, 165, 0.60, False),
-        ("red-bellied-woodpecker", 675, 175, 0.56, True),
-        ("american-robin", 180, 382, 0.58, False),
-        ("eastern-bluebird", 455, 422, 0.48, False),
-        ("american-goldfinch", 665, 444, 0.44, True),
-        ("carolina-chickadee", 830, 456, 0.42, False),
-        ("carolina-wren", 1015, 444, 0.44, True),
-        ("mourning-dove", 4, 376, 0.56, False),
-    ]
-    placed = []
-    defs_extra = []
-    for slug, x, y, sc, flip in placements:
-        sp = by_slug[slug]
-        inner, bpath = _bird_layers(sp, f"c-{slug}")
-        defs_extra.append(
-            f'<filter id="drop-c-{slug}" x="-15%" y="-15%" width="135%" height="135%">'
-            f'<feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter>'
-            f'<filter id="lift-c-{slug}" x="-15%" y="-15%" width="135%" height="135%">'
-            f'<feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter>'
-            f'<clipPath id="bodyclip-c-{slug}"><path d="{bpath}"/></clipPath>'
-        )
-        tf = f"translate({x + int(512 * sc)}, {y}) scale({-sc}, {sc})" if flip else f"translate({x}, {y}) scale({sc})"
-        placed.append(f'<g transform="{tf}">{inner}</g>')
+    na_branches = (
+        '<path class="sb-hill" d="M -20 820 Q 240 660 560 760 Q 920 840 1300 680 L 1300 820 Z" fill="#1e2a24" filter="url(#branch-drop-na)"/>'
+        '<path d="M -10 385 Q 340 355 760 415 Q 1040 445 1290 360 L 1290 388 Q 1040 472 755 442 Q 340 382 -10 412 Z" fill="#3a2f27" filter="url(#branch-drop-na)"/>'
+        '<path d="M -10 618 Q 420 578 860 638 Q 1120 662 1290 612 L 1290 640 Q 1120 688 855 664 Q 420 604 -10 644 Z" fill="#47382e" filter="url(#branch-drop-na)"/>'
+    )
+    nz_branches = (
+        '<path class="sb-hill" d="M -20 820 Q 320 645 690 735 Q 1020 810 1300 660 L 1300 820 Z" fill="#1c2b22" filter="url(#branch-drop-nz)"/>'
+        '<path d="M -10 378 Q 360 342 770 405 Q 1045 438 1290 352 L 1290 380 Q 1045 466 765 433 Q 360 370 -10 406 Z" fill="#433429" filter="url(#branch-drop-nz)"/>'
+        '<path d="M -10 605 Q 390 568 760 622 L 760 648 Q 390 594 -10 631 Z" fill="#513f32" filter="url(#branch-drop-nz)"/>'
+    )
+    water_branches = (
+        '<path class="sb-hill" d="M -20 820 Q 260 675 640 720 Q 980 760 1300 670 L 1300 820 Z" fill="#1a2c32" filter="url(#branch-drop-water)"/>'
+        '<ellipse cx="640" cy="675" rx="590" ry="72" fill="#234857" opacity="0.65"/>'
+        '<path d="M -10 372 Q 300 346 580 392 L 580 418 Q 300 372 -10 398 Z" fill="#45372d" filter="url(#branch-drop-water)"/>'
+    )
+    shadowbox_scenes = {
+        "na": _build_shadowbox_svg(
+            "na",
+            "PaperBIRB — Backyard Oak Shadowbox",
+            "10 North American species · borderless stacked-paper SVGs",
+            by_slug,
+            prop_svgs,
+            [
+                ("barred-owl", 920, 62, 0.72, True),
+                ("blue-jay", 82, 118, 0.62, False),
+                ("northern-cardinal", 405, 165, 0.60, False),
+                ("red-bellied-woodpecker", 675, 175, 0.56, True),
+                ("american-robin", 180, 382, 0.58, False),
+                ("eastern-bluebird", 455, 422, 0.48, False),
+                ("american-goldfinch", 665, 444, 0.44, True),
+                ("carolina-chickadee", 830, 456, 0.42, False),
+                ("carolina-wren", 1015, 444, 0.44, True),
+                ("mourning-dove", 4, 376, 0.56, False),
+            ],
+            [("scene-clouds", 520, -35, 0.65), ("scene-wildflowers", 870, 540, 0.52)],
+            na_branches,
+        ),
+        "nz": _build_shadowbox_svg(
+            "nz",
+            "PaperBIRB — Aotearoa Bush Shadowbox",
+            "9 New Zealand native species · Tī Kōuka & Ponga scenery",
+            by_slug,
+            prop_svgs,
+            [
+                ("morepork", 935, 86, 0.64, False),
+                ("new-zealand-pigeon", 95, 95, 0.68, False),
+                ("tui", 405, 152, 0.60, False),
+                ("kea", 660, 128, 0.66, True),
+                ("new-zealand-fantail", 115, 416, 0.46, False),
+                ("sacred-kingfisher", 330, 408, 0.50, True),
+                ("silvereye", 550, 438, 0.43, False),
+                ("kakapo", 760, 444, 0.66, False),
+                ("north-island-brown-kiwi", 995, 466, 0.58, False),
+            ],
+            [("scene-cabbage-tree", 975, 360, 0.82), ("scene-silver-fern", -15, 455, 0.66)],
+            nz_branches,
+        ),
+        "water": _build_shadowbox_svg(
+            "water",
+            "PaperBIRB — Wetland & Coast Shadowbox",
+            "8 waterfowl, shorebird & seabird archetypes",
+            by_slug,
+            prop_svgs,
+            [
+                ("belted-kingfisher", 85, 152, 0.54, False),
+                ("atlantic-puffin", 330, 162, 0.54, True),
+                ("great-blue-heron", 895, 282, 0.80, False),
+                ("royal-spoonbill", 695, 340, 0.72, False),
+                ("wood-duck", 85, 470, 0.58, False),
+                ("mallard", 335, 462, 0.60, False),
+                ("pied-stilt", 565, 436, 0.56, True),
+                ("little-penguin", 1075, 470, 0.50, False),
+            ],
+            [("scene-clouds", 580, -30, 0.68), ("scene-mossy-boulder", 940, 495, 0.58)],
+            water_branches,
+        ),
+    }
 
-    collage_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
-  <defs>
-    <filter id="bg-grain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" stitchTiles="stitch" result="noise"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
-    </filter>
-    <filter id="branch-drop" x="-10%" y="-10%" width="120%" height="140%">
-      <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.35"/>
-    </filter>
-    {''.join(defs_extra)}
-  </defs>
-  <rect width="1280" height="800" fill="#18201d"/>
-  <rect width="1280" height="800" fill="#18201d" filter="url(#bg-grain)" opacity="0.36"/>
-  <path d="M -20 820 Q 240 660 560 760 Q 920 840 1300 680 L 1300 820 Z" fill="#1e2a24" filter="url(#branch-drop)"/>
-  <path d="M -10 385 Q 340 355 760 415 Q 1040 445 1290 360 L 1290 388 Q 1040 472 755 442 Q 340 382 -10 412 Z" fill="#3a2f27" filter="url(#branch-drop)"/>
-  <path d="M -10 618 Q 420 578 860 638 Q 1120 662 1290 612 L 1290 640 Q 1120 688 855 664 Q 420 604 -10 644 Z" fill="#47382e" filter="url(#branch-drop)"/>
-  {''.join(placed)}
-  <text x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="26" font-weight="700">PaperBIRB — Backyard Shadowbox</text>
-  <text x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="18">10 species · borderless stacked-paper SVGs</text>
-</svg>
-"""
+    preview_cards, group_counts = _build_bird_cards("../")
     index_html, collage_html = _build_html_pages(
-        catalog, props_catalog, cards, prop_svgs, arch_options, collage_svg, asset_prefix="../"
+        catalog, props_catalog, preview_cards, arch_options, group_counts, shadowbox_scenes, asset_prefix="../"
     )
     (PREVIEW_DIR / "index.html").write_text(index_html, encoding="utf-8")
     (PREVIEW_DIR / "collage.html").write_text(collage_html, encoding="utf-8")
 
     if args.pages:
         site_dir = args.pages.resolve()
-        if site_dir.exists():
-            shutil.rmtree(site_dir)
         site_dir.mkdir(parents=True, exist_ok=True)
+        for child in site_dir.iterdir():
+            if child.is_dir():
+                shutil.rmtree(child)
+            else:
+                child.unlink()
+        site_cards, site_group_counts = _build_bird_cards("")
         site_index, site_collage = _build_html_pages(
-            catalog, props_catalog, cards, prop_svgs, arch_options, collage_svg, asset_prefix=""
+            catalog, props_catalog, site_cards, arch_options, site_group_counts, shadowbox_scenes, asset_prefix=""
         )
         (site_dir / "index.html").write_text(site_index, encoding="utf-8")
         (site_dir / "collage.html").write_text(site_collage, encoding="utf-8")

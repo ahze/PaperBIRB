@@ -5,109 +5,487 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="../assets/icon-dark.svg" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/svg+xml" href="../assets/icon-light.svg" media="(prefers-color-scheme: light)">
-<title>PaperBIRB — 1280×800 Shadowbox Collage</title>
+<title>PaperBIRB — Interactive 1280×800 Shadowbox Gallery</title>
 <style>
-  body { margin: 0; padding: 24px; background: #0d1110; color: #f3efe6; font-family: system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; gap: 14px; }
-  .frame { max-width: 1280px; width: 100%; border-radius: 16px; overflow: hidden; box-shadow: 0 28px 80px rgba(0,0,0,0.7); border: 10px solid #1b1e1d; }
-  svg { display: block; width: 100%; height: auto; }
-  a { color: #4ade80; font-weight: 600; text-decoration: none; }
+  :root {
+    --bg: #101614; --surface: #19211e; --card: #212b27;
+    --border: rgba(243,239,230,0.12); --text: #f3efe6; --muted: #98a69f;
+    --accent: #52d987; --accent-ink: #0b1710;
+  }
+  body.cream {
+    --bg: #efe8da; --surface: #f7f2e7; --card: #fbf7ef;
+    --border: rgba(28,38,32,0.14); --text: #1b251f; --muted: #56645c;
+    --accent: #1f7a49; --accent-ink: #faf6ee;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; min-height: 100vh; transition: background .18s, color .18s; }
+  nav.topbar {
+    border-bottom: 1px solid var(--border); background: var(--surface);
+  }
+  .topbar-inner {
+    max-width: 1320px; margin: 0 auto; padding: 12px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .brand strong { font-family: Georgia, serif; font-size: 19px; }
+  .logo-light { display: none !important; }
+  body.cream .logo-dark { display: none !important; }
+  body.cream .logo-light { display: block !important; }
+  .controls {
+    max-width: 1280px; margin: 22px auto 14px; padding: 0 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, a.btn {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 999px; padding: 8px 15px; font-weight: 700; font-size: 13px;
+    cursor: pointer; text-decoration: none; font-family: inherit;
+  }
+  button.active { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+  .stage-wrap { max-width: 1320px; margin: 0 auto; padding: 0 20px 44px; }
+  .frame {
+    max-width: 1280px; margin: 0 auto; width: 100%; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 28px 80px rgba(0,0,0,0.48); border: 10px solid #222926;
+  }
+  body.cream .frame { border-color: #d5c8b4; box-shadow: 0 24px 60px rgba(45,35,22,0.18); }
+  .scene { display: none; }
+  .scene.active { display: block; }
+  .scene svg { display: block; width: 100%; height: auto; }
+  body.cream .sb-bg, body.cream .sb-grain { fill: #efe7d6; }
+  body.cream .sb-hill { fill: #dfd5c1; }
+  body.cream .sb-title { fill: #1d2821; }
+  body.cream .sb-sub { fill: #5b6960; }
 </style>
 </head>
 <body>
-  <div><strong>PaperBIRB — 1280×800 Shadowbox Collage</strong> &nbsp;·&nbsp; <a href="index.html">← Back to 536-Bird Catalog</a></div>
-  <div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <script>
+    if (localStorage.getItem('paperbirb-theme') === 'cream') document.body.classList.add('cream');
+  </script>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img class="logo-dark" src="../assets/icon-dark.svg" alt="PaperBIRB">
+        <img class="logo-light" src="../assets/icon-light.svg" alt="PaperBIRB">
+        <strong>PaperBIRB Shadowbox Gallery</strong>
+      </a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <a class="btn" href="index.html">← All 536 Species</a>
+        <a class="btn" href="https://perchframe.org/demo/?view=shadowbox" target="_blank" rel="noopener">Live PerchFrame Shadowbox ↗</a>
+        <button type="button" onclick="toggleTheme()">Charcoal / Cream</button>
+      </div>
+    </div>
+  </nav>
+  <div class="controls">
+    <div class="tabs" role="tablist">
+      <button type="button" class="active" data-scene="na" onclick="showScene(this, 'na')">Backyard Oak (North America)</button>
+      <button type="button" data-scene="nz" onclick="showScene(this, 'nz')">Aotearoa Bush (New Zealand)</button>
+      <button type="button" data-scene="water" onclick="showScene(this, 'water')">Wetland &amp; Coast</button>
+    </div>
+    <button type="button" onclick="downloadCurrentSvg()">⬇ Download 1280×800 SVG</button>
+  </div>
+  <div class="stage-wrap">
+    <div class="frame">
+      <div class="scene active" id="scene-na"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" id="svg-na">
   <defs>
-    <filter id="bg-grain" x="0%" y="0%" width="100%" height="100%">
+    <filter id="bg-grain-na" x="0%" y="0%" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" stitchTiles="stitch" result="noise"/>
       <feColorMatrix type="saturate" values="0"/>
       <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
     </filter>
-    <filter id="branch-drop" x="-10%" y="-10%" width="120%" height="140%">
-      <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.35"/>
+    <filter id="branch-drop-na" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.32"/>
     </filter>
-    <filter id="drop-c-barred-owl" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-barred-owl" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-barred-owl"><path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/></clipPath><filter id="drop-c-blue-jay" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-blue-jay" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-blue-jay"><path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/></clipPath><filter id="drop-c-northern-cardinal" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-northern-cardinal" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-northern-cardinal"><path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/></clipPath><filter id="drop-c-red-bellied-woodpecker" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-red-bellied-woodpecker" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-red-bellied-woodpecker"><path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/></clipPath><filter id="drop-c-american-robin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-american-robin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-american-robin"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-eastern-bluebird" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-eastern-bluebird" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-eastern-bluebird"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-american-goldfinch" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-american-goldfinch" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-american-goldfinch"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-carolina-chickadee" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-carolina-chickadee" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-carolina-chickadee"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-carolina-wren" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-carolina-wren" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-carolina-wren"><path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/></clipPath><filter id="drop-c-mourning-dove" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.38"/></filter><filter id="lift-c-mourning-dove" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.28"/></filter><clipPath id="bodyclip-c-mourning-dove"><path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/></clipPath>
+    <filter id="drop-c-na-barred-owl" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-barred-owl" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-barred-owl"><path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/></clipPath><filter id="drop-c-na-blue-jay" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-blue-jay" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-blue-jay"><path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/></clipPath><filter id="drop-c-na-northern-cardinal" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-northern-cardinal" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-northern-cardinal"><path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/></clipPath><filter id="drop-c-na-red-bellied-woodpecker" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-red-bellied-woodpecker" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-red-bellied-woodpecker"><path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z"/></clipPath><filter id="drop-c-na-american-robin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-american-robin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-american-robin"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-na-eastern-bluebird" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-eastern-bluebird" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-eastern-bluebird"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-na-american-goldfinch" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-american-goldfinch" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-american-goldfinch"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-na-carolina-chickadee" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-carolina-chickadee" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-carolina-chickadee"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-na-carolina-wren" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-carolina-wren" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-carolina-wren"><path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z"/></clipPath><filter id="drop-c-na-mourning-dove" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-na-mourning-dove" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-na-mourning-dove"><path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/></clipPath>
   </defs>
-  <rect width="1280" height="800" fill="#18201d"/>
-  <rect width="1280" height="800" fill="#18201d" filter="url(#bg-grain)" opacity="0.36"/>
-  <path d="M -20 820 Q 240 660 560 760 Q 920 840 1300 680 L 1300 820 Z" fill="#1e2a24" filter="url(#branch-drop)"/>
-  <path d="M -10 385 Q 340 355 760 415 Q 1040 445 1290 360 L 1290 388 Q 1040 472 755 442 Q 340 382 -10 412 Z" fill="#3a2f27" filter="url(#branch-drop)"/>
-  <path d="M -10 618 Q 420 578 860 638 Q 1120 662 1290 612 L 1290 640 Q 1120 688 855 664 Q 420 604 -10 644 Z" fill="#47382e" filter="url(#branch-drop)"/>
-  <g transform="translate(1288, 62) scale(-0.72, 0.72)"><g stroke="#24201E" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
-  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#5E422B" filter="url(#drop-c-barred-owl)"/>
-  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#8C6849" filter="url(#drop-c-barred-owl)"/>
-  <g clip-path="url(#bodyclip-c-barred-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#E6D9C3" filter="url(#lift-c-barred-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#8C6849" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
-  <g filter="url(#lift-c-barred-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#EFE6D5"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#EFE6D5"/></g>
-  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#6E4F35" filter="url(#lift-c-barred-owl)"/>
-  <polygon points="244,218 264,218 254,244" fill="#E5B84B" filter="url(#lift-c-barred-owl)"/>
-  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/></g><g transform="translate(82, 118) scale(0.62)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#234F8C" filter="url(#drop-c-blue-jay)"/>
-  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#3B7DD8" filter="url(#drop-c-blue-jay)"/>
-  <g clip-path="url(#bodyclip-c-blue-jay)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#ECE8E1" filter="url(#lift-c-blue-jay)"/></g>
-  <g clip-path="url(#bodyclip-c-blue-jay)"><ellipse cx="222" cy="242" rx="34" ry="30" fill="#F5EFE4"/><path d="M 206 270 Q 256 286 286 234" stroke="#1B1F24" stroke-width="12" fill="none" stroke-linecap="round"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#265EA8" filter="url(#lift-c-blue-jay)"/>
+  <rect class="sb-bg" width="1280" height="800" fill="#18201d"/>
+  <rect class="sb-grain" width="1280" height="800" fill="#18201d" filter="url(#bg-grain-na)" opacity="0.34"/>
+  <g transform="translate(520, -35) scale(0.65)">
+  <defs>
+    <filter id="sb-na-0-scene-clouds" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb-na-0-scene-clouds)">
+    <path d="M 114.6 311.4 C 85.8 303.7 74.9 271.4 95.4 255.8 C 103.5 210.1 157.2 198.8 187.3 217.4 C 221.5 172.4 288.6 171.1 315.4 215.7 C 360.4 211.7 394.3 245.1 392.6 285.7 C 402.5 296.9 383.9 311.7 356.8 303.9 Z" fill="#E8E4DA"/>
+    <path d="M 152.8 326.8 C 121.4 334.9 109.0 299.7 135.3 287.8 C 139.5 250.6 196.4 246.9 225.6 255.7 C 258.8 232.8 313.6 230.2 332.1 264.5 C 371.6 260.9 407.3 285.4 401.0 313.3 C 396.8 332.0 380.1 328.1 362.4 333.1 Z" fill="#F2EFE6" opacity="0.92"/>
+  </g>
+</g><g transform="translate(870, 540) scale(0.52)">
+  <defs>
+    <filter id="sb-na-1-scene-wildflowers" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb-na-1-scene-wildflowers)">
+    <path d="M 214.0 455.8 Q 189.4 366.0 163.5 320.2 M 244.3 451.7 Q 234.0 360.0 228.4 290.4 M 265.4 460.4 Q 278.3 366.8 289.8 300.4 M 293.2 452.8 Q 323.3 372.1 349.0 321.2" stroke="#3E6E46" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M 220.4 458.2 Q 199.5 405.0 180.0 387.3 M 292.0 452.0 Q 308.3 406.5 335.2 387.3" stroke="#528658" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <circle cx="164" cy="312" r="16" fill="#F2C94C"/><circle cx="164" cy="312" r="6" fill="#8C5A2B"/>
+    <circle cx="226" cy="290" r="15" fill="#C4A1E0"/><circle cx="226" cy="290" r="5.5" fill="#FACC15"/>
+    <circle cx="292" cy="298" r="16" fill="#F49BB8"/><circle cx="292" cy="298" r="6" fill="#FACC15"/>
+    <circle cx="348" cy="322" r="14" fill="#F2C94C"/><circle cx="348" cy="322" r="5.5" fill="#8C5A2B"/>
+  </g>
+</g>
+  <path class="sb-hill" d="M -20 820 Q 240 660 560 760 Q 920 840 1300 680 L 1300 820 Z" fill="#1e2a24" filter="url(#branch-drop-na)"/><path d="M -10 385 Q 340 355 760 415 Q 1040 445 1290 360 L 1290 388 Q 1040 472 755 442 Q 340 382 -10 412 Z" fill="#3a2f27" filter="url(#branch-drop-na)"/><path d="M -10 618 Q 420 578 860 638 Q 1120 662 1290 612 L 1290 640 Q 1120 688 855 664 Q 420 604 -10 644 Z" fill="#47382e" filter="url(#branch-drop-na)"/>
+  <g class="sb-bird" data-name="Barred Owl" transform="translate(1288, 62) scale(-0.72, 0.72)"><g stroke="#24201E" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
+  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#5E422B" filter="url(#drop-c-na-barred-owl)"/>
+  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#8C6849" filter="url(#drop-c-na-barred-owl)"/>
+  <g clip-path="url(#bodyclip-c-na-barred-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#E6D9C3" filter="url(#lift-c-na-barred-owl)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#8C6849" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <g filter="url(#lift-c-na-barred-owl)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#EFE6D5"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#EFE6D5"/></g>
+  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#6E4F35" filter="url(#lift-c-na-barred-owl)"/>
+  <polygon points="244,218 264,218 254,244" fill="#E5B84B" filter="url(#lift-c-na-barred-owl)"/>
+  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Blue Jay" transform="translate(82, 118) scale(0.62)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#234F8C" filter="url(#drop-c-na-blue-jay)"/>
+  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#3B7DD8" filter="url(#drop-c-na-blue-jay)"/>
+  <g clip-path="url(#bodyclip-c-na-blue-jay)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#ECE8E1" filter="url(#lift-c-na-blue-jay)"/></g>
+  <g clip-path="url(#bodyclip-c-na-blue-jay)"><ellipse cx="222" cy="242" rx="34" ry="30" fill="#F5EFE4"/><path d="M 206 270 Q 256 286 286 234" stroke="#1B1F24" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#265EA8" filter="url(#lift-c-na-blue-jay)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-c-blue-jay)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(405, 165) scale(0.6)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#C63127" filter="url(#drop-c-northern-cardinal)"/>
-  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#E03C31" filter="url(#drop-c-northern-cardinal)"/>
-  <g clip-path="url(#bodyclip-c-northern-cardinal)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#1D1A18" filter="url(#lift-c-northern-cardinal)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#B82920" filter="url(#lift-c-northern-cardinal)"/>
-  <g filter="url(#lift-c-northern-cardinal)"><polygon points="204,220 158,240 204,260" fill="#F29E0B"/><polygon points="204,220 158,240 204,240" fill="#FDE047" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(961, 175) scale(-0.56, 0.56)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#1F2328" filter="url(#drop-c-red-bellied-woodpecker)"/>
-  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#E3DACB" filter="url(#drop-c-red-bellied-woodpecker)"/>
-  <g clip-path="url(#bodyclip-c-red-bellied-woodpecker)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#D9382E" filter="url(#lift-c-red-bellied-woodpecker)"/></g>
-  <g clip-path="url(#bodyclip-c-red-bellied-woodpecker)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#C53027" filter="url(#lift-c-red-bellied-woodpecker)"/></g>
-  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#25292E" filter="url(#lift-c-red-bellied-woodpecker)"/>
+  <g filter="url(#lift-c-na-blue-jay)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Northern Cardinal" transform="translate(405, 165) scale(0.6)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#C63127" filter="url(#drop-c-na-northern-cardinal)"/>
+  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#E03C31" filter="url(#drop-c-na-northern-cardinal)"/>
+  <g clip-path="url(#bodyclip-c-na-northern-cardinal)"><ellipse cx="212" cy="246" rx="34" ry="34" fill="#1D1A18" filter="url(#lift-c-na-northern-cardinal)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#B82920" filter="url(#lift-c-na-northern-cardinal)"/>
+  <g filter="url(#lift-c-na-northern-cardinal)"><polygon points="204,220 158,240 204,260" fill="#F29E0B"/><polygon points="204,220 158,240 204,240" fill="#FDE047" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Red-bellied Woodpecker" transform="translate(961, 175) scale(-0.56, 0.56)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 326 336 L 386 438 L 352 444 L 302 356 Z" fill="#1F2328" filter="url(#drop-c-na-red-bellied-woodpecker)"/>
+  <path d="M 244 148 C 284 148, 312 178, 324 224 C 344 268, 352 320, 336 358 C 318 392, 272 396, 238 380 C 204 364, 196 322, 200 270 C 202 222, 210 148, 244 148 Z" fill="#E3DACB" filter="url(#drop-c-na-red-bellied-woodpecker)"/>
+  <g clip-path="url(#bodyclip-c-na-red-bellied-woodpecker)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#D9382E" filter="url(#lift-c-na-red-bellied-woodpecker)"/></g>
+  <g clip-path="url(#bodyclip-c-na-red-bellied-woodpecker)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#C53027" filter="url(#lift-c-na-red-bellied-woodpecker)"/></g>
+  <path d="M 268 228 C 310 226, 344 268, 348 332 C 350 354, 336 364, 314 362 C 276 358, 250 326, 248 280 C 246 250, 252 228, 268 228 Z" fill="#25292E" filter="url(#lift-c-na-red-bellied-woodpecker)"/>
   <path d="M 274 268 L 328 274 M 272 296 L 332 302 M 278 324 L 326 328" stroke="#EFEAE0" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
-  <g filter="url(#lift-c-red-bellied-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#2D3136"/><polygon points="204,202 146,214 204,213" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(180, 382) scale(0.58)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3C4448" filter="url(#drop-c-american-robin)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#5A656B" filter="url(#drop-c-american-robin)"/>
-  <g clip-path="url(#bodyclip-c-american-robin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D96636" filter="url(#lift-c-american-robin)"/></g>
-  <g clip-path="url(#bodyclip-c-american-robin)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#2A2E30" filter="url(#lift-c-american-robin)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#464F54" filter="url(#lift-c-american-robin)"/>
-  <g filter="url(#lift-c-american-robin)"><polygon points="202,226 164,240 202,254" fill="#F5B82E"/><polygon points="202,226 164,240 202,240" fill="#FEF08A" opacity="0.55"/></g>
+  <g filter="url(#lift-c-na-red-bellied-woodpecker)"><polygon points="204,202 146,214 204,224" fill="#2D3136"/><polygon points="204,202 146,214 204,213" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="232" cy="208" r="7.5" fill="#141414"/><circle cx="229.5" cy="205.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="American Robin" transform="translate(180, 382) scale(0.58)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#3C4448" filter="url(#drop-c-na-american-robin)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#5A656B" filter="url(#drop-c-na-american-robin)"/>
+  <g clip-path="url(#bodyclip-c-na-american-robin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D96636" filter="url(#lift-c-na-american-robin)"/></g>
+  <g clip-path="url(#bodyclip-c-na-american-robin)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#2A2E30" filter="url(#lift-c-na-american-robin)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#464F54" filter="url(#lift-c-na-american-robin)"/>
+  <g filter="url(#lift-c-na-american-robin)"><polygon points="202,226 164,240 202,254" fill="#F5B82E"/><polygon points="202,226 164,240 202,240" fill="#FEF08A" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#F5EFE4"/>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(455, 422) scale(0.48)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1B4378" filter="url(#drop-c-eastern-bluebird)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#2B6CB0" filter="url(#drop-c-eastern-bluebird)"/>
-  <g clip-path="url(#bodyclip-c-eastern-bluebird)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D97736" filter="url(#lift-c-eastern-bluebird)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1E4E8C" filter="url(#lift-c-eastern-bluebird)"/>
-  <g filter="url(#lift-c-eastern-bluebird)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(890, 444) scale(-0.44, 0.44)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1D1A18" filter="url(#drop-c-american-goldfinch)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#EAB308" filter="url(#drop-c-american-goldfinch)"/>
-  <g clip-path="url(#bodyclip-c-american-goldfinch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1D1A18" filter="url(#lift-c-american-goldfinch)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#211E1C" filter="url(#lift-c-american-goldfinch)"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Eastern Bluebird" transform="translate(455, 422) scale(0.48)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1B4378" filter="url(#drop-c-na-eastern-bluebird)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#2B6CB0" filter="url(#drop-c-na-eastern-bluebird)"/>
+  <g clip-path="url(#bodyclip-c-na-eastern-bluebird)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D97736" filter="url(#lift-c-na-eastern-bluebird)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1E4E8C" filter="url(#lift-c-na-eastern-bluebird)"/>
+  <g filter="url(#lift-c-na-eastern-bluebird)"><polygon points="202,226 164,240 202,254" fill="#2A2E33"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="American Goldfinch" transform="translate(890, 444) scale(-0.44, 0.44)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1D1A18" filter="url(#drop-c-na-american-goldfinch)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#EAB308" filter="url(#drop-c-na-american-goldfinch)"/>
+  <g clip-path="url(#bodyclip-c-na-american-goldfinch)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1D1A18" filter="url(#lift-c-na-american-goldfinch)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#211E1C" filter="url(#lift-c-na-american-goldfinch)"/>
   <path d="M 284 294 Q 328 286 364 304" stroke="#FEF08A" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
-  <g filter="url(#lift-c-american-goldfinch)"><polygon points="202,226 164,240 202,254" fill="#F59E0B"/><polygon points="202,226 164,240 202,240" fill="#FDE68A" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(830, 456) scale(0.42)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#5D6468" filter="url(#drop-c-carolina-chickadee)"/>
-  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8B9396" filter="url(#drop-c-carolina-chickadee)"/>
-  <g clip-path="url(#bodyclip-c-carolina-chickadee)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFEAE0" filter="url(#lift-c-carolina-chickadee)"/></g>
-  <g clip-path="url(#bodyclip-c-carolina-chickadee)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2022" filter="url(#lift-c-carolina-chickadee)"/></g>
-  <g clip-path="url(#bodyclip-c-carolina-chickadee)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-c-carolina-chickadee)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#6D7578" filter="url(#lift-c-carolina-chickadee)"/>
-  <g filter="url(#lift-c-carolina-chickadee)"><polygon points="202,226 164,240 202,254" fill="#252729"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(1240, 444) scale(-0.44, 0.44)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#9C4E24" filter="url(#drop-c-carolina-wren)"/>
-  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#B35D2E" filter="url(#drop-c-carolina-wren)"/>
-  <g clip-path="url(#bodyclip-c-carolina-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8B778" filter="url(#lift-c-carolina-wren)"/></g>
-  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-c-carolina-wren)"/>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F4720" filter="url(#lift-c-carolina-wren)"/>
-  <g filter="url(#lift-c-carolina-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#85756B" opacity="0.55"/></g>
-  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g transform="translate(4, 376) scale(0.56)"><g stroke="#C96A6A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
-  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#7D6A5A" filter="url(#drop-c-mourning-dove)"/>
-  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#B8A390" filter="url(#drop-c-mourning-dove)"/>
-  <g clip-path="url(#bodyclip-c-mourning-dove)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D6C4B2" filter="url(#lift-c-mourning-dove)"/></g>
-  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F7B6A" filter="url(#lift-c-mourning-dove)"/>
-  <g filter="url(#lift-c-mourning-dove)"><polygon points="202,226 164,240 202,254" fill="#383430"/><polygon points="202,226 164,240 202,240" fill="#78716C" opacity="0.55"/></g>
+  <g filter="url(#lift-c-na-american-goldfinch)"><polygon points="202,226 164,240 202,254" fill="#F59E0B"/><polygon points="202,226 164,240 202,240" fill="#FDE68A" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Carolina Chickadee" transform="translate(830, 456) scale(0.42)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#5D6468" filter="url(#drop-c-na-carolina-chickadee)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#8B9396" filter="url(#drop-c-na-carolina-chickadee)"/>
+  <g clip-path="url(#bodyclip-c-na-carolina-chickadee)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFEAE0" filter="url(#lift-c-na-carolina-chickadee)"/></g>
+  <g clip-path="url(#bodyclip-c-na-carolina-chickadee)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#1E2022" filter="url(#lift-c-na-carolina-chickadee)"/></g>
+  <g clip-path="url(#bodyclip-c-na-carolina-chickadee)"><ellipse cx="236" cy="244" rx="44" ry="26" fill="#F5EFE4" filter="url(#lift-c-na-carolina-chickadee)"/><ellipse cx="204" cy="264" rx="24" ry="18" fill="#1E2022"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#6D7578" filter="url(#lift-c-na-carolina-chickadee)"/>
+  <g filter="url(#lift-c-na-carolina-chickadee)"><polygon points="202,226 164,240 202,254" fill="#252729"/><polygon points="202,226 164,240 202,240" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Carolina Wren" transform="translate(1240, 444) scale(-0.44, 0.44)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 332 296 L 424 218 L 434 252 L 348 332 Z" fill="#9C4E24" filter="url(#drop-c-na-carolina-wren)"/>
+  <path d="M 248 188 C 286 184, 314 206, 326 236 C 358 258, 368 296, 354 334 C 338 372, 294 388, 250 384 C 206 380, 186 346, 192 298 C 196 258, 212 192, 248 188 Z" fill="#B35D2E" filter="url(#drop-c-na-carolina-wren)"/>
+  <g clip-path="url(#bodyclip-c-na-carolina-wren)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8B778" filter="url(#lift-c-na-carolina-wren)"/></g>
+  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-c-na-carolina-wren)"/>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F4720" filter="url(#lift-c-na-carolina-wren)"/>
+  <g filter="url(#lift-c-na-carolina-wren)"><polygon points="198,230 156,240 198,248" fill="#4A3F38"/><polygon points="198,230 156,240 198,239" fill="#85756B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Mourning Dove" transform="translate(4, 376) scale(0.56)"><g stroke="#C96A6A" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#7D6A5A" filter="url(#drop-c-na-mourning-dove)"/>
+  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#B8A390" filter="url(#drop-c-na-mourning-dove)"/>
+  <g clip-path="url(#bodyclip-c-na-mourning-dove)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D6C4B2" filter="url(#lift-c-na-mourning-dove)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#8F7B6A" filter="url(#lift-c-na-mourning-dove)"/>
+  <g filter="url(#lift-c-na-mourning-dove)"><polygon points="202,226 164,240 202,254" fill="#383430"/><polygon points="202,226 164,240 202,240" fill="#78716C" opacity="0.55"/></g>
   <circle cx="228" cy="232" r="11" fill="#88B5D3"/>
   <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g>
-  <text x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="26" font-weight="700">PaperBIRB — Backyard Shadowbox</text>
-  <text x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="18">10 species · borderless stacked-paper SVGs</text>
-</svg>
-</div>
+  <text class="sb-title" x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="25" font-weight="700">PaperBIRB — Backyard Oak Shadowbox</text>
+  <text class="sb-sub" x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="17">10 North American species · borderless stacked-paper SVGs</text>
+</svg></div>
+      <div class="scene" id="scene-nz"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" id="svg-nz">
+  <defs>
+    <filter id="bg-grain-nz" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
+    </filter>
+    <filter id="branch-drop-nz" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="drop-c-nz-morepork" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-morepork" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-morepork"><path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z"/></clipPath><filter id="drop-c-nz-new-zealand-pigeon" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-new-zealand-pigeon" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-new-zealand-pigeon"><path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z"/></clipPath><filter id="drop-c-nz-tui" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-tui" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-tui"><path d="M 242 158 C 280 158, 302 184, 310 220 C 344 248, 364 292, 354 338 C 342 374, 298 388, 254 382 C 210 376, 192 338, 198 286 C 202 246, 206 160, 242 158 Z"/></clipPath><filter id="drop-c-nz-kea" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-kea" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-kea"><path d="M 244 136 C 288 136, 314 166, 322 208 C 350 246, 362 302, 344 352 C 328 388, 282 400, 240 388 C 198 376, 184 334, 192 278 C 196 242, 196 198, 206 168 C 214 146, 226 136, 244 136 Z"/></clipPath><filter id="drop-c-nz-new-zealand-fantail" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-new-zealand-fantail" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-new-zealand-fantail"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-nz-sacred-kingfisher" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-sacred-kingfisher" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-sacred-kingfisher"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-nz-silvereye" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-silvereye" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-silvereye"><path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z"/></clipPath><filter id="drop-c-nz-kakapo" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-kakapo" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-kakapo"><path d="M 240 148 C 296 148, 328 178, 344 226 C 378 264, 388 326, 364 368 C 340 400, 282 404, 226 392 C 174 380, 162 332, 174 278 C 178 258, 164 238, 170 212 C 176 184, 198 148, 240 148 Z"/></clipPath><filter id="drop-c-nz-north-island-brown-kiwi" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-nz-north-island-brown-kiwi" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-nz-north-island-brown-kiwi"><path d="M 192 214 C 216 212, 234 220, 260 202 C 304 176, 368 192, 392 252 C 406 294, 394 344, 354 374 C 318 396, 260 396, 224 372 C 190 350, 178 310, 174 274 C 170 244, 172 216, 192 214 Z"/></clipPath>
+  </defs>
+  <rect class="sb-bg" width="1280" height="800" fill="#18201d"/>
+  <rect class="sb-grain" width="1280" height="800" fill="#18201d" filter="url(#bg-grain-nz)" opacity="0.34"/>
+  <g transform="translate(975, 360) scale(0.82)">
+  <defs>
+    <filter id="sb-nz-0-scene-cabbage-tree" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb-nz-0-scene-cabbage-tree)">
+    <path d="M 242.1 460.6 L 248.1 285.1 L 270.5 281.7 L 266.3 466.0 Z" fill="#7A6552"/>
+    <path d="M 258.7 306.5 L 191.8 223.1 L 211.0 212.0 L 264.4 290.5 Z" fill="#6E5A48"/>
+    <path d="M 257.8 303.3 L 321.1 209.0 L 332.6 217.7 L 263.9 293.1 Z" fill="#7A6552"/>
+    <g fill="#4A7A4E">
+      <path d="M 196.2 210.6 Q 131.4 192.6 110.1 212.5 Q 141.4 216.6 191.3 224.0 Z"/>
+      <path d="M 201.2 215.4 Q 148.4 159.2 129.3 137.2 Q 163.4 165.3 206.6 210.8 Z"/>
+      <path d="M 203.7 210.6 Q 199.2 140.4 211.1 116.3 Q 214.2 158.9 203.1 214.6 Z"/>
+      <path d="M 211.1 217.2 Q 245.6 166.9 269.9 158.6 Q 246.6 179.3 210.9 215.4 Z"/>
+      <path d="M 201.5 222.4 Q 154.5 238.3 126.9 263.7 Q 173.0 248.1 197.0 225.6 Z"/>
+    </g>
+    <g fill="#5B8E5A">
+      <path d="M 318.4 210.2 Q 385.4 189.0 414.6 211.6 Q 375.8 211.7 321.0 220.4 Z"/>
+      <path d="M 317.5 210.6 Q 367.4 158.0 383.2 133.4 Q 355.1 166.0 312.4 203.3 Z"/>
+      <path d="M 312.3 202.4 Q 316.6 136.5 310.2 109.5 Q 298.6 150.5 306.6 203.1 Z"/>
+      <path d="M 316.3 208.9 Q 273.1 165.2 255.7 152.1 Q 283.1 178.3 315.9 209.5 Z"/>
+      <path d="M 324.3 211.2 Q 369.2 236.3 386.2 258.7 Q 355.9 243.9 316.6 220.3 Z"/>
+    </g>
+    <circle cx="204" cy="214" r="10" fill="#3B6440"/><circle cx="318" cy="210" r="10" fill="#3B6440"/>
+  </g>
+</g><g transform="translate(-15, 455) scale(0.66)">
+  <defs>
+    <filter id="sb-nz-1-scene-silver-fern" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb-nz-1-scene-silver-fern)">
+    <path d="M 252.1 455.0 L 228.5 417.7 L 239.2 403.2 L 212.7 382.7 L 230.8 371.0 L 202.3 345.4 L 222.3 342.9 L 192.2 316.2 L 208.4 313.4 L 179.5 289.9 L 200.0 278.3 L 179.8 256.7 L 194.5 250.7 L 169.5 226.2 L 181.4 218.0 L 166.0 177.8 L 200.0 213.6 L 191.7 235.4 L 216.6 244.8 L 204.2 259.6 L 227.4 273.9 L 210.2 291.7 L 238.9 300.6 L 221.1 323.1 L 253.9 329.1 L 231.0 365.2 L 255.4 363.3 L 237.1 392.0 L 263.4 405.6 L 252.6 428.0 Z" fill="#C4D1C8" opacity="0.92"/>
+    <path d="M 257.1 458.7 Q 220.9 313.1 173.6 178.7" stroke="#8FA396" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.92"/>
+    <path d="M 253.7 460.7 L 207.6 420.3 L 230.6 414.5 L 187.7 407.5 L 210.6 399.0 L 177.9 381.4 L 200.6 373.6 L 154.2 361.2 L 184.6 354.3 L 142.8 338.7 L 161.4 330.7 L 133.9 315.6 L 152.2 312.0 L 118.2 295.0 L 131.5 283.9 L 103.4 278.6 L 107.3 261.7 L 84.9 233.7 L 123.1 252.9 L 120.4 277.8 L 144.1 269.7 L 144.8 293.1 L 170.6 285.5 L 156.8 312.7 L 185.0 310.7 L 180.1 337.1 L 202.0 325.1 L 198.9 363.6 L 220.7 349.4 L 212.8 378.4 L 229.8 373.4 L 228.9 406.8 L 240.7 409.1 L 238.2 431.1 Z" fill="#244F38"/>
+    <path d="M 247.2 456.5 Q 190.2 331.7 82.5 238.0" stroke="#3B6E50" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 259.2 456.8 L 271.2 406.5 L 276.7 412.6 L 282.5 373.3 L 295.4 391.9 L 295.6 354.6 L 312.1 371.4 L 311.0 331.9 L 329.5 352.0 L 324.5 304.3 L 342.2 324.9 L 342.7 289.7 L 357.4 302.7 L 367.7 268.1 L 382.9 285.6 L 391.2 257.2 L 394.6 258.7 L 428.6 241.4 L 405.0 274.8 L 385.6 282.1 L 397.6 301.2 L 372.6 303.2 L 380.7 316.3 L 355.9 315.5 L 367.8 338.6 L 338.1 338.4 L 353.3 366.0 L 324.5 358.4 L 332.6 386.5 L 307.3 385.7 L 321.7 399.2 L 294.8 410.2 L 299.0 420.3 L 280.2 434.2 Z" fill="#2B5E42"/>
+    <path d="M 266.7 458.1 Q 325.9 331.3 425.1 235.3" stroke="#437B5A" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 256.3 457.8 L 256.8 410.0 L 271.6 402.8 L 255.8 369.3 L 277.5 379.5 L 261.9 339.9 L 282.8 348.2 L 275.6 307.8 L 292.4 311.8 L 283.1 277.9 L 308.8 284.3 L 300.0 252.1 L 317.7 255.1 L 310.6 223.1 L 327.8 228.2 L 342.0 185.5 L 339.6 234.8 L 323.8 243.7 L 330.4 266.6 L 311.3 271.6 L 321.4 294.0 L 297.7 299.0 L 321.7 319.6 L 294.7 329.6 L 310.2 352.5 L 286.1 369.6 L 294.8 378.9 L 275.1 400.9 L 288.8 415.4 L 266.3 428.2 Z" fill="#346D4D"/>
+    <path d="M 253.7 459.2 Q 285.8 321.9 348.5 186.8" stroke="#4D8866" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 257.8 453.1 Q 256.5 373.2 273.2 321.0 C 277.1 295.0 303.4 307.7 302.7 324.5 C 289.2 342.0 273.8 331.1 282.4 322.4" stroke="#4D825D" stroke-width="10" stroke-linecap="round" fill="none"/>
+  </g>
+</g>
+  <path class="sb-hill" d="M -20 820 Q 320 645 690 735 Q 1020 810 1300 660 L 1300 820 Z" fill="#1c2b22" filter="url(#branch-drop-nz)"/><path d="M -10 378 Q 360 342 770 405 Q 1045 438 1290 352 L 1290 380 Q 1045 466 765 433 Q 360 370 -10 406 Z" fill="#433429" filter="url(#branch-drop-nz)"/><path d="M -10 605 Q 390 568 760 622 L 760 648 Q 390 594 -10 631 Z" fill="#513f32" filter="url(#branch-drop-nz)"/>
+  <g class="sb-bird" data-name="Morepork" transform="translate(935, 86) scale(0.64)"><g stroke="#7A6248" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
+  <path d="M 294 352 L 360 416 L 326 428 L 268 372 Z" fill="#3B291E" filter="url(#drop-c-nz-morepork)"/>
+  <path d="M 256 138 C 312 138, 344 178, 348 238 C 354 304, 336 378, 280 392 C 226 404, 176 372, 174 308 C 172 246, 188 138, 256 138 Z" fill="#5A4232" filter="url(#drop-c-nz-morepork)"/>
+  <g clip-path="url(#bodyclip-c-nz-morepork)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#8C6C4E" filter="url(#lift-c-nz-morepork)"/><path d="M 208 296 L 288 296 M 202 324 L 294 324 M 212 352 L 284 352" stroke="#5A4232" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <g filter="url(#lift-c-nz-morepork)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#624A38"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#624A38"/></g>
+  <g clip-path="url(#bodyclip-c-nz-morepork)" fill="#D9C39E" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 284 246 C 328 248, 358 292, 354 352 C 350 374, 332 384, 308 380 C 278 374, 262 332, 266 284 C 268 260, 272 246, 284 246 Z" fill="#422E22" filter="url(#lift-c-nz-morepork)"/>
+  <g fill="#D9C39E" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <polygon points="244,218 264,218 254,244" fill="#8A8276" filter="url(#lift-c-nz-morepork)"/>
+  <circle cx="226" cy="210" r="18" fill="#EAB308"/><circle cx="282" cy="210" r="18" fill="#EAB308"/>
+  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="New Zealand Pigeon" transform="translate(95, 95) scale(0.68)"><g stroke="#C93D38" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336 328 L 468 416 L 448 438 L 312 358 Z" fill="#2B3A42" filter="url(#drop-c-nz-new-zealand-pigeon)"/>
+  <path d="M 234 176 C 264 176, 280 200, 290 226 C 336 244, 376 286, 372 332 C 366 376, 314 396, 256 392 C 202 388, 178 352, 188 302 C 196 264, 202 176, 234 176 Z" fill="#2E6F52" filter="url(#drop-c-nz-new-zealand-pigeon)"/>
+  <g clip-path="url(#bodyclip-c-nz-new-zealand-pigeon)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-c-nz-new-zealand-pigeon)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-new-zealand-pigeon)"><path d="M 172 116 L 336 116 L 326 254 C 282 288, 224 292, 174 268 Z" fill="#255B44" filter="url(#lift-c-nz-new-zealand-pigeon)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#6D3B56" filter="url(#lift-c-nz-new-zealand-pigeon)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#4C5E6B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-c-nz-new-zealand-pigeon)"><polygon points="202,226 164,240 202,254" fill="#D94436"/><polygon points="202,226 164,240 202,240" fill="#F2B84B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#C9342B"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Tui" transform="translate(405, 152) scale(0.6)"><g stroke="#24201E" stroke-width="9.5" stroke-linecap="round"><line x1="256" y1="358" x2="246" y2="418"/><line x1="288" y1="358" x2="284" y2="418"/></g>
+  <path d="M 326 322 L 450 416 L 418 442 L 298 354 Z" fill="#18242E" filter="url(#drop-c-nz-tui)"/>
+  <path d="M 242 158 C 280 158, 302 184, 310 220 C 344 248, 364 292, 354 338 C 342 374, 298 388, 254 382 C 210 376, 192 338, 198 286 C 202 246, 206 160, 242 158 Z" fill="#1D444E" filter="url(#drop-c-nz-tui)"/>
+  <g clip-path="url(#bodyclip-c-nz-tui)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#243440" filter="url(#lift-c-nz-tui)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-tui)"><path d="M 176 132 L 324 132 L 316 244 C 276 268, 222 268, 178 248 Z" fill="#17323F" filter="url(#lift-c-nz-tui)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-tui)"><path d="M 244 214 Q 278 220 310 236 M 240 226 Q 274 234 314 250 M 236 238 Q 270 246 312 262 M 246 248 Q 278 256 306 270" stroke="#E6ECEF" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.78"/></g><g filter="url(#lift-c-nz-tui)"><circle cx="195" cy="256" r="12.5" fill="#F6F2E8"/><circle cx="211" cy="264" r="11.5" fill="#ECE6D8"/><path d="M 188 254 Q 196 248 202 256 M 205 262 Q 213 256 218 264" stroke="#D2CCB8" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+  <path d="M 272 228 C 318 226, 370 264, 388 326 C 394 348, 382 362, 358 362 C 308 364, 260 334, 250 290 C 244 260, 252 230, 272 228 Z" fill="#4A3E2A" filter="url(#lift-c-nz-tui)"/>
+  <path d="M 272 288 C 306 286, 338 308, 344 344 C 330 356, 304 358, 280 344 C 266 330, 264 304, 272 288 Z" fill="#1A252E" filter="url(#lift-c-nz-tui)"/>
+  <path d="M 276 262 Q 308 256 332 272" stroke="#F4EFE6" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-c-nz-tui)"><path d="M 204 202 C 174 200, 148 210, 132 230 C 154 218, 178 214, 204 218 Z" fill="#22262C"/><path d="M 204 202 C 176 200, 152 210, 138 224 C 158 214, 180 209, 204 210 Z" fill="#5A6470" opacity="0.48"/></g>
+  <circle cx="224" cy="206" r="7.5" fill="#141414"/><circle cx="221.5" cy="203.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Kea" transform="translate(997, 128) scale(-0.66, 0.66)"><g stroke="#56524C" stroke-width="11" stroke-linecap="round"><line x1="246" y1="364" x2="240" y2="418"/><line x1="280" y1="364" x2="282" y2="418"/></g>
+  <path d="M 318 330 L 424 446 L 386 456 L 288 358 Z" fill="#3C5246" filter="url(#drop-c-nz-kea)"/>
+  <path d="M 392 412 L 424 446 L 386 456 L 358 422 Z" fill="#202624"/>
+  <path d="M 244 136 C 288 136, 314 166, 322 208 C 350 246, 362 302, 344 352 C 328 388, 282 400, 240 388 C 198 376, 184 334, 192 278 C 196 242, 196 198, 206 168 C 214 146, 226 136, 244 136 Z" fill="#62733C" filter="url(#drop-c-nz-kea)"/>
+  <g clip-path="url(#bodyclip-c-nz-kea)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#748648" filter="url(#lift-c-nz-kea)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-kea)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#C94828" filter="url(#lift-c-nz-kea)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-kea)" fill="#354220" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 268 228 C 314 226, 356 274, 366 346 C 368 370, 352 382, 326 376 C 284 366, 252 326, 250 278 C 248 248, 254 228, 268 228 Z" fill="#46562B" filter="url(#lift-c-nz-kea)"/>
+  <path d="M 276 298 Q 314 292 346 308" stroke="#346B8C" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g fill="#354220" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-c-nz-kea)"><path d="M 200 210 C 186 212, 178 220, 184 228 C 192 230, 200 226, 204 220 Z" fill="#36383A"/><path d="M 204 188 C 168 184, 140 206, 138 250 C 154 224, 172 212, 204 214 Z" fill="#36383A"/><path d="M 204 188 C 172 186, 148 202, 144 234 C 160 212, 178 202, 204 202 Z" fill="#72767A" opacity="0.48"/></g>
+  <circle cx="228" cy="196" r="11" fill="#B8A478"/>
+  <circle cx="228" cy="196" r="7.5" fill="#141414"/><circle cx="225.5" cy="193.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="New Zealand Fantail" transform="translate(115, 416) scale(0.46)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <g filter="url(#drop-c-nz-new-zealand-fantail)"><path d="M 320 308 L 434 176 C 470 218, 480 284, 454 344 L 318 352 Z" fill="#F4EFE6"/><path d="M 324 316 L 456 218 C 464 236, 468 256, 468 274 L 324 332 Z" fill="#3A332E"/><path d="M 324 334 L 464 294 C 460 310, 456 324, 448 338 L 322 348 Z" fill="#3A332E"/><path d="M 322 310 L 434 178 C 442 188, 448 198, 452 208 L 326 322 Z" fill="#3A332E" opacity="0.88"/></g>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#6E5A4C" filter="url(#drop-c-nz-new-zealand-fantail)"/>
+  <g clip-path="url(#bodyclip-c-nz-new-zealand-fantail)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D9A462" filter="url(#lift-c-nz-new-zealand-fantail)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-new-zealand-fantail)"><path d="M 184 296 Q 242 316 306 296" stroke="#2E3136" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-c-nz-new-zealand-fantail)"><path d="M 176 116 L 330 116 L 320 226 C 280 242, 224 240, 176 226 Z" fill="#4C4E52" filter="url(#lift-c-nz-new-zealand-fantail)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-new-zealand-fantail)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-c-nz-new-zealand-fantail)"/></g>
+  <path d="M 218 224 Q 254 208 292 222" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-c-nz-new-zealand-fantail)"/>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#544337" filter="url(#lift-c-nz-new-zealand-fantail)"/>
+  <g filter="url(#lift-c-nz-new-zealand-fantail)"><polygon points="200,230 158,239 200,247" fill="#2D2A28"/><polygon points="200,230 158,239 200,238" fill="#68625E" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Sacred Kingfisher" transform="translate(586, 408) scale(-0.5, 0.5)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#1C535C" filter="url(#drop-c-nz-sacred-kingfisher)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#2A7A78" filter="url(#drop-c-nz-sacred-kingfisher)"/>
+  <g clip-path="url(#bodyclip-c-nz-sacred-kingfisher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8CFA4" filter="url(#lift-c-nz-sacred-kingfisher)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-sacred-kingfisher)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F2E4C8" filter="url(#lift-c-nz-sacred-kingfisher)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-sacred-kingfisher)"><path d="M 192 224 Q 234 212 276 228 L 270 246 Q 230 236 190 248 Z" fill="#1A1918" filter="url(#lift-c-nz-sacred-kingfisher)"/><path d="M 198 222 Q 236 210 274 224" stroke="#F4EFE6" stroke-width="4.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#1E5D64" filter="url(#lift-c-nz-sacred-kingfisher)"/>
+  <g filter="url(#lift-c-nz-sacred-kingfisher)"><polygon points="204,220 124,236 204,250" fill="#262B30"/><polygon points="204,220 124,236 204,235" fill="#68727C" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Silvereye" transform="translate(550, 438) scale(0.43)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#546332" filter="url(#drop-c-nz-silvereye)"/>
+  <path d="M 248 168 C 288 166, 314 192, 324 226 C 358 250, 374 292, 364 336 C 354 378, 308 394, 260 390 C 210 386, 190 348, 194 296 C 196 250, 210 170, 248 168 Z" fill="#889E44" filter="url(#drop-c-nz-silvereye)"/>
+  <g clip-path="url(#bodyclip-c-nz-silvereye)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D8D4C8" filter="url(#lift-c-nz-silvereye)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-silvereye)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#C69A72" filter="url(#lift-c-nz-silvereye)"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#697B3A" filter="url(#lift-c-nz-silvereye)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#8E99A2" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-c-nz-silvereye)"><polygon points="200,230 158,239 200,247" fill="#46423E"/><polygon points="200,230 158,239 200,238" fill="#86807A" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#F4EFE6"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Kakapo" transform="translate(760, 444) scale(0.66)"><g stroke="#6B6254" stroke-width="13" stroke-linecap="round"><line x1="248" y1="372" x2="244" y2="420"/><line x1="288" y1="372" x2="290" y2="420"/><line x1="228" y1="420" x2="258" y2="420"/><line x1="274" y1="420" x2="304" y2="420"/></g>
+  <path d="M 330 340 L 408 400 L 376 418 L 304 370 Z" fill="#3B4E1E" filter="url(#drop-c-nz-kakapo)"/>
+  <path d="M 240 148 C 296 148, 328 178, 344 226 C 378 264, 388 326, 364 368 C 340 400, 282 404, 226 392 C 174 380, 162 332, 174 278 C 178 258, 164 238, 170 212 C 176 184, 198 148, 240 148 Z" fill="#5B7432" filter="url(#drop-c-nz-kakapo)"/>
+  <g clip-path="url(#bodyclip-c-nz-kakapo)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#8EA046" filter="url(#lift-c-nz-kakapo)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-kakapo)"><path d="M 222 162 C 266 162, 286 196, 278 234 C 272 262, 240 272, 208 264 C 172 256, 158 228, 168 196 C 176 172, 196 162, 222 162 Z" fill="#B2C076" filter="url(#lift-c-nz-kakapo)"/><ellipse cx="228" cy="226" rx="38" ry="30" fill="#CBD596" opacity="0.72"/></g><g stroke="#5C6832" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.84"><path d="M 192 204 Q 170 198 154 196"/><path d="M 190 216 Q 168 218 152 224"/><path d="M 196 228 Q 176 238 164 250"/></g>
+  <g clip-path="url(#bodyclip-c-nz-kakapo)" fill="#2C3818" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 274 238 C 320 238, 364 274, 366 330 C 364 358, 338 372, 304 368 C 266 362, 244 326, 246 280 C 248 252, 258 238, 274 238 Z" fill="#425722" filter="url(#lift-c-nz-kakapo)"/>
+  <g stroke="#2C3818" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.62"><path d="M 272 266 Q 306 260 336 272"/><path d="M 266 294 Q 306 288 346 302"/><path d="M 270 322 Q 308 318 346 330"/><path d="M 284 348 Q 312 346 338 352"/></g>
+  <g fill="#2C3818" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-c-nz-kakapo)"><path d="M 204 202 C 178 198, 160 214, 166 240 C 178 234, 194 232, 206 226 Z" fill="#CFC4AC"/><path d="M 204 202 C 182 200, 166 212, 168 228 C 180 218, 194 214, 204 214 Z" fill="#ECE4D2" opacity="0.55"/></g>
+  <circle cx="224" cy="204" r="7.5" fill="#141414"/><circle cx="221.5" cy="201.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="North Island Brown Kiwi" transform="translate(995, 466) scale(0.58)"><g stroke="#785D4C" stroke-width="13" stroke-linecap="round"><line x1="262" y1="362" x2="254" y2="422"/><line x1="302" y1="362" x2="304" y2="422"/><line x1="234" y1="422" x2="266" y2="422"/><line x1="286" y1="422" x2="318" y2="422"/></g>
+  <path d="M 192 214 C 216 212, 234 220, 260 202 C 304 176, 368 192, 392 252 C 406 294, 394 344, 354 374 C 318 396, 260 396, 224 372 C 190 350, 178 310, 174 274 C 170 244, 172 216, 192 214 Z" fill="#855838" filter="url(#drop-c-nz-north-island-brown-kiwi)"/>
+  <g clip-path="url(#bodyclip-c-nz-north-island-brown-kiwi)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#9E704D" filter="url(#lift-c-nz-north-island-brown-kiwi)"/></g>
+  <g clip-path="url(#bodyclip-c-nz-north-island-brown-kiwi)" fill="#442817" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 252 206 C 304 186, 366 208, 388 264 C 398 302, 384 344, 344 364 C 312 378, 266 372, 240 342 C 218 314, 222 248, 252 206 Z" fill="#633D25" filter="url(#lift-c-nz-north-island-brown-kiwi)"/>
+  <g stroke="#442817" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.58"><path d="M 270 232 Q 306 236 346 254"/><path d="M 256 264 Q 304 270 362 292"/><path d="M 254 298 Q 304 306 362 326"/><path d="M 268 332 Q 308 340 348 352"/></g>
+  <g fill="#442817" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-c-nz-north-island-brown-kiwi)"><path d="M 176 248 C 132 258, 90 276, 56 308 C 94 288, 136 272, 178 264 Z" fill="#DEC59C"/><path d="M 176 248 C 134 258, 94 274, 60 302 C 98 282, 138 264, 176 256 Z" fill="#F4E6CA" opacity="0.55"/></g><g stroke="#442817" stroke-width="2" stroke-linecap="round" opacity="0.65"><line x1="176" y1="250" x2="156" y2="242"/><line x1="174" y1="260" x2="154" y2="262"/></g>
+  <circle cx="190" cy="244" r="7.5" fill="#141414"/><circle cx="187.5" cy="241.5" r="2.6" fill="#FAF7F0"/></g>
+  <text class="sb-title" x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="25" font-weight="700">PaperBIRB — Aotearoa Bush Shadowbox</text>
+  <text class="sb-sub" x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="17">9 New Zealand native species · Tī Kōuka & Ponga scenery</text>
+</svg></div>
+      <div class="scene" id="scene-water"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" id="svg-water">
+  <defs>
+    <filter id="bg-grain-water" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feBlend in="SourceGraphic" in2="noise" mode="multiply"/>
+    </filter>
+    <filter id="branch-drop-water" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="drop-c-water-belted-kingfisher" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-belted-kingfisher" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-belted-kingfisher"><path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z"/></clipPath><filter id="drop-c-water-atlantic-puffin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-atlantic-puffin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-atlantic-puffin"><path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z"/></clipPath><filter id="drop-c-water-great-blue-heron" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-great-blue-heron" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-great-blue-heron"><path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z"/></clipPath><filter id="drop-c-water-royal-spoonbill" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-royal-spoonbill" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-royal-spoonbill"><path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z"/></clipPath><filter id="drop-c-water-wood-duck" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-wood-duck" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-wood-duck"><path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/></clipPath><filter id="drop-c-water-mallard" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-mallard" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-mallard"><path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z"/></clipPath><filter id="drop-c-water-pied-stilt" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-pied-stilt" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-pied-stilt"><path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z"/></clipPath><filter id="drop-c-water-little-penguin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="4" dy="7" stdDeviation="5" flood-color="#000" flood-opacity="0.34"/></filter><filter id="lift-c-water-little-penguin" x="-15%" y="-15%" width="135%" height="135%"><feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter><clipPath id="bodyclip-c-water-little-penguin"><path d="M 244 134 C 280 134, 302 162, 308 202 C 334 250, 344 316, 330 374 C 318 402, 270 408, 224 398 C 186 388, 176 336, 188 272 C 196 226, 206 196, 208 168 C 210 144, 222 134, 244 134 Z"/></clipPath>
+  </defs>
+  <rect class="sb-bg" width="1280" height="800" fill="#18201d"/>
+  <rect class="sb-grain" width="1280" height="800" fill="#18201d" filter="url(#bg-grain-water)" opacity="0.34"/>
+  <g transform="translate(580, -30) scale(0.68)">
+  <defs>
+    <filter id="sb-water-0-scene-clouds" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb-water-0-scene-clouds)">
+    <path d="M 114.6 311.4 C 85.8 303.7 74.9 271.4 95.4 255.8 C 103.5 210.1 157.2 198.8 187.3 217.4 C 221.5 172.4 288.6 171.1 315.4 215.7 C 360.4 211.7 394.3 245.1 392.6 285.7 C 402.5 296.9 383.9 311.7 356.8 303.9 Z" fill="#E8E4DA"/>
+    <path d="M 152.8 326.8 C 121.4 334.9 109.0 299.7 135.3 287.8 C 139.5 250.6 196.4 246.9 225.6 255.7 C 258.8 232.8 313.6 230.2 332.1 264.5 C 371.6 260.9 407.3 285.4 401.0 313.3 C 396.8 332.0 380.1 328.1 362.4 333.1 Z" fill="#F2EFE6" opacity="0.92"/>
+  </g>
+</g><g transform="translate(940, 495) scale(0.58)">
+  <defs>
+    <filter id="sb-water-1-scene-mossy-boulder" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#sb-water-1-scene-mossy-boulder)">
+    <path d="M 108.5 448.6 C 98.6 353.2 177.4 311.1 258.3 326.4 C 346.3 324.4 414.7 364.2 406.4 443.8 Z" fill="#6F777E"/>
+    <path d="M 139.6 443.3 C 141.1 373.2 214.4 354.9 287.5 363.1 C 351.7 370.1 382.9 402.8 389.5 449.7 Z" fill="#848D94"/>
+    <path d="M 148.7 347.3 C 183.9 324.6 248.1 319.0 299.5 335.0 C 259.6 354.4 202.2 356.4 152.8 349.1 Z" fill="#4D7E54"/>
+  </g>
+</g>
+  <path class="sb-hill" d="M -20 820 Q 260 675 640 720 Q 980 760 1300 670 L 1300 820 Z" fill="#1a2c32" filter="url(#branch-drop-water)"/><ellipse cx="640" cy="675" rx="590" ry="72" fill="#234857" opacity="0.65"/><path d="M -10 372 Q 300 346 580 392 L 580 418 Q 300 372 -10 398 Z" fill="#45372d" filter="url(#branch-drop-water)"/>
+  <g class="sb-bird" data-name="Belted Kingfisher" transform="translate(85, 152) scale(0.54)"><g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330 330 L 428 402 L 404 426 L 308 358 Z" fill="#344D63" filter="url(#drop-c-water-belted-kingfisher)"/>
+  <path d="M 214 176 C 234 128, 282 110, 326 122 C 306 154, 294 180, 276 202 Z" fill="#466582" filter="url(#drop-c-water-belted-kingfisher)"/>
+  <path d="M 262 126 C 276 154, 286 172, 294 196 C 338 220, 368 266, 366 318 C 364 368, 318 394, 266 390 C 214 386, 192 346, 194 294 C 196 254, 204 222, 214 194 C 226 164, 244 144, 262 126 Z" fill="#567896" filter="url(#drop-c-water-belted-kingfisher)"/>
+  <g clip-path="url(#bodyclip-c-water-belted-kingfisher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-c-water-belted-kingfisher)"/></g>
+  <g clip-path="url(#bodyclip-c-water-belted-kingfisher)"><path d="M 184 296 Q 242 316 306 296" stroke="#567896" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <path d="M 278 242 C 324 236, 376 272, 392 332 C 398 354, 388 366, 366 368 C 316 372, 266 346, 254 304 C 246 274, 254 246, 278 242 Z" fill="#3E5B75" filter="url(#lift-c-water-belted-kingfisher)"/>
+  <path d="M 284 294 Q 328 286 364 304" stroke="#EFECE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-c-water-belted-kingfisher)"><polygon points="204,220 124,236 204,250" fill="#24282E"/><polygon points="204,220 124,236 204,235" fill="#64748B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Atlantic Puffin" transform="translate(606, 162) scale(-0.54, 0.54)"><g stroke="#E05A2B" stroke-width="10" stroke-linecap="round"><line x1="246" y1="378" x2="242" y2="418"/><line x1="280" y1="378" x2="282" y2="418"/><line x1="228" y1="418" x2="254" y2="418"/><line x1="268" y1="418" x2="294" y2="418"/></g>
+  <path d="M 326 350 L 378 378 L 364 402 L 310 378 Z" fill="#1A1E24" filter="url(#drop-c-water-atlantic-puffin)"/>
+  <path d="M 246 146 C 284 146, 308 176, 316 218 C 344 264, 354 328, 336 372 C 318 402, 266 408, 224 394 C 188 380, 184 328, 194 270 C 202 222, 210 146, 246 146 Z" fill="#303740" filter="url(#drop-c-water-atlantic-puffin)"/>
+  <g clip-path="url(#bodyclip-c-water-atlantic-puffin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-c-water-atlantic-puffin)"/></g>
+  <g clip-path="url(#bodyclip-c-water-atlantic-puffin)"><path d="M 176 126 L 324 126 L 316 232 C 272 248, 220 248, 180 234 Z" fill="#DCE0E5" filter="url(#lift-c-water-atlantic-puffin)"/></g>
+  <g clip-path="url(#bodyclip-c-water-atlantic-puffin)"><path d="M 190 242 Q 234 256 278 242" stroke="#1E2228" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-c-water-atlantic-puffin)"><path d="M 186 126 L 316 126 L 308 190 C 268 202, 224 200, 186 190 Z" fill="#1E2228" filter="url(#lift-c-water-atlantic-puffin)"/></g>
+  <path d="M 264 236 C 310 236, 344 282, 348 348 C 348 370, 332 380, 306 376 C 266 370, 240 332, 240 282 C 240 254, 248 236, 264 236 Z" fill="#1A1E24" filter="url(#lift-c-water-atlantic-puffin)"/>
+  <g filter="url(#lift-c-water-atlantic-puffin)"><path d="M 204 184 C 176 184, 146 196, 144 212 C 156 224, 182 226, 204 222 Z" fill="#E04A28"/><path d="M 182 186 C 174 198, 174 212, 182 224 L 192 223 C 185 212, 185 198, 192 185 Z" fill="#F2C424"/></g>
+  <circle cx="224" cy="198" r="11" fill="#D9442E"/>
+  <circle cx="224" cy="198" r="7.5" fill="#141414"/><circle cx="221.5" cy="195.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Great Blue Heron" transform="translate(895, 282) scale(0.8)"><g stroke="#4A5259" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
+  <path d="M 346 286 L 414 328 L 390 350 L 324 316 Z" fill="#445666" filter="url(#drop-c-water-great-blue-heron)"/>
+  <path d="M 244 132 C 282 124, 324 134, 358 156 C 322 152, 286 154, 256 158 Z" fill="#1E2226" filter="url(#drop-c-water-great-blue-heron)"/>
+  <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z" fill="#6D8296" filter="url(#drop-c-water-great-blue-heron)"/>
+  <g clip-path="url(#bodyclip-c-water-great-blue-heron)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D9E0E6" filter="url(#lift-c-water-great-blue-heron)"/></g>
+  <g clip-path="url(#bodyclip-c-water-great-blue-heron)"><path d="M 186 116 L 296 116 L 288 158 C 254 166, 214 164, 186 154 Z" fill="#1E2226" filter="url(#lift-c-water-great-blue-heron)"/></g>
+  <path d="M 278 246 C 326 244, 376 266, 392 308 C 396 324, 380 338, 354 342 C 308 348, 266 328, 258 294 C 254 270, 262 248, 278 246 Z" fill="#4E6275" filter="url(#lift-c-water-great-blue-heron)"/>
+  <g filter="url(#lift-c-water-great-blue-heron)"><polygon points="206,158 108,172 206,180" fill="#E0A83B"/><polygon points="206,158 108,172 206,169" fill="#FDE68A" opacity="0.55"/></g>
+  <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Royal Spoonbill" transform="translate(695, 340) scale(0.72)"><g stroke="#24282E" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
+  <path d="M 346 286 L 414 328 L 390 350 L 324 316 Z" fill="#DED8CA" filter="url(#drop-c-water-royal-spoonbill)"/>
+  <path d="M 244 132 C 282 124, 324 134, 358 156 C 322 152, 286 154, 256 158 Z" fill="#EAE5D8" filter="url(#drop-c-water-royal-spoonbill)"/>
+  <path d="M 234 128 C 266 128, 278 152, 272 178 C 266 204, 286 222, 318 242 C 364 268, 384 304, 362 336 C 340 364, 284 366, 244 350 C 206 334, 204 294, 226 258 C 244 228, 240 202, 218 188 C 198 176, 198 128, 234 128 Z" fill="#F2EFE6" filter="url(#drop-c-water-royal-spoonbill)"/>
+  <g clip-path="url(#bodyclip-c-water-royal-spoonbill)"><ellipse cx="206" cy="180" rx="34" ry="34" fill="#1E2226" filter="url(#lift-c-water-royal-spoonbill)"/></g>
+  <path d="M 278 246 C 326 244, 376 266, 392 308 C 396 324, 380 338, 354 342 C 308 348, 266 328, 258 294 C 254 270, 262 248, 278 246 Z" fill="#E2DDD0" filter="url(#lift-c-water-royal-spoonbill)"/>
+  <g filter="url(#lift-c-water-royal-spoonbill)"><path d="M 206 160 L 118 168 C 98 164, 96 188, 118 184 L 206 178 Z" fill="#24282E"/><ellipse cx="110" cy="176" rx="14" ry="11" fill="#4E5660" opacity="0.65"/></g>
+  <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Wood Duck" transform="translate(85, 470) scale(0.58)"><g stroke="#D99B38" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#1D3852" filter="url(#drop-c-water-wood-duck)"/>
+  <path d="M 218 156 C 254 138, 294 148, 316 176 C 284 182, 260 188, 240 190 Z" fill="#247356" filter="url(#drop-c-water-wood-duck)"/>
+  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#D9AD5B" filter="url(#drop-c-water-wood-duck)"/>
+  <g clip-path="url(#bodyclip-c-water-wood-duck)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#8C2D38" filter="url(#lift-c-water-wood-duck)"/></g>
+  <g clip-path="url(#bodyclip-c-water-wood-duck)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#1D5E46" filter="url(#lift-c-water-wood-duck)"/></g>
+  <g clip-path="url(#bodyclip-c-water-wood-duck)"><path d="M 194 218 Q 222 224 244 206 M 196 236 Q 226 242 252 224" stroke="#F4EFE6" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#264C6E" filter="url(#lift-c-water-wood-duck)"/>
+  <path d="M 284 326 Q 326 318 362 328" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-c-water-wood-duck)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#D9442E"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#F5B82E" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="7.5" fill="#D9382E"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Mallard" transform="translate(335, 462) scale(0.6)"><g stroke="#EA6A1A" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 358 310 L 434 292 L 422 332 L 348 352 Z" fill="#2A2E33" filter="url(#drop-c-water-mallard)"/>
+  <path d="M 226 150 C 260 150, 274 180, 266 218 C 262 242, 288 258, 332 268 C 380 280, 396 318, 376 352 C 356 384, 292 392, 238 384 C 184 376, 166 336, 184 292 C 196 262, 208 244, 198 214 C 188 184, 194 150, 226 150 Z" fill="#9C968D" filter="url(#drop-c-water-mallard)"/>
+  <g clip-path="url(#bodyclip-c-water-mallard)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#8C4630" filter="url(#lift-c-water-mallard)"/></g>
+  <g clip-path="url(#bodyclip-c-water-mallard)"><path d="M 164 128 L 296 128 L 286 242 C 248 256, 206 256, 174 242 Z" fill="#1E6B47" filter="url(#lift-c-water-mallard)"/></g>
+  <g clip-path="url(#bodyclip-c-water-mallard)"><path d="M 190 242 Q 234 256 278 242" stroke="#F4EFE6" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <path d="M 264 276 C 316 266, 374 282, 396 322 C 402 336, 388 352, 360 358 C 312 368, 260 356, 246 324 C 238 302, 246 280, 264 276 Z" fill="#696158" filter="url(#lift-c-water-mallard)"/>
+  <path d="M 284 326 Q 326 318 362 328" stroke="#2563EB" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-c-water-mallard)"><path d="M 196 196 L 138 202 C 126 206, 126 220, 140 222 L 198 220 Z" fill="#EAB308"/><path d="M 196 196 L 140 202 C 132 204, 132 211, 142 211 L 196 209 Z" fill="#FEF08A" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Pied Stilt" transform="translate(851, 436) scale(-0.56, 0.56)"><g stroke="#D96C78" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="#D8D4CA" filter="url(#drop-c-water-pied-stilt)"/>
+  <path d="M 240 168 C 276 168, 298 192, 304 226 C 344 244, 374 274, 366 312 C 356 348, 304 360, 250 354 C 198 348, 180 314, 190 272 C 198 234, 204 168, 240 168 Z" fill="#F2EFE6" filter="url(#drop-c-water-pied-stilt)"/>
+  <g clip-path="url(#bodyclip-c-water-pied-stilt)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#24282E" filter="url(#lift-c-water-pied-stilt)"/></g>
+  <path d="M 272 242 C 322 238, 374 260, 394 304 C 398 320, 386 334, 358 338 C 310 344, 264 324, 254 292 C 248 268, 254 244, 272 242 Z" fill="#22262C" filter="url(#lift-c-water-pied-stilt)"/>
+  <g filter="url(#lift-c-water-pied-stilt)"><polygon points="200,230 158,239 200,247" fill="#24282E"/><polygon points="200,230 158,239 200,238" fill="#5C646E" opacity="0.55"/></g>
+  <circle cx="226" cy="214" r="11" fill="#C43832"/>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/></g><g class="sb-bird" data-name="Little Penguin" transform="translate(1075, 470) scale(0.5)"><g stroke="#D4B8B0" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 318 364 L 368 400 L 350 416 L 302 386 Z" fill="#264468" filter="url(#drop-c-water-little-penguin)"/>
+  <path d="M 244 134 C 280 134, 302 162, 308 202 C 334 250, 344 316, 330 374 C 318 402, 270 408, 224 398 C 186 388, 176 336, 188 272 C 196 226, 206 196, 208 168 C 210 144, 222 134, 244 134 Z" fill="#3A5F8A" filter="url(#drop-c-water-little-penguin)"/>
+  <g clip-path="url(#bodyclip-c-water-little-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F2EFE6" filter="url(#lift-c-water-little-penguin)"/></g>
+  <path d="M 274 228 C 300 232, 324 278, 338 358 C 340 372, 328 380, 314 370 C 288 348, 264 300, 258 252 C 256 236, 262 226, 274 228 Z" fill="#264468" filter="url(#lift-c-water-little-penguin)"/>
+  <g filter="url(#lift-c-water-little-penguin)"><polygon points="208,176 150,188 208,198" fill="#343A42"/><polygon points="208,176 150,188 208,187" fill="#768290" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/></g>
+  <text class="sb-title" x="48" y="756" fill="#e8e1d3" font-family="Georgia, serif" font-size="25" font-weight="700">PaperBIRB — Wetland & Coast Shadowbox</text>
+  <text class="sb-sub" x="1232" y="756" text-anchor="end" fill="#9aa8a0" font-family="Georgia, serif" font-style="italic" font-size="17">8 waterfowl, shorebird & seabird archetypes</text>
+</svg></div>
+    </div>
+  </div>
+  <script>
+    let currentScene = 'na';
+    function toggleTheme() {
+      const cream = document.body.classList.toggle('cream');
+      localStorage.setItem('paperbirb-theme', cream ? 'cream' : 'charcoal');
+    }
+    function showScene(btn, id) {
+      currentScene = id;
+      document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.scene').forEach(s => s.classList.toggle('active', s.id === 'scene-' + id));
+    }
+    function downloadCurrentSvg() {
+      const svg = document.querySelector('#scene-' + currentScene + ' svg').cloneNode(true);
+      if (document.body.classList.contains('cream')) {
+        svg.querySelectorAll('.sb-bg, .sb-grain').forEach(el => el.setAttribute('fill', '#efe7d6'));
+        svg.querySelectorAll('.sb-hill').forEach(el => el.setAttribute('fill', '#dfd5c1'));
+        svg.querySelectorAll('.sb-title').forEach(el => el.setAttribute('fill', '#1d2821'));
+        svg.querySelectorAll('.sb-sub').forEach(el => el.setAttribute('fill', '#5b6960'));
+      }
+      const blob = new Blob([new XMLSerializer().serializeToString(svg)], { type: 'image/svg+xml' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `paperbirb-shadowbox-${currentScene}.svg`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+  </script>
 </body>
 </html>
