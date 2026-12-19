@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-yellow-eyed-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-yellow-eyed-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-yellow-eyed-penguin">
+      <path d="M 245.3 134.6 C 281.3 132.1 302.4 162.5 308.2 202.1 C 332.4 250.1 345.0 315.7 331.7 374.6 C 317.2 400.1 271.9 409.9 225.9 399.3 C 184.8 389.9 177.9 336.2 186.5 271.7 C 194.0 227.6 207.1 196.0 207.3 166.8 C 209.4 142.0 222.5 135.4 245.1 133.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D99A94" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 318.8 363.0 L 366.9 401.1 L 348.5 418.0 L 300.5 386.5 Z" fill="#323C46" filter="url(#drop-yellow-eyed-penguin)"/>
+  <path d="M 245.3 134.6 C 281.3 132.1 302.4 162.5 308.2 202.1 C 332.4 250.1 345.0 315.7 331.7 374.6 C 317.2 400.1 271.9 409.9 225.9 399.3 C 184.8 389.9 177.9 336.2 186.5 271.7 C 194.0 227.6 207.1 196.0 207.3 166.8 C 209.4 142.0 222.5 135.4 245.1 133.2 Z" fill="#4A5660" filter="url(#drop-yellow-eyed-penguin)"/>
+  <g clip-path="url(#bodyclip-yellow-eyed-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4EFE6" filter="url(#lift-yellow-eyed-penguin)"/></g>
+  <g clip-path="url(#bodyclip-yellow-eyed-penguin)"><path d="M 192.0 121.4 L 310.9 121.0 L 303.7 177.9 C 267.7 185.0 230.0 182.1 196.2 172.9 Z" fill="#A69B56" filter="url(#lift-yellow-eyed-penguin)"/></g>
+  <g clip-path="url(#bodyclip-yellow-eyed-penguin)"><path d="M 194.4 183.2 Q 246.6 168.4 308.7 185.6 L 304.7 200.5 Q 247.1 186.9 194.0 199.3 Z" fill="#EBD96B" filter="url(#lift-yellow-eyed-penguin)"/></g>
+  <path d="M 273.0 227.0 C 298.6 232.4 326.0 278.7 336.5 358.2 C 340.7 372.4 327.7 380.4 312.4 371.2 C 288.6 346.9 265.6 299.2 256.2 252.8 C 257.9 236.2 262.7 227.7 272.8 229.7 Z" fill="#323C46" filter="url(#lift-yellow-eyed-penguin)"/>
+  <g filter="url(#lift-yellow-eyed-penguin)"><polygon points="207.1,176.8 150.2,187.7 208.0,198.9" fill="#A85644"/><polygon points="207.4,176.3 150.5,188.2 208.1,187.1" fill="#D9947E" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="11" fill="#F2D45C"/>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

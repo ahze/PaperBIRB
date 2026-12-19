@@ -78,13 +78,15 @@ def validate() -> list[str]:
         "grosbeak": {"songbird", "crested", "wren", "crow", "dove"},
         "spear": {"songbird", "crested", "crow", "woodpecker", "heron", "shorebird", "gull"},
         "slender": {"songbird", "crested", "wren", "woodpecker", "dove", "shorebird"},
-        "decurved": {"heron", "shorebird"},
+        "decurved": {"heron", "shorebird", "songbird"},
         "upturned": {"shorebird"},
         "spoon": {"heron"},
         "tern": {"gull"},
         "puffin": {"alcid"},
         "pouch": {"pelican"},
         "crossbill": {"songbird"},
+        "shield": {"shorebird"},
+        "nestor": {"parrot"},
     }
     for idx, sp in enumerate(species_list):
         slug = sp.get("slug", f"<index {idx}>")
@@ -126,14 +128,16 @@ def validate() -> list[str]:
             elif arch in ARCHETYPE_ANCHORS and bs in beak_style_archs and arch not in beak_style_archs[bs]:
                 errors.append(f"species[{slug}]: beak_style {bs!r} is not supported on archetype {arch!r}")
 
-        if sp.get("tail_tip") and arch not in ("songbird", "crested", "hawk", "dove", "gamebird", "gull"):
+        if sp.get("tail_tip") and arch not in ("songbird", "crested", "hawk", "falcon", "dove", "gamebird", "gull", "parrot", "honeyeater"):
             errors.append(f"species[{slug}]: tail_tip is ignored by archetype {arch!r}")
         if sp.get("tail_style") == "forked" and arch not in ("songbird", "crested", "gull", "pelican"):
             errors.append(f"species[{slug}]: tail_style='forked' is ignored by archetype {arch!r}")
+        if sp.get("tail_style") == "fanned" and arch not in ("songbird", "crested"):
+            errors.append(f"species[{slug}]: tail_style='fanned' is ignored by archetype {arch!r}")
         if sp.get("ear_tufts") and arch != "owl":
             errors.append(f"species[{slug}]: ear_tufts is only supported on 'owl' (got {arch!r})")
-        if sp.get("wattle") and arch != "gamebird":
-            errors.append(f"species[{slug}]: wattle is only supported on 'gamebird' (got {arch!r})")
+        if sp.get("wattle") and arch not in ("gamebird", "crow", "songbird"):
+            errors.append(f"species[{slug}]: wattle is only supported on 'gamebird', 'crow', or 'songbird' (got {arch!r})")
 
         mask = sp.get("mask")
         if mask is not None and mask not in VALID_MASKS:

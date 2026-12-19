@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-morepork" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-morepork" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-morepork">
+      <path d="M 254.5 137.7 C 311.1 137.2 342.2 177.3 347.5 239.8 C 353.0 305.4 334.8 377.3 280.3 392.1 C 224.9 402.8 177.6 371.0 174.8 307.5 C 172.8 246.0 186.4 139.8 257.3 138.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#7A6248" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
+  <path d="M 295.3 353.8 L 359.9 415.9 L 325.6 428.9 L 269.9 370.2 Z" fill="#3B291E" filter="url(#drop-morepork)"/>
+  <path d="M 254.5 137.7 C 311.1 137.2 342.2 177.3 347.5 239.8 C 353.0 305.4 334.8 377.3 280.3 392.1 C 224.9 402.8 177.6 371.0 174.8 307.5 C 172.8 246.0 186.4 139.8 257.3 138.2 Z" fill="#5A4232" filter="url(#drop-morepork)"/>
+  <g clip-path="url(#bodyclip-morepork)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#8C6C4E" filter="url(#lift-morepork)"/><path d="M 209.9 295.3 L 289.8 295.2 M 201.5 322.6 L 292.9 323.0 M 210.7 353.2 L 285.3 350.8" stroke="#5A4232" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <g filter="url(#lift-morepork)"><ellipse cx="226" cy="212" rx="36" ry="38" fill="#624A38"/><ellipse cx="282" cy="212" rx="36" ry="38" fill="#624A38"/></g>
+  <g clip-path="url(#bodyclip-morepork)" fill="#D9C39E" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 283.2 245.9 C 327.9 249.0 357.3 290.5 354.9 352.6 C 351.0 373.4 332.6 384.0 306.3 379.2 C 277.7 374.5 262.3 330.4 264.9 282.2 C 267.1 261.2 272.0 246.2 283.2 247.1 Z" fill="#422E22" filter="url(#lift-morepork)"/>
+  <g fill="#D9C39E" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <polygon points="243.1,217.5 263.1,218.1 254.7,244.3" fill="#8A8276" filter="url(#lift-morepork)"/>
+  <circle cx="226" cy="210" r="18" fill="#EAB308"/><circle cx="282" cy="210" r="18" fill="#EAB308"/>
+  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
+</svg>

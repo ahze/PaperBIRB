@@ -2789,7 +2789,8 @@
         ]
       },
       "file": "birds/great-egret.svg",
-      "license": "MIT"
+      "license": "MIT",
+      "maori_name": "K\u014dtuku"
     },
     {
       "slug": "snowy-egret",
@@ -3545,7 +3546,8 @@
         ]
       },
       "file": "birds/caspian-tern.svg",
-      "license": "MIT"
+      "license": "MIT",
+      "maori_name": "Taranui"
     },
     {
       "slug": "royal-tern",
@@ -13093,7 +13095,8 @@
         ]
       },
       "file": "birds/great-cormorant.svg",
-      "license": "MIT"
+      "license": "MIT",
+      "maori_name": "Kawau"
     },
     {
       "slug": "pelagic-cormorant",
@@ -13121,6 +13124,1969 @@
         ]
       },
       "file": "birds/pelagic-cormorant.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "north-island-brown-kiwi",
+      "common_name": "North Island Brown Kiwi",
+      "scientific_name": "Apteryx mantelli",
+      "ebird_code": "nibkiw1",
+      "archetype": "kiwi",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          196,
+          212
+        ],
+        "eye": [
+          190,
+          244
+        ],
+        "neck": [
+          224,
+          272
+        ],
+        "feet": [
+          278,
+          422
+        ]
+      },
+      "file": "birds/north-island-brown-kiwi.svg",
+      "license": "MIT",
+      "maori_name": "Kiwi"
+    },
+    {
+      "slug": "tui",
+      "common_name": "Tui",
+      "scientific_name": "Prosthemadera novaeseelandiae",
+      "ebird_code": "tui1",
+      "archetype": "honeyeater",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          244,
+          158
+        ],
+        "eye": [
+          224,
+          206
+        ],
+        "neck": [
+          242,
+          256
+        ],
+        "feet": [
+          266,
+          418
+        ]
+      },
+      "file": "birds/tui.svg",
+      "license": "MIT",
+      "maori_name": "T\u016b\u012b"
+    },
+    {
+      "slug": "new-zealand-fantail",
+      "common_name": "New Zealand Fantail",
+      "scientific_name": "Rhipidura fuliginosa",
+      "ebird_code": "nezfan1",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/new-zealand-fantail.svg",
+      "license": "MIT",
+      "maori_name": "P\u012bwakawaka"
+    },
+    {
+      "slug": "new-zealand-pigeon",
+      "common_name": "New Zealand Pigeon",
+      "scientific_name": "Hemiphaga novaeseelandiae",
+      "ebird_code": "nezpig2",
+      "archetype": "dove",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/new-zealand-pigeon.svg",
+      "license": "MIT",
+      "maori_name": "Kerer\u016b"
+    },
+    {
+      "slug": "kea",
+      "common_name": "Kea",
+      "scientific_name": "Nestor notabilis",
+      "ebird_code": "kea1",
+      "archetype": "parrot",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          246,
+          136
+        ],
+        "eye": [
+          228,
+          196
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/kea.svg",
+      "license": "MIT",
+      "maori_name": "Kea"
+    },
+    {
+      "slug": "new-zealand-kaka",
+      "common_name": "New Zealand Kaka",
+      "scientific_name": "Nestor meridionalis",
+      "ebird_code": "nezkak1",
+      "archetype": "parrot",
+      "relative_scale": 0.72,
+      "anchors": {
+        "crown": [
+          246,
+          136
+        ],
+        "eye": [
+          228,
+          196
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/new-zealand-kaka.svg",
+      "license": "MIT",
+      "maori_name": "K\u0101k\u0101"
+    },
+    {
+      "slug": "kakapo",
+      "common_name": "Kakapo",
+      "scientific_name": "Strigops habroptilus",
+      "ebird_code": "kakapo2",
+      "archetype": "kakapo",
+      "relative_scale": 0.84,
+      "anchors": {
+        "crown": [
+          242,
+          148
+        ],
+        "eye": [
+          224,
+          204
+        ],
+        "neck": [
+          246,
+          266
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/kakapo.svg",
+      "license": "MIT",
+      "maori_name": "K\u0101k\u0101p\u014d"
+    },
+    {
+      "slug": "red-crowned-parakeet",
+      "common_name": "Red-crowned Parakeet",
+      "scientific_name": "Cyanoramphus novaezelandiae",
+      "ebird_code": "refpar4",
+      "archetype": "parrot",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          246,
+          136
+        ],
+        "eye": [
+          228,
+          196
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/red-crowned-parakeet.svg",
+      "license": "MIT",
+      "maori_name": "K\u0101k\u0101riki"
+    },
+    {
+      "slug": "morepork",
+      "common_name": "Morepork",
+      "scientific_name": "Ninox novaeseelandiae",
+      "ebird_code": "morepo2",
+      "archetype": "owl",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/morepork.svg",
+      "license": "MIT",
+      "maori_name": "Ruru"
+    },
+    {
+      "slug": "new-zealand-bellbird",
+      "common_name": "New Zealand Bellbird",
+      "scientific_name": "Anthornis melanura",
+      "ebird_code": "nezbel1",
+      "archetype": "honeyeater",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          244,
+          158
+        ],
+        "eye": [
+          224,
+          206
+        ],
+        "neck": [
+          242,
+          256
+        ],
+        "feet": [
+          266,
+          418
+        ]
+      },
+      "file": "birds/new-zealand-bellbird.svg",
+      "license": "MIT",
+      "maori_name": "K\u014drimako"
+    },
+    {
+      "slug": "silvereye",
+      "common_name": "Silvereye",
+      "scientific_name": "Zosterops lateralis",
+      "ebird_code": "silver3",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/silvereye.svg",
+      "license": "MIT",
+      "maori_name": "Tauhou"
+    },
+    {
+      "slug": "australasian-swamphen",
+      "common_name": "Australasian Swamphen",
+      "scientific_name": "Porphyrio melanotus",
+      "ebird_code": "purswa6",
+      "archetype": "shorebird",
+      "relative_scale": 0.76,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/australasian-swamphen.svg",
+      "license": "MIT",
+      "maori_name": "P\u016bkeko"
+    },
+    {
+      "slug": "south-island-takahe",
+      "common_name": "South Island Takahe",
+      "scientific_name": "Porphyrio hochstetteri",
+      "ebird_code": "takahe3",
+      "archetype": "takahe",
+      "relative_scale": 0.86,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          216,
+          188
+        ],
+        "neck": [
+          234,
+          240
+        ],
+        "feet": [
+          270,
+          424
+        ]
+      },
+      "file": "birds/south-island-takahe.svg",
+      "license": "MIT",
+      "maori_name": "Takah\u0113"
+    },
+    {
+      "slug": "north-island-kokako",
+      "common_name": "North Island Kokako",
+      "scientific_name": "Callaeas wilsoni",
+      "ebird_code": "kokako3",
+      "archetype": "crow",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/north-island-kokako.svg",
+      "license": "MIT",
+      "maori_name": "K\u014dkako"
+    },
+    {
+      "slug": "north-island-saddleback",
+      "common_name": "North Island Saddleback",
+      "scientific_name": "Philesturnus rufusater",
+      "ebird_code": "saddle2",
+      "archetype": "songbird",
+      "relative_scale": 0.56,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/north-island-saddleback.svg",
+      "license": "MIT",
+      "maori_name": "T\u012beke"
+    },
+    {
+      "slug": "sacred-kingfisher",
+      "common_name": "Sacred Kingfisher",
+      "scientific_name": "Todiramphus sanctus",
+      "ebird_code": "sackin1",
+      "archetype": "songbird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/sacred-kingfisher.svg",
+      "license": "MIT",
+      "maori_name": "K\u014dtare"
+    },
+    {
+      "slug": "new-zealand-falcon",
+      "common_name": "New Zealand Falcon",
+      "scientific_name": "Falco novaeseelandiae",
+      "ebird_code": "nezfal1",
+      "archetype": "falcon",
+      "relative_scale": 0.82,
+      "anchors": {
+        "crown": [
+          242,
+          114
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          240,
+          222
+        ],
+        "feet": [
+          262,
+          424
+        ]
+      },
+      "file": "birds/new-zealand-falcon.svg",
+      "license": "MIT",
+      "maori_name": "K\u0101rearea"
+    },
+    {
+      "slug": "little-penguin",
+      "common_name": "Little Penguin",
+      "scientific_name": "Eudyptula minor",
+      "ebird_code": "litpen1",
+      "archetype": "penguin",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          246,
+          134
+        ],
+        "eye": [
+          228,
+          178
+        ],
+        "neck": [
+          244,
+          230
+        ],
+        "feet": [
+          264,
+          422
+        ]
+      },
+      "file": "birds/little-penguin.svg",
+      "license": "MIT",
+      "maori_name": "Koror\u0101"
+    },
+    {
+      "slug": "yellow-eyed-penguin",
+      "common_name": "Yellow-eyed Penguin",
+      "scientific_name": "Megadyptes antipodes",
+      "ebird_code": "yeepen1",
+      "archetype": "penguin",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          246,
+          134
+        ],
+        "eye": [
+          228,
+          178
+        ],
+        "neck": [
+          244,
+          230
+        ],
+        "feet": [
+          264,
+          422
+        ]
+      },
+      "file": "birds/yellow-eyed-penguin.svg",
+      "license": "MIT",
+      "maori_name": "Hoiho"
+    },
+    {
+      "slug": "blue-duck",
+      "common_name": "Blue Duck",
+      "scientific_name": "Hymenolaimus malacorhynchos",
+      "ebird_code": "bluduc1",
+      "archetype": "duck",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/blue-duck.svg",
+      "license": "MIT",
+      "maori_name": "Whio"
+    },
+    {
+      "slug": "gray-gerygone",
+      "common_name": "Gray Gerygone",
+      "scientific_name": "Gerygone igata",
+      "ebird_code": "gryger1",
+      "archetype": "songbird",
+      "relative_scale": 0.4,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/gray-gerygone.svg",
+      "license": "MIT",
+      "maori_name": "Riroriro"
+    },
+    {
+      "slug": "stitchbird",
+      "common_name": "Stitchbird",
+      "scientific_name": "Notiomystis cincta",
+      "ebird_code": "stitch1",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/stitchbird.svg",
+      "license": "MIT",
+      "maori_name": "H\u012bhi"
+    },
+    {
+      "slug": "whitehead",
+      "common_name": "Whitehead",
+      "scientific_name": "Mohoua albicilla",
+      "ebird_code": "whiteh1",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/whitehead.svg",
+      "license": "MIT",
+      "maori_name": "P\u014dpokotea"
+    },
+    {
+      "slug": "north-island-robin",
+      "common_name": "North Island Robin",
+      "scientific_name": "Petroica longipes",
+      "ebird_code": "nezrob2",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/north-island-robin.svg",
+      "license": "MIT",
+      "maori_name": "Toutouwai"
+    },
+    {
+      "slug": "tomtit",
+      "common_name": "Tomtit",
+      "scientific_name": "Petroica macrocephala",
+      "ebird_code": "tomtit1",
+      "archetype": "songbird",
+      "relative_scale": 0.42,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/tomtit.svg",
+      "license": "MIT",
+      "maori_name": "Miromiro"
+    },
+    {
+      "slug": "rifleman",
+      "common_name": "Rifleman",
+      "scientific_name": "Acanthisitta chloris",
+      "ebird_code": "riflem1",
+      "archetype": "wren",
+      "relative_scale": 0.38,
+      "anchors": {
+        "crown": [
+          252,
+          188
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          244,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/rifleman.svg",
+      "license": "MIT",
+      "maori_name": "T\u012btitipounamu"
+    },
+    {
+      "slug": "new-zealand-fernbird",
+      "common_name": "New Zealand Fernbird",
+      "scientific_name": "Poodytes punctatus",
+      "ebird_code": "fernbi1",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/new-zealand-fernbird.svg",
+      "license": "MIT",
+      "maori_name": "M\u0101t\u0101t\u0101"
+    },
+    {
+      "slug": "shining-bronze-cuckoo",
+      "common_name": "Shining Bronze-Cuckoo",
+      "scientific_name": "Chalcites lucidus",
+      "ebird_code": "shbcuc1",
+      "archetype": "dove",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/shining-bronze-cuckoo.svg",
+      "license": "MIT",
+      "maori_name": "P\u012bp\u012bwharauroa"
+    },
+    {
+      "slug": "long-tailed-koel",
+      "common_name": "Long-tailed Koel",
+      "scientific_name": "Urodynamis taitensis",
+      "ebird_code": "lotkoe1",
+      "archetype": "dove",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/long-tailed-koel.svg",
+      "license": "MIT",
+      "maori_name": "Koekoe\u0101"
+    },
+    {
+      "slug": "welcome-swallow",
+      "common_name": "Welcome Swallow",
+      "scientific_name": "Hirundo neoxena",
+      "ebird_code": "welswa1",
+      "archetype": "songbird",
+      "relative_scale": 0.46,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/welcome-swallow.svg",
+      "license": "MIT",
+      "maori_name": "Warou"
+    },
+    {
+      "slug": "new-zealand-pipit",
+      "common_name": "New Zealand Pipit",
+      "scientific_name": "Anthus novaeseelandiae",
+      "ebird_code": "auspip3",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/new-zealand-pipit.svg",
+      "license": "MIT",
+      "maori_name": "Pihoihoi"
+    },
+    {
+      "slug": "yellow-crowned-parakeet",
+      "common_name": "Yellow-crowned Parakeet",
+      "scientific_name": "Cyanoramphus auriceps",
+      "ebird_code": "yefpar3",
+      "archetype": "parrot",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          246,
+          136
+        ],
+        "eye": [
+          228,
+          196
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/yellow-crowned-parakeet.svg",
+      "license": "MIT",
+      "maori_name": "K\u0101k\u0101riki"
+    },
+    {
+      "slug": "swamp-harrier",
+      "common_name": "Swamp Harrier",
+      "scientific_name": "Circus approximans",
+      "ebird_code": "swahar1",
+      "archetype": "hawk",
+      "relative_scale": 0.82,
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/swamp-harrier.svg",
+      "license": "MIT",
+      "maori_name": "K\u0101hu"
+    },
+    {
+      "slug": "weka",
+      "common_name": "Weka",
+      "scientific_name": "Gallirallus australis",
+      "ebird_code": "weka1",
+      "archetype": "weka",
+      "relative_scale": 0.78,
+      "anchors": {
+        "crown": [
+          220,
+          172
+        ],
+        "eye": [
+          214,
+          204
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          270,
+          422
+        ]
+      },
+      "file": "birds/weka.svg",
+      "license": "MIT",
+      "maori_name": "Weka"
+    },
+    {
+      "slug": "buff-banded-rail",
+      "common_name": "Buff-banded Rail",
+      "scientific_name": "Gallirallus philippensis",
+      "ebird_code": "bubrai1",
+      "archetype": "shorebird",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/buff-banded-rail.svg",
+      "license": "MIT",
+      "maori_name": "Moho perer\u016b"
+    },
+    {
+      "slug": "spotless-crake",
+      "common_name": "Spotless Crake",
+      "scientific_name": "Zapornia tabuensis",
+      "ebird_code": "spocra2",
+      "archetype": "shorebird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/spotless-crake.svg",
+      "license": "MIT",
+      "maori_name": "P\u016bweto"
+    },
+    {
+      "slug": "paradise-shelduck",
+      "common_name": "Paradise Shelduck",
+      "scientific_name": "Tadorna variegata",
+      "ebird_code": "parshe1",
+      "archetype": "duck",
+      "relative_scale": 0.8,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/paradise-shelduck.svg",
+      "license": "MIT",
+      "maori_name": "P\u016btangitangi"
+    },
+    {
+      "slug": "new-zealand-scaup",
+      "common_name": "New Zealand Scaup",
+      "scientific_name": "Aythya novaeseelandiae",
+      "ebird_code": "nezsca1",
+      "archetype": "duck",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/new-zealand-scaup.svg",
+      "license": "MIT",
+      "maori_name": "P\u0101pango"
+    },
+    {
+      "slug": "brown-teal",
+      "common_name": "Brown Teal",
+      "scientific_name": "Anas chlorotis",
+      "ebird_code": "brotea1",
+      "archetype": "duck",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/brown-teal.svg",
+      "license": "MIT",
+      "maori_name": "P\u0101teke"
+    },
+    {
+      "slug": "gray-teal",
+      "common_name": "Gray Teal",
+      "scientific_name": "Anas gracilis",
+      "ebird_code": "gretea1",
+      "archetype": "duck",
+      "relative_scale": 0.6,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/gray-teal.svg",
+      "license": "MIT",
+      "maori_name": "T\u0113t\u0113"
+    },
+    {
+      "slug": "pacific-black-duck",
+      "common_name": "Pacific Black Duck",
+      "scientific_name": "Anas superciliosa",
+      "ebird_code": "pabduc1",
+      "archetype": "duck",
+      "relative_scale": 0.7,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/pacific-black-duck.svg",
+      "license": "MIT",
+      "maori_name": "Parera"
+    },
+    {
+      "slug": "australasian-shoveler",
+      "common_name": "Australasian Shoveler",
+      "scientific_name": "Spatula rhynchotis",
+      "ebird_code": "aussho1",
+      "archetype": "duck",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/australasian-shoveler.svg",
+      "license": "MIT",
+      "maori_name": "Kuruwhengi"
+    },
+    {
+      "slug": "new-zealand-grebe",
+      "common_name": "New Zealand Grebe",
+      "scientific_name": "Poliocephalus rufopectus",
+      "ebird_code": "nezgre1",
+      "archetype": "duck",
+      "relative_scale": 0.52,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/new-zealand-grebe.svg",
+      "license": "MIT",
+      "maori_name": "Weweia"
+    },
+    {
+      "slug": "white-faced-heron",
+      "common_name": "White-faced Heron",
+      "scientific_name": "Egretta novaehollandiae",
+      "ebird_code": "whfher1",
+      "archetype": "heron",
+      "relative_scale": 0.84,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/white-faced-heron.svg",
+      "license": "MIT",
+      "maori_name": "Matuku moana"
+    },
+    {
+      "slug": "royal-spoonbill",
+      "common_name": "Royal Spoonbill",
+      "scientific_name": "Platalea regia",
+      "ebird_code": "royspo1",
+      "archetype": "heron",
+      "relative_scale": 0.88,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/royal-spoonbill.svg",
+      "license": "MIT",
+      "maori_name": "K\u014dtuku ngutupapa"
+    },
+    {
+      "slug": "australasian-bittern",
+      "common_name": "Australasian Bittern",
+      "scientific_name": "Botaurus poiciloptilus",
+      "ebird_code": "ausbit1",
+      "archetype": "heron",
+      "relative_scale": 0.82,
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/australasian-bittern.svg",
+      "license": "MIT",
+      "maori_name": "Matuku-h\u016brepo"
+    },
+    {
+      "slug": "variable-oystercatcher",
+      "common_name": "Variable Oystercatcher",
+      "scientific_name": "Haematopus unicolor",
+      "ebird_code": "varoys1",
+      "archetype": "shorebird",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/variable-oystercatcher.svg",
+      "license": "MIT",
+      "maori_name": "T\u014drea pango"
+    },
+    {
+      "slug": "south-island-oystercatcher",
+      "common_name": "South Island Oystercatcher",
+      "scientific_name": "Haematopus finschi",
+      "ebird_code": "soioys1",
+      "archetype": "shorebird",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/south-island-oystercatcher.svg",
+      "license": "MIT",
+      "maori_name": "T\u014drea"
+    },
+    {
+      "slug": "pied-stilt",
+      "common_name": "Pied Stilt",
+      "scientific_name": "Himantopus leucocephalus",
+      "ebird_code": "piesti1",
+      "archetype": "shorebird",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/pied-stilt.svg",
+      "license": "MIT",
+      "maori_name": "Poaka"
+    },
+    {
+      "slug": "red-breasted-dotterel",
+      "common_name": "Red-breasted Dotterel",
+      "scientific_name": "Anarhynchus obscurus",
+      "ebird_code": "rebdot1",
+      "archetype": "shorebird",
+      "relative_scale": 0.54,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/red-breasted-dotterel.svg",
+      "license": "MIT",
+      "maori_name": "T\u016bturiwhatu"
+    },
+    {
+      "slug": "double-banded-plover",
+      "common_name": "Double-banded Plover",
+      "scientific_name": "Anarhynchus bicinctus",
+      "ebird_code": "dobplo1",
+      "archetype": "shorebird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/double-banded-plover.svg",
+      "license": "MIT",
+      "maori_name": "Pohowera"
+    },
+    {
+      "slug": "wrybill",
+      "common_name": "Wrybill",
+      "scientific_name": "Anarhynchus frontalis",
+      "ebird_code": "wrybil1",
+      "archetype": "shorebird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/wrybill.svg",
+      "license": "MIT",
+      "maori_name": "Ngutu pare"
+    },
+    {
+      "slug": "masked-lapwing",
+      "common_name": "Masked Lapwing",
+      "scientific_name": "Vanellus miles",
+      "ebird_code": "maslap1",
+      "archetype": "shorebird",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          244,
+          168
+        ],
+        "eye": [
+          226,
+          214
+        ],
+        "neck": [
+          242,
+          260
+        ],
+        "feet": [
+          264,
+          430
+        ]
+      },
+      "file": "birds/masked-lapwing.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "silver-gull",
+      "common_name": "Silver Gull",
+      "scientific_name": "Chroicocephalus novaehollandiae",
+      "ebird_code": "silgul2",
+      "archetype": "gull",
+      "relative_scale": 0.66,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/silver-gull.svg",
+      "license": "MIT",
+      "maori_name": "Tar\u0101punga"
+    },
+    {
+      "slug": "kelp-gull",
+      "common_name": "Kelp Gull",
+      "scientific_name": "Larus dominicanus",
+      "ebird_code": "kelgul",
+      "archetype": "gull",
+      "relative_scale": 0.84,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/kelp-gull.svg",
+      "license": "MIT",
+      "maori_name": "Karoro"
+    },
+    {
+      "slug": "white-fronted-tern",
+      "common_name": "White-fronted Tern",
+      "scientific_name": "Sterna striata",
+      "ebird_code": "whfter1",
+      "archetype": "gull",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/white-fronted-tern.svg",
+      "license": "MIT",
+      "maori_name": "Tara"
+    },
+    {
+      "slug": "australasian-gannet",
+      "common_name": "Australasian Gannet",
+      "scientific_name": "Morus serrator",
+      "ebird_code": "ausgan1",
+      "archetype": "pelican",
+      "relative_scale": 0.88,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/australasian-gannet.svg",
+      "license": "MIT",
+      "maori_name": "T\u0101kapu"
+    },
+    {
+      "slug": "pied-cormorant",
+      "common_name": "Pied Cormorant",
+      "scientific_name": "Phalacrocorax varius",
+      "ebird_code": "piecor1",
+      "archetype": "pelican",
+      "relative_scale": 0.84,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/pied-cormorant.svg",
+      "license": "MIT",
+      "maori_name": "K\u0101ruhiruhi"
+    },
+    {
+      "slug": "little-pied-cormorant",
+      "common_name": "Little Pied Cormorant",
+      "scientific_name": "Microcarbo melanoleucos",
+      "ebird_code": "lipcor1",
+      "archetype": "pelican",
+      "relative_scale": 0.68,
+      "anchors": {
+        "crown": [
+          232,
+          134
+        ],
+        "eye": [
+          216,
+          174
+        ],
+        "neck": [
+          244,
+          238
+        ],
+        "feet": [
+          268,
+          420
+        ]
+      },
+      "file": "birds/little-pied-cormorant.svg",
+      "license": "MIT",
+      "maori_name": "Kawaupaka"
+    },
+    {
+      "slug": "song-thrush",
+      "common_name": "Song Thrush",
+      "scientific_name": "Turdus philomelos",
+      "ebird_code": "sonthr1",
+      "archetype": "songbird",
+      "relative_scale": 0.58,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/song-thrush.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "australian-magpie",
+      "common_name": "Australian Magpie",
+      "scientific_name": "Gymnorhina tibicen",
+      "ebird_code": "ausmag2",
+      "archetype": "crow",
+      "relative_scale": 0.74,
+      "anchors": {
+        "crown": [
+          254,
+          166
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/australian-magpie.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-myna",
+      "common_name": "Common Myna",
+      "scientific_name": "Acridotheres tristis",
+      "ebird_code": "commyn",
+      "archetype": "songbird",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/common-myna.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "eastern-rosella",
+      "common_name": "Eastern Rosella",
+      "scientific_name": "Platycercus eximius",
+      "ebird_code": "easros1",
+      "archetype": "parrot",
+      "relative_scale": 0.62,
+      "anchors": {
+        "crown": [
+          246,
+          136
+        ],
+        "eye": [
+          228,
+          196
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          262,
+          418
+        ]
+      },
+      "file": "birds/eastern-rosella.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "common-chaffinch",
+      "common_name": "Common Chaffinch",
+      "scientific_name": "Fringilla coelebs",
+      "ebird_code": "comcha",
+      "archetype": "songbird",
+      "relative_scale": 0.48,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/common-chaffinch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "european-greenfinch",
+      "common_name": "European Greenfinch",
+      "scientific_name": "Chloris chloris",
+      "ebird_code": "eurgre1",
+      "archetype": "songbird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/european-greenfinch.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellowhammer",
+      "common_name": "Yellowhammer",
+      "scientific_name": "Emberiza citrinella",
+      "ebird_code": "yellow2",
+      "archetype": "songbird",
+      "relative_scale": 0.5,
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/yellowhammer.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "black-swan",
+      "common_name": "Black Swan",
+      "scientific_name": "Cygnus atratus",
+      "ebird_code": "blkswa",
+      "archetype": "duck",
+      "relative_scale": 0.9,
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/black-swan.svg",
+      "license": "MIT",
+      "maori_name": "Kak\u012b\u0101nau"
+    },
+    {
+      "slug": "spotted-dove",
+      "common_name": "Spotted Dove",
+      "scientific_name": "Spilopelia chinensis",
+      "ebird_code": "spodov",
+      "archetype": "dove",
+      "relative_scale": 0.64,
+      "anchors": {
+        "crown": [
+          236,
+          176
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          240,
+          278
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/spotted-dove.svg",
       "license": "MIT"
     }
   ],
@@ -13288,6 +15254,73 @@
       "license": "MIT"
     },
     {
+      "slug": "branch-kowhai",
+      "name": "K\u014dwhai Blossom Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "spring"
+      ],
+      "file": "props/branch-kowhai.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-pohutukawa",
+      "name": "P\u014dhutukawa Blossom Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "summer",
+        "december"
+      ],
+      "file": "props/branch-pohutukawa.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-flax",
+      "name": "Harakeke (NZ Flax) Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "spring",
+        "summer"
+      ],
+      "file": "props/branch-flax.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "branch-miro",
+      "name": "Miro Native Berry Branch",
+      "layer": "back",
+      "category": "natural",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "autumn",
+        "winter"
+      ],
+      "file": "props/branch-miro.svg",
+      "license": "MIT"
+    },
+    {
       "slug": "water-ripples",
       "name": "Pond Water Ripples",
       "layer": "back",
@@ -13308,7 +15341,8 @@
         "shorebird",
         "gull",
         "alcid",
-        "pelican"
+        "pelican",
+        "penguin"
       ]
     },
     {
@@ -13549,7 +15583,8 @@
         "shorebird",
         "gull",
         "alcid",
-        "pelican"
+        "pelican",
+        "penguin"
       ]
     },
     {
@@ -13567,6 +15602,38 @@
         "evening"
       ],
       "file": "props/bg-moonlit-pines.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-silver-fern",
+      "name": "Silver Fern (Ponga) Backdrop",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "forest"
+      ],
+      "file": "props/bg-silver-fern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "bg-nikau-palm",
+      "name": "N\u012bkau Palm Fronds Backdrop",
+      "layer": "back",
+      "category": "backdrop",
+      "anchor": "feet",
+      "contexts": [
+        "portrait"
+      ],
+      "triggers": [
+        "natural",
+        "forest"
+      ],
+      "file": "props/bg-nikau-palm.svg",
       "license": "MIT"
     },
     {
@@ -14310,6 +16377,40 @@
         "day"
       ],
       "file": "props/scene-clouds.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-silver-fern",
+      "name": "Cut-Paper Silver Fern (Ponga)",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural"
+      ],
+      "file": "props/scene-silver-fern.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "scene-cabbage-tree",
+      "name": "T\u012b K\u014duka (NZ Cabbage Tree)",
+      "layer": "back",
+      "category": "scenery",
+      "anchor": "none",
+      "contexts": [
+        "shadowbox"
+      ],
+      "triggers": [
+        "scenery",
+        "ground",
+        "natural"
+      ],
+      "file": "props/scene-cabbage-tree.svg",
       "license": "MIT"
     }
   ]

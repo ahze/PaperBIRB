@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-kakapo" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-kakapo" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-kakapo">
+      <path d="M 240.4 146.0 C 295.2 147.8 328.4 177.6 344.9 227.5 C 378.8 262.8 389.1 327.1 363.0 368.4 C 339.7 400.4 283.2 403.7 228.0 391.6 C 173.3 381.5 163.9 334.0 172.0 279.8 C 178.2 256.5 165.4 239.7 169.6 211.7 C 177.3 183.0 196.5 146.2 238.3 149.7 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#6B6254" stroke-width="13" stroke-linecap="round"><line x1="248" y1="372" x2="244" y2="420"/><line x1="288" y1="372" x2="290" y2="420"/><line x1="228" y1="420" x2="258" y2="420"/><line x1="274" y1="420" x2="304" y2="420"/></g>
+  <path d="M 331.3 339.0 L 407.2 400.0 L 377.1 419.1 L 304.1 369.3 Z" fill="#3B4E1E" filter="url(#drop-kakapo)"/>
+  <path d="M 240.4 146.0 C 295.2 147.8 328.4 177.6 344.9 227.5 C 378.8 262.8 389.1 327.1 363.0 368.4 C 339.7 400.4 283.2 403.7 228.0 391.6 C 173.3 381.5 163.9 334.0 172.0 279.8 C 178.2 256.5 165.4 239.7 169.6 211.7 C 177.3 183.0 196.5 146.2 238.3 149.7 Z" fill="#5B7432" filter="url(#drop-kakapo)"/>
+  <g clip-path="url(#bodyclip-kakapo)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#8EA046" filter="url(#lift-kakapo)"/></g>
+  <g clip-path="url(#bodyclip-kakapo)"><path d="M 223.1 161.5 C 265.2 162.0 286.3 195.0 276.1 235.0 C 270.7 263.0 239.6 272.1 209.5 264.5 C 170.9 254.3 156.6 226.4 167.5 196.5 C 177.3 171.9 195.1 161.0 221.2 160.2 Z" fill="#B2C076" filter="url(#lift-kakapo)"/><ellipse cx="228" cy="226" rx="38" ry="30" fill="#CBD596" opacity="0.72"/></g><g stroke="#5C6832" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.84"><path d="M 191.1 202.6 Q 170.8 199.5 153.3 195.8"/><path d="M 191.0 215.7 Q 166.8 218.6 152.6 225.7"/><path d="M 196.2 228.8 Q 175.1 239.7 163.7 248.4"/></g>
+  <g clip-path="url(#bodyclip-kakapo)" fill="#2C3818" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 274.6 239.4 C 318.1 237.6 363.2 275.9 366.6 331.5 C 364.9 359.7 339.8 370.0 302.7 367.3 C 264.3 363.9 244.3 326.5 246.5 278.2 C 248.3 251.7 257.9 238.4 273.5 238.9 Z" fill="#425722" filter="url(#lift-kakapo)"/>
+  <g stroke="#2C3818" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.62"><path d="M 272.4 265.9 Q 305.4 260.2 336.2 271.6"/><path d="M 266.2 294.5 Q 304.5 286.6 347.2 303.7"/><path d="M 270.8 322.9 Q 306.2 317.7 346.2 328.6"/><path d="M 285.8 346.3 Q 313.9 346.1 336.9 352.7"/></g>
+  <g fill="#2C3818" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-kakapo)"><path d="M 204.3 200.1 C 179.4 199.9 161.5 212.4 167.1 239.1 C 179.1 235.3 195.3 232.6 205.6 227.5 Z" fill="#CFC4AC"/><path d="M 205.3 203.5 C 180.3 199.9 167.1 210.9 168.5 226.4 C 180.6 218.8 193.1 214.4 205.2 212.9 Z" fill="#ECE4D2" opacity="0.55"/></g>
+  <circle cx="224" cy="204" r="7.5" fill="#141414"/><circle cx="221.5" cy="201.5" r="2.6" fill="#FAF7F0"/>
+</svg>

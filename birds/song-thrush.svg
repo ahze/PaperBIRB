@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-song-thrush" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-song-thrush" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-song-thrush">
+      <path d="M 247.1 169.2 C 288.5 166.9 312.5 192.9 322.1 225.0 C 358.8 249.9 373.8 294.0 365.4 335.3 C 354.1 379.6 309.7 393.6 259.9 390.2 C 208.5 384.6 189.0 347.2 194.8 296.8 C 194.5 249.8 210.6 170.7 249.0 167.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C29A7C" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 328.7 328.0 L 427.8 402.2 L 403.1 426.4 L 309.2 360.0 Z" fill="#624C36" filter="url(#drop-song-thrush)"/>
+  <path d="M 247.1 169.2 C 288.5 166.9 312.5 192.9 322.1 225.0 C 358.8 249.9 373.8 294.0 365.4 335.3 C 354.1 379.6 309.7 393.6 259.9 390.2 C 208.5 384.6 189.0 347.2 194.8 296.8 C 194.5 249.8 210.6 170.7 249.0 167.2 Z" fill="#8A7052" filter="url(#drop-song-thrush)"/>
+  <g clip-path="url(#bodyclip-song-thrush)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#EFE4CE" filter="url(#lift-song-thrush)"/></g>
+  <g clip-path="url(#bodyclip-song-thrush)" fill="#4A3624" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 279.6 242.2 C 324.3 237.4 374.0 272.2 391.0 330.5 C 399.2 353.6 386.4 364.7 367.3 369.8 C 315.7 373.4 265.8 347.4 253.7 305.9 C 246.1 274.4 253.1 247.4 277.8 242.7 Z" fill="#6E563E" filter="url(#lift-song-thrush)"/>
+  <g fill="#4A3624" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-song-thrush)"><polygon points="201.7,225.9 163.8,239.8 201.4,253.9" fill="#6E5A44"/><polygon points="202.1,226.5 164.3,239.6 201.1,239.3" fill="#B89E7C" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

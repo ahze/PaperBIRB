@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-branch-miro" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <path d="M 89.3 431.0 Q 245.0 406.9 424.5 422.8 L 424.9 435.9 Q 236.2 420.3 89.0 446.8 Z" fill="#5D4636" filter="url(#prop-branch-miro)"/>
+  <g filter="url(#prop-branch-miro)">
+    <path d="M 116.6 426.5 Q 88.3 404.8 76.3 382.0 Q 95.2 386.7 123.0 417.3 Z" fill="#2B543C"/>
+    <path d="M 138.7 416.5 Q 120.7 385.2 135.8 363.7 Q 154.1 388.3 147.5 420.1 Z" fill="#3B6E4E"/>
+    <path d="M 378.9 415.9 Q 417.5 402.7 430.8 373.5 Q 406.4 382.0 378.3 417.8 Z" fill="#2B543C"/>
+    <path d="M 367.4 417.0 Q 379.1 385.0 371.3 368.9 Q 351.4 382.1 356.5 410.1 Z" fill="#3B6E4E"/>
+    <ellipse cx="114" cy="404" rx="7.5" ry="9" fill="#B82942"/>
+    <ellipse cx="132" cy="410" rx="7" ry="8.5" fill="#D44258"/>
+    <ellipse cx="378" cy="402" rx="7.5" ry="9" fill="#B82942"/>
+    <ellipse cx="394" cy="408" rx="7" ry="8.5" fill="#D44258"/>
+    <circle cx="112" cy="400" r="2.2" fill="#F4C8D0"/><circle cx="376" cy="398" r="2.2" fill="#F4C8D0"/>
+  </g>
+</svg>

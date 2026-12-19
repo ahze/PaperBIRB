@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-new-zealand-pigeon" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-new-zealand-pigeon" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-new-zealand-pigeon">
+      <path d="M 234.0 175.6 C 264.0 174.3 279.0 199.4 291.9 224.5 C 337.4 242.5 375.9 285.2 370.2 331.3 C 366.1 374.6 312.5 397.0 256.8 393.7 C 200.8 387.4 178.4 351.1 189.6 303.3 C 197.7 263.2 202.5 175.4 232.4 176.1 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C93D38" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336.7 329.5 L 466.9 415.4 L 448.8 438.0 L 310.6 358.0 Z" fill="#2B3A42" filter="url(#drop-new-zealand-pigeon)"/>
+  <path d="M 234.0 175.6 C 264.0 174.3 279.0 199.4 291.9 224.5 C 337.4 242.5 375.9 285.2 370.2 331.3 C 366.1 374.6 312.5 397.0 256.8 393.7 C 200.8 387.4 178.4 351.1 189.6 303.3 C 197.7 263.2 202.5 175.4 232.4 176.1 Z" fill="#2E6F52" filter="url(#drop-new-zealand-pigeon)"/>
+  <g clip-path="url(#bodyclip-new-zealand-pigeon)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F4EFE6" filter="url(#lift-new-zealand-pigeon)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-pigeon)"><path d="M 171.8 115.0 L 334.3 115.8 L 324.8 254.4 C 283.6 287.3 222.2 293.8 174.7 266.9 Z" fill="#255B44" filter="url(#lift-new-zealand-pigeon)"/></g>
+  <path d="M 279.7 241.2 C 325.4 237.2 377.3 273.8 391.6 330.2 C 399.5 352.6 388.4 365.1 365.3 366.7 C 316.7 371.5 265.5 347.5 252.6 303.0 C 247.1 274.3 252.8 246.0 277.3 243.3 Z" fill="#6D3B56" filter="url(#lift-new-zealand-pigeon)"/>
+  <path d="M 285.7 295.3 Q 326.0 287.1 364.0 304.2" stroke="#4C5E6B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-new-zealand-pigeon)"><polygon points="201.4,226.4 164.6,239.8 202.3,254.0" fill="#D94436"/><polygon points="202.8,226.2 163.5,239.8 202.2,239.4" fill="#F2B84B" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#C9342B"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

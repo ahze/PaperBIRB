@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-paradise-shelduck" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-paradise-shelduck" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-paradise-shelduck">
+      <path d="M 225.8 148.6 C 261.2 149.2 272.7 180.3 265.2 219.9 C 261.8 240.3 288.2 258.5 331.3 266.2 C 380.5 281.6 396.7 318.5 375.5 353.0 C 355.1 383.5 291.0 393.9 239.5 384.5 C 184.1 376.0 167.4 334.0 185.3 291.3 C 197.9 260.7 208.4 242.7 196.8 213.5 C 188.8 185.0 192.1 149.9 226.1 151.8 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#34383E" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 357.0 310.4 L 435.7 292.2 L 420.3 333.5 L 349.2 350.4 Z" fill="#222A2E" filter="url(#drop-paradise-shelduck)"/>
+  <path d="M 225.8 148.6 C 261.2 149.2 272.7 180.3 265.2 219.9 C 261.8 240.3 288.2 258.5 331.3 266.2 C 380.5 281.6 396.7 318.5 375.5 353.0 C 355.1 383.5 291.0 393.9 239.5 384.5 C 184.1 376.0 167.4 334.0 185.3 291.3 C 197.9 260.7 208.4 242.7 196.8 213.5 C 188.8 185.0 192.1 149.9 226.1 151.8 Z" fill="#9E4628" filter="url(#drop-paradise-shelduck)"/>
+  <g clip-path="url(#bodyclip-paradise-shelduck)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#B85430" filter="url(#lift-paradise-shelduck)"/></g>
+  <g clip-path="url(#bodyclip-paradise-shelduck)"><path d="M 164.3 130.0 L 295.4 127.8 L 286.6 242.0 C 246.4 254.6 205.1 256.5 175.6 241.4 Z" fill="#F4EFE6" filter="url(#lift-paradise-shelduck)"/></g>
+  <path d="M 264.5 276.0 C 316.4 265.6 373.3 283.5 395.7 323.4 C 403.7 337.2 386.3 353.5 360.3 358.3 C 313.6 369.0 261.8 357.3 245.6 323.7 C 238.5 304.0 245.2 279.6 263.6 276.7 Z" fill="#2A3438" filter="url(#lift-paradise-shelduck)"/>
+  <path d="M 283.0 324.4 Q 327.6 319.6 364.0 329.7" stroke="#F4EFE6" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-paradise-shelduck)"><path d="M 194.1 195.6 L 139.1 201.0 C 128.0 207.4 126.1 219.6 140.7 223.5 L 196.6 219.9 Z" fill="#2C3036"/><path d="M 194.2 196.1 L 140.5 201.4 C 131.3 204.4 130.2 212.1 143.1 211.5 L 196.5 210.5 Z" fill="#646C76" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

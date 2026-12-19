@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-little-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-little-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-little-penguin">
+      <path d="M 243.0 135.8 C 279.4 132.5 302.0 160.9 307.8 203.6 C 335.7 251.5 345.5 317.4 328.5 372.4 C 318.3 400.2 269.5 406.2 224.8 396.0 C 184.1 388.7 176.1 337.8 188.1 270.8 C 197.7 225.5 205.9 197.0 209.5 167.1 C 208.7 143.7 220.4 135.5 244.0 133.4 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D4B8B0" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 318.8 362.9 L 368.8 401.0 L 348.4 417.9 L 303.7 388.0 Z" fill="#264468" filter="url(#drop-little-penguin)"/>
+  <path d="M 243.0 135.8 C 279.4 132.5 302.0 160.9 307.8 203.6 C 335.7 251.5 345.5 317.4 328.5 372.4 C 318.3 400.2 269.5 406.2 224.8 396.0 C 184.1 388.7 176.1 337.8 188.1 270.8 C 197.7 225.5 205.9 197.0 209.5 167.1 C 208.7 143.7 220.4 135.5 244.0 133.4 Z" fill="#3A5F8A" filter="url(#drop-little-penguin)"/>
+  <g clip-path="url(#bodyclip-little-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F2EFE6" filter="url(#lift-little-penguin)"/></g>
+  <path d="M 273.9 228.7 C 301.6 230.0 322.7 279.2 337.4 356.1 C 338.6 371.7 326.2 380.0 313.9 371.7 C 288.9 348.7 262.9 300.2 257.2 253.1 C 256.6 237.1 263.7 227.2 274.2 226.1 Z" fill="#264468" filter="url(#lift-little-penguin)"/>
+  <g filter="url(#lift-little-penguin)"><polygon points="208.6,176.6 149.3,187.9 208.7,198.6" fill="#343A42"/><polygon points="207.4,175.1 149.6,188.3 208.0,187.1" fill="#768290" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

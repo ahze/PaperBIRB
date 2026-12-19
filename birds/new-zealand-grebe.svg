@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-new-zealand-grebe" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-new-zealand-grebe" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-new-zealand-grebe">
+      <path d="M 225.8 151.4 C 259.8 151.0 274.3 178.5 264.2 217.0 C 263.2 241.3 288.7 257.6 331.2 266.8 C 379.6 278.0 397.6 318.2 376.1 353.8 C 357.7 384.3 292.3 392.4 237.2 382.7 C 183.6 374.6 164.4 335.1 183.0 293.7 C 197.0 260.5 206.9 242.0 196.3 215.8 C 186.5 183.6 194.9 149.8 224.0 151.3 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#4C5448" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 358.7 308.5 L 435.1 291.4 L 420.4 330.8 L 349.6 353.6 Z" fill="#2A2826" filter="url(#drop-new-zealand-grebe)"/>
+  <path d="M 225.8 151.4 C 259.8 151.0 274.3 178.5 264.2 217.0 C 263.2 241.3 288.7 257.6 331.2 266.8 C 379.6 278.0 397.6 318.2 376.1 353.8 C 357.7 384.3 292.3 392.4 237.2 382.7 C 183.6 374.6 164.4 335.1 183.0 293.7 C 197.0 260.5 206.9 242.0 196.3 215.8 C 186.5 183.6 194.9 149.8 224.0 151.3 Z" fill="#443E3A" filter="url(#drop-new-zealand-grebe)"/>
+  <g clip-path="url(#bodyclip-new-zealand-grebe)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#9A4E2E" filter="url(#lift-new-zealand-grebe)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-grebe)"><path d="M 164.4 129.5 L 294.0 128.3 L 284.2 242.8 C 248.2 256.4 207.2 257.2 172.3 243.0 Z" fill="#2A2828" filter="url(#lift-new-zealand-grebe)"/></g>
+  <path d="M 263.2 274.9 C 317.8 266.3 374.1 283.3 396.3 323.9 C 403.6 334.3 387.3 353.6 360.6 357.6 C 313.3 370.0 261.3 356.8 245.3 324.2 C 236.4 300.4 246.5 281.9 264.6 275.7 Z" fill="#322E2C" filter="url(#lift-new-zealand-grebe)"/>
+  <g filter="url(#lift-new-zealand-grebe)"><path d="M 195.5 194.1 L 139.6 203.8 C 126.9 205.3 126.7 219.1 140.2 223.4 L 197.7 220.2 Z" fill="#32363A"/><path d="M 197.8 195.0 L 139.8 203.0 C 133.1 202.7 132.9 209.1 143.5 211.4 L 195.1 210.6 Z" fill="#788088" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="11" fill="#E5D89C"/>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

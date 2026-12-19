@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-new-zealand-scaup" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-new-zealand-scaup" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-new-zealand-scaup">
+      <path d="M 225.7 149.4 C 258.4 150.6 275.8 180.0 265.4 216.7 C 261.8 240.2 286.0 257.3 333.7 267.3 C 382.0 280.4 397.8 319.3 375.8 350.0 C 355.4 385.0 291.7 391.7 238.8 382.9 C 183.0 375.9 167.6 337.8 183.5 290.1 C 195.8 263.6 207.4 242.4 196.3 215.1 C 186.3 182.0 192.9 150.4 225.8 148.7 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#3A3E44" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 358.8 310.3 L 434.3 290.9 L 422.7 333.6 L 348.4 352.1 Z" fill="#202022" filter="url(#drop-new-zealand-scaup)"/>
+  <path d="M 225.7 149.4 C 258.4 150.6 275.8 180.0 265.4 216.7 C 261.8 240.2 286.0 257.3 333.7 267.3 C 382.0 280.4 397.8 319.3 375.8 350.0 C 355.4 385.0 291.7 391.7 238.8 382.9 C 183.0 375.9 167.6 337.8 183.5 290.1 C 195.8 263.6 207.4 242.4 196.3 215.1 C 186.3 182.0 192.9 150.4 225.8 148.7 Z" fill="#363230" filter="url(#drop-new-zealand-scaup)"/>
+  <g clip-path="url(#bodyclip-new-zealand-scaup)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#4A423C" filter="url(#lift-new-zealand-scaup)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-scaup)"><path d="M 163.5 128.5 L 296.7 129.9 L 286.4 242.7 C 248.5 255.6 206.8 254.8 175.7 243.7 Z" fill="#242A32" filter="url(#lift-new-zealand-scaup)"/></g>
+  <path d="M 262.8 276.5 C 316.6 264.8 375.8 282.6 397.3 323.9 C 402.4 335.1 388.1 353.8 360.5 359.4 C 311.2 368.8 261.2 354.2 245.4 322.9 C 239.0 300.6 244.6 279.5 263.7 277.5 Z" fill="#262424" filter="url(#lift-new-zealand-scaup)"/>
+  <g filter="url(#lift-new-zealand-scaup)"><path d="M 195.5 197.9 L 139.7 200.1 C 127.0 207.9 127.7 220.0 138.2 221.7 L 197.2 221.1 Z" fill="#7490A8"/><path d="M 196.0 194.7 L 138.2 203.8 C 132.6 204.1 133.8 209.3 142.1 212.2 L 196.8 208.9 Z" fill="#A8C0D4" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="11" fill="#EAB308"/>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

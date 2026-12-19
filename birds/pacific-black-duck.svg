@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-pacific-black-duck" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-pacific-black-duck" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-pacific-black-duck">
+      <path d="M 224.2 148.7 C 261.1 148.6 274.6 180.9 267.6 216.3 C 261.7 242.3 289.9 259.4 332.6 267.8 C 381.5 281.1 396.7 318.6 374.1 352.3 C 356.3 384.9 292.2 393.4 239.4 383.4 C 183.7 376.7 166.0 335.1 183.9 292.8 C 197.5 261.2 207.9 245.3 198.9 215.1 C 189.4 185.6 192.2 149.8 224.1 149.4 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#8C7A52" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 357.7 310.6 L 434.5 290.0 L 421.8 332.9 L 347.2 351.1 Z" fill="#3E362E" filter="url(#drop-pacific-black-duck)"/>
+  <path d="M 224.2 148.7 C 261.1 148.6 274.6 180.9 267.6 216.3 C 261.7 242.3 289.9 259.4 332.6 267.8 C 381.5 281.1 396.7 318.6 374.1 352.3 C 356.3 384.9 292.2 393.4 239.4 383.4 C 183.7 376.7 166.0 335.1 183.9 292.8 C 197.5 261.2 207.9 245.3 198.9 215.1 C 189.4 185.6 192.2 149.8 224.1 149.4 Z" fill="#5E5042" filter="url(#drop-pacific-black-duck)"/>
+  <g clip-path="url(#bodyclip-pacific-black-duck)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#766654" filter="url(#lift-pacific-black-duck)"/></g>
+  <g clip-path="url(#bodyclip-pacific-black-duck)"><path d="M 175.4 114.8 L 331.3 114.8 L 321.8 224.3 C 279.6 242.1 225.7 240.9 177.6 227.4 Z" fill="#2E2824" filter="url(#lift-pacific-black-duck)"/></g>
+  <g clip-path="url(#bodyclip-pacific-black-duck)"><path d="M 193.5 216.1 Q 220.9 225.3 244.0 207.9 M 196.6 237.7 Q 227.8 241.3 253.6 222.5" stroke="#F4EFE6" stroke-width="7" stroke-linecap="round" fill="none"/></g>
+  <path d="M 263.3 277.1 C 317.5 266.6 373.8 282.5 397.7 323.6 C 401.1 334.8 387.7 352.9 361.2 357.3 C 313.6 367.8 258.7 357.0 247.0 324.8 C 236.5 301.4 245.4 281.1 262.5 274.6 Z" fill="#463C32" filter="url(#lift-pacific-black-duck)"/>
+  <path d="M 282.9 326.1 Q 326.2 319.5 362.3 326.2" stroke="#2E7D5A" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-pacific-black-duck)"><path d="M 194.0 197.9 L 137.0 201.0 C 125.1 205.6 124.5 218.0 139.5 223.3 L 198.0 221.6 Z" fill="#5C666E"/><path d="M 195.6 196.1 L 139.0 200.8 C 132.9 202.5 132.6 212.8 142.0 210.3 L 195.7 208.3 Z" fill="#929CA4" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="7.5" fill="#141414"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

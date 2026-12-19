@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-weka" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-weka" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-weka">
+      <path d="M 217.0 170.2 C 249.2 170.8 268.1 190.6 276.3 221.0 C 324.9 229.4 370.1 261.8 380.7 314.4 C 387.5 354.9 343.8 388.4 280.7 388.2 C 221.7 386.1 174.5 355.1 182.7 303.5 C 184.7 264.9 192.0 237.6 191.5 208.3 C 190.1 182.9 197.9 176.0 220.0 170.6 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#A85E4C" stroke-width="13" stroke-linecap="round"><line x1="252" y1="364" x2="246" y2="422"/><line x1="292" y1="364" x2="294" y2="422"/><line x1="228" y1="422" x2="260" y2="422"/><line x1="278" y1="422" x2="310" y2="422"/></g>
+  <path d="M 354.9 299.2 L 416.1 271.7 L 421.3 301.7 L 355.5 332.2 Z" fill="#5C361E" filter="url(#drop-weka)"/>
+  <path d="M 217.0 170.2 C 249.2 170.8 268.1 190.6 276.3 221.0 C 324.9 229.4 370.1 261.8 380.7 314.4 C 387.5 354.9 343.8 388.4 280.7 388.2 C 221.7 386.1 174.5 355.1 182.7 303.5 C 184.7 264.9 192.0 237.6 191.5 208.3 C 190.1 182.9 197.9 176.0 220.0 170.6 Z" fill="#8C5A34" filter="url(#drop-weka)"/>
+  <g clip-path="url(#bodyclip-weka)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#A87C56" filter="url(#lift-weka)"/></g>
+  <g clip-path="url(#bodyclip-weka)" fill="#3A2416" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 264.4 240.6 C 313.2 233.4 367.0 265.2 373.5 315.6 C 374.8 342.2 353.3 356.4 316.7 355.9 C 275.7 355.1 242.3 324.9 240.1 282.5 C 240.4 256.0 247.8 240.9 265.5 241.7 Z" fill="#6E4224" filter="url(#lift-weka)"/>
+  <g stroke="#3A2416" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.56"><path d="M 269.3 262.5 Q 306.4 266.2 340.7 283.4"/><path d="M 261.5 293.7 Q 305.1 299.1 355.8 311.5"/><path d="M 268.0 320.8 Q 309.3 327.9 346.0 336.6"/></g>
+  <g fill="#3A2416" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-weka)"><polygon points="194.1,195.8 137.6,210.7 194.7,222.7" fill="#8C5242"/><polygon points="194.9,195.7 138.3,209.3 193.2,208.5" fill="#C28A78" opacity="0.55"/></g>
+  <circle cx="214" cy="204" r="11" fill="#C44232"/>
+  <circle cx="214" cy="204" r="7.5" fill="#141414"/><circle cx="211.5" cy="201.5" r="2.6" fill="#FAF7F0"/>
+</svg>

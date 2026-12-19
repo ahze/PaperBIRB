@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-rifleman" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-rifleman" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-rifleman">
+      <path d="M 248.7 188.2 C 287.5 184.8 315.8 205.2 326.2 236.8 C 359.4 258.4 367.1 295.4 353.3 334.0 C 336.8 373.5 292.7 388.3 249.1 385.9 C 206.1 381.2 186.8 345.8 191.0 299.9 C 196.6 260.0 213.8 190.6 248.2 189.1 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 333.6 295.4 L 425.0 219.1 L 434.1 251.1 L 349.9 333.9 Z" fill="#3A5820" filter="url(#drop-rifleman)"/>
+  <path d="M 248.7 188.2 C 287.5 184.8 315.8 205.2 326.2 236.8 C 359.4 258.4 367.1 295.4 353.3 334.0 C 336.8 373.5 292.7 388.3 249.1 385.9 C 206.1 381.2 186.8 345.8 191.0 299.9 C 196.6 260.0 213.8 190.6 248.2 189.1 Z" fill="#6B993C" filter="url(#drop-rifleman)"/>
+  <g clip-path="url(#bodyclip-rifleman)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2EDE2" filter="url(#lift-rifleman)"/></g>
+  <g clip-path="url(#bodyclip-rifleman)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#D6CC8A" filter="url(#lift-rifleman)"/></g>
+  <path d="M 218.7 224.7 Q 255.0 206.7 293.0 220.7" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-rifleman)"/>
+  <path d="M 276.9 243.1 C 325.8 234.1 377.7 273.6 390.5 333.0 C 396.4 354.7 387.0 365.8 365.4 366.4 C 314.7 373.3 265.9 345.9 254.2 304.4 C 246.1 274.5 253.7 245.4 277.5 243.2 Z" fill="#4A7328" filter="url(#lift-rifleman)"/>
+  <path d="M 284.0 294.9 Q 327.1 287.1 363.8 304.6" stroke="#E5C64B" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-rifleman)"><polygon points="199.8,230.8 157.6,238.9 201.0,246.7" fill="#383430"/><polygon points="200.1,230.6 158.5,238.1 199.9,237.5" fill="#787068" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

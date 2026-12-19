@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-welcome-swallow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-welcome-swallow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-welcome-swallow">
+      <path d="M 246.5 169.6 C 287.7 166.2 312.5 193.8 323.7 227.4 C 359.6 248.8 374.3 293.2 365.6 334.9 C 355.0 376.5 309.9 392.6 261.4 388.8 C 208.7 386.6 192.0 346.0 193.3 296.9 C 195.8 248.1 211.1 171.5 246.0 166.3 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 327.9 330.0 L 462.2 384.5 L 395.9 387.8 L 444.8 437.3 L 305.4 356.4 Z" fill="#1C304A" filter="url(#drop-welcome-swallow)"/>
+  <path d="M 246.5 169.6 C 287.7 166.2 312.5 193.8 323.7 227.4 C 359.6 248.8 374.3 293.2 365.6 334.9 C 355.0 376.5 309.9 392.6 261.4 388.8 C 208.7 386.6 192.0 346.0 193.3 296.9 C 195.8 248.1 211.1 171.5 246.0 166.3 Z" fill="#2E4C72" filter="url(#drop-welcome-swallow)"/>
+  <g clip-path="url(#bodyclip-welcome-swallow)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8E3DA" filter="url(#lift-welcome-swallow)"/></g>
+  <g clip-path="url(#bodyclip-welcome-swallow)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#C95A32" filter="url(#lift-welcome-swallow)"/></g>
+  <path d="M 277.0 242.9 C 323.3 236.2 376.5 272.4 391.0 332.6 C 399.2 352.4 389.2 364.0 364.1 368.2 C 315.8 371.5 267.8 347.6 255.5 303.4 C 246.4 275.2 254.8 246.3 278.5 241.8 Z" fill="#203856" filter="url(#lift-welcome-swallow)"/>
+  <g filter="url(#lift-welcome-swallow)"><polygon points="200.7,230.4 158.5,239.4 199.4,246.9" fill="#262A30"/><polygon points="200.3,230.1 157.7,239.2 199.6,238.9" fill="#5C646E" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

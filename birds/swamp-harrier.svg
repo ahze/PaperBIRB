@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-swamp-harrier" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-swamp-harrier" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-swamp-harrier">
+      <path d="M 242.1 141.8 C 284.3 140.3 306.4 168.3 317.0 205.8 C 350.2 241.5 365.1 294.9 353.5 345.7 C 340.4 384.5 294.7 398.6 247.1 390.6 C 201.1 379.6 185.3 338.6 188.1 283.2 C 194.1 235.5 200.3 140.8 240.3 139.8 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#E5B432" stroke-width="12" stroke-linecap="round"><line x1="248" y1="362" x2="242" y2="418"/><line x1="286" y1="362" x2="286" y2="418"/></g>
+  <path d="M 316.3 339.2 L 412.9 432.1 L 366.4 446.8 L 286.1 365.3 Z" fill="#544030" filter="url(#drop-swamp-harrier)"/>
+  <path d="M 391.0 410.1 L 412.3 432.3 L 367.9 446.7 L 348.8 426.0 Z" fill="#C8B8A2"/>
+  <path d="M 242.1 141.8 C 284.3 140.3 306.4 168.3 317.0 205.8 C 350.2 241.5 365.1 294.9 353.5 345.7 C 340.4 384.5 294.7 398.6 247.1 390.6 C 201.1 379.6 185.3 338.6 188.1 283.2 C 194.1 235.5 200.3 140.8 240.3 139.8 Z" fill="#6B523E" filter="url(#drop-swamp-harrier)"/>
+  <g clip-path="url(#bodyclip-swamp-harrier)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#C8A67C" filter="url(#lift-swamp-harrier)"/></g>
+  <g clip-path="url(#bodyclip-swamp-harrier)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F2EBE0" filter="url(#lift-swamp-harrier)"/></g>
+  <g clip-path="url(#bodyclip-swamp-harrier)"><path d="M 207.0 290.5 L 199.4 345.0 M 222.8 293.2 L 222.0 355.8 M 244.2 295.1 L 241.3 359.1 M 263.1 303.3 L 260.0 353.8" stroke="#5C422E" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#5C422E" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-swamp-harrier)"><path d="M 170.4 117.1 L 340.8 117.0 L 329.4 238.1 C 282.1 262.8 225.6 262.5 173.5 245.2 Z" fill="#564030" filter="url(#lift-swamp-harrier)"/></g>
+  <path d="M 269.8 226.0 C 316.7 229.6 362.2 277.4 372.8 347.2 C 375.5 368.9 356.5 376.3 331.8 374.8 C 286.2 369.3 253.0 328.7 248.2 279.5 C 249.2 251.3 255.6 227.9 269.3 229.3 Z" fill="#4E3A2A" filter="url(#lift-swamp-harrier)"/>
+  <g filter="url(#lift-swamp-harrier)"><path d="M 205.9 197.3 C 175.6 194.9 152.6 207.1 150.1 230.3 C 166.5 221.5 184.3 221.7 204.3 222.4 Z" fill="#3E4248"/><path d="M 205.6 196.5 C 181.8 195.4 161.5 205.0 154.3 219.9 C 170.2 210.9 187.0 211.8 202.6 209.2 Z" fill="#EAB308" opacity="0.55"/></g>
+  <circle cx="228" cy="202" r="11" fill="#EAB308"/>
+  <circle cx="228" cy="202" r="7.5" fill="#141414"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FAF7F0"/>
+</svg>

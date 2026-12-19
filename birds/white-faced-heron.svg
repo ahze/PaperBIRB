@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-white-faced-heron" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-white-faced-heron" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-white-faced-heron">
+      <path d="M 233.3 129.4 C 267.1 126.6 278.6 152.7 270.2 177.6 C 266.3 205.8 286.7 222.8 319.8 242.4 C 364.4 266.3 384.1 305.6 361.0 337.6 C 340.0 362.3 284.4 367.3 245.6 350.1 C 204.8 332.5 204.6 292.0 224.1 259.7 C 242.1 228.6 239.9 200.6 217.2 188.4 C 196.5 177.7 196.6 128.2 232.9 126.3 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C8A842" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
+  <path d="M 345.2 287.8 L 412.1 327.2 L 390.6 348.0 L 323.3 316.7 Z" fill="#485A6C" filter="url(#drop-white-faced-heron)"/>
+  <path d="M 233.3 129.4 C 267.1 126.6 278.6 152.7 270.2 177.6 C 266.3 205.8 286.7 222.8 319.8 242.4 C 364.4 266.3 384.1 305.6 361.0 337.6 C 340.0 362.3 284.4 367.3 245.6 350.1 C 204.8 332.5 204.6 292.0 224.1 259.7 C 242.1 228.6 239.9 200.6 217.2 188.4 C 196.5 177.7 196.6 128.2 232.9 126.3 Z" fill="#6B7E90" filter="url(#drop-white-faced-heron)"/>
+  <g clip-path="url(#bodyclip-white-faced-heron)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#8496A6" filter="url(#lift-white-faced-heron)"/></g>
+  <g clip-path="url(#bodyclip-white-faced-heron)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-white-faced-heron)"/></g>
+  <g clip-path="url(#bodyclip-white-faced-heron)"><ellipse cx="206" cy="180" rx="34" ry="34" fill="#F4EFE6" filter="url(#lift-white-faced-heron)"/></g>
+  <path d="M 277.4 245.7 C 327.3 242.2 377.4 264.6 391.7 307.5 C 395.4 323.1 381.7 337.4 355.7 341.8 C 308.6 346.3 267.1 326.8 259.8 293.9 C 255.9 271.0 260.3 249.8 277.2 246.5 Z" fill="#526476" filter="url(#lift-white-faced-heron)"/>
+  <g filter="url(#lift-white-faced-heron)"><polygon points="205.2,157.6 108.2,171.9 206.4,179.1" fill="#343A40"/><polygon points="206.7,157.8 108.0,171.5 205.4,168.5" fill="#76808A" opacity="0.55"/></g>
+  <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
+</svg>

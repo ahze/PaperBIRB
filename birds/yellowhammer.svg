@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-yellowhammer" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-yellowhammer" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-yellowhammer">
+      <path d="M 249.8 168.6 C 289.0 167.2 314.0 191.1 325.3 226.2 C 358.0 251.8 374.1 292.7 363.1 337.3 C 353.3 380.0 307.2 392.6 259.2 391.0 C 210.8 385.2 189.1 349.5 195.2 295.7 C 196.4 251.1 209.4 169.3 249.2 166.7 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330.8 329.1 L 428.3 401.5 L 405.3 424.2 L 307.2 357.9 Z" fill="#624028" filter="url(#drop-yellowhammer)"/>
+  <path d="M 402.8 385.3 L 427.0 402.5 L 405.5 426.8 L 380.8 411.4 Z" fill="#F4EFE6"/>
+  <path d="M 249.8 168.6 C 289.0 167.2 314.0 191.1 325.3 226.2 C 358.0 251.8 374.1 292.7 363.1 337.3 C 353.3 380.0 307.2 392.6 259.2 391.0 C 210.8 385.2 189.1 349.5 195.2 295.7 C 196.4 251.1 209.4 169.3 249.2 166.7 Z" fill="#9A6840" filter="url(#drop-yellowhammer)"/>
+  <g clip-path="url(#bodyclip-yellowhammer)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8BE38" filter="url(#lift-yellowhammer)"/></g>
+  <g clip-path="url(#bodyclip-yellowhammer)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#A85832" filter="url(#lift-yellowhammer)"/></g>
+  <g clip-path="url(#bodyclip-yellowhammer)"><path d="M 170.1 116.9 L 336.2 114.7 L 326.7 254.8 C 283.8 286.3 223.1 290.8 172.3 267.5 Z" fill="#EAB308" filter="url(#lift-yellowhammer)"/></g>
+  <path d="M 277.4 243.1 C 323.1 238.0 375.6 270.1 392.9 333.9 C 396.7 353.8 388.5 366.0 364.6 369.2 C 317.3 371.9 264.0 346.6 255.9 302.2 C 245.5 275.9 255.2 247.8 277.5 241.1 Z" fill="#764E30" filter="url(#lift-yellowhammer)"/>
+  <g filter="url(#lift-yellowhammer)"><polygon points="201.5,226.5 163.2,240.9 202.6,254.4" fill="#707880"/><polygon points="202.6,225.4 164.9,241.0 201.1,240.4" fill="#A6AEB6" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-australian-magpie" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-australian-magpie" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-australian-magpie">
+      <path d="M 236.4 160.6 C 274.7 156.2 302.3 178.2 318.1 217.4 C 357.3 246.9 377.1 294.0 369.5 338.3 C 361.4 377.2 313.2 396.0 262.9 387.6 C 217.3 380.0 190.7 342.6 197.5 290.2 C 197.9 249.0 207.4 166.6 237.1 161.3 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24282E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 337.4 321.6 L 436.8 393.3 L 414.9 421.7 L 313.4 351.8 Z" fill="#1C2026" filter="url(#drop-australian-magpie)"/>
+  <path d="M 236.4 160.6 C 274.7 156.2 302.3 178.2 318.1 217.4 C 357.3 246.9 377.1 294.0 369.5 338.3 C 361.4 377.2 313.2 396.0 262.9 387.6 C 217.3 380.0 190.7 342.6 197.5 290.2 C 197.9 249.0 207.4 166.6 237.1 161.3 Z" fill="#2E343C" filter="url(#drop-australian-magpie)"/>
+  <g clip-path="url(#bodyclip-australian-magpie)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#F4EFE6" filter="url(#lift-australian-magpie)"/></g>
+  <g clip-path="url(#bodyclip-australian-magpie)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#F4EFE6" filter="url(#lift-australian-magpie)"/></g>
+  <path d="M 278.6 240.3 C 323.8 234.4 375.0 270.1 393.5 330.2 C 397.3 355.7 387.9 367.9 364.1 366.3 C 314.2 372.6 266.5 347.2 253.9 305.0 C 246.4 275.0 254.4 244.6 279.8 240.2 Z" fill="#1C2026" filter="url(#lift-australian-magpie)"/>
+  <path d="M 285.0 293.2 Q 327.6 287.1 363.6 305.5" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-australian-magpie)"><polygon points="197.4,225.0 144.9,237.0 198.7,252.6" fill="#B4C0CC"/><polygon points="198.0,224.5 143.5,237.8 198.6,237.2" fill="#E2EAF0" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#C4422E"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

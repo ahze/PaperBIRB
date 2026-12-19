@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-north-island-robin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-north-island-robin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-north-island-robin">
+      <path d="M 249.3 168.5 C 289.5 167.2 315.2 190.2 323.8 224.1 C 358.2 251.1 373.5 292.6 362.6 336.8 C 355.8 379.8 309.9 393.3 258.5 391.7 C 208.6 384.5 191.9 348.9 195.9 295.2 C 197.0 250.7 209.8 169.5 247.3 168.3 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 328.3 329.7 L 429.0 403.4 L 402.6 425.0 L 307.6 358.5 Z" fill="#2B3036" filter="url(#drop-north-island-robin)"/>
+  <path d="M 249.3 168.5 C 289.5 167.2 315.2 190.2 323.8 224.1 C 358.2 251.1 373.5 292.6 362.6 336.8 C 355.8 379.8 309.9 393.3 258.5 391.7 C 208.6 384.5 191.9 348.9 195.9 295.2 C 197.0 250.7 209.8 169.5 247.3 168.3 Z" fill="#484E54" filter="url(#drop-north-island-robin)"/>
+  <g clip-path="url(#bodyclip-north-island-robin)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#E8E3D8" filter="url(#lift-north-island-robin)"/></g>
+  <path d="M 278.7 242.9 C 322.9 235.1 375.1 271.8 390.4 332.0 C 399.5 354.6 389.9 368.0 366.5 367.2 C 318.0 370.3 264.6 344.1 253.8 305.3 C 245.8 273.4 252.3 247.7 278.5 240.2 Z" fill="#32383E" filter="url(#lift-north-island-robin)"/>
+  <g filter="url(#lift-north-island-robin)"><polygon points="200.9,229.2 158.0,239.6 200.1,246.8" fill="#282C30"/><polygon points="200.1,231.0 157.5,238.5 200.4,237.6" fill="#646C74" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

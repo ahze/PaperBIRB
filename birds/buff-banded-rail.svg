@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-buff-banded-rail" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-buff-banded-rail" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-buff-banded-rail">
+      <path d="M 240.2 168.7 C 275.2 168.9 298.8 191.8 302.2 224.8 C 343.7 243.8 374.9 273.4 366.7 313.1 C 355.5 348.1 302.9 360.3 248.2 353.1 C 198.6 349.5 180.9 314.4 190.1 270.3 C 199.4 232.7 203.4 166.6 241.9 169.6 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#A8826E" stroke-width="7.5" stroke-linecap="round"><line x1="252" y1="342" x2="244" y2="430"/><line x1="284" y1="342" x2="286" y2="430"/></g>
+  <path d="M 341.3 309.5 L 433.7 344.2 L 414.0 367.8 L 325.4 335.9 Z" fill="#503A24" filter="url(#drop-buff-banded-rail)"/>
+  <path d="M 240.2 168.7 C 275.2 168.9 298.8 191.8 302.2 224.8 C 343.7 243.8 374.9 273.4 366.7 313.1 C 355.5 348.1 302.9 360.3 248.2 353.1 C 198.6 349.5 180.9 314.4 190.1 270.3 C 199.4 232.7 203.4 166.6 241.9 169.6 Z" fill="#7C5E3E" filter="url(#drop-buff-banded-rail)"/>
+  <g clip-path="url(#bodyclip-buff-banded-rail)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#4A4644" filter="url(#lift-buff-banded-rail)"/></g>
+  <g clip-path="url(#bodyclip-buff-banded-rail)"><path d="M 183.9 294.8 Q 242.5 317.4 307.4 294.2" stroke="#D9924A" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-buff-banded-rail)"><ellipse cx="288" cy="186" rx="26" ry="20" fill="#B35A2E" filter="url(#lift-buff-banded-rail)"/></g>
+  <path d="M 216.1 204.4 Q 251.2 188.4 290.0 203.3" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-buff-banded-rail)"/>
+  <g clip-path="url(#bodyclip-buff-banded-rail)" fill="#F2EDE2" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 272.1 242.9 C 322.8 238.9 375.3 261.9 395.5 304.4 C 399.1 320.8 387.0 334.9 357.1 338.3 C 311.1 345.5 263.8 322.5 253.6 291.2 C 247.1 266.8 254.0 242.2 270.9 240.4 Z" fill="#5E442A" filter="url(#lift-buff-banded-rail)"/>
+  <g fill="#F2EDE2" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-buff-banded-rail)"><polygon points="202.3,211.4 155.1,221.5 201.5,229.0" fill="#9A6454"/><polygon points="201.3,211.5 156.0,222.5 202.9,221.1" fill="#CCA090" opacity="0.55"/></g>
+  <circle cx="226" cy="214" r="7.5" fill="#141414"/><circle cx="223.5" cy="211.5" r="2.6" fill="#FAF7F0"/>
+</svg>

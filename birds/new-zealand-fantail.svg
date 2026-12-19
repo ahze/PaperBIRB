@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-new-zealand-fantail" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-new-zealand-fantail" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-new-zealand-fantail">
+      <path d="M 246.7 166.5 C 287.9 165.4 315.1 193.6 325.2 227.2 C 358.9 251.8 375.0 290.9 364.9 337.7 C 355.1 378.7 307.4 395.5 261.5 390.2 C 210.4 386.7 190.7 349.8 193.0 294.3 C 194.3 251.5 209.8 171.1 248.4 167.7 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <g filter="url(#drop-new-zealand-fantail)"><path d="M 319.5 307.7 L 433.7 177.1 C 468.4 219.3 479.5 283.8 453.8 344.5 L 318.0 353.2 Z" fill="#F4EFE6"/><path d="M 325.6 317.1 L 454.6 216.9 C 465.9 236.8 468.5 256.5 466.8 272.7 L 322.8 333.1 Z" fill="#3A332E"/><path d="M 322.4 333.2 L 465.2 295.9 C 459.7 308.7 457.2 324.7 447.6 339.0 L 323.3 348.3 Z" fill="#3A332E"/><path d="M 320.3 311.9 L 432.0 177.7 C 443.9 188.6 447.6 200.0 452.4 209.2 L 326.8 320.6 Z" fill="#3A332E" opacity="0.88"/></g>
+  <path d="M 246.7 166.5 C 287.9 165.4 315.1 193.6 325.2 227.2 C 358.9 251.8 375.0 290.9 364.9 337.7 C 355.1 378.7 307.4 395.5 261.5 390.2 C 210.4 386.7 190.7 349.8 193.0 294.3 C 194.3 251.5 209.8 171.1 248.4 167.7 Z" fill="#6E5A4C" filter="url(#drop-new-zealand-fantail)"/>
+  <g clip-path="url(#bodyclip-new-zealand-fantail)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#D9A462" filter="url(#lift-new-zealand-fantail)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-fantail)"><path d="M 182.1 296.9 Q 241.3 317.4 304.7 297.0" stroke="#2E3136" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-fantail)"><path d="M 178.0 116.4 L 331.6 116.1 L 318.8 226.3 C 280.3 240.7 224.4 238.1 177.9 227.7 Z" fill="#4C4E52" filter="url(#lift-new-zealand-fantail)"/></g>
+  <g clip-path="url(#bodyclip-new-zealand-fantail)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#F4EFE6" filter="url(#lift-new-zealand-fantail)"/></g>
+  <path d="M 219.9 222.4 Q 252.1 208.6 292.8 222.6" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-new-zealand-fantail)"/>
+  <path d="M 279.7 240.7 C 325.8 234.0 375.7 271.9 393.6 332.1 C 396.5 353.0 388.1 365.5 364.9 367.6 C 314.1 373.7 264.5 348.0 255.5 302.1 C 246.7 272.6 253.7 244.6 276.9 241.4 Z" fill="#544337" filter="url(#lift-new-zealand-fantail)"/>
+  <g filter="url(#lift-new-zealand-fantail)"><polygon points="199.7,230.4 157.5,239.3 199.1,247.1" fill="#2D2A28"/><polygon points="199.7,229.2 157.6,238.1 200.4,237.5" fill="#68625E" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

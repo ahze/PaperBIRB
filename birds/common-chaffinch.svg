@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-common-chaffinch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-common-chaffinch" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-common-chaffinch">
+      <path d="M 246.7 168.4 C 289.1 166.7 314.6 192.7 325.5 224.7 C 356.7 249.2 372.5 290.6 364.8 336.5 C 354.3 377.1 306.2 394.4 260.7 389.6 C 210.7 385.4 191.5 347.3 193.7 295.3 C 196.4 250.4 210.2 170.9 247.6 169.3 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330.5 329.6 L 426.3 402.0 L 405.9 424.4 L 308.3 358.7 Z" fill="#3A4048" filter="url(#drop-common-chaffinch)"/>
+  <path d="M 405.5 383.5 L 427.3 400.1 L 404.8 425.9 L 382.6 411.9 Z" fill="#F4EFE6"/>
+  <path d="M 246.7 168.4 C 289.1 166.7 314.6 192.7 325.5 224.7 C 356.7 249.2 372.5 290.6 364.8 336.5 C 354.3 377.1 306.2 394.4 260.7 389.6 C 210.7 385.4 191.5 347.3 193.7 295.3 C 196.4 250.4 210.2 170.9 247.6 169.3 Z" fill="#9E5A42" filter="url(#drop-common-chaffinch)"/>
+  <g clip-path="url(#bodyclip-common-chaffinch)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#C86E58" filter="url(#lift-common-chaffinch)"/></g>
+  <g clip-path="url(#bodyclip-common-chaffinch)"><path d="M 174.1 116.4 L 331.9 115.1 L 320.8 227.6 C 281.9 242.9 225.3 238.4 176.3 227.9 Z" fill="#56728C" filter="url(#lift-common-chaffinch)"/></g>
+  <path d="M 276.6 242.6 C 324.7 235.5 375.1 272.9 390.9 332.4 C 396.2 352.4 387.2 366.9 366.8 366.4 C 318.0 370.9 264.4 346.3 254.5 303.3 C 246.5 275.3 253.1 245.3 276.0 241.7 Z" fill="#32363C" filter="url(#lift-common-chaffinch)"/>
+  <path d="M 284.6 293.0 Q 328.4 287.5 365.2 303.0" stroke="#F4EFE6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-common-chaffinch)"><polygon points="201.5,226.0 163.0,240.5 202.2,254.6" fill="#748494"/><polygon points="202.5,225.9 164.0,239.5 202.1,240.6" fill="#A8B6C4" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

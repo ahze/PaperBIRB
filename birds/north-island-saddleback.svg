@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-north-island-saddleback" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-north-island-saddleback" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-north-island-saddleback">
+      <path d="M 250.0 168.1 C 288.2 165.7 314.8 193.1 323.1 224.2 C 358.4 249.7 373.7 291.4 365.3 335.5 C 355.9 378.5 307.1 394.5 260.7 389.7 C 211.4 387.5 188.0 346.9 192.7 297.3 C 195.5 250.9 210.0 170.5 248.1 169.1 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 330.1 330.9 L 428.9 402.2 L 405.2 427.5 L 308.7 359.6 Z" fill="#1D2126" filter="url(#drop-north-island-saddleback)"/>
+  <path d="M 250.0 168.1 C 288.2 165.7 314.8 193.1 323.1 224.2 C 358.4 249.7 373.7 291.4 365.3 335.5 C 355.9 378.5 307.1 394.5 260.7 389.7 C 211.4 387.5 188.0 346.9 192.7 297.3 C 195.5 250.9 210.0 170.5 248.1 169.1 Z" fill="#2D3238" filter="url(#drop-north-island-saddleback)"/>
+  <g clip-path="url(#bodyclip-north-island-saddleback)"><ellipse cx="326" cy="368" rx="42" ry="28" fill="#9E3E20" filter="url(#lift-north-island-saddleback)"/></g>
+  <path d="M 279.5 242.7 C 323.9 236.7 376.8 270.0 392.5 330.8 C 398.8 355.7 387.6 367.7 366.1 366.3 C 315.3 374.0 265.0 347.8 254.3 306.0 C 244.8 274.0 252.6 246.6 276.2 240.8 Z" fill="#A64424" filter="url(#lift-north-island-saddleback)"/>
+  <path d="M 285.2 293.9 Q 327.9 285.5 365.9 305.7" stroke="#D9A84E" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-north-island-saddleback)"><polygon points="200.3,229.2 158.9,239.4 199.7,246.8" fill="#1E2226"/><polygon points="199.3,229.2 157.8,238.8 199.5,237.6" fill="#5C646E" opacity="0.55"/></g>
+  <path d="M 197.8 241.9 C 191.2 250.8 195.5 267.1 205.8 271.0 C 215.4 271.4 213.2 254.4 208.8 245.9 Z" fill="#E0442B" filter="url(#lift-north-island-saddleback)"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

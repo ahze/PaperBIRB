@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-north-island-brown-kiwi" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-north-island-brown-kiwi" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-north-island-brown-kiwi">
+      <path d="M 192.4 215.6 C 215.3 211.9 235.3 219.9 259.1 201.0 C 303.5 174.4 366.8 193.7 390.3 250.2 C 406.1 294.3 393.8 345.4 355.3 372.1 C 316.6 396.7 259.5 396.0 225.3 373.8 C 188.9 349.7 178.5 310.0 175.8 275.8 C 171.0 244.6 172.0 215.1 190.9 213.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#785D4C" stroke-width="13" stroke-linecap="round"><line x1="262" y1="362" x2="254" y2="422"/><line x1="302" y1="362" x2="304" y2="422"/><line x1="234" y1="422" x2="266" y2="422"/><line x1="286" y1="422" x2="318" y2="422"/></g>
+  <path d="M 192.4 215.6 C 215.3 211.9 235.3 219.9 259.1 201.0 C 303.5 174.4 366.8 193.7 390.3 250.2 C 406.1 294.3 393.8 345.4 355.3 372.1 C 316.6 396.7 259.5 396.0 225.3 373.8 C 188.9 349.7 178.5 310.0 175.8 275.8 C 171.0 244.6 172.0 215.1 190.9 213.2 Z" fill="#855838" filter="url(#drop-north-island-brown-kiwi)"/>
+  <g clip-path="url(#bodyclip-north-island-brown-kiwi)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#9E704D" filter="url(#lift-north-island-brown-kiwi)"/></g>
+  <g clip-path="url(#bodyclip-north-island-brown-kiwi)" fill="#442817" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 251.3 207.5 C 304.0 186.9 366.2 209.2 387.2 264.6 C 397.5 302.0 385.6 343.1 344.9 364.0 C 311.9 376.7 268.0 370.4 240.1 340.4 C 218.7 312.9 224.0 247.0 252.0 205.1 Z" fill="#633D25" filter="url(#lift-north-island-brown-kiwi)"/>
+  <g stroke="#442817" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.58"><path d="M 272.0 232.6 Q 306.2 236.4 347.6 254.5"/><path d="M 256.4 263.9 Q 303.8 268.2 362.3 291.6"/><path d="M 252.4 299.6 Q 305.5 306.8 361.1 326.3"/><path d="M 266.9 333.1 Q 308.6 338.5 349.6 350.5"/></g>
+  <g fill="#442817" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-north-island-brown-kiwi)"><path d="M 178.0 246.2 C 132.9 256.7 89.4 277.5 57.4 306.6 C 94.6 289.7 134.4 271.9 179.6 264.2 Z" fill="#DEC59C"/><path d="M 175.3 246.9 C 133.4 258.2 93.4 274.7 61.1 301.9 C 97.0 280.9 136.6 264.4 174.5 255.6 Z" fill="#F4E6CA" opacity="0.55"/></g><g stroke="#442817" stroke-width="2" stroke-linecap="round" opacity="0.65"><line x1="176" y1="250" x2="156" y2="242"/><line x1="174" y1="260" x2="154" y2="262"/></g>
+  <circle cx="190" cy="244" r="7.5" fill="#141414"/><circle cx="187.5" cy="241.5" r="2.6" fill="#FAF7F0"/>
+</svg>

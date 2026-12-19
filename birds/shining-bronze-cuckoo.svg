@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-shining-bronze-cuckoo" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-shining-bronze-cuckoo" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-shining-bronze-cuckoo">
+      <path d="M 233.6 174.6 C 265.0 177.4 278.6 201.7 290.6 226.9 C 336.7 245.0 376.6 284.1 370.7 332.1 C 364.4 374.1 315.5 395.7 255.1 393.0 C 201.5 389.3 176.3 351.5 187.1 303.7 C 196.7 262.7 202.4 177.8 233.5 174.6 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#24201E" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 336.2 328.7 L 467.4 417.0 L 448.1 439.4 L 310.2 358.3 Z" fill="#284C36" filter="url(#drop-shining-bronze-cuckoo)"/>
+  <path d="M 432.8 390.3 L 469.0 417.1 L 447.3 436.7 L 412.4 415.6 Z" fill="#EFECE2"/>
+  <path d="M 233.6 174.6 C 265.0 177.4 278.6 201.7 290.6 226.9 C 336.7 245.0 376.6 284.1 370.7 332.1 C 364.4 374.1 315.5 395.7 255.1 393.0 C 201.5 389.3 176.3 351.5 187.1 303.7 C 196.7 262.7 202.4 177.8 233.5 174.6 Z" fill="#3C6E4C" filter="url(#drop-shining-bronze-cuckoo)"/>
+  <g clip-path="url(#bodyclip-shining-bronze-cuckoo)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#F2EDE2" filter="url(#lift-shining-bronze-cuckoo)"/></g>
+  <g clip-path="url(#bodyclip-shining-bronze-cuckoo)"><path d="M 183.7 276.6 Q 237.6 294.7 296.0 277.3" stroke="#3D5E40" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M 183.7 305.6 Q 236.7 322.0 297.1 306.0" stroke="#3D5E40" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <path d="M 279.0 242.2 C 323.3 235.7 376.1 271.7 393.0 331.5 C 396.2 353.8 388.3 364.5 365.6 366.9 C 314.1 371.7 266.8 344.4 254.2 302.6 C 244.1 275.5 252.0 244.1 277.8 241.3 Z" fill="#2E583E" filter="url(#lift-shining-bronze-cuckoo)"/>
+  <path d="M 285.3 292.5 Q 328.4 285.5 364.4 305.2" stroke="#8B7D48" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-shining-bronze-cuckoo)"><polygon points="200.6,230.1 158.0,238.7 199.6,247.7" fill="#2C3034"/><polygon points="199.4,229.2 158.1,239.3 201.0,238.8" fill="#646C74" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>
