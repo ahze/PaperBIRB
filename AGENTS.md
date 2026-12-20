@@ -26,8 +26,8 @@ Generate clean, deterministic, valid SVG (`512x512`, `viewBox="0 0 512 512"`) bi
    - Adjacent overlapping paper layers must maintain clear tonal contrast (~12–15%+ lightness separation) so every cut edge stays legible on both IPS displays and 6-color e-ink.
 5. **Composable Props & Single-Source Anchor Grid (`props/<slug>.svg`):**
    - Keep birds pure and separate props into `props/<slug>.svg` (borderless transparent `512x512` SVGs registered in `props.json`).
-   - `ARCHETYPE_ANCHORS` in `scripts/build.py` (exported to `catalog.json`) is the single source of truth for anchor coordinates (`crown`, `eye`, `neck`, `feet`).
-   - Any species in `species.json` may declare an optional `anchors` override; habitat-specific back props declare `compatible_archetypes` in `props.json`.
+   - `ARCHETYPE_ANCHORS` and `ARCHETYPE_DEFAULTS` in `scripts/build.py` (exported to `catalog.json` v2 and auto-generated `schemas/*.schema.json`) are the single source of truth for anchor coordinates (`crown`, `eye`, `neck`, `feet`) and default `zones`, `biomes`, and `activity`.
+   - Any species in `species.json` may declare optional `anchors`, `zones`, `biomes`, `activity`, or `regions` overrides; habitat-scoped `back` props declare `zones`, `biomes`, `regions` (and `surface_y` for `category: "scene"` Shadowbox scenes) in `props.json`, while `scripts/build.py` auto-derives transitional `compatible_archetypes` in `catalog.json`.
 6. **Composability, Taxonomy & Validation:**
    - Every `<defs>` ID (`drop-<slug>`, `lift-<slug>`, `bodyclip-<slug>`, `prop-<slug>`) MUST be unique and slug-scoped so multiple SVGs can be inlined together with zero ID collisions.
    - Keep files compact and inspectable (target 1.5–5 KB per species, 0.5–3 KB per prop).

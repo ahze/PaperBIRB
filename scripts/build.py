@@ -3609,6 +3609,8 @@ def _build_html_pages(
   body.size-64 .bird-card {{ padding: 8px; border-radius: 12px; }}
 
   .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
+  .stage-inner {{ position: relative; width: 100%; height: 100%; transition: transform 0.2s ease; transform-origin: 50% 82%; }}
+  body.true-scale .bird-card .stage-inner {{ transform: scale(var(--sp-scale, 1)); }}
   .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
   .bird-layer {{ z-index: 2; }}
   .prop-perch, .prop-backdrop, .show-layer.back {{ z-index: 1; }}
@@ -3777,7 +3779,8 @@ def _build_html_pages(
           <span class="stat">{len(catalog)} Species</span>
           <span class="stat">{len(props_catalog)} Composable Props</span>
           <span class="stat">{len(ARCHETYPE_ANCHORS)} Body Archetypes</span>
-          <span class="stat">NA · Europe · Aotearoa NZ</span>
+          <span class="stat">NA · Europe · NZ · Polar</span>
+          <span class="stat">Schema v2</span>
           <span class="stat">~2 KB per SVG</span>
           <span class="stat">MIT License</span>
         </div>
@@ -3862,12 +3865,43 @@ def _build_html_pages(
         <option value="">All archetypes ({len(ARCHETYPE_ANCHORS)})</option>
         {arch_options}
       </select>
+      <select id="zone-filter" aria-label="Filter by habitat zone" onchange="filterBirds()">
+        <option value="">All zones</option>
+        <option value="canopy">Canopy (branches)</option>
+        <option value="trunk">Trunk (clinging)</option>
+        <option value="ground">Ground (floor/meadow)</option>
+        <option value="shore">Shore (coast/ice)</option>
+        <option value="water">Water (pond/sea)</option>
+        <option value="air">Air (hovering)</option>
+      </select>
+      <select id="biome-filter" aria-label="Filter by biome" onchange="filterBirds()">
+        <option value="">All biomes</option>
+        <option value="forest">Forest</option>
+        <option value="meadow">Meadow</option>
+        <option value="wetland">Wetland</option>
+        <option value="coastal">Coastal</option>
+        <option value="polar">Polar</option>
+        <option value="bush">NZ Bush</option>
+        <option value="desert">Desert</option>
+        <option value="nocturnal">Nocturnal only</option>
+      </select>
+      <select id="sort-select" aria-label="Sort species" onchange="sortBirds()">
+        <option value="catalog">Sort: Catalog</option>
+        <option value="name-asc">Name (A → Z)</option>
+        <option value="name-desc">Name (Z → A)</option>
+        <option value="size-asc">Size: Small → Large</option>
+        <option value="size-desc">Size: Large → Small</option>
+        <option value="arch">Archetype (A → Z)</option>
+        <option value="zone">Primary Zone</option>
+        <option value="code">eBird Code (A → Z)</option>
+      </select>
       <div class="seg" role="group" aria-label="Stage styling mode">
         <button type="button" data-mode="cutout" onclick="setFlockMode('cutout')">Cutout</button>
         <button type="button" class="active" data-mode="perch" onclick="setFlockMode('perch')">Perches</button>
         <button type="button" data-mode="backdrop" onclick="setFlockMode('backdrop')">Backdrops</button>
         <button type="button" data-mode="fun" onclick="setFlockMode('fun')">Weather &amp; Fun</button>
       </div>
+      <button type="button" id="scale-btn" onclick="toggleTrueScale()">Scale: Uniform</button>
       <button type="button" id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
       <button type="button" id="size-btn" onclick="cycleSize()">Grid: Large</button>
       <span class="count-note" id="count-note">Showing {len(catalog)} of {len(catalog)}</span>
@@ -3919,6 +3953,8 @@ def _build_html_pages(
       </div>
       <div class="preset-chips">
         <button type="button" onclick="selectPropBird('northern-cardinal')">Cardinal</button>
+        <button type="button" onclick="selectPropBird('emperor-penguin')">Emperor Penguin</button>
+        <button type="button" onclick="selectPropBird('downy-woodpecker')">Woodpecker</button>
         <button type="button" onclick="selectPropBird('barred-owl')">Barred Owl</button>
         <button type="button" onclick="selectPropBird('mallard')">Mallard</button>
         <button type="button" onclick="selectPropBird('tui')">Tūī</button>
@@ -3941,6 +3977,7 @@ const dy = sp.anchors[prop.anchor][1] - catalog.canonical_anchors[prop.anchor][1
 propEl.style.transform = `translate(${{(dx / 5.12).toFixed(2)}}%, ${{(dy / 5.12).toFixed(2)}}%)`;</code></pre>
         <div class="inline-links">
           <a class="btn" href="{asset_prefix}catalog.json">Inspect catalog.json</a>
+          <a class="btn" href="{asset_prefix}schemas/catalog.schema.json">JSON Schema v2</a>
           <a class="btn" href="https://perchframe.org/custom-art-packs/" target="_blank" rel="noopener">PerchFrame Custom Packs</a>
           <a class="btn" href="https://github.com/ahze/PaperBIRB#consuming-catalogjson-mirroring-scale--anchors" target="_blank" rel="noopener">Full Docs</a>
         </div>
@@ -4147,7 +4184,7 @@ python3 scripts/validate.py</code></pre>
         const slug = card.dataset.slug;
         const sp = SPECIES_META[slug];
         if (!sp) return;
-        const stage = card.querySelector('.stage');
+        const stage = card.querySelector('.stage-inner') || card.querySelector('.stage');
         const bgSlug = card.dataset.bg;
         if (bgSlug && PROPS_META[bgSlug]) {{
           const d = document.createElement('div');
@@ -4207,7 +4244,7 @@ python3 scripts/validate.py</code></pre>
           const d = document.createElement('div');
           d.className = 'anchor-layer';
           d.innerHTML = anchorSvg(sp.anc);
-          card.querySelector('.stage').appendChild(d);
+          (card.querySelector('.stage-inner') || card.querySelector('.stage')).appendChild(d);
         }});
       }}
       const on = document.body.classList.toggle('show-anchors');
@@ -4224,6 +4261,37 @@ python3 scripts/validate.py</code></pre>
       document.getElementById('size-btn').textContent = 'Grid: ' + sizeLabels[si];
     }}
 
+    function toggleTrueScale() {{
+      const on = document.body.classList.toggle('true-scale');
+      document.getElementById('scale-btn').textContent = 'Scale: ' + (on ? 'True Size' : 'Uniform');
+    }}
+
+    function sortBirds() {{
+      const grid = document.getElementById('bird-grid');
+      const mode = document.getElementById('sort-select').value;
+      const cards = Array.from(grid.querySelectorAll('.bird-card'));
+      const cmp = (a, b) => {{
+        if (mode === 'name-asc') return a.dataset.name.localeCompare(b.dataset.name);
+        if (mode === 'name-desc') return b.dataset.name.localeCompare(a.dataset.name);
+        if (mode === 'size-asc') {{
+          const diff = parseFloat(a.dataset.scale) - parseFloat(b.dataset.scale);
+          return diff !== 0 ? diff : a.dataset.name.localeCompare(b.dataset.name);
+        }}
+        if (mode === 'size-desc') {{
+          const diff = parseFloat(b.dataset.scale) - parseFloat(a.dataset.scale);
+          return diff !== 0 ? diff : a.dataset.name.localeCompare(b.dataset.name);
+        }}
+        if (mode === 'arch') return a.dataset.arch.localeCompare(b.dataset.arch) || a.dataset.name.localeCompare(b.dataset.name);
+        if (mode === 'zone') return a.dataset.zone.localeCompare(b.dataset.zone) || a.dataset.name.localeCompare(b.dataset.name);
+        if (mode === 'code') return a.dataset.code.localeCompare(b.dataset.code);
+        return parseInt(a.dataset.idx, 10) - parseInt(b.dataset.idx, 10);
+      }};
+      cards.sort(cmp);
+      const frag = document.createDocumentFragment();
+      cards.forEach(c => frag.appendChild(c));
+      grid.appendChild(frag);
+    }}
+
     function clearSearch() {{
       document.getElementById('search').value = '';
       filterBirds();
@@ -4232,6 +4300,10 @@ python3 scripts/validate.py</code></pre>
     function resetBirdFilters() {{
       document.getElementById('search').value = '';
       document.getElementById('arch-filter').value = '';
+      document.getElementById('zone-filter').value = '';
+      document.getElementById('biome-filter').value = '';
+      document.getElementById('sort-select').value = 'catalog';
+      sortBirds();
       const firstPill = document.querySelector('[data-group=""]');
       if (firstPill) setGroupFilter(firstPill, '');
       else filterBirds();
@@ -4242,11 +4314,15 @@ python3 scripts/validate.py</code></pre>
       document.getElementById('search-clear').classList.toggle('show', rawQ.length > 0);
       const q = rawQ.trim().toLowerCase();
       const arch = document.getElementById('arch-filter').value;
+      const zone = document.getElementById('zone-filter').value;
+      const biome = document.getElementById('biome-filter').value;
       const all = document.querySelectorAll('.bird-card');
       let shown = 0;
       all.forEach(c => {{
         const grpOk = !activeGroup || (activeGroup === 'nz' ? c.dataset.nz === '1' : c.dataset.grp === activeGroup);
-        const ok = grpOk && (!arch || c.dataset.arch === arch) && (!q || c.dataset.search.includes(q));
+        const zoneOk = !zone || (c.dataset.zones || '').split(',').includes(zone);
+        const biomeOk = !biome || (biome === 'nocturnal' ? c.dataset.activity === 'nocturnal' : (c.dataset.biomes || '').split(',').includes(biome));
+        const ok = grpOk && (!arch || c.dataset.arch === arch) && zoneOk && biomeOk && (!q || c.dataset.search.includes(q));
         c.style.display = ok ? '' : 'none';
         if (ok) shown++;
       }});
@@ -4817,7 +4893,14 @@ def main() -> None:
 
             maori = sp.get("maori_name", "")
             maori_ascii = unicodedata.normalize("NFKD", maori).encode("ascii", "ignore").decode("ascii") if maori else ""
-            search_key = f"{sp['common_name']} {maori} {maori_ascii} {sp['scientific_name']} {sp['ebird_code']} {arch}".lower()
+            zones_csv = ",".join(meta["zones"])
+            biomes_csv = ",".join(meta["biomes"])
+            regions_csv = ",".join(meta["regions"])
+            search_key = (
+                f"{sp['common_name']} {maori} {maori_ascii} {sp['scientific_name']} "
+                f"{sp['ebird_code']} {arch} {' '.join(meta['zones'])} {' '.join(meta['biomes'])} "
+                f"{meta['activity']} {' '.join(meta['regions'])}"
+            ).lower()
             maori_html = (
                 f'<div class="maori-tag">{maori}</div>'
                 if maori and maori_ascii.lower() != sp["common_name"].lower()
@@ -4830,10 +4913,14 @@ def main() -> None:
                 f"</div>"
             )
             built_cards.append(
-                f'<div class="card bird-card" data-slug="{sp["slug"]}" data-arch="{arch}" data-grp="{grp}" '
+                f'<div class="card bird-card" data-idx="{idx}" data-slug="{sp["slug"]}" '
+                f'data-name="{sp["common_name"].lower()}" data-scale="{sp["relative_scale"]}" '
+                f'data-code="{sp["ebird_code"]}" data-arch="{arch}" data-grp="{grp}" '
+                f'data-zone="{meta["zones"][0]}" data-zones="{zones_csv}" data-biomes="{biomes_csv}" '
+                f'data-activity="{meta["activity"]}" data-regions="{regions_csv}" '
                 f'data-nz="{"1" if is_nz else "0"}" data-perch="{perch_slug}" data-bg="{bg_slug}" '
                 f'data-front="{front_slug}" data-search="{search_key}">'
-                f'<div class="stage">{perch_layer}{bird_img}</div>'
+                f'<div class="stage"><div class="stage-inner" style="--sp-scale:{sp["relative_scale"]}">{perch_layer}{bird_img}</div></div>'
                 f'<div class="meta">'
                 f'<div class="meta-top"><strong>{title_text}</strong><code class="code-pill">{sp["ebird_code"]}</code></div>'
                 f"{maori_html}"
