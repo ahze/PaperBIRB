@@ -33,7 +33,9 @@ propEl.style.transform = `translate(${(dx / 5.12).toFixed(2)}%, ${(dy / 5.12).to
 stageEl.style.transform = `scale(${faceRight ? -species.relative_scale : species.relative_scale}, ${species.relative_scale})`;
 ```
 
-For `back` props, check `prop.compatible_archetypes` (when present, match `species.archetype`, e.g. `duck`, `heron`, `shorebird` for water/marsh habitats; otherwise use general branch props).
+`catalog.json` uses **`schema_version: 2`** (formal Draft 2020-12 JSON Schemas live in `schemas/`):
+- **Species habitat metadata:** Each species includes ordered `zones` (`canopy`, `trunk`, `ground`, `water`, `shore`, `air` — index `0` primary, later entries fallbacks), `biomes`, `activity` (`diurnal`, `nocturnal`, `crepuscular`), and `regions`.
+- **Prop & scene matching:** Portrait perches (`layer: "back"`, excluding `backdrop`/`scenery`/`scene`) and backdrops (`category: "backdrop"`) declare `zones`, `biomes`, `regions`, and `triggers`. Full-zone Shadowbox scenes use `category: "scene"` with normalized `surface_y` (`0..1`) for ground/waterline bird placement. Derived `compatible_archetypes` is also emitted for v1 consumers.
 
 ## Usage & Validation
 

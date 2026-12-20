@@ -225,7 +225,14 @@
     "tail": "#4A5C6B",
     "mask": "chickadee_cheek",
     "beak": "#363B40",
-    "beak_hi": "#94A3B8"
+    "beak_hi": "#94A3B8",
+    "zones": [
+      "trunk",
+      "canopy"
+    ],
+    "biomes": [
+      "forest"
+    ]
   },
   {
     "slug": "barred-owl",
@@ -954,7 +961,14 @@
     "wing": "#466078",
     "tail": "#3B5266",
     "beak": "#343940",
-    "beak_hi": "#94A3B8"
+    "beak_hi": "#94A3B8",
+    "zones": [
+      "trunk",
+      "canopy"
+    ],
+    "biomes": [
+      "forest"
+    ]
   },
   {
     "slug": "fish-crow",
@@ -1093,7 +1107,14 @@
     "wing": "#52687A",
     "tail": "#465969",
     "beak": "#343940",
-    "beak_hi": "#94A3B8"
+    "beak_hi": "#94A3B8",
+    "zones": [
+      "trunk",
+      "canopy"
+    ],
+    "biomes": [
+      "forest"
+    ]
   },
   {
     "slug": "brown-creeper",
@@ -1830,7 +1851,8 @@
     "tail": "#788491",
     "beak": "#22262B",
     "beak_hi": "#64748B",
-    "legs": "#D9B84E"
+    "legs": "#D9B84E",
+    "activity": "nocturnal"
   },
   {
     "slug": "yellow-crowned-night-heron",
@@ -2335,7 +2357,15 @@
     "tail": "#694229",
     "beak": "#B8846E",
     "beak_hi": "#DFB8A4",
-    "legs": "#C99486"
+    "legs": "#C99486",
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "forest",
+      "meadow"
+    ],
+    "activity": "crepuscular"
   },
   {
     "slug": "greater-yellowlegs",
@@ -2882,7 +2912,13 @@
     "wing_bar": "#F4EFE6",
     "tail": "#38312A",
     "beak": "#24272B",
-    "beak_hi": "#64748B"
+    "beak_hi": "#64748B",
+    "zones": [
+      "ground",
+      "air",
+      "canopy"
+    ],
+    "activity": "nocturnal"
   },
   {
     "slug": "yellow-billed-cuckoo",
@@ -4229,7 +4265,12 @@
     "tail_tip": "#F4EFE6",
     "beak": "#262422",
     "beak_hi": "#5A5550",
-    "legs": "#453B34"
+    "legs": "#453B34",
+    "zones": [
+      "ground",
+      "canopy"
+    ],
+    "activity": "nocturnal"
   },
   {
     "slug": "california-condor",
@@ -5388,7 +5429,15 @@
     "tail_tip": "#2A2624",
     "beak": "#E05238",
     "beak_hi": "#1E2022",
-    "legs": "#D99494"
+    "legs": "#D99494",
+    "zones": [
+      "ground",
+      "canopy"
+    ],
+    "biomes": [
+      "meadow",
+      "desert"
+    ]
   },
   {
     "slug": "key-west-quail-dove",
@@ -7095,7 +7144,14 @@
     "tail": "#425666",
     "beak": "#32373E",
     "beak_hi": "#7A8490",
-    "legs": "#3E444A"
+    "legs": "#3E444A",
+    "zones": [
+      "trunk",
+      "canopy"
+    ],
+    "biomes": [
+      "forest"
+    ]
   },
   {
     "slug": "loggerhead-shrike",
@@ -8190,7 +8246,18 @@
     "tail": "#5E442D",
     "beak": "#D9C482",
     "beak_hi": "#F4ECCE",
-    "legs": "#C4B69E"
+    "legs": "#C4B69E",
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "meadow",
+      "desert"
+    ],
+    "activity": "diurnal",
+    "regions": [
+      "na"
+    ]
   },
   {
     "slug": "great-gray-owl",
@@ -8320,7 +8387,21 @@
     "tail": "#DCD7CE",
     "beak": "#22252A",
     "beak_hi": "#64748B",
-    "legs": "#EDE8DE"
+    "legs": "#EDE8DE",
+    "zones": [
+      "ground",
+      "canopy"
+    ],
+    "biomes": [
+      "polar",
+      "meadow"
+    ],
+    "activity": "diurnal",
+    "regions": [
+      "na",
+      "eu",
+      "polar"
+    ]
   },
   {
     "slug": "anhinga",
@@ -8761,7 +8842,14 @@
     "beak": "#343A42",
     "beak_hi": "#768290",
     "legs": "#D4B8B0",
-    "maori_name": "Kororā"
+    "maori_name": "Kororā",
+    "biomes": [
+      "coastal"
+    ],
+    "regions": [
+      "nz",
+      "au"
+    ]
   },
   {
     "slug": "yellow-eyed-penguin",
@@ -8780,7 +8868,14 @@
     "beak": "#A85644",
     "beak_hi": "#D9947E",
     "legs": "#D99A94",
-    "maori_name": "Hoiho"
+    "maori_name": "Hoiho",
+    "biomes": [
+      "coastal",
+      "bush"
+    ],
+    "regions": [
+      "nz"
+    ]
   },
   {
     "slug": "blue-duck",
@@ -9689,5 +9784,244 @@
     "beak": "#383432",
     "beak_hi": "#746C68",
     "legs": "#C46864"
+  },
+  {
+    "slug": "emperor-penguin",
+    "common_name": "Emperor Penguin",
+    "scientific_name": "Aptenodytes forsteri",
+    "ebird_code": "emppen1",
+    "archetype": "penguin",
+    "relative_scale": 0.9,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar"
+    ],
+    "regions": [
+      "polar"
+    ],
+    "body": "#485461",
+    "hood": "#262C33",
+    "belly": "#F4F0E8",
+    "wing": "#2B343E",
+    "tail": "#2B343E",
+    "mask": "emperor_neck",
+    "beak": "#2E3338",
+    "beak_hi": "#D97A54",
+    "legs": "#3A4047"
+  },
+  {
+    "slug": "king-penguin",
+    "common_name": "King Penguin",
+    "scientific_name": "Aptenodytes patagonicus",
+    "ebird_code": "kinpen1",
+    "archetype": "penguin",
+    "relative_scale": 0.86,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar",
+      "coastal"
+    ],
+    "regions": [
+      "polar",
+      "sa"
+    ],
+    "body": "#53606E",
+    "hood": "#242A30",
+    "belly": "#F4F0E8",
+    "wing": "#323D48",
+    "tail": "#323D48",
+    "mask": "emperor_neck",
+    "beak": "#2E3338",
+    "beak_hi": "#E07638",
+    "legs": "#3C4249"
+  },
+  {
+    "slug": "adelie-penguin",
+    "common_name": "Adélie Penguin",
+    "scientific_name": "Pygoscelis adeliae",
+    "ebird_code": "adepen1",
+    "archetype": "penguin",
+    "relative_scale": 0.72,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar"
+    ],
+    "regions": [
+      "polar"
+    ],
+    "body": "#363E47",
+    "hood": "#22272D",
+    "belly": "#F4F0E8",
+    "wing": "#232930",
+    "tail": "#232930",
+    "eye_ring": "#F4F0E8",
+    "beak": "#3B312E",
+    "beak_hi": "#8C4C3E",
+    "legs": "#D8B0A8"
+  },
+  {
+    "slug": "gentoo-penguin",
+    "common_name": "Gentoo Penguin",
+    "scientific_name": "Pygoscelis papua",
+    "ebird_code": "genpen1",
+    "archetype": "penguin",
+    "relative_scale": 0.76,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar",
+      "coastal"
+    ],
+    "regions": [
+      "polar",
+      "sa"
+    ],
+    "body": "#3E4852",
+    "hood": "#262C33",
+    "crown_patch": "#F4F0E8",
+    "belly": "#F4F0E8",
+    "wing": "#29313A",
+    "tail": "#29313A",
+    "beak": "#D45A32",
+    "beak_hi": "#E8845A",
+    "legs": "#DF8248"
+  },
+  {
+    "slug": "chinstrap-penguin",
+    "common_name": "Chinstrap Penguin",
+    "scientific_name": "Pygoscelis antarcticus",
+    "ebird_code": "chipen2",
+    "archetype": "penguin",
+    "relative_scale": 0.72,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar"
+    ],
+    "regions": [
+      "polar",
+      "sa"
+    ],
+    "body": "#3A434D",
+    "cap": "#23282E",
+    "belly": "#F4F0E8",
+    "wing": "#262D35",
+    "tail": "#262D35",
+    "mask": "chinstrap_band",
+    "beak": "#2E3338",
+    "beak_hi": "#5C6570",
+    "legs": "#D9ABA4"
+  },
+  {
+    "slug": "southern-rockhopper-penguin",
+    "common_name": "Southern Rockhopper Penguin",
+    "scientific_name": "Eudyptes chrysocome",
+    "ebird_code": "rocpen1",
+    "archetype": "penguin",
+    "relative_scale": 0.64,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "coastal",
+      "polar"
+    ],
+    "regions": [
+      "sa",
+      "polar"
+    ],
+    "body": "#3C4650",
+    "hood": "#242A30",
+    "crest": "#E8C64A",
+    "belly": "#F4F0E8",
+    "wing": "#262E36",
+    "tail": "#262E36",
+    "mask": "rockhopper_crest",
+    "eye_color": "#B8322A",
+    "beak": "#C45638",
+    "beak_hi": "#DF8462",
+    "legs": "#DCA69E"
+  },
+  {
+    "slug": "magellanic-penguin",
+    "common_name": "Magellanic Penguin",
+    "scientific_name": "Spheniscus magellanicus",
+    "ebird_code": "magpen1",
+    "archetype": "penguin",
+    "relative_scale": 0.7,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "coastal"
+    ],
+    "regions": [
+      "sa"
+    ],
+    "body": "#3B434C",
+    "hood": "#252B31",
+    "belly": "#F4F0E8",
+    "breast_band": [
+      "#252B31",
+      "double"
+    ],
+    "wing": "#262C33",
+    "tail": "#262C33",
+    "mask": "eyebrow",
+    "beak": "#383E45",
+    "beak_hi": "#8D96A0",
+    "legs": "#595E64"
+  },
+  {
+    "slug": "greater-roadrunner",
+    "common_name": "Greater Roadrunner",
+    "scientific_name": "Geococcyx californianus",
+    "ebird_code": "greroa",
+    "archetype": "gamebird",
+    "relative_scale": 0.74,
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "desert",
+      "meadow"
+    ],
+    "regions": [
+      "na"
+    ],
+    "body": "#8B745C",
+    "crest": "#4D3D2F",
+    "belly": "#EAE0CE",
+    "wing": "#5E4C3B",
+    "tail": "#4A3B2E",
+    "tail_tip": "#EAE0CE",
+    "tail_style": "long",
+    "breast_streaks": "#4D3D2F",
+    "speckles": "#D9C9AE",
+    "beak": "#4A433C",
+    "beak_hi": "#7D7368",
+    "legs": "#7A828A"
   }
 ]

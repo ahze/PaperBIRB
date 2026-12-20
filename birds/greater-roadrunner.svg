@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-greater-roadrunner" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-greater-roadrunner" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-greater-roadrunner">
+      <path d="M 213.7 160.0 C 240.9 161.4 247.3 187.9 242.7 216.7 C 241.2 243.3 271.1 254.4 316.2 266.9 C 367.7 279.0 383.2 323.9 365.6 359.6 C 342.7 393.7 285.5 401.5 230.9 390.7 C 183.9 377.5 167.1 335.9 183.0 288.9 C 192.5 254.3 203.7 236.3 191.8 213.7 C 182.0 184.3 182.6 160.9 213.2 163.5 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#7A828A" stroke-width="11" stroke-linecap="round"><line x1="248" y1="364" x2="242" y2="422"/><line x1="282" y1="364" x2="284" y2="422"/></g>
+  <path d="M 327.8 308.7 L 473.6 263.3 L 467.5 293.7 L 324.3 340.0 Z" fill="#4A3B2E" filter="url(#drop-greater-roadrunner)"/>
+  <path d="M 433.2 276.6 L 472.7 264.0 L 467.3 292.7 L 424.2 305.6 Z" fill="#EAE0CE"/>
+  <path d="M 219.8 154.8 C 252.8 139.1 292.9 149.3 317.1 176.8 C 285.2 183.7 259.8 189.9 240.3 189.8 Z" fill="#4D3D2F" filter="url(#drop-greater-roadrunner)"/>
+  <path d="M 213.7 160.0 C 240.9 161.4 247.3 187.9 242.7 216.7 C 241.2 243.3 271.1 254.4 316.2 266.9 C 367.7 279.0 383.2 323.9 365.6 359.6 C 342.7 393.7 285.5 401.5 230.9 390.7 C 183.9 377.5 167.1 335.9 183.0 288.9 C 192.5 254.3 203.7 236.3 191.8 213.7 C 182.0 184.3 182.6 160.9 213.2 163.5 Z" fill="#8B745C" filter="url(#drop-greater-roadrunner)"/>
+  <g clip-path="url(#bodyclip-greater-roadrunner)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#EAE0CE" filter="url(#lift-greater-roadrunner)"/></g>
+  <g clip-path="url(#bodyclip-greater-roadrunner)"><path d="M 207.9 291.4 L 198.7 345.2 M 222.0 294.7 L 220.8 356.4 M 245.9 297.4 L 241.1 357.3 M 263.3 303.4 L 260.0 354.0" stroke="#4D3D2F" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#4D3D2F" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-greater-roadrunner)" fill="#D9C9AE" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 258.1 272.4 C 310.2 265.9 363.6 284.0 379.7 333.6 C 384.3 350.1 367.0 366.6 338.4 369.2 C 293.1 376.6 247.2 355.0 237.0 320.6 C 233.8 294.0 243.6 274.5 259.2 273.1 Z" fill="#5E4C3B" filter="url(#lift-greater-roadrunner)"/>
+  <g fill="#D9C9AE" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <g filter="url(#lift-greater-roadrunner)"><polygon points="188.8,195.8 153.2,206.1 188.3,213.3" fill="#4A433C"/><polygon points="187.6,195.4 154.8,206.2 187.5,204.2" fill="#7D7368" opacity="0.55"/></g>
+  <circle cx="208" cy="196" r="7.5" fill="#141414"/><circle cx="205.5" cy="193.5" r="2.6" fill="#FAF7F0"/>
+</svg>

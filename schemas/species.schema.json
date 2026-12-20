@@ -1,0 +1,365 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paperbirb.perchframe.org/schemas/species.schema.json",
+  "title": "PaperBIRB Species Recipes",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "slug",
+      "common_name",
+      "scientific_name",
+      "ebird_code",
+      "archetype",
+      "relative_scale",
+      "body",
+      "wing",
+      "beak"
+    ],
+    "properties": {
+      "slug": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "common_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "maori_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scientific_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "ebird_code": {
+        "type": "string",
+        "pattern": "^[a-z0-9]{4,8}$"
+      },
+      "archetype": {
+        "type": "string",
+        "enum": [
+          "songbird",
+          "crested",
+          "wren",
+          "woodpecker",
+          "crow",
+          "dove",
+          "owl",
+          "hummingbird",
+          "hawk",
+          "heron",
+          "duck",
+          "shorebird",
+          "gamebird",
+          "gull",
+          "alcid",
+          "pelican",
+          "kiwi",
+          "parrot",
+          "kakapo",
+          "takahe",
+          "weka",
+          "falcon",
+          "honeyeater",
+          "penguin"
+        ]
+      },
+      "relative_scale": {
+        "type": "number",
+        "minimum": 0.3,
+        "maximum": 1.0
+      },
+      "zones": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "canopy",
+            "trunk",
+            "ground",
+            "water",
+            "shore",
+            "air"
+          ]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "biomes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "forest",
+            "wetland",
+            "coastal",
+            "polar",
+            "meadow",
+            "desert",
+            "bush"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "activity": {
+        "type": "string",
+        "enum": [
+          "diurnal",
+          "nocturnal",
+          "crepuscular"
+        ]
+      },
+      "regions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "na",
+            "eu",
+            "nz",
+            "polar",
+            "sa",
+            "af",
+            "au",
+            "as"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "anchors": {
+        "type": "object",
+        "properties": {
+          "crown": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 512
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "eye": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 512
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "neck": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 512
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "feet": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 512
+            },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "additionalProperties": false
+      },
+      "beak_style": {
+        "type": "string",
+        "enum": [
+          "crossbill",
+          "decurved",
+          "grosbeak",
+          "nestor",
+          "pouch",
+          "puffin",
+          "shield",
+          "slender",
+          "spear",
+          "spoon",
+          "tern",
+          "upturned"
+        ]
+      },
+      "tail_style": {
+        "type": "string",
+        "enum": [
+          "forked",
+          "fanned",
+          "long"
+        ]
+      },
+      "mask": {
+        "oneOf": [
+          {
+            "type": "string",
+            "enum": [
+              "barn_owl_heart",
+              "chickadee_cheek",
+              "chinstrap_band",
+              "emperor_neck",
+              "eyebrow",
+              "falcon_face",
+              "goose_cheek",
+              "hoiho_band",
+              "jay_collar",
+              "kaka_face",
+              "kakapo_disc",
+              "kestrel_face",
+              "nuthatch_stripe",
+              "pileated_stripe",
+              "rockhopper_crest",
+              "tui_tufts",
+              "waxwing_mask",
+              "whtspa_face",
+              "wood_duck_face"
+            ]
+          },
+          {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
+        ]
+      },
+      "epaulet": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "breast_band": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          {
+            "type": "string",
+            "enum": [
+              "single",
+              "double",
+              "collar"
+            ]
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "body": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "wing": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "tail": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "tail_tip": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "belly": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "flank": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "undertail": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "hood": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "throat": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "wattle": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "crest": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "ear_tufts": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "cap": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "crown_patch": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "nape": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "wing_bar": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "wing_patch": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "breast_patch": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "breast_streaks": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "speckles": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "eye_ring": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "eye_color": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "beak": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "beak_hi": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "legs": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      }
+    },
+    "additionalProperties": false
+  }
+}

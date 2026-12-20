@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-chinstrap-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-chinstrap-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-chinstrap-penguin">
+      <path d="M 242.6 132.6 C 281.9 132.1 300.4 162.4 308.5 201.4 C 333.0 251.9 345.2 316.4 329.4 373.7 C 319.0 401.9 269.9 407.9 224.4 396.5 C 187.1 388.7 175.9 336.2 186.9 270.8 C 197.9 226.4 205.8 194.7 206.4 166.8 C 208.9 142.6 220.3 132.2 242.8 135.6 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D9ABA4" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 317.3 363.2 L 369.6 401.7 L 349.7 414.7 L 303.6 386.3 Z" fill="#262D35" filter="url(#drop-chinstrap-penguin)"/>
+  <path d="M 242.6 132.6 C 281.9 132.1 300.4 162.4 308.5 201.4 C 333.0 251.9 345.2 316.4 329.4 373.7 C 319.0 401.9 269.9 407.9 224.4 396.5 C 187.1 388.7 175.9 336.2 186.9 270.8 C 197.9 226.4 205.8 194.7 206.4 166.8 C 208.9 142.6 220.3 132.2 242.8 135.6 Z" fill="#3A434D" filter="url(#drop-chinstrap-penguin)"/>
+  <g clip-path="url(#bodyclip-chinstrap-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4F0E8" filter="url(#lift-chinstrap-penguin)"/></g>
+  <g clip-path="url(#bodyclip-chinstrap-penguin)"><path d="M 192.5 121.5 L 313.2 123.1 L 302.0 175.2 C 267.7 184.9 228.9 180.1 197.5 173.8 Z" fill="#23282E" filter="url(#lift-chinstrap-penguin)"/></g>
+  <g clip-path="url(#bodyclip-chinstrap-penguin)"><path d="M 191.1 184.1 C 214.2 174.9 255.9 173.2 277.2 189.1 C 274.4 215.2 246.8 229.6 207.3 225.7 Z" fill="#F2EFE8" filter="url(#lift-chinstrap-penguin)"/><path d="M 202.0 212.2 Q 236.9 226.0 275.4 207.0" stroke="#22272D" stroke-width="5.5" stroke-linecap="round" fill="none"/></g>
+  <path d="M 275.1 228.1 C 300.1 231.9 322.7 277.2 337.4 356.1 C 339.3 370.0 328.6 378.8 315.5 370.0 C 286.6 346.3 264.7 300.3 257.1 253.0 C 255.9 236.9 261.9 227.2 272.4 228.5 Z" fill="#262D35" filter="url(#lift-chinstrap-penguin)"/>
+  <g filter="url(#lift-chinstrap-penguin)"><polygon points="207.7,176.5 150.3,187.2 207.6,197.8" fill="#2E3338"/><polygon points="207.8,175.9 150.4,188.4 208.7,186.8" fill="#5C6570" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

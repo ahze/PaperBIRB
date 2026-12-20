@@ -1,0 +1,439 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paperbirb.perchframe.org/schemas/catalog.schema.json",
+  "title": "PaperBIRB Catalog v2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "license",
+    "canonical_anchors",
+    "species",
+    "props"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "integer",
+      "const": 2
+    },
+    "license": {
+      "type": "string"
+    },
+    "canonical_anchors": {
+      "type": "object",
+      "required": [
+        "crown",
+        "eye",
+        "neck",
+        "feet"
+      ],
+      "properties": {
+        "crown": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 512
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "eye": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 512
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "neck": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 512
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "feet": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 512
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "additionalProperties": false
+    },
+    "species": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "common_name",
+          "scientific_name",
+          "ebird_code",
+          "archetype",
+          "relative_scale",
+          "zones",
+          "biomes",
+          "activity",
+          "regions",
+          "anchors",
+          "file",
+          "license"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "common_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maori_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scientific_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ebird_code": {
+            "type": "string",
+            "pattern": "^[a-z0-9]{4,8}$"
+          },
+          "archetype": {
+            "type": "string",
+            "enum": [
+              "songbird",
+              "crested",
+              "wren",
+              "woodpecker",
+              "crow",
+              "dove",
+              "owl",
+              "hummingbird",
+              "hawk",
+              "heron",
+              "duck",
+              "shorebird",
+              "gamebird",
+              "gull",
+              "alcid",
+              "pelican",
+              "kiwi",
+              "parrot",
+              "kakapo",
+              "takahe",
+              "weka",
+              "falcon",
+              "honeyeater",
+              "penguin"
+            ]
+          },
+          "relative_scale": {
+            "type": "number",
+            "minimum": 0.3,
+            "maximum": 1.0
+          },
+          "zones": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "canopy",
+                "trunk",
+                "ground",
+                "water",
+                "shore",
+                "air"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "biomes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "forest",
+                "wetland",
+                "coastal",
+                "polar",
+                "meadow",
+                "desert",
+                "bush"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "activity": {
+            "type": "string",
+            "enum": [
+              "diurnal",
+              "nocturnal",
+              "crepuscular"
+            ]
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "na",
+                "eu",
+                "nz",
+                "polar",
+                "sa",
+                "af",
+                "au",
+                "as"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "anchors": {
+            "type": "object",
+            "required": [
+              "crown",
+              "eye",
+              "neck",
+              "feet"
+            ],
+            "properties": {
+              "crown": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 512
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "eye": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 512
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "neck": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 512
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "feet": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 512
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            },
+            "additionalProperties": false
+          },
+          "file": {
+            "type": "string",
+            "pattern": "^birds/[a-z0-9-]+\\.svg$"
+          },
+          "license": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "props": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "name",
+          "layer",
+          "category",
+          "anchor",
+          "triggers",
+          "file",
+          "license"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "layer": {
+            "type": "string",
+            "enum": [
+              "back",
+              "front"
+            ]
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "natural",
+              "weather",
+              "seasonal",
+              "fun",
+              "backdrop",
+              "scenery",
+              "scene"
+            ]
+          },
+          "anchor": {
+            "type": "string",
+            "enum": [
+              "crown",
+              "eye",
+              "neck",
+              "feet",
+              "none"
+            ]
+          },
+          "contexts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "portrait",
+                "shadowbox"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "triggers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "zones": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "canopy",
+                "trunk",
+                "ground",
+                "water",
+                "shore",
+                "air"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "biomes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "forest",
+                "wetland",
+                "coastal",
+                "polar",
+                "meadow",
+                "desert",
+                "bush"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "na",
+                "eu",
+                "nz",
+                "polar",
+                "sa",
+                "af",
+                "au",
+                "as"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "surface_y": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "compatible_archetypes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "songbird",
+                "crested",
+                "wren",
+                "woodpecker",
+                "crow",
+                "dove",
+                "owl",
+                "hummingbird",
+                "hawk",
+                "heron",
+                "duck",
+                "shorebird",
+                "gamebird",
+                "gull",
+                "alcid",
+                "pelican",
+                "kiwi",
+                "parrot",
+                "kakapo",
+                "takahe",
+                "weka",
+                "falcon",
+                "honeyeater",
+                "penguin"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "file": {
+            "type": "string",
+            "pattern": "^props/[a-z0-9-]+\\.svg$"
+          },
+          "license": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

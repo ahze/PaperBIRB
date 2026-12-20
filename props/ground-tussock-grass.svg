@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-ground-tussock-grass" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-ground-tussock-grass)">
+    <path d="M 98.4 444.9 Q 174.0 411.3 259.5 405.7 Q 358.4 406.1 431.6 450.0 Z" fill="#7D6C46"/>
+    <path d="M 119.6 443.1 Q 201.2 416.8 327.4 416.1 Q 381.5 426.9 404.7 446.5 Z" fill="#9E8B56"/>
+    <ellipse cx="264" cy="418" rx="54" ry="5.5" fill="#5C4F32" opacity="0.5"/>
+    <path d="M 130.0 425.8 Q 114.7 379.9 97.7 363.4 M 143.7 429.1 Q 131.8 383.4 131.6 354.9 M 383.3 425.6 Q 401.6 386.3 411.3 368.1 M 374.2 420.9 Q 385.0 390.8 393.2 363.5" stroke="#B89F5D" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M 153.6 427.5 Q 147.4 397.3 141.3 377.0 M 361.7 429.7 Q 370.1 401.4 366.9 383.4" stroke="#7A8F52" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

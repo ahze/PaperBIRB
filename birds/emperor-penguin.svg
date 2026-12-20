@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-emperor-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-emperor-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-emperor-penguin">
+      <path d="M 243.6 135.7 C 279.8 134.7 300.3 161.3 308.6 201.5 C 332.8 251.9 343.2 314.6 328.5 374.7 C 319.9 401.7 268.5 410.0 223.4 396.5 C 185.9 388.7 177.3 336.0 189.3 271.1 C 196.7 227.4 207.7 196.8 206.7 167.3 C 210.4 144.8 221.6 134.3 245.1 135.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#3A4047" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 316.8 362.1 L 369.0 401.1 L 348.7 416.3 L 301.3 386.6 Z" fill="#2B343E" filter="url(#drop-emperor-penguin)"/>
+  <path d="M 243.6 135.7 C 279.8 134.7 300.3 161.3 308.6 201.5 C 332.8 251.9 343.2 314.6 328.5 374.7 C 319.9 401.7 268.5 410.0 223.4 396.5 C 185.9 388.7 177.3 336.0 189.3 271.1 C 196.7 227.4 207.7 196.8 206.7 167.3 C 210.4 144.8 221.6 134.3 245.1 135.0 Z" fill="#485461" filter="url(#drop-emperor-penguin)"/>
+  <g clip-path="url(#bodyclip-emperor-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4F0E8" filter="url(#lift-emperor-penguin)"/></g>
+  <g clip-path="url(#bodyclip-emperor-penguin)"><path d="M 182.8 119.1 L 318.9 118.2 L 306.8 217.2 C 268.3 230.4 224.6 231.0 192.0 219.2 Z" fill="#262C33" filter="url(#lift-emperor-penguin)"/></g>
+  <g clip-path="url(#bodyclip-emperor-penguin)"><path d="M 244.2 182.2 C 272.4 179.5 293.8 194.4 285.9 225.8 C 278.2 243.9 250.9 254.3 222.6 253.0 C 232.4 229.8 238.4 206.8 245.1 182.0 Z" fill="#E5982F" filter="url(#lift-emperor-penguin)"/><path d="M 215.8 239.9 C 236.2 234.7 267.1 237.5 273.3 252.9 C 254.6 266.7 222.8 269.3 204.7 253.9 Z" fill="#F2C864" opacity="0.9"/></g>
+  <path d="M 275.6 226.5 C 301.9 232.7 325.0 278.9 339.7 357.2 C 339.7 373.3 326.3 378.5 313.3 371.5 C 288.9 349.5 264.8 299.0 258.9 251.9 C 258.0 237.1 263.8 225.6 275.0 229.3 Z" fill="#2B343E" filter="url(#lift-emperor-penguin)"/>
+  <g filter="url(#lift-emperor-penguin)"><polygon points="207.7,175.5 150.5,188.8 208.9,199.0" fill="#2E3338"/><polygon points="208.5,175.9 149.6,188.9 207.5,187.8" fill="#D97A54" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

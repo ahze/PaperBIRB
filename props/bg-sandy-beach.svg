@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-bg-sandy-beach" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-bg-sandy-beach)">
+    <path d="M 44.9 403.2 Q 149.8 338.7 264.6 375.5 Q 375.4 343.9 461.3 401.2 L 470.7 434.4 L 52.8 430.0 Z" fill="#467A96"/>
+    <path d="M 60.9 449.5 Q 161.0 396.9 264.9 403.5 Q 369.2 400.8 451.8 441.5 Z" fill="#D4BA8C"/>
+    <path d="M 105.9 445.1 Q 195.2 412.5 323.2 415.7 Q 385.1 426.8 426.8 448.3 Z" fill="#E4CFA4"/>
+    <ellipse cx="264" cy="418" rx="54" ry="5.5" fill="#A68B60" opacity="0.5"/>
+    <path d="M 103.5 416.4 Q 92.6 365.7 84.1 342.6 M 122.1 412.3 Q 111.6 378.6 124.3 352.1 M 408.5 419.7 Q 417.2 367.2 422.8 341.6" stroke="#8C9B6E" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

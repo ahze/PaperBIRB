@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-magellanic-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-magellanic-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-magellanic-penguin">
+      <path d="M 244.6 135.5 C 281.8 132.3 302.5 162.6 307.0 202.5 C 333.8 250.1 342.8 316.9 330.9 372.7 C 319.1 402.6 269.8 409.0 222.8 396.8 C 186.4 386.0 174.3 335.3 187.6 273.2 C 197.1 224.0 205.8 197.8 207.0 168.4 C 208.5 145.5 221.0 135.7 243.1 133.4 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#595E64" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 318.1 365.0 L 367.0 398.0 L 349.1 416.3 L 303.2 386.6 Z" fill="#262C33" filter="url(#drop-magellanic-penguin)"/>
+  <path d="M 244.6 135.5 C 281.8 132.3 302.5 162.6 307.0 202.5 C 333.8 250.1 342.8 316.9 330.9 372.7 C 319.1 402.6 269.8 409.0 222.8 396.8 C 186.4 386.0 174.3 335.3 187.6 273.2 C 197.1 224.0 205.8 197.8 207.0 168.4 C 208.5 145.5 221.0 135.7 243.1 133.4 Z" fill="#3B434C" filter="url(#drop-magellanic-penguin)"/>
+  <g clip-path="url(#bodyclip-magellanic-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4F0E8" filter="url(#lift-magellanic-penguin)"/></g>
+  <g clip-path="url(#bodyclip-magellanic-penguin)"><path d="M 184.9 121.4 L 319.2 119.4 L 308.3 217.3 C 267.9 232.7 224.9 232.5 189.3 216.9 Z" fill="#252B31" filter="url(#lift-magellanic-penguin)"/></g>
+  <g clip-path="url(#bodyclip-magellanic-penguin)"><path d="M 186.0 276.5 Q 239.9 294.6 296.8 274.5" stroke="#252B31" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M 180.4 302.7 Q 237.0 320.8 298.2 302.6" stroke="#252B31" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+  <path d="M 216.0 169.6 Q 254.4 153.4 292.2 167.5" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-magellanic-penguin)"/>
+  <path d="M 275.6 226.5 C 300.2 234.0 323.3 276.9 336.3 357.7 C 341.6 372.0 327.5 379.6 314.2 370.1 C 289.7 349.9 265.9 301.4 258.8 251.7 C 254.7 235.1 263.6 224.8 275.0 228.1 Z" fill="#262C33" filter="url(#lift-magellanic-penguin)"/>
+  <g filter="url(#lift-magellanic-penguin)"><polygon points="208.1,175.4 150.3,188.1 208.3,197.8" fill="#383E45"/><polygon points="208.1,176.2 149.2,187.5 208.7,187.7" fill="#8D96A0" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

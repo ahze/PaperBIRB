@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-king-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-king-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-king-penguin">
+      <path d="M 244.6 133.7 C 278.8 133.8 300.0 164.0 308.7 201.0 C 334.9 251.5 343.0 315.8 328.9 375.2 C 319.3 402.2 271.4 406.1 222.0 398.4 C 185.4 386.6 175.1 334.9 186.6 270.6 C 195.9 227.9 205.0 197.1 207.7 169.7 C 211.8 145.9 221.5 133.7 243.8 133.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#3C4249" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 316.4 363.5 L 366.1 401.9 L 349.6 416.0 L 300.9 386.7 Z" fill="#323D48" filter="url(#drop-king-penguin)"/>
+  <path d="M 244.6 133.7 C 278.8 133.8 300.0 164.0 308.7 201.0 C 334.9 251.5 343.0 315.8 328.9 375.2 C 319.3 402.2 271.4 406.1 222.0 398.4 C 185.4 386.6 175.1 334.9 186.6 270.6 C 195.9 227.9 205.0 197.1 207.7 169.7 C 211.8 145.9 221.5 133.7 243.8 133.2 Z" fill="#53606E" filter="url(#drop-king-penguin)"/>
+  <g clip-path="url(#bodyclip-king-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4F0E8" filter="url(#lift-king-penguin)"/></g>
+  <g clip-path="url(#bodyclip-king-penguin)"><path d="M 182.1 119.2 L 318.3 121.4 L 307.0 216.8 C 268.5 232.7 222.0 233.8 189.8 217.0 Z" fill="#242A30" filter="url(#lift-king-penguin)"/></g>
+  <g clip-path="url(#bodyclip-king-penguin)"><path d="M 245.9 184.8 C 272.7 177.1 295.0 195.7 285.8 223.9 C 277.7 242.3 250.9 256.7 221.8 253.8 C 232.1 226.1 240.9 204.0 243.9 182.5 Z" fill="#E5982F" filter="url(#lift-king-penguin)"/><path d="M 215.5 237.3 C 239.5 233.7 265.6 237.6 273.9 250.9 C 254.0 267.8 220.6 267.4 203.6 254.1 Z" fill="#F2C864" opacity="0.9"/></g>
+  <path d="M 274.1 229.1 C 301.9 230.1 324.9 279.6 337.4 357.8 C 340.2 370.6 329.2 379.6 315.6 370.1 C 289.2 346.3 265.0 301.9 257.7 251.4 C 255.2 236.7 262.4 225.9 274.4 229.5 Z" fill="#323D48" filter="url(#lift-king-penguin)"/>
+  <g filter="url(#lift-king-penguin)"><polygon points="207.5,176.8 149.8,187.2 208.3,197.7" fill="#2E3338"/><polygon points="207.7,175.2 150.8,187.6 207.4,186.1" fill="#E07638" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

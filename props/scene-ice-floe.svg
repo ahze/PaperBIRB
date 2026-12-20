@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-scene-ice-floe" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-scene-ice-floe)">
+    <ellipse cx="256" cy="434" rx="228" ry="44" fill="#2B5B78"/>
+    <polygon points="45.7,358.9 69.3,345.3 95.6,332.6 258.3,334.8 424.0,332.8 442.7,346.4 464.4,358.7 456.4,397.7 441.6,430.2 253.9,434.8 67.1,430.1 54.2,396.9" fill="#9BC3DA"/>
+    <polygon points="59.2,347.8 95.1,330.6 256.9,329.2 416.6,325.2 436.3,337.6 454.0,352.2 419.3,373.6 252.9,375.0 93.3,376.9" fill="#E6F1F7"/>
+    <polygon points="78.8,363.4 109.0,368.8 140.8,364.3 128.0,395.0 122.1,424.2 95.9,419.3 70.7,420.2 75.6,390.1" fill="#7AA7C4" opacity="0.65"/>
+    <polygon points="363.7,368.8 398.4,367.2 426.5,366.6 424.8,395.4 414.5,419.9 382.2,424.3 350.1,423.5 358.4,395.7" fill="#82AFCB" opacity="0.65"/>
+    <path d="M 104.7 434.8 Q 183.8 428.3 255.4 437.3 Q 331.1 444.9 411.3 433.1" stroke="#CFE4F0" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.65"/>
+  </g>
+</svg>

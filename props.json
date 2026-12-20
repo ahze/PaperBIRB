@@ -10,7 +10,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-berries",
@@ -24,7 +29,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-acorn",
@@ -38,7 +48,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-blossom",
@@ -52,7 +67,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-pinecone",
@@ -67,7 +87,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-autumn",
@@ -81,7 +106,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-sunflower",
@@ -96,7 +126,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-snow",
@@ -110,7 +145,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-mushroom",
@@ -124,7 +164,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-lights",
@@ -139,7 +184,12 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [],
+    "regions": []
   },
   {
     "slug": "branch-kowhai",
@@ -153,6 +203,16 @@
     ],
     "contexts": [
       "portrait"
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [
+      "bush",
+      "forest"
+    ],
+    "regions": [
+      "nz"
     ]
   },
   {
@@ -168,6 +228,16 @@
     ],
     "contexts": [
       "portrait"
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [
+      "bush",
+      "forest"
+    ],
+    "regions": [
+      "nz"
     ]
   },
   {
@@ -183,6 +253,16 @@
     ],
     "contexts": [
       "portrait"
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [
+      "bush",
+      "forest"
+    ],
+    "regions": [
+      "nz"
     ]
   },
   {
@@ -198,6 +278,16 @@
     ],
     "contexts": [
       "portrait"
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [
+      "bush",
+      "forest"
+    ],
+    "regions": [
+      "nz"
     ]
   },
   {
@@ -206,22 +296,22 @@
     "layer": "back",
     "category": "natural",
     "anchor": "feet",
-    "compatible_archetypes": [
-      "duck",
-      "heron",
-      "shorebird",
-      "gull",
-      "alcid",
-      "pelican",
-      "penguin"
-    ],
     "triggers": [
       "natural",
       "water"
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "water"
+    ],
+    "biomes": [
+      "wetland",
+      "coastal",
+      "polar"
+    ],
+    "regions": []
   },
   {
     "slug": "water-lilypad",
@@ -229,14 +319,6 @@
     "layer": "back",
     "category": "natural",
     "anchor": "feet",
-    "compatible_archetypes": [
-      "duck",
-      "heron",
-      "shorebird",
-      "gull",
-      "alcid",
-      "pelican"
-    ],
     "triggers": [
       "natural",
       "spring",
@@ -245,7 +327,14 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "water"
+    ],
+    "biomes": [
+      "wetland"
+    ],
+    "regions": []
   },
   {
     "slug": "marsh-reeds",
@@ -253,14 +342,6 @@
     "layer": "back",
     "category": "natural",
     "anchor": "feet",
-    "compatible_archetypes": [
-      "duck",
-      "heron",
-      "shorebird",
-      "gull",
-      "alcid",
-      "pelican"
-    ],
     "triggers": [
       "natural",
       "autumn",
@@ -268,7 +349,173 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "water",
+      "shore"
+    ],
+    "biomes": [
+      "wetland"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "ground-coastal-rock",
+    "name": "Coastal Rock Ledge",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural"
+    ],
+    "zones": [
+      "shore",
+      "ground"
+    ],
+    "biomes": [
+      "coastal"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "ground-sandy-shore",
+    "name": "Sandy Shore & Shells",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural",
+      "summer"
+    ],
+    "zones": [
+      "shore",
+      "ground"
+    ],
+    "biomes": [
+      "coastal",
+      "wetland"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "ground-ice-floe",
+    "name": "Polar Ice Floe",
+    "layer": "back",
+    "category": "weather",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "cold",
+      "winter",
+      "snow"
+    ],
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "ground-forest-floor",
+    "name": "Fern & Leaf Forest Floor",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural",
+      "autumn"
+    ],
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "forest",
+      "bush"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "ground-mossy-log",
+    "name": "Mossy Fallen Log",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural",
+      "rain"
+    ],
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "forest",
+      "bush",
+      "meadow"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "ground-tussock-grass",
+    "name": "Tussock & Meadow Mound",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural",
+      "spring",
+      "summer"
+    ],
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "meadow",
+      "bush",
+      "desert"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "trunk-bark",
+    "name": "Vertical Tree Trunk",
+    "layer": "back",
+    "category": "natural",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural"
+    ],
+    "zones": [
+      "trunk"
+    ],
+    "biomes": [
+      "forest",
+      "bush"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-pine-grove",
@@ -283,7 +530,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "trunk"
+    ],
+    "biomes": [
+      "forest"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-birch-trees",
@@ -298,7 +553,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "trunk"
+    ],
+    "biomes": [
+      "forest"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-oak-canopy",
@@ -312,7 +575,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "trunk"
+    ],
+    "biomes": [
+      "forest"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-autumn-woods",
@@ -326,7 +597,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "trunk"
+    ],
+    "biomes": [
+      "forest"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-flowering-bush",
@@ -341,7 +620,17 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "ground"
+    ],
+    "biomes": [
+      "forest",
+      "meadow",
+      "bush"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-berry-hedge",
@@ -356,7 +645,16 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "ground"
+    ],
+    "biomes": [
+      "forest",
+      "meadow"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-meadow-grass",
@@ -371,7 +669,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "ground",
+      "canopy"
+    ],
+    "biomes": [
+      "meadow"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-fence-post",
@@ -384,7 +690,16 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "ground"
+    ],
+    "biomes": [
+      "meadow",
+      "forest"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-birdhouse-post",
@@ -399,7 +714,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [
+      "forest",
+      "meadow"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-desert-cactus",
@@ -414,7 +737,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "ground",
+      "canopy"
+    ],
+    "biomes": [
+      "desert"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-coastal-rocks",
@@ -422,22 +753,22 @@
     "layer": "back",
     "category": "backdrop",
     "anchor": "feet",
-    "compatible_archetypes": [
-      "duck",
-      "heron",
-      "shorebird",
-      "gull",
-      "alcid",
-      "pelican",
-      "penguin"
-    ],
     "triggers": [
       "natural",
       "water"
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "shore",
+      "water",
+      "ground"
+    ],
+    "biomes": [
+      "coastal"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-moonlit-pines",
@@ -452,7 +783,15 @@
     ],
     "contexts": [
       "portrait"
-    ]
+    ],
+    "zones": [
+      "canopy",
+      "trunk"
+    ],
+    "biomes": [
+      "forest"
+    ],
+    "regions": []
   },
   {
     "slug": "bg-silver-fern",
@@ -466,6 +805,17 @@
     ],
     "contexts": [
       "portrait"
+    ],
+    "zones": [
+      "canopy",
+      "ground"
+    ],
+    "biomes": [
+      "bush",
+      "forest"
+    ],
+    "regions": [
+      "nz"
     ]
   },
   {
@@ -480,7 +830,87 @@
     ],
     "contexts": [
       "portrait"
+    ],
+    "zones": [
+      "canopy",
+      "ground"
+    ],
+    "biomes": [
+      "bush",
+      "forest"
+    ],
+    "regions": [
+      "nz"
     ]
+  },
+  {
+    "slug": "bg-ice-shelf",
+    "name": "Polar Ice Shelf Backdrop",
+    "layer": "back",
+    "category": "backdrop",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "cold",
+      "winter",
+      "snow"
+    ],
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "bg-forest-floor",
+    "name": "Woodland Floor Backdrop",
+    "layer": "back",
+    "category": "backdrop",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural",
+      "autumn"
+    ],
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "forest",
+      "bush"
+    ],
+    "regions": []
+  },
+  {
+    "slug": "bg-sandy-beach",
+    "name": "Coastal Dunes Backdrop",
+    "layer": "back",
+    "category": "backdrop",
+    "anchor": "feet",
+    "contexts": [
+      "portrait"
+    ],
+    "triggers": [
+      "natural",
+      "summer"
+    ],
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "coastal"
+    ],
+    "regions": []
   },
   {
     "slug": "music-notes",
@@ -972,7 +1402,8 @@
       "natural",
       "winter",
       "cold"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-oak-tree",
@@ -989,7 +1420,8 @@
       "natural",
       "spring",
       "summer"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-birch-cluster",
@@ -1006,7 +1438,8 @@
       "natural",
       "spring",
       "autumn"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-autumn-tree",
@@ -1022,7 +1455,8 @@
       "ground",
       "natural",
       "autumn"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-flowering-bush",
@@ -1039,7 +1473,8 @@
       "natural",
       "spring",
       "summer"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-berry-bush",
@@ -1056,7 +1491,8 @@
       "natural",
       "winter",
       "cold"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-wildflowers",
@@ -1073,7 +1509,8 @@
       "natural",
       "spring",
       "summer"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-mossy-boulder",
@@ -1088,7 +1525,8 @@
       "scenery",
       "ground",
       "natural"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-toadstools",
@@ -1105,7 +1543,8 @@
       "natural",
       "rain",
       "autumn"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-crescent-moon",
@@ -1121,7 +1560,8 @@
       "sky",
       "night",
       "evening"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-clouds",
@@ -1137,7 +1577,8 @@
       "sky",
       "natural",
       "day"
-    ]
+    ],
+    "regions": []
   },
   {
     "slug": "scene-silver-fern",
@@ -1152,6 +1593,9 @@
       "scenery",
       "ground",
       "natural"
+    ],
+    "regions": [
+      "nz"
     ]
   },
   {
@@ -1167,6 +1611,103 @@
       "scenery",
       "ground",
       "natural"
+    ],
+    "regions": [
+      "nz"
     ]
+  },
+  {
+    "slug": "scene-pond",
+    "name": "Woodland Pond Scene",
+    "layer": "back",
+    "category": "scene",
+    "anchor": "none",
+    "contexts": [
+      "shadowbox"
+    ],
+    "triggers": [
+      "natural"
+    ],
+    "zones": [
+      "water",
+      "shore"
+    ],
+    "biomes": [
+      "wetland",
+      "forest",
+      "meadow"
+    ],
+    "regions": [],
+    "surface_y": 0.72
+  },
+  {
+    "slug": "scene-coastal-rock",
+    "name": "Coastal Rock Shore Scene",
+    "layer": "back",
+    "category": "scene",
+    "anchor": "none",
+    "contexts": [
+      "shadowbox"
+    ],
+    "triggers": [
+      "natural"
+    ],
+    "zones": [
+      "shore",
+      "ground"
+    ],
+    "biomes": [
+      "coastal"
+    ],
+    "regions": [],
+    "surface_y": 0.64
+  },
+  {
+    "slug": "scene-ice-floe",
+    "name": "Polar Ice Floe Scene",
+    "layer": "back",
+    "category": "scene",
+    "anchor": "none",
+    "contexts": [
+      "shadowbox"
+    ],
+    "triggers": [
+      "cold",
+      "winter",
+      "snow"
+    ],
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "polar"
+    ],
+    "regions": [],
+    "surface_y": 0.66
+  },
+  {
+    "slug": "scene-fallen-log",
+    "name": "Mossy Fallen Log Scene",
+    "layer": "back",
+    "category": "scene",
+    "anchor": "none",
+    "contexts": [
+      "shadowbox"
+    ],
+    "triggers": [
+      "natural"
+    ],
+    "zones": [
+      "ground"
+    ],
+    "biomes": [
+      "forest",
+      "bush",
+      "meadow"
+    ],
+    "regions": [],
+    "surface_y": 0.68
   }
 ]

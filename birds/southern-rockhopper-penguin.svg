@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-southern-rockhopper-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-southern-rockhopper-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-southern-rockhopper-penguin">
+      <path d="M 245.9 133.6 C 281.1 132.5 302.6 163.4 307.0 203.1 C 334.4 248.1 342.2 316.4 328.5 372.5 C 319.9 400.6 270.6 408.0 225.4 397.8 C 187.4 388.1 176.8 334.2 186.8 272.0 C 197.2 225.7 206.4 196.3 208.6 169.0 C 208.1 142.5 222.2 133.0 244.1 135.7 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#DCA69E" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 319.3 362.4 L 368.4 399.4 L 348.3 414.5 L 302.9 387.6 Z" fill="#262E36" filter="url(#drop-southern-rockhopper-penguin)"/>
+  <path d="M 242.2 149.0 C 275.9 127.8 315.5 132.4 336.5 153.4 C 310.7 157.1 294.5 167.2 274.8 173.9 Z" fill="#E8C64A" filter="url(#drop-southern-rockhopper-penguin)"/>
+  <path d="M 245.9 133.6 C 281.1 132.5 302.6 163.4 307.0 203.1 C 334.4 248.1 342.2 316.4 328.5 372.5 C 319.9 400.6 270.6 408.0 225.4 397.8 C 187.4 388.1 176.8 334.2 186.8 272.0 C 197.2 225.7 206.4 196.3 208.6 169.0 C 208.1 142.5 222.2 133.0 244.1 135.7 Z" fill="#3C4650" filter="url(#drop-southern-rockhopper-penguin)"/>
+  <g clip-path="url(#bodyclip-southern-rockhopper-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4F0E8" filter="url(#lift-southern-rockhopper-penguin)"/></g>
+  <g clip-path="url(#bodyclip-southern-rockhopper-penguin)"><path d="M 184.7 120.6 L 316.1 118.3 L 306.0 217.3 C 266.3 233.4 224.8 231.0 188.6 218.0 Z" fill="#242A30" filter="url(#lift-southern-rockhopper-penguin)"/></g>
+  <g clip-path="url(#bodyclip-southern-rockhopper-penguin)"><path d="M 203.9 168.9 Q 240.8 156.2 294.1 173.3 L 290.9 182.8 Q 243.2 170.7 202.2 177.6 Z" fill="#E8C64A" filter="url(#lift-southern-rockhopper-penguin)"/></g>
+  <path d="M 272.8 229.2 C 300.2 231.4 322.6 278.9 336.8 356.6 C 340.9 370.7 326.5 379.5 312.5 370.3 C 287.1 349.0 263.8 299.0 259.6 253.8 C 255.2 235.8 262.1 226.5 272.3 226.0 Z" fill="#262E36" filter="url(#lift-southern-rockhopper-penguin)"/>
+  <g filter="url(#lift-southern-rockhopper-penguin)"><polygon points="208.7,176.5 150.3,187.4 207.2,198.1" fill="#C45638"/><polygon points="208.2,175.7 150.7,187.7 208.9,187.0" fill="#DF8462" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#B8322A"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

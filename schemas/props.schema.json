@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://paperbirb.perchframe.org/schemas/props.schema.json",
+  "title": "PaperBIRB Composable Props",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "slug",
+      "name",
+      "layer",
+      "category",
+      "anchor",
+      "triggers"
+    ],
+    "properties": {
+      "slug": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "layer": {
+        "type": "string",
+        "enum": [
+          "back",
+          "front"
+        ]
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "natural",
+          "weather",
+          "seasonal",
+          "fun",
+          "backdrop",
+          "scenery",
+          "scene"
+        ]
+      },
+      "anchor": {
+        "type": "string",
+        "enum": [
+          "crown",
+          "eye",
+          "neck",
+          "feet",
+          "none"
+        ]
+      },
+      "contexts": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "portrait",
+            "shadowbox"
+          ]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "triggers": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "zones": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "canopy",
+            "trunk",
+            "ground",
+            "water",
+            "shore",
+            "air"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "biomes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "forest",
+            "wetland",
+            "coastal",
+            "polar",
+            "meadow",
+            "desert",
+            "bush"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "regions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "na",
+            "eu",
+            "nz",
+            "polar",
+            "sa",
+            "af",
+            "au",
+            "as"
+          ]
+        },
+        "uniqueItems": true
+      },
+      "surface_y": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1.0
+      },
+      "compatible_archetypes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "songbird",
+            "crested",
+            "wren",
+            "woodpecker",
+            "crow",
+            "dove",
+            "owl",
+            "hummingbird",
+            "hawk",
+            "heron",
+            "duck",
+            "shorebird",
+            "gamebird",
+            "gull",
+            "alcid",
+            "pelican",
+            "kiwi",
+            "parrot",
+            "kakapo",
+            "takahe",
+            "weka",
+            "falcon",
+            "honeyeater",
+            "penguin"
+          ]
+        },
+        "uniqueItems": true
+      }
+    },
+    "additionalProperties": false
+  }
+}

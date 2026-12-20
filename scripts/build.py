@@ -28,6 +28,23 @@ PROPS_FILE = ROOT / "props.json"
 BIRDS_DIR = ROOT / "birds"
 PROPS_DIR = ROOT / "props"
 PREVIEW_DIR = ROOT / "preview"
+SCHEMAS_DIR = ROOT / "schemas"
+
+SCHEMA_VERSION = 2
+
+VALID_ZONES: tuple[str, ...] = ("canopy", "trunk", "ground", "water", "shore", "air")
+VALID_BIOMES: tuple[str, ...] = ("forest", "wetland", "coastal", "polar", "meadow", "desert", "bush")
+VALID_ACTIVITIES: tuple[str, ...] = ("diurnal", "nocturnal", "crepuscular")
+VALID_REGIONS: tuple[str, ...] = ("na", "eu", "nz", "polar", "sa", "af", "au", "as")
+VALID_PROP_CATEGORIES: tuple[str, ...] = (
+    "natural",
+    "weather",
+    "seasonal",
+    "fun",
+    "backdrop",
+    "scenery",
+    "scene",
+)
 
 CANONICAL_ANCHORS: dict[str, list[int]] = {
     "crown": [254, 168],
@@ -196,6 +213,9 @@ VALID_MASKS = frozenset(
         "hoiho_band",
         "kaka_face",
         "falcon_face",
+        "emperor_neck",
+        "rockhopper_crest",
+        "chinstrap_band",
     }
 )
 
@@ -236,6 +256,264 @@ def resolve_anchors(sp: dict[str, Any]) -> dict[str, list[int]]:
             raise ValueError(f"Out-of-bounds anchor {k!r} for {sp.get('slug')!r}: [{x}, {y}]")
         merged[k] = [x, y]
     return merged
+
+
+ARCHETYPE_DEFAULTS: dict[str, dict[str, Any]] = {
+    "songbird": {"zones": ["canopy", "ground"], "biomes": ["forest", "meadow"], "activity": "diurnal"},
+    "crested": {"zones": ["canopy", "ground"], "biomes": ["forest", "meadow"], "activity": "diurnal"},
+    "wren": {"zones": ["canopy", "ground"], "biomes": ["forest", "bush", "meadow"], "activity": "diurnal"},
+    "woodpecker": {"zones": ["trunk", "canopy"], "biomes": ["forest"], "activity": "diurnal"},
+    "crow": {"zones": ["canopy", "ground"], "biomes": ["forest", "meadow"], "activity": "diurnal"},
+    "dove": {"zones": ["canopy", "ground"], "biomes": ["forest", "meadow"], "activity": "diurnal"},
+    "owl": {"zones": ["canopy"], "biomes": ["forest"], "activity": "nocturnal"},
+    "hummingbird": {"zones": ["air", "canopy"], "biomes": ["forest", "meadow"], "activity": "diurnal"},
+    "hawk": {"zones": ["canopy"], "biomes": ["forest", "meadow"], "activity": "diurnal"},
+    "heron": {"zones": ["water", "shore"], "biomes": ["wetland", "coastal"], "activity": "diurnal"},
+    "duck": {"zones": ["water", "shore"], "biomes": ["wetland", "coastal"], "activity": "diurnal"},
+    "shorebird": {"zones": ["shore", "ground", "water"], "biomes": ["coastal", "wetland"], "activity": "diurnal"},
+    "gamebird": {"zones": ["ground"], "biomes": ["forest", "meadow"], "activity": "diurnal"},
+    "gull": {"zones": ["shore", "water", "ground"], "biomes": ["coastal", "wetland"], "activity": "diurnal"},
+    "alcid": {"zones": ["shore", "water"], "biomes": ["coastal", "polar"], "activity": "diurnal"},
+    "pelican": {"zones": ["water", "shore"], "biomes": ["coastal", "wetland"], "activity": "diurnal"},
+    "kiwi": {"zones": ["ground"], "biomes": ["bush", "forest"], "activity": "nocturnal"},
+    "parrot": {"zones": ["canopy"], "biomes": ["bush", "forest"], "activity": "diurnal"},
+    "kakapo": {"zones": ["ground"], "biomes": ["bush", "forest"], "activity": "nocturnal"},
+    "takahe": {"zones": ["ground"], "biomes": ["meadow", "bush"], "activity": "diurnal"},
+    "weka": {"zones": ["ground"], "biomes": ["bush", "coastal", "meadow"], "activity": "diurnal"},
+    "falcon": {"zones": ["canopy"], "biomes": ["forest", "meadow", "bush"], "activity": "diurnal"},
+    "honeyeater": {"zones": ["canopy"], "biomes": ["bush", "forest"], "activity": "diurnal"},
+    "penguin": {"zones": ["shore", "ground", "water"], "biomes": ["coastal", "polar"], "activity": "diurnal"},
+}
+
+NZ_ENDEMIC_ARCHS = frozenset({"kiwi", "kakapo", "takahe", "weka", "honeyeater"})
+
+
+def resolve_species_meta(sp: dict[str, Any]) -> dict[str, Any]:
+    """Resolve ordered zones, biomes, activity, and regions from archetype defaults + overrides."""
+    arch = sp.get("archetype", "songbird")
+    if arch not in ARCHETYPE_DEFAULTS:
+        raise ValueError(f"Missing ARCHETYPE_DEFAULTS for archetype {arch!r}")
+    base = ARCHETYPE_DEFAULTS[arch]
+    zones = list(sp["zones"]) if sp.get("zones") else list(base["zones"])
+    biomes = list(sp["biomes"]) if sp.get("biomes") else list(base["biomes"])
+    activity = str(sp.get("activity") or base["activity"])
+    if sp.get("regions"):
+        regions = list(sp["regions"])
+    elif _is_nz_species(sp):
+        regions = ["nz"]
+    else:
+        regions = ["na", "eu"]
+    return {
+        "zones": zones,
+        "biomes": biomes,
+        "activity": activity,
+        "regions": regions,
+    }
+
+
+def derive_compatible_archetypes(prop: dict[str, Any]) -> list[str]:
+    """Derive v1-compatible archetype list from v2 zones/biomes for transitional consumers."""
+    if prop.get("layer") != "back" or prop.get("category") in ("scenery", "scene"):
+        return []
+    p_zones = prop.get("zones") or []
+    p_biomes = prop.get("biomes") or []
+    if not p_zones and not p_biomes:
+        return []
+    matched: list[str] = []
+    for arch, defaults in ARCHETYPE_DEFAULTS.items():
+        if p_zones and not any(z in defaults["zones"] for z in p_zones):
+            continue
+        if p_biomes and not any(b in defaults["biomes"] for b in p_biomes):
+            continue
+        matched.append(arch)
+    return matched
+
+
+def build_json_schemas() -> dict[str, dict[str, Any]]:
+    """Generate Draft 2020-12 JSON Schemas from build.py constants (single source of truth)."""
+    hex_color = {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}
+    slug_str = {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}
+    point_2d = {
+        "type": "array",
+        "items": {"type": "integer", "minimum": 0, "maximum": 512},
+        "minItems": 2,
+        "maxItems": 2,
+    }
+    anchors_obj = {
+        "type": "object",
+        "properties": {k: point_2d for k in CANONICAL_ANCHORS},
+        "additionalProperties": False,
+    }
+    zone_arr = {
+        "type": "array",
+        "items": {"type": "string", "enum": list(VALID_ZONES)},
+        "minItems": 1,
+        "uniqueItems": True,
+    }
+    biome_arr = {
+        "type": "array",
+        "items": {"type": "string", "enum": list(VALID_BIOMES)},
+        "uniqueItems": True,
+    }
+    region_arr = {
+        "type": "array",
+        "items": {"type": "string", "enum": list(VALID_REGIONS)},
+        "uniqueItems": True,
+    }
+
+    species_item_props: dict[str, Any] = {
+        "slug": slug_str,
+        "common_name": {"type": "string", "minLength": 1},
+        "maori_name": {"type": "string", "minLength": 1},
+        "scientific_name": {"type": "string", "minLength": 1},
+        "ebird_code": {"type": "string", "pattern": "^[a-z0-9]{4,8}$"},
+        "archetype": {"type": "string", "enum": list(ARCHETYPE_ANCHORS.keys())},
+        "relative_scale": {"type": "number", "minimum": 0.30, "maximum": 1.0},
+        "zones": zone_arr,
+        "biomes": biome_arr,
+        "activity": {"type": "string", "enum": list(VALID_ACTIVITIES)},
+        "regions": region_arr,
+        "anchors": anchors_obj,
+        "beak_style": {"type": "string", "enum": sorted(VALID_BEAK_STYLES)},
+        "tail_style": {"type": "string", "enum": ["forked", "fanned", "long"]},
+        "mask": {"oneOf": [{"type": "string", "enum": sorted(VALID_MASKS)}, hex_color]},
+        "epaulet": {"type": "array", "items": hex_color, "minItems": 2, "maxItems": 2},
+        "breast_band": {
+            "type": "array",
+            "prefixItems": [hex_color, {"type": "string", "enum": ["single", "double", "collar"]}],
+            "minItems": 2,
+            "maxItems": 2,
+        },
+    }
+    for ckey in (
+        "body", "wing", "tail", "tail_tip", "belly", "flank", "undertail",
+        "hood", "throat", "wattle", "crest", "ear_tufts", "cap", "crown_patch",
+        "nape", "wing_bar", "wing_patch", "breast_patch", "breast_streaks",
+        "speckles", "eye_ring", "eye_color", "beak", "beak_hi", "legs",
+    ):
+        species_item_props[ckey] = hex_color
+
+    species_schema = {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://paperbirb.perchframe.org/schemas/species.schema.json",
+        "title": "PaperBIRB Species Recipes",
+        "type": "array",
+        "items": {
+            "type": "object",
+            "required": [
+                "slug", "common_name", "scientific_name", "ebird_code",
+                "archetype", "relative_scale", "body", "wing", "beak",
+            ],
+            "properties": species_item_props,
+            "additionalProperties": False,
+        },
+    }
+
+    prop_item = {
+        "type": "object",
+        "required": ["slug", "name", "layer", "category", "anchor", "triggers"],
+        "properties": {
+            "slug": slug_str,
+            "name": {"type": "string", "minLength": 1},
+            "layer": {"type": "string", "enum": ["back", "front"]},
+            "category": {"type": "string", "enum": list(VALID_PROP_CATEGORIES)},
+            "anchor": {"type": "string", "enum": [*CANONICAL_ANCHORS.keys(), "none"]},
+            "contexts": {
+                "type": "array",
+                "items": {"type": "string", "enum": ["portrait", "shadowbox"]},
+                "minItems": 1,
+                "uniqueItems": True,
+            },
+            "triggers": {"type": "array", "items": {"type": "string"}},
+            "zones": {
+                "type": "array",
+                "items": {"type": "string", "enum": list(VALID_ZONES)},
+                "uniqueItems": True,
+            },
+            "biomes": biome_arr,
+            "regions": region_arr,
+            "surface_y": {"type": "number", "minimum": 0.0, "maximum": 1.0},
+            "compatible_archetypes": {
+                "type": "array",
+                "items": {"type": "string", "enum": list(ARCHETYPE_ANCHORS.keys())},
+                "uniqueItems": True,
+            },
+        },
+        "additionalProperties": False,
+    }
+
+    props_schema = {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://paperbirb.perchframe.org/schemas/props.schema.json",
+        "title": "PaperBIRB Composable Props",
+        "type": "array",
+        "items": prop_item,
+    }
+
+    catalog_prop_item = json.loads(json.dumps(prop_item))
+    catalog_prop_item["required"] = [*prop_item["required"], "file", "license"]
+    catalog_prop_item["properties"]["file"] = {"type": "string", "pattern": "^props/[a-z0-9-]+\\.svg$"}
+    catalog_prop_item["properties"]["license"] = {"type": "string"}
+
+    catalog_schema = {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://paperbirb.perchframe.org/schemas/catalog.schema.json",
+        "title": "PaperBIRB Catalog v2",
+        "type": "object",
+        "required": ["schema_version", "license", "canonical_anchors", "species", "props"],
+        "properties": {
+            "$schema": {"type": "string"},
+            "schema_version": {"type": "integer", "const": SCHEMA_VERSION},
+            "license": {"type": "string"},
+            "canonical_anchors": {
+                "type": "object",
+                "required": list(CANONICAL_ANCHORS.keys()),
+                "properties": {k: point_2d for k in CANONICAL_ANCHORS},
+                "additionalProperties": False,
+            },
+            "species": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "required": [
+                        "slug", "common_name", "scientific_name", "ebird_code",
+                        "archetype", "relative_scale", "zones", "biomes",
+                        "activity", "regions", "anchors", "file", "license",
+                    ],
+                    "properties": {
+                        "slug": slug_str,
+                        "common_name": {"type": "string", "minLength": 1},
+                        "maori_name": {"type": "string", "minLength": 1},
+                        "scientific_name": {"type": "string", "minLength": 1},
+                        "ebird_code": {"type": "string", "pattern": "^[a-z0-9]{4,8}$"},
+                        "archetype": {"type": "string", "enum": list(ARCHETYPE_ANCHORS.keys())},
+                        "relative_scale": {"type": "number", "minimum": 0.30, "maximum": 1.0},
+                        "zones": zone_arr,
+                        "biomes": biome_arr,
+                        "activity": {"type": "string", "enum": list(VALID_ACTIVITIES)},
+                        "regions": region_arr,
+                        "anchors": {
+                            "type": "object",
+                            "required": list(CANONICAL_ANCHORS.keys()),
+                            "properties": {k: point_2d for k in CANONICAL_ANCHORS},
+                            "additionalProperties": False,
+                        },
+                        "file": {"type": "string", "pattern": "^birds/[a-z0-9-]+\\.svg$"},
+                        "license": {"type": "string"},
+                    },
+                    "additionalProperties": False,
+                },
+            },
+            "props": {"type": "array", "items": catalog_prop_item},
+        },
+        "additionalProperties": False,
+    }
+
+    return {
+        "species.schema.json": species_schema,
+        "props.schema.json": props_schema,
+        "catalog.schema.json": catalog_schema,
+    }
 
 
 def _hc_rng(seed: str, idx: int) -> float:
@@ -598,6 +876,84 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'    <rect x="401" y="328" width="11" height="32" rx="5.5" transform="rotate(12 406 344)" fill="#6D472B"/>\n'
             f"  </g>"
         )
+    elif slug == "ground-coastal-rock":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="264" cy="444" rx="176" ry="18" fill="#3B6E8C"/>\n'
+            f'    <path d="M 96 446 L 122 414 Q 186 408 264 410 Q 344 408 408 416 L 430 446 Z" fill="#68727A"/>\n'
+            f'    <path d="M 136 444 L 154 418 Q 220 412 318 414 L 382 424 L 396 444 Z" fill="#7E8890"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="56" ry="6" fill="#4B535A" opacity="0.55"/>\n'
+            f'    <ellipse cx="152" cy="436" rx="16" ry="6" fill="#525B63"/>\n'
+            f'    <ellipse cx="364" cy="438" rx="18" ry="6" fill="#5B656D"/>\n'
+            f"  </g>"
+        )
+    elif slug == "ground-sandy-shore":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="264" cy="446" rx="178" ry="16" fill="#4B7E99"/>\n'
+            f'    <path d="M 90 444 Q 160 408 264 410 Q 368 408 438 444 Z" fill="#D4BA8C"/>\n'
+            f'    <path d="M 122 444 Q 204 418 326 420 Q 380 424 414 444 Z" fill="#E2CCA0"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="54" ry="5.5" fill="#A68B60" opacity="0.5"/>\n'
+            f'    <ellipse cx="154" cy="434" rx="10" ry="5" fill="#C49A7A"/>\n'
+            f'    <ellipse cx="372" cy="432" rx="9" ry="5" fill="#EAE0CE"/>\n'
+            f'    <ellipse cx="348" cy="438" rx="7" ry="4" fill="#B59E7E"/>\n'
+            f"  </g>"
+        )
+    elif slug == "ground-ice-floe":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="264" cy="448" rx="178" ry="18" fill="#2B5B78"/>\n'
+            f'    <polygon points="94,424 128,412 396,412 434,426 416,448 112,448" fill="#A9CCE0"/>\n'
+            f'    <polygon points="104,420 136,410 392,410 424,422 394,432 134,432" fill="#E6F1F7"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="56" ry="5.5" fill="#89B2CC" opacity="0.55"/>\n'
+            f'    <polygon points="122,424 148,424 140,442 114,440" fill="#7EAAC6" opacity="0.65"/>\n'
+            f'    <polygon points="368,424 404,424 394,442 358,440" fill="#8BB6D1" opacity="0.65"/>\n'
+            f"  </g>"
+        )
+    elif slug == "ground-forest-floor":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 92 444 Q 170 406 264 410 Q 358 406 436 444 Z" fill="#5A4636"/>\n'
+            f'    <path d="M 114 442 Q 186 414 264 416 Q 344 414 414 442 Z" fill="#4B6B46"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="56" ry="5.5" fill="#32472F" opacity="0.55"/>\n'
+            f'    <ellipse cx="148" cy="432" rx="14" ry="6" transform="rotate(-14 148 432)" fill="#B5653A"/>\n'
+            f'    <ellipse cx="374" cy="430" rx="13" ry="6" transform="rotate(16 374 430)" fill="#C97D42"/>\n'
+            f'    <path d="M 122 426 Q 106 394 94 378 M 398 424 Q 414 394 424 378" stroke="#3D6B4A" stroke-width="5" stroke-linecap="round" fill="none"/>\n'
+            f"  </g>"
+        )
+    elif slug == "ground-mossy-log":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 94 422 Q 264 406 430 420 L 424 452 Q 264 440 98 452 Z" fill="#634A37"/>\n'
+            f'    <ellipse cx="98" cy="437" rx="12" ry="15" fill="#8C6E52"/>\n'
+            f'    <ellipse cx="98" cy="437" rx="6" ry="8" fill="#634A37"/>\n'
+            f'    <path d="M 134 420 Q 194 408 264 412 Q 332 408 388 420 Q 326 426 264 424 Q 196 426 134 420 Z" fill="#5A8252"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="54" ry="5.5" fill="#3B5436" opacity="0.5"/>\n'
+            f'    <rect x="374" y="406" width="8" height="16" rx="3" fill="#E8DCC6"/>\n'
+            f'    <path d="M 364 408 Q 378 392 392 408 Z" fill="#C45C3E"/>\n'
+            f"  </g>"
+        )
+    elif slug == "ground-tussock-grass":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 94 446 Q 174 408 264 410 Q 354 408 434 446 Z" fill="#7D6C46"/>\n'
+            f'    <path d="M 122 444 Q 204 416 324 418 Q 378 422 408 444 Z" fill="#9E8B56"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="54" ry="5.5" fill="#5C4F32" opacity="0.5"/>\n'
+            f'    <path d="M 128 426 Q 112 384 96 364 M 142 424 Q 134 386 128 360 M 388 426 Q 402 386 416 364 M 374 424 Q 382 388 390 362" stroke="#B89F5D" stroke-width="5" stroke-linecap="round" fill="none"/>\n'
+            f'    <path d="M 152 428 Q 148 398 144 380 M 364 428 Q 368 398 372 380" stroke="#7A8F52" stroke-width="4.5" stroke-linecap="round" fill="none"/>\n'
+            f"  </g>"
+        )
+    elif slug == "trunk-bark":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 118 48 Q 108 260 116 472 L 244 472 Q 238 260 246 48 Z" fill="#5C4433"/>\n'
+            f'    <path d="M 196 48 Q 192 260 198 472 L 244 472 Q 238 260 246 48 Z" fill="#6E533E"/>\n'
+            f'    <path d="M 142 96 L 138 172 M 168 156 L 164 248 M 144 282 L 140 374 M 214 118 L 210 198 M 218 264 L 214 352" stroke="#453224" stroke-width="5" stroke-linecap="round"/>\n'
+            f'    <path d="M 226 404 Q 282 406 336 420 L 328 440 Q 278 428 224 434 Z" fill="#5C4433"/>\n'
+            f'    <ellipse cx="268" cy="418" rx="42" ry="5.5" fill="#3E2C1F" opacity="0.5"/>\n'
+            f'    <path d="M 228 164 Q 264 148 286 156 Q 266 176 228 176 Z" fill="#46724D"/>\n'
+            f"  </g>"
+        )
     elif slug == "bg-pine-grove":
         body = (
             f'<g filter="url(#{fid})">\n'
@@ -770,6 +1126,40 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'  </g>\n'
             f'  <path d="M 88 426 Q 240 404 426 420 L 422 438 Q 240 422 84 442 Z" fill="#634E3C" filter="url(#{fid})"/>'
         )
+    elif slug == "bg-ice-shelf":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <polygon points="48,376 112,240 184,334 246,274 334,344 406,226 468,376" fill="#9BC0D6"/>\n'
+            f'    <polygon points="112,240 150,348 76,376" fill="#CFE4F0" opacity="0.8"/>\n'
+            f'    <polygon points="406,226 446,376 370,356" fill="#CFE4F0" opacity="0.8"/>\n'
+            f'    <ellipse cx="264" cy="444" rx="196" ry="20" fill="#2B5B78"/>\n'
+            f'    <polygon points="88,424 128,410 402,410 440,424 418,448 110,448" fill="#E6F1F7"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="56" ry="5.5" fill="#89B2CC" opacity="0.55"/>\n'
+            f"  </g>"
+        )
+    elif slug == "bg-forest-floor":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <rect x="74" y="132" width="38" height="292" rx="10" fill="#523D2E"/>\n'
+            f'    <rect x="400" y="146" width="36" height="278" rx="10" fill="#5B4434"/>\n'
+            f'    <path d="M 52 444 Q 158 388 264 402 Q 366 386 464 444 Z" fill="#3D5E3C"/>\n'
+            f'    <path d="M 96 444 Q 186 410 264 412 Q 344 410 430 444 Z" fill="#52754B"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="56" ry="5.5" fill="#2E452B" opacity="0.55"/>\n'
+            f'    <rect x="132" y="396" width="8" height="18" rx="3" fill="#E8DCC6"/>\n'
+            f'    <path d="M 122 398 Q 136 382 150 398 Z" fill="#C45C3E"/>\n'
+            f'    <ellipse cx="384" cy="426" rx="14" ry="6" transform="rotate(14 384 426)" fill="#C97D42"/>\n'
+            f"  </g>"
+        )
+    elif slug == "bg-sandy-beach":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <path d="M 48 404 Q 148 344 268 378 Q 372 346 466 404 L 466 434 L 48 434 Z" fill="#467A96"/>\n'
+            f'    <path d="M 58 446 Q 156 396 264 408 Q 368 398 456 446 Z" fill="#D4BA8C"/>\n'
+            f'    <path d="M 104 446 Q 198 416 328 418 Q 388 424 424 446 Z" fill="#E4CFA4"/>\n'
+            f'    <ellipse cx="264" cy="418" rx="54" ry="5.5" fill="#A68B60" opacity="0.5"/>\n'
+            f'    <path d="M 104 416 Q 92 368 80 342 M 118 416 Q 114 374 120 348 M 404 416 Q 416 372 428 346" stroke="#8C9B6E" stroke-width="4.5" stroke-linecap="round" fill="none"/>\n'
+            f"  </g>"
+        )
     elif slug == "scene-pine-tree":
         body = (
             f'<g filter="url(#{fid})">\n'
@@ -916,6 +1306,56 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
             f'      <path d="M 322 216 Q 366 238 388 262 Q 352 244 318 220 Z"/>\n'
             f"    </g>\n"
             f'    <circle cx="204" cy="214" r="10" fill="#3B6440"/><circle cx="318" cy="210" r="10" fill="#3B6440"/>\n'
+            f"  </g>"
+        )
+    elif slug == "scene-pond":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="256" cy="396" rx="228" ry="62" fill="#4B6E4A"/>\n'
+            f'    <ellipse cx="256" cy="394" rx="204" ry="48" fill="#3B6E8C"/>\n'
+            f'    <ellipse cx="256" cy="390" rx="164" ry="32" fill="#528CAE"/>\n'
+            f'    <path d="M 118 392 Q 186 382 256 392 Q 326 402 394 390" stroke="#D9E8F2" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.68"/>\n'
+            f'    <ellipse cx="106" cy="384" rx="24" ry="10" fill="#4A8058"/>\n'
+            f'    <ellipse cx="404" cy="388" rx="26" ry="11" fill="#3D6B4A"/>\n'
+            f'    <path d="M 74 378 Q 62 326 52 292 M 88 378 Q 86 332 94 298 M 436 380 Q 448 326 458 292" stroke="#3D6B4A" stroke-width="5.5" stroke-linecap="round" fill="none"/>\n'
+            f'    <rect x="48" y="298" width="10" height="28" rx="5" transform="rotate(-12 53 312)" fill="#6D472B"/>\n'
+            f'    <rect x="452" y="298" width="10" height="28" rx="5" transform="rotate(12 457 312)" fill="#6D472B"/>\n'
+            f"  </g>"
+        )
+    elif slug == "scene-coastal-rock":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="256" cy="436" rx="228" ry="42" fill="#3B6E8C"/>\n'
+            f'    <path d="M 44 434 L 78 336 Q 168 320 256 326 Q 348 320 434 338 L 468 434 Z" fill="#68727A"/>\n'
+            f'    <path d="M 96 432 L 122 346 Q 214 332 332 338 L 398 358 L 424 432 Z" fill="#7F8A92"/>\n'
+            f'    <path d="M 88 340 Q 170 326 256 330 Q 344 326 420 342" stroke="#9AA5AD" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.6"/>\n'
+            f'    <ellipse cx="144" cy="408" rx="28" ry="11" fill="#545E66"/>\n'
+            f'    <ellipse cx="366" cy="412" rx="30" ry="12" fill="#5D6770"/>\n'
+            f"  </g>"
+        )
+    elif slug == "scene-ice-floe":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="256" cy="434" rx="228" ry="44" fill="#2B5B78"/>\n'
+            f'    <polygon points="44,358 92,332 420,332 468,360 442,432 70,432" fill="#9BC3DA"/>\n'
+            f'    <polygon points="56,350 98,328 414,328 456,352 418,376 94,376" fill="#E6F1F7"/>\n'
+            f'    <polygon points="82,366 138,366 124,422 72,418" fill="#7AA7C4" opacity="0.65"/>\n'
+            f'    <polygon points="366,368 430,368 416,422 354,420" fill="#82AFCB" opacity="0.65"/>\n'
+            f'    <path d="M 106 438 Q 186 428 256 438 Q 332 448 408 436" stroke="#CFE4F0" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.65"/>\n'
+            f"  </g>"
+        )
+    elif slug == "scene-fallen-log":
+        body = (
+            f'<g filter="url(#{fid})">\n'
+            f'    <ellipse cx="256" cy="434" rx="224" ry="34" fill="#466341"/>\n'
+            f'    <path d="M 52 362 Q 256 336 458 358 L 450 434 Q 256 416 58 434 Z" fill="#634A37"/>\n'
+            f'    <ellipse cx="58" cy="398" rx="18" ry="34" fill="#8C6E52"/>\n'
+            f'    <ellipse cx="58" cy="398" rx="9" ry="18" fill="#634A37"/>\n'
+            f'    <path d="M 104 358 Q 182 340 256 346 Q 334 340 412 356 Q 332 370 256 368 Q 180 370 104 358 Z" fill="#5A8252"/>\n'
+            f'    <rect x="386" y="326" width="12" height="28" rx="4" fill="#E8DCC6"/>\n'
+            f'    <path d="M 368 330 Q 392 304 416 330 Z" fill="#C45C3E"/>\n'
+            f'    <rect x="116" y="336" width="10" height="22" rx="4" fill="#E8DCC6"/>\n'
+            f'    <path d="M 102 340 Q 121 320 140 340 Z" fill="#D17842"/>\n'
             f"  </g>"
         )
     elif slug == "music-notes":
@@ -1212,7 +1652,8 @@ def render_prop_svg(prop: dict[str, Any]) -> str:
   {body}
 </svg>
 """
-    prop_amp = 6.2 if prop.get("category") in ("natural", "backdrop", "scenery") else 2.6
+    cat = prop.get("category")
+    prop_amp = 4.0 if cat == "scene" else (6.2 if cat in ("natural", "backdrop", "scenery") else 2.6)
     return apply_handcut(svg, slug, prop_amp, is_bird=False)
 
 
@@ -1435,14 +1876,21 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
     elif arch == "shorebird":
         parts.append(f'<path d="M 342 308 L 432 344 L 414 368 L 324 336 Z" fill="{tail}" filter="url(#drop-{sid})"/>')
     elif arch == "gamebird":
-        parts.append(
-            f'<path d="M 314 278 C 362 162, 466 190, 464 304 C 462 368, 396 392, 326 362 Z" fill="{tail}" filter="url(#drop-{sid})"/>'
-        )
-        if tail_tip:
+        if tail_style == "long":
             parts.append(
-                f'<path d="M 378 206 C 430 212, 464 252, 464 304 C 462 340, 434 366, 398 372 '
-                f'C 424 346, 438 318, 436 286 C 434 248, 412 220, 378 206 Z" fill="{tail_tip}"/>'
+                f'<path d="M 326 308 L 474 264 L 466 292 L 324 342 Z" fill="{tail}" filter="url(#drop-{sid})"/>'
             )
+            if tail_tip:
+                parts.append(f'<path d="M 434 276 L 474 264 L 466 292 L 426 304 Z" fill="{tail_tip}"/>')
+        else:
+            parts.append(
+                f'<path d="M 314 278 C 362 162, 466 190, 464 304 C 462 368, 396 392, 326 362 Z" fill="{tail}" filter="url(#drop-{sid})"/>'
+            )
+            if tail_tip:
+                parts.append(
+                    f'<path d="M 378 206 C 430 212, 464 252, 464 304 C 462 340, 434 366, 398 372 '
+                    f'C 424 346, 438 318, 436 286 C 434 248, 412 220, 378 206 Z" fill="{tail_tip}"/>'
+                )
     elif arch == "gull":
         if tail_style == "forked":
             parts.append(
@@ -1523,6 +1971,11 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
         elif arch in ("duck", "gamebird"):
             parts.append(
                 f'<path d="M 218 156 C 254 138, 294 148, 316 176 C 284 182, 260 188, 240 190 Z" '
+                f'fill="{crest}" filter="url(#drop-{sid})"/>'
+            )
+        elif arch == "penguin":
+            parts.append(
+                f'<path d="M 244 150 C 276 128, 314 134, 336 154 C 312 158, 294 166, 276 174 Z" '
                 f'fill="{crest}" filter="url(#drop-{sid})"/>'
             )
         else:
@@ -1818,6 +2271,13 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
                 f'fill="{hood}" filter="url(#lift-{sid})"/>'
                 f"</g>"
             )
+        elif arch == "penguin":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 184 120 L 318 120 L 308 216 C 268 232, 224 232, 190 218 Z" '
+                f'fill="{hood}" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
         else:
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
@@ -2059,6 +2519,26 @@ def _bird_layers(sp: dict[str, Any], sid: str) -> tuple[str, str]:
             parts.append(
                 f'<g clip-path="url(#bodyclip-{sid})">'
                 f'<path d="M 194 184 Q 246 168 308 186 L 306 202 Q 248 186 196 198 Z" fill="#EBD96B" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        elif mask == "emperor_neck":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 244 184 C 272 178, 294 196, 286 224 C 278 244, 250 256, 222 252 C 232 228, 240 206, 244 184 Z" fill="#E5982F" filter="url(#lift-{sid})"/>'
+                f'<path d="M 214 238 C 238 234, 266 238, 274 252 C 254 268, 222 268, 204 254 Z" fill="#F2C864" opacity="0.9"/>'
+                f"</g>"
+            )
+        elif mask == "rockhopper_crest":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 204 170 Q 242 158 294 174 L 292 184 Q 242 170 204 178 Z" fill="#E8C64A" filter="url(#lift-{sid})"/>'
+                f"</g>"
+            )
+        elif mask == "chinstrap_band":
+            parts.append(
+                f'<g clip-path="url(#bodyclip-{sid})">'
+                f'<path d="M 192 186 C 216 174, 256 174, 278 190 C 276 216, 248 230, 206 226 Z" fill="#F2EFE8" filter="url(#lift-{sid})"/>'
+                f'<path d="M 202 214 Q 238 228 274 206" stroke="#22272D" stroke-width="5.5" stroke-linecap="round" fill="none"/>'
                 f"</g>"
             )
         elif arch == "owl":
@@ -2626,13 +3106,33 @@ def _species_group(sp: dict[str, Any]) -> str:
     return "woodland"
 
 
+def _eval_quad_y(x: float, segments: list[tuple[tuple[float, float], tuple[float, float], tuple[float, float]]]) -> float:
+    """Evaluate y(x) on a piecewise quadratic Bezier curve."""
+    for (x0, y0), (x1, y1), (x2, y2) in segments:
+        if x0 <= x <= x2 or (x < x0 and (x0, y0) == segments[0][0]) or (x > x2 and (x2, y2) == segments[-1][2]):
+            a = x0 - 2.0 * x1 + x2
+            b = 2.0 * (x1 - x0)
+            c = x0 - x
+            if abs(a) < 1e-6:
+                t = -c / b if abs(b) > 1e-6 else 0.0
+            else:
+                disc = max(0.0, b * b - 4.0 * a * c)
+                sqrt_d = math.sqrt(disc)
+                t1 = (-b + sqrt_d) / (2.0 * a)
+                t2 = (-b - sqrt_d) / (2.0 * a)
+                t = t1 if 0.0 <= t1 <= 1.0 else t2
+            t = max(0.0, min(1.0, t))
+            return (1.0 - t) ** 2 * y0 + 2.0 * (1.0 - t) * t * y1 + t * t * y2
+    return segments[-1][2][1]
+
+
 def _build_shadowbox_svg(
     scene_id: str,
     title: str,
     subtitle: str,
     by_slug: dict[str, dict[str, Any]],
     prop_svgs: dict[str, str],
-    placements: list[tuple[str, int, int, float, bool]],
+    placements: list[tuple[str, float, float, float, bool]],
     scenery_items: list[tuple[str, int, int, float]],
     branches_svg: str,
 ) -> str:
@@ -2651,9 +3151,10 @@ def _build_shadowbox_svg(
                 f'<g transform="translate({sx}, {sy}) scale({ssc})">{ns_svg[inner_start:inner_end]}</g>'
             )
 
-    for slug, x, y, sc, flip in placements:
+    for slug, foot_x, foot_y, sc, flip in placements:
         sp = by_slug[slug]
         sid = f"c-{scene_id}-{slug}"
+        fx, fy = resolve_anchors(sp)["feet"]
         inner, bpath = _bird_layers(sp, sid)
         defs_extra.append(
             f'<filter id="drop-{sid}" x="-15%" y="-15%" width="135%" height="135%">'
@@ -2662,7 +3163,14 @@ def _build_shadowbox_svg(
             f'<feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/></filter>'
             f'<clipPath id="bodyclip-{sid}"><path d="{bpath}"/></clipPath>'
         )
-        tf = f"translate({x + int(512 * sc)}, {y}) scale({-sc}, {sc})" if flip else f"translate({x}, {y}) scale({sc})"
+        if flip:
+            tx = foot_x + fx * sc
+            ty = foot_y - fy * sc
+            tf = f"translate({tx:.1f}, {ty:.1f}) scale({-sc}, {sc})"
+        else:
+            tx = foot_x - fx * sc
+            ty = foot_y - fy * sc
+            tf = f"translate({tx:.1f}, {ty:.1f}) scale({sc})"
         placed.append(f'<g class="sb-bird" data-name="{sp["common_name"]}" transform="{tf}">{inner}</g>')
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" id="svg-{scene_id}">
@@ -2764,6 +3272,10 @@ def _build_html_pages(
                 "c": s["ebird_code"],
                 "a": s["archetype"],
                 "sc": s["relative_scale"],
+                "z": s.get("zones", []),
+                "b": s.get("biomes", []),
+                "act": s.get("activity", "diurnal"),
+                "r": s.get("regions", []),
                 "anc": s["anchors"],
             }
             for s in catalog
@@ -2779,6 +3291,9 @@ def _build_html_pages(
                 "anc": p["anchor"],
                 "ctx": p.get("contexts", ["portrait"]),
                 "tr": p.get("triggers", []),
+                "z": p.get("zones", []),
+                "b": p.get("biomes", []),
+                "r": p.get("regions", []),
                 "ca": p.get("compatible_archetypes", []),
             }
             for p in props_catalog
@@ -2787,6 +3302,28 @@ def _build_html_pages(
     )
     canonical_anchors_json = json.dumps(CANONICAL_ANCHORS, separators=(",", ":"))
 
+    by_slug_cat = {s["slug"]: s for s in catalog}
+
+    def _demo_slug_for_prop(p: dict[str, Any]) -> str:
+        p_zones = p.get("zones") or []
+        p_biomes = p.get("biomes") or []
+        p_regions = p.get("regions") or []
+        if "polar" in p_biomes and "emperor-penguin" in by_slug_cat:
+            return "emperor-penguin"
+        if "trunk" in p_zones and "canopy" not in p_zones and "downy-woodpecker" in by_slug_cat:
+            return "downy-woodpecker"
+        if "desert" in p_biomes and "greater-roadrunner" in by_slug_cat:
+            return "greater-roadrunner"
+        if "shore" in p_zones and "coastal" in p_biomes and "little-penguin" in by_slug_cat:
+            return "little-penguin"
+        if "ground" in p_zones and "canopy" not in p_zones and "north-island-brown-kiwi" in by_slug_cat:
+            return "north-island-brown-kiwi"
+        if "water" in p_zones and "canopy" not in p_zones:
+            return water_demo_slug
+        if "nz" in p_regions and "tui" in by_slug_cat:
+            return "tui"
+        return default_slug
+
     prop_cat_counts = {"all": len(props_catalog), "perch": 0, "backdrop": 0, "weather": 0, "fun": 0, "scenery": 0}
     prop_cards = []
     for p in props_catalog:
@@ -2794,9 +3331,9 @@ def _build_html_pages(
         anc = p["anchor"]
         cat = p["category"]
         contexts = p.get("contexts", ["portrait"])
-        is_scenery_only = contexts == ["shadowbox"] or cat == "scenery"
+        is_scenery_only = contexts == ["shadowbox"] or cat in ("scenery", "scene")
         compat = p.get("compatible_archetypes", [])
-        is_water_only = bool(compat) and default_sp["archetype"] not in compat
+        demo_slug = _demo_slug_for_prop(p)
 
         if is_scenery_only:
             ui_cat = "scenery"
@@ -2817,24 +3354,25 @@ def _build_html_pages(
         )
         if is_scenery_only:
             stage_inner = prop_img
-            badge = "scenery"
+            badge = cat
         else:
-            init_bird = water_demo_slug if is_water_only else default_slug
+            init_bird = demo_slug if (compat and default_sp["archetype"] not in compat) else (demo_slug if p.get("biomes") or p.get("regions") else default_slug)
             compat_attr = f' data-compat="{",".join(compat)}"' if compat else ""
+            demo_attr = f' data-demo="{demo_slug}"'
             dx = dy = 0
-            init_anc = water_demo_sp["anchors"] if is_water_only else default_sp["anchors"]
+            init_anc = by_slug_cat.get(init_bird, default_sp)["anchors"]
             if anc in init_anc and anc in CANONICAL_ANCHORS:
                 dx = init_anc[anc][0] - CANONICAL_ANCHORS[anc][0]
                 dy = init_anc[anc][1] - CANONICAL_ANCHORS[anc][1]
             tf = f' style="transform:translate({dx / 5.12:.2f}%,{dy / 5.12:.2f}%)"' if (dx or dy) else ""
             prop_img = (
-                f'<div class="show-layer {p["layer"]} prop-demo-overlay" data-anchor="{anc}"{compat_attr}{tf}>'
+                f'<div class="show-layer {p["layer"]} prop-demo-overlay" data-anchor="{anc}"{compat_attr}{demo_attr}{tf}>'
                 f'<img src="{asset_prefix}props/{slug}.svg" alt="{p["name"]}" loading="lazy" decoding="async">'
                 f"</div>"
             )
             bird_img = (
                 f'<div class="bird-layer">'
-                f'<img class="prop-demo-bird"{compat_attr} src="{asset_prefix}birds/{init_bird}.svg" alt="" loading="lazy" decoding="async">'
+                f'<img class="prop-demo-bird"{compat_attr}{demo_attr} src="{asset_prefix}birds/{init_bird}.svg" alt="" loading="lazy" decoding="async">'
                 f"</div>"
             )
             stage_inner = f"{prop_img}{bird_img}" if p["layer"] == "back" else f"{bird_img}{prop_img}"
@@ -3071,6 +3609,8 @@ def _build_html_pages(
   body.size-64 .bird-card {{ padding: 8px; border-radius: 12px; }}
 
   .stage {{ position: relative; aspect-ratio: 1; background: var(--stage); border-radius: 14px; padding: 8px; overflow: hidden; }}
+  .stage-inner {{ position: relative; width: 100%; height: 100%; transition: transform 0.2s ease; transform-origin: 50% 82%; }}
+  body.true-scale .bird-card .stage-inner {{ transform: scale(var(--sp-scale, 1)); }}
   .bird-layer, .prop-layer, .show-layer, .anchor-layer {{ position: absolute; inset: 8px; }}
   .bird-layer {{ z-index: 2; }}
   .prop-perch, .prop-backdrop, .show-layer.back {{ z-index: 1; }}
@@ -3239,7 +3779,8 @@ def _build_html_pages(
           <span class="stat">{len(catalog)} Species</span>
           <span class="stat">{len(props_catalog)} Composable Props</span>
           <span class="stat">{len(ARCHETYPE_ANCHORS)} Body Archetypes</span>
-          <span class="stat">NA · Europe · Aotearoa NZ</span>
+          <span class="stat">NA · Europe · NZ · Polar</span>
+          <span class="stat">Schema v2</span>
           <span class="stat">~2 KB per SVG</span>
           <span class="stat">MIT License</span>
         </div>
@@ -3324,12 +3865,43 @@ def _build_html_pages(
         <option value="">All archetypes ({len(ARCHETYPE_ANCHORS)})</option>
         {arch_options}
       </select>
+      <select id="zone-filter" aria-label="Filter by habitat zone" onchange="filterBirds()">
+        <option value="">All zones</option>
+        <option value="canopy">Canopy (branches)</option>
+        <option value="trunk">Trunk (clinging)</option>
+        <option value="ground">Ground (floor/meadow)</option>
+        <option value="shore">Shore (coast/ice)</option>
+        <option value="water">Water (pond/sea)</option>
+        <option value="air">Air (hovering)</option>
+      </select>
+      <select id="biome-filter" aria-label="Filter by biome" onchange="filterBirds()">
+        <option value="">All biomes</option>
+        <option value="forest">Forest</option>
+        <option value="meadow">Meadow</option>
+        <option value="wetland">Wetland</option>
+        <option value="coastal">Coastal</option>
+        <option value="polar">Polar</option>
+        <option value="bush">NZ Bush</option>
+        <option value="desert">Desert</option>
+        <option value="nocturnal">Nocturnal only</option>
+      </select>
+      <select id="sort-select" aria-label="Sort species" onchange="sortBirds()">
+        <option value="catalog">Sort: Catalog</option>
+        <option value="name-asc">Name (A → Z)</option>
+        <option value="name-desc">Name (Z → A)</option>
+        <option value="size-asc">Size: Small → Large</option>
+        <option value="size-desc">Size: Large → Small</option>
+        <option value="arch">Archetype (A → Z)</option>
+        <option value="zone">Primary Zone</option>
+        <option value="code">eBird Code (A → Z)</option>
+      </select>
       <div class="seg" role="group" aria-label="Stage styling mode">
         <button type="button" data-mode="cutout" onclick="setFlockMode('cutout')">Cutout</button>
         <button type="button" class="active" data-mode="perch" onclick="setFlockMode('perch')">Perches</button>
         <button type="button" data-mode="backdrop" onclick="setFlockMode('backdrop')">Backdrops</button>
         <button type="button" data-mode="fun" onclick="setFlockMode('fun')">Weather &amp; Fun</button>
       </div>
+      <button type="button" id="scale-btn" onclick="toggleTrueScale()">Scale: Uniform</button>
       <button type="button" id="anchors-btn" onclick="toggleAnchors()">Anchors: Off</button>
       <button type="button" id="size-btn" onclick="cycleSize()">Grid: Large</button>
       <span class="count-note" id="count-note">Showing {len(catalog)} of {len(catalog)}</span>
@@ -3375,12 +3947,14 @@ def _build_html_pages(
           <span style="opacity:0.7">▾</span>
         </button>
         <div class="bird-menu" id="bird-menu" role="listbox" onclick="event.stopPropagation()">
-          <input type="search" id="prop-bird-search" placeholder="Filter 536 species..." oninput="filterPropBirdMenu()">
+          <input type="search" id="prop-bird-search" placeholder="Filter {len(catalog)} species..." oninput="filterPropBirdMenu()">
           <div class="bird-menu-list">{prop_bird_menu}</div>
         </div>
       </div>
       <div class="preset-chips">
         <button type="button" onclick="selectPropBird('northern-cardinal')">Cardinal</button>
+        <button type="button" onclick="selectPropBird('emperor-penguin')">Emperor Penguin</button>
+        <button type="button" onclick="selectPropBird('downy-woodpecker')">Woodpecker</button>
         <button type="button" onclick="selectPropBird('barred-owl')">Barred Owl</button>
         <button type="button" onclick="selectPropBird('mallard')">Mallard</button>
         <button type="button" onclick="selectPropBird('tui')">Tūī</button>
@@ -3403,6 +3977,7 @@ const dy = sp.anchors[prop.anchor][1] - catalog.canonical_anchors[prop.anchor][1
 propEl.style.transform = `translate(${{(dx / 5.12).toFixed(2)}}%, ${{(dy / 5.12).toFixed(2)}}%)`;</code></pre>
         <div class="inline-links">
           <a class="btn" href="{asset_prefix}catalog.json">Inspect catalog.json</a>
+          <a class="btn" href="{asset_prefix}schemas/catalog.schema.json">JSON Schema v2</a>
           <a class="btn" href="https://perchframe.org/custom-art-packs/" target="_blank" rel="noopener">PerchFrame Custom Packs</a>
           <a class="btn" href="https://github.com/ahze/PaperBIRB#consuming-catalogjson-mirroring-scale--anchors" target="_blank" rel="noopener">Full Docs</a>
         </div>
@@ -3609,7 +4184,7 @@ python3 scripts/validate.py</code></pre>
         const slug = card.dataset.slug;
         const sp = SPECIES_META[slug];
         if (!sp) return;
-        const stage = card.querySelector('.stage');
+        const stage = card.querySelector('.stage-inner') || card.querySelector('.stage');
         const bgSlug = card.dataset.bg;
         if (bgSlug && PROPS_META[bgSlug]) {{
           const d = document.createElement('div');
@@ -3669,7 +4244,7 @@ python3 scripts/validate.py</code></pre>
           const d = document.createElement('div');
           d.className = 'anchor-layer';
           d.innerHTML = anchorSvg(sp.anc);
-          card.querySelector('.stage').appendChild(d);
+          (card.querySelector('.stage-inner') || card.querySelector('.stage')).appendChild(d);
         }});
       }}
       const on = document.body.classList.toggle('show-anchors');
@@ -3686,6 +4261,37 @@ python3 scripts/validate.py</code></pre>
       document.getElementById('size-btn').textContent = 'Grid: ' + sizeLabels[si];
     }}
 
+    function toggleTrueScale() {{
+      const on = document.body.classList.toggle('true-scale');
+      document.getElementById('scale-btn').textContent = 'Scale: ' + (on ? 'True Size' : 'Uniform');
+    }}
+
+    function sortBirds() {{
+      const grid = document.getElementById('bird-grid');
+      const mode = document.getElementById('sort-select').value;
+      const cards = Array.from(grid.querySelectorAll('.bird-card'));
+      const cmp = (a, b) => {{
+        if (mode === 'name-asc') return a.dataset.name.localeCompare(b.dataset.name);
+        if (mode === 'name-desc') return b.dataset.name.localeCompare(a.dataset.name);
+        if (mode === 'size-asc') {{
+          const diff = parseFloat(a.dataset.scale) - parseFloat(b.dataset.scale);
+          return diff !== 0 ? diff : a.dataset.name.localeCompare(b.dataset.name);
+        }}
+        if (mode === 'size-desc') {{
+          const diff = parseFloat(b.dataset.scale) - parseFloat(a.dataset.scale);
+          return diff !== 0 ? diff : a.dataset.name.localeCompare(b.dataset.name);
+        }}
+        if (mode === 'arch') return a.dataset.arch.localeCompare(b.dataset.arch) || a.dataset.name.localeCompare(b.dataset.name);
+        if (mode === 'zone') return a.dataset.zone.localeCompare(b.dataset.zone) || a.dataset.name.localeCompare(b.dataset.name);
+        if (mode === 'code') return a.dataset.code.localeCompare(b.dataset.code);
+        return parseInt(a.dataset.idx, 10) - parseInt(b.dataset.idx, 10);
+      }};
+      cards.sort(cmp);
+      const frag = document.createDocumentFragment();
+      cards.forEach(c => frag.appendChild(c));
+      grid.appendChild(frag);
+    }}
+
     function clearSearch() {{
       document.getElementById('search').value = '';
       filterBirds();
@@ -3694,6 +4300,10 @@ python3 scripts/validate.py</code></pre>
     function resetBirdFilters() {{
       document.getElementById('search').value = '';
       document.getElementById('arch-filter').value = '';
+      document.getElementById('zone-filter').value = '';
+      document.getElementById('biome-filter').value = '';
+      document.getElementById('sort-select').value = 'catalog';
+      sortBirds();
       const firstPill = document.querySelector('[data-group=""]');
       if (firstPill) setGroupFilter(firstPill, '');
       else filterBirds();
@@ -3704,11 +4314,15 @@ python3 scripts/validate.py</code></pre>
       document.getElementById('search-clear').classList.toggle('show', rawQ.length > 0);
       const q = rawQ.trim().toLowerCase();
       const arch = document.getElementById('arch-filter').value;
+      const zone = document.getElementById('zone-filter').value;
+      const biome = document.getElementById('biome-filter').value;
       const all = document.querySelectorAll('.bird-card');
       let shown = 0;
       all.forEach(c => {{
         const grpOk = !activeGroup || (activeGroup === 'nz' ? c.dataset.nz === '1' : c.dataset.grp === activeGroup);
-        const ok = grpOk && (!arch || c.dataset.arch === arch) && (!q || c.dataset.search.includes(q));
+        const zoneOk = !zone || (c.dataset.zones || '').split(',').includes(zone);
+        const biomeOk = !biome || (biome === 'nocturnal' ? c.dataset.activity === 'nocturnal' : (c.dataset.biomes || '').split(',').includes(biome));
+        const ok = grpOk && (!arch || c.dataset.arch === arch) && zoneOk && biomeOk && (!q || c.dataset.search.includes(q));
         c.style.display = ok ? '' : 'none';
         if (ok) shown++;
       }});
@@ -3781,13 +4395,15 @@ python3 scripts/validate.py</code></pre>
 
       document.querySelectorAll('.prop-demo-bird').forEach(img => {{
         const compat = img.dataset.compat ? img.dataset.compat.split(',') : [];
-        const effSlug = (compat.length && !compat.includes(sp.a)) ? WATER_DEMO_SLUG : slug;
+        const fallback = img.dataset.demo || WATER_DEMO_SLUG;
+        const effSlug = (compat.length && !compat.includes(sp.a)) ? fallback : slug;
         img.src = `${{ASSET_PREFIX}}birds/${{effSlug}}.svg`;
       }});
       document.querySelectorAll('.prop-demo-overlay').forEach(el => {{
         const anc = el.dataset.anchor;
         const compat = el.dataset.compat ? el.dataset.compat.split(',') : [];
-        const effSlug = (compat.length && !compat.includes(sp.a)) ? WATER_DEMO_SLUG : slug;
+        const fallback = el.dataset.demo || WATER_DEMO_SLUG;
+        const effSlug = (compat.length && !compat.includes(sp.a)) ? fallback : slug;
         const effAnc = SPECIES_META[effSlug] ? SPECIES_META[effSlug].anc : sp.anc;
         el.style.transform = anchorTransform(effAnc, anc);
       }});
@@ -3835,10 +4451,10 @@ python3 scripts/validate.py</code></pre>
         document.getElementById('lb-specs').innerHTML =
           `<div><span>eBird Code</span><strong>${{sp.c}}</strong></div>` +
           `<div><span>Archetype</span><strong>${{sp.a}}</strong></div>` +
-          `<div><span>Relative Scale</span><strong>${{sp.sc}}×</strong></div>` +
-          `<div><span>Slug</span><strong>${{slug}}</strong></div>` +
-          `<div><span>Crown / Eye</span><strong>[${{sp.anc.crown}}] · [${{sp.anc.eye}}]</strong></div>` +
-          `<div><span>Neck / Feet</span><strong>[${{sp.anc.neck}}] · [${{sp.anc.feet}}]</strong></div>`;
+          `<div><span>Zones</span><strong>${{(sp.z || []).join(' → ')}}</strong></div>` +
+          `<div><span>Biomes</span><strong>${{(sp.b || []).join(', ')}}</strong></div>` +
+          `<div><span>Activity / Regions</span><strong>${{sp.act || 'diurnal'}} · ${{(sp.r || []).join(', ')}}</strong></div>` +
+          `<div><span>Scale / Feet</span><strong>${{sp.sc}}× · [${{sp.anc.feet}}]</strong></div>`;
 
         document.getElementById('lb-dress').style.display = '';
         document.getElementById('lb-anc-btn').style.display = '';
@@ -4096,6 +4712,7 @@ python3 scripts/validate.py</code></pre>
       <button type="button" class="active" data-scene="na" onclick="showScene(this, 'na')">Backyard Oak (North America)</button>
       <button type="button" data-scene="nz" onclick="showScene(this, 'nz')">Aotearoa Bush (New Zealand)</button>
       <button type="button" data-scene="water" onclick="showScene(this, 'water')">Wetland &amp; Coast</button>
+      <button type="button" data-scene="polar" onclick="showScene(this, 'polar')">Polar &amp; Penguins</button>
     </div>
     <button type="button" onclick="downloadCurrentSvg()">⬇ Download 1280×800 SVG</button>
   </div>
@@ -4104,6 +4721,7 @@ python3 scripts/validate.py</code></pre>
       <div class="scene active" id="scene-na">{shadowbox_scenes["na"]}</div>
       <div class="scene" id="scene-nz">{shadowbox_scenes["nz"]}</div>
       <div class="scene" id="scene-water">{shadowbox_scenes["water"]}</div>
+      <div class="scene" id="scene-polar">{shadowbox_scenes["polar"]}</div>
     </div>
   </div>
   <script>
@@ -4168,46 +4786,91 @@ def main() -> None:
             "category": prop["category"],
             "anchor": prop["anchor"],
             "contexts": list(prop.get("contexts", ["portrait"])),
-            "triggers": prop.get("triggers", []),
+            "triggers": list(prop.get("triggers", [])),
             "file": f"props/{prop['slug']}.svg",
             "license": "MIT",
         }
-        if prop.get("compatible_archetypes"):
-            prop_entry["compatible_archetypes"] = list(prop["compatible_archetypes"])
+        if "zones" in prop:
+            prop_entry["zones"] = list(prop["zones"])
+        if "biomes" in prop:
+            prop_entry["biomes"] = list(prop["biomes"])
+        if "regions" in prop:
+            prop_entry["regions"] = list(prop["regions"])
+        if "surface_y" in prop:
+            prop_entry["surface_y"] = prop["surface_y"]
+        derived_compat = (
+            list(prop["compatible_archetypes"])
+            if prop.get("compatible_archetypes")
+            else derive_compatible_archetypes(prop)
+        )
+        if derived_compat:
+            prop_entry["compatible_archetypes"] = derived_compat
         props_catalog.append(prop_entry)
 
     perch_props = [
         p for p in props_catalog
-        if p["layer"] == "back" and p["category"] != "backdrop" and "portrait" in p.get("contexts", ["portrait"])
+        if p["layer"] == "back"
+        and p["category"] not in ("backdrop", "scenery", "scene")
+        and "portrait" in p.get("contexts", ["portrait"])
     ]
-    nz_perches = [p for p in perch_props if p["slug"] in {"branch-kowhai", "branch-pohutukawa", "branch-flax", "branch-miro"}]
     backdrop_props = [
         p for p in props_catalog
         if p["category"] == "backdrop" and "portrait" in p.get("contexts", ["portrait"])
     ]
-    nz_backdrops = [p for p in backdrop_props if p["slug"] in {"bg-silver-fern", "bg-nikau-palm"}]
     fun_props = [p for p in props_catalog if p["layer"] == "front" and p["category"] in ("fun", "weather", "seasonal")]
+
+    def _pick_habitat_props(
+        pool: list[dict[str, Any]],
+        meta: dict[str, Any],
+        is_nocturnal: bool,
+    ) -> list[dict[str, Any]]:
+        sp_zones = meta["zones"]
+        sp_biomes = meta["biomes"]
+        sp_regions = meta["regions"]
+
+        for zone in sp_zones:
+            candidates = [p for p in pool if zone in p.get("zones", [])]
+            if not candidates:
+                continue
+            # Prefer regional match (e.g. NZ flora for NZ birds) or global props
+            reg_specific = [p for p in candidates if p.get("regions") and any(r in sp_regions for r in p["regions"])]
+            if reg_specific:
+                candidates = reg_specific
+            else:
+                global_reg = [p for p in candidates if not p.get("regions")]
+                if global_reg:
+                    candidates = global_reg
+            # Filter by biome (empty prop.biomes means universal)
+            biome_specific = [p for p in candidates if p.get("biomes") and any(b in sp_biomes for b in p["biomes"])]
+            if biome_specific:
+                candidates = biome_specific
+            else:
+                universal_biome = [p for p in candidates if not p.get("biomes")]
+                if universal_biome:
+                    candidates = universal_biome
+            if is_nocturnal:
+                night_props = [p for p in candidates if any(t in ("night", "evening") for t in p.get("triggers", []))]
+                if night_props:
+                    candidates = night_props
+            if candidates:
+                return candidates
+        return [p for p in pool if not p.get("zones")] or pool
 
     def _build_bird_cards(asset_prefix: str) -> tuple[list[str], dict[str, int]]:
         built_cards: list[str] = []
         counts = {"nz": 0, "songbirds": 0, "water": 0, "raptors": 0, "woodland": 0}
         for idx, sp in enumerate(species_list):
             anchors = resolve_anchors(sp)
+            meta = resolve_species_meta(sp)
             arch = sp["archetype"]
-            is_nz = _is_nz_species(sp)
+            is_nz = "nz" in meta["regions"]
+            is_nocturnal = meta["activity"] == "nocturnal"
             grp = _species_group(sp)
             counts[grp] += 1
             if is_nz:
                 counts["nz"] += 1
 
-            water_perch = [p for p in perch_props if arch in p.get("compatible_archetypes", [])]
-            land_perch = [p for p in perch_props if not p.get("compatible_archetypes")]
-            if water_perch:
-                compat_perch = water_perch
-            elif is_nz and nz_perches:
-                compat_perch = nz_perches
-            else:
-                compat_perch = land_perch
+            compat_perch = _pick_habitat_props(perch_props, meta, is_nocturnal=False)
 
             perch_slug = ""
             perch_layer = ""
@@ -4223,23 +4886,21 @@ def main() -> None:
                     f"</div>"
                 )
 
-            water_bg = [p for p in backdrop_props if arch in p.get("compatible_archetypes", [])]
-            land_bg = [p for p in backdrop_props if not p.get("compatible_archetypes")]
-            if water_bg:
-                compat_bg = water_bg
-            elif is_nz and nz_backdrops:
-                compat_bg = nz_backdrops
-            elif arch == "owl":
-                compat_bg = [p for p in land_bg if p["slug"] in {"bg-moonlit-pines", "bg-pine-grove", "bg-oak-canopy"}] or land_bg
-            else:
-                compat_bg = land_bg
+            compat_bg = _pick_habitat_props(backdrop_props, meta, is_nocturnal=is_nocturnal)
 
             bg_slug = compat_bg[idx % len(compat_bg)]["slug"] if compat_bg else ""
             front_slug = fun_props[idx % len(fun_props)]["slug"] if fun_props else ""
 
             maori = sp.get("maori_name", "")
             maori_ascii = unicodedata.normalize("NFKD", maori).encode("ascii", "ignore").decode("ascii") if maori else ""
-            search_key = f"{sp['common_name']} {maori} {maori_ascii} {sp['scientific_name']} {sp['ebird_code']} {arch}".lower()
+            zones_csv = ",".join(meta["zones"])
+            biomes_csv = ",".join(meta["biomes"])
+            regions_csv = ",".join(meta["regions"])
+            search_key = (
+                f"{sp['common_name']} {maori} {maori_ascii} {sp['scientific_name']} "
+                f"{sp['ebird_code']} {arch} {' '.join(meta['zones'])} {' '.join(meta['biomes'])} "
+                f"{meta['activity']} {' '.join(meta['regions'])}"
+            ).lower()
             maori_html = (
                 f'<div class="maori-tag">{maori}</div>'
                 if maori and maori_ascii.lower() != sp["common_name"].lower()
@@ -4252,10 +4913,14 @@ def main() -> None:
                 f"</div>"
             )
             built_cards.append(
-                f'<div class="card bird-card" data-slug="{sp["slug"]}" data-arch="{arch}" data-grp="{grp}" '
+                f'<div class="card bird-card" data-idx="{idx}" data-slug="{sp["slug"]}" '
+                f'data-name="{sp["common_name"].lower()}" data-scale="{sp["relative_scale"]}" '
+                f'data-code="{sp["ebird_code"]}" data-arch="{arch}" data-grp="{grp}" '
+                f'data-zone="{meta["zones"][0]}" data-zones="{zones_csv}" data-biomes="{biomes_csv}" '
+                f'data-activity="{meta["activity"]}" data-regions="{regions_csv}" '
                 f'data-nz="{"1" if is_nz else "0"}" data-perch="{perch_slug}" data-bg="{bg_slug}" '
                 f'data-front="{front_slug}" data-search="{search_key}">'
-                f'<div class="stage">{perch_layer}{bird_img}</div>'
+                f'<div class="stage"><div class="stage-inner" style="--sp-scale:{sp["relative_scale"]}">{perch_layer}{bird_img}</div></div>'
                 f'<div class="meta">'
                 f'<div class="meta-top"><strong>{title_text}</strong><code class="code-pill">{sp["ebird_code"]}</code></div>'
                 f"{maori_html}"
@@ -4271,6 +4936,7 @@ def main() -> None:
         out_file = BIRDS_DIR / f"{sp['slug']}.svg"
         out_file.write_text(svg, encoding="utf-8")
         anchors = resolve_anchors(sp)
+        meta = resolve_species_meta(sp)
 
         entry: dict[str, Any] = {
             "slug": sp["slug"],
@@ -4279,6 +4945,10 @@ def main() -> None:
             "ebird_code": sp["ebird_code"],
             "archetype": sp["archetype"],
             "relative_scale": sp["relative_scale"],
+            "zones": meta["zones"],
+            "biomes": meta["biomes"],
+            "activity": meta["activity"],
+            "regions": meta["regions"],
             "anchors": anchors,
             "file": f"birds/{sp['slug']}.svg",
             "license": "MIT",
@@ -4287,15 +4957,25 @@ def main() -> None:
             entry["maori_name"] = sp["maori_name"]
         catalog.append(entry)
 
+    SCHEMAS_DIR.mkdir(parents=True, exist_ok=True)
+    for schema_name, schema_obj in build_json_schemas().items():
+        (SCHEMAS_DIR / schema_name).write_text(
+            json.dumps(schema_obj, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+
     (ROOT / "catalog.json").write_text(
         json.dumps(
             {
+                "$schema": "./schemas/catalog.schema.json",
+                "schema_version": SCHEMA_VERSION,
                 "license": "MIT",
                 "canonical_anchors": CANONICAL_ANCHORS,
                 "species": catalog,
                 "props": props_catalog,
             },
             indent=2,
+            ensure_ascii=False,
         )
         + "\n",
         encoding="utf-8",
@@ -4308,41 +4988,56 @@ def main() -> None:
         f'<option value="{a}">{a} ({arch_counts[a]})</option>' for a in sorted(arch_counts)
     )
 
-    # Interactive 1280x800 shadowbox collage scenes
+    # Interactive 1280x800 shadowbox collage scenes (anchor-aligned via feet)
     by_slug = {s["slug"]: s for s in species_list}
+    na_top = [((-10, 385), (340, 355), (760, 415)), ((760, 415), (1040, 445), (1290, 360))]
+    na_bot = [((-10, 618), (420, 578), (860, 638)), ((860, 638), (1120, 662), (1290, 612))]
     na_branches = (
         '<path class="sb-hill" d="M -20 820 Q 240 660 560 760 Q 920 840 1300 680 L 1300 820 Z" fill="#1e2a24" filter="url(#branch-drop-na)"/>'
         '<path d="M -10 385 Q 340 355 760 415 Q 1040 445 1290 360 L 1290 388 Q 1040 472 755 442 Q 340 382 -10 412 Z" fill="#3a2f27" filter="url(#branch-drop-na)"/>'
         '<path d="M -10 618 Q 420 578 860 638 Q 1120 662 1290 612 L 1290 640 Q 1120 688 855 664 Q 420 604 -10 644 Z" fill="#47382e" filter="url(#branch-drop-na)"/>'
     )
+    nz_top = [((-10, 378), (360, 342), (770, 405)), ((770, 405), (1045, 438), (1290, 352))]
+    nz_bot = [((-10, 605), (390, 568), (760, 622))]
     nz_branches = (
         '<path class="sb-hill" d="M -20 820 Q 320 645 690 735 Q 1020 810 1300 660 L 1300 820 Z" fill="#1c2b22" filter="url(#branch-drop-nz)"/>'
+        '<ellipse cx="1010" cy="706" rx="220" ry="34" fill="#2d4434" filter="url(#branch-drop-nz)"/>'
         '<path d="M -10 378 Q 360 342 770 405 Q 1045 438 1290 352 L 1290 380 Q 1045 466 765 433 Q 360 370 -10 406 Z" fill="#433429" filter="url(#branch-drop-nz)"/>'
         '<path d="M -10 605 Q 390 568 760 622 L 760 648 Q 390 594 -10 631 Z" fill="#513f32" filter="url(#branch-drop-nz)"/>'
     )
+    water_top = [((-10, 372), (300, 346), (580, 392))]
     water_branches = (
         '<path class="sb-hill" d="M -20 820 Q 260 675 640 720 Q 980 760 1300 670 L 1300 820 Z" fill="#1a2c32" filter="url(#branch-drop-water)"/>'
-        '<ellipse cx="640" cy="675" rx="590" ry="72" fill="#234857" opacity="0.65"/>'
+        '<ellipse cx="560" cy="680" rx="540" ry="68" fill="#234857" opacity="0.72"/>'
+        '<path d="M 880 718 L 930 656 Q 1055 642 1190 654 L 1246 718 Z" fill="#545e66" filter="url(#branch-drop-water)"/>'
         '<path d="M -10 372 Q 300 346 580 392 L 580 418 Q 300 372 -10 398 Z" fill="#45372d" filter="url(#branch-drop-water)"/>'
+    )
+    polar_branches = (
+        '<polygon points="40,660 220,380 380,550 560,420 760,570 980,350 1240,660" fill="#2c4456" opacity="0.55"/>'
+        '<ellipse cx="640" cy="700" rx="630" ry="84" fill="#1e4259" opacity="0.82"/>'
+        '<polygon points="46,646 130,618 760,618 820,652 778,708 92,708" fill="#8cb4cc" filter="url(#branch-drop-polar)"/>'
+        '<polygon points="64,638 140,614 750,614 804,644 748,666 136,666" fill="#dcebf4"/>'
+        '<path d="M 852 710 L 896 636 Q 1045 620 1196 636 L 1244 710 Z" fill="#5e6870" filter="url(#branch-drop-polar)"/>'
+        '<path d="M 896 644 Q 1045 628 1188 644 L 1212 678 L 882 678 Z" fill="#77828a"/>'
     )
     shadowbox_scenes = {
         "na": _build_shadowbox_svg(
             "na",
             "PaperBIRB — Backyard Oak Shadowbox",
-            "10 North American species · borderless stacked-paper SVGs",
+            "10 North American species · feet-anchor aligned on branches",
             by_slug,
             prop_svgs,
             [
-                ("barred-owl", 920, 62, 0.72, True),
-                ("blue-jay", 82, 118, 0.62, False),
-                ("northern-cardinal", 405, 165, 0.60, False),
-                ("red-bellied-woodpecker", 675, 175, 0.56, True),
-                ("american-robin", 180, 382, 0.58, False),
-                ("eastern-bluebird", 455, 422, 0.48, False),
-                ("american-goldfinch", 665, 444, 0.44, True),
-                ("carolina-chickadee", 830, 456, 0.42, False),
-                ("carolina-wren", 1015, 444, 0.44, True),
-                ("mourning-dove", 4, 376, 0.56, False),
+                ("blue-jay", 242, _eval_quad_y(242, na_top) + 6, 0.62, False),
+                ("northern-cardinal", 558, _eval_quad_y(558, na_top) + 6, 0.60, False),
+                ("red-bellied-woodpecker", 792, _eval_quad_y(792, na_top) + 6, 0.56, True),
+                ("barred-owl", 1072, _eval_quad_y(1072, na_top) + 6, 0.72, True),
+                ("mourning-dove", 152, _eval_quad_y(152, na_bot) + 6, 0.56, False),
+                ("american-robin", 336, _eval_quad_y(336, na_bot) + 6, 0.58, False),
+                ("eastern-bluebird", 576, _eval_quad_y(576, na_bot) + 6, 0.48, False),
+                ("american-goldfinch", 760, _eval_quad_y(760, na_bot) + 6, 0.44, True),
+                ("carolina-chickadee", 932, _eval_quad_y(932, na_bot) + 6, 0.42, False),
+                ("carolina-wren", 1106, _eval_quad_y(1106, na_bot) + 6, 0.44, True),
             ],
             [("scene-clouds", 520, -35, 0.65), ("scene-wildflowers", 870, 540, 0.52)],
             na_branches,
@@ -4350,19 +5045,19 @@ def main() -> None:
         "nz": _build_shadowbox_svg(
             "nz",
             "PaperBIRB — Aotearoa Bush Shadowbox",
-            "9 New Zealand native species · Tī Kōuka & Ponga scenery",
+            "9 New Zealand native species · canopy branches & bush floor",
             by_slug,
             prop_svgs,
             [
-                ("morepork", 935, 86, 0.64, False),
-                ("new-zealand-pigeon", 95, 95, 0.68, False),
-                ("tui", 405, 152, 0.60, False),
-                ("kea", 660, 128, 0.66, True),
-                ("new-zealand-fantail", 115, 416, 0.46, False),
-                ("sacred-kingfisher", 330, 408, 0.50, True),
-                ("silvereye", 550, 438, 0.43, False),
-                ("kakapo", 760, 444, 0.66, False),
-                ("north-island-brown-kiwi", 995, 466, 0.58, False),
+                ("new-zealand-pigeon", 268, _eval_quad_y(268, nz_top) + 6, 0.68, False),
+                ("tui", 560, _eval_quad_y(560, nz_top) + 6, 0.60, False),
+                ("kea", 815, _eval_quad_y(815, nz_top) + 6, 0.66, True),
+                ("morepork", 1085, _eval_quad_y(1085, nz_top) + 6, 0.64, False),
+                ("new-zealand-fantail", 232, _eval_quad_y(232, nz_bot) + 6, 0.46, False),
+                ("sacred-kingfisher", 448, _eval_quad_y(448, nz_bot) + 6, 0.50, True),
+                ("silvereye", 650, _eval_quad_y(650, nz_bot) + 6, 0.43, False),
+                ("kakapo", 928, 704, 0.66, False),
+                ("north-island-brown-kiwi", 1138, 706, 0.58, False),
             ],
             [("scene-cabbage-tree", 975, 360, 0.82), ("scene-silver-fern", -15, 455, 0.66)],
             nz_branches,
@@ -4370,21 +5065,40 @@ def main() -> None:
         "water": _build_shadowbox_svg(
             "water",
             "PaperBIRB — Wetland & Coast Shadowbox",
-            "8 waterfowl, shorebird & seabird archetypes",
+            "8 waterfowl, shorebird & coastal seabird archetypes",
             by_slug,
             prop_svgs,
             [
-                ("belted-kingfisher", 85, 152, 0.54, False),
-                ("atlantic-puffin", 330, 162, 0.54, True),
-                ("great-blue-heron", 895, 282, 0.80, False),
-                ("royal-spoonbill", 695, 340, 0.72, False),
-                ("wood-duck", 85, 470, 0.58, False),
-                ("mallard", 335, 462, 0.60, False),
-                ("pied-stilt", 565, 436, 0.56, True),
-                ("little-penguin", 1075, 470, 0.50, False),
+                ("belted-kingfisher", 224, _eval_quad_y(224, water_top) + 6, 0.54, False),
+                ("wood-duck", 224, 686, 0.58, False),
+                ("mallard", 460, 692, 0.60, False),
+                ("pied-stilt", 674, 684, 0.56, True),
+                ("royal-spoonbill", 812, 668, 0.70, False),
+                ("great-blue-heron", 964, 654, 0.74, False),
+                ("atlantic-puffin", 1072, 656, 0.52, True),
+                ("little-penguin", 1178, 658, 0.50, False),
             ],
-            [("scene-clouds", 580, -30, 0.68), ("scene-mossy-boulder", 940, 495, 0.58)],
+            [("scene-clouds", 580, -30, 0.68)],
             water_branches,
+        ),
+        "polar": _build_shadowbox_svg(
+            "polar",
+            "PaperBIRB — Polar & Coastal Penguin Shadowbox",
+            "7 penguin species & Snowy Owl · grounded on ice floe & rocky shore",
+            by_slug,
+            prop_svgs,
+            [
+                ("emperor-penguin", 214, 636, 0.68, False),
+                ("king-penguin", 374, 636, 0.64, False),
+                ("adelie-penguin", 516, 636, 0.54, True),
+                ("gentoo-penguin", 636, 636, 0.56, False),
+                ("chinstrap-penguin", 748, 636, 0.54, True),
+                ("southern-rockhopper-penguin", 954, 638, 0.52, False),
+                ("magellanic-penguin", 1072, 638, 0.54, False),
+                ("snowy-owl", 1172, 636, 0.58, False),
+            ],
+            [("scene-clouds", 480, -35, 0.65)],
+            polar_branches,
         ),
     }
 
@@ -4415,6 +5129,8 @@ def main() -> None:
         shutil.copy2(ROOT / "catalog.json", site_dir / "catalog.json")
         shutil.copytree(BIRDS_DIR, site_dir / "birds")
         shutil.copytree(PROPS_DIR, site_dir / "props")
+        if SCHEMAS_DIR.exists():
+            shutil.copytree(SCHEMAS_DIR, site_dir / "schemas")
         if (ROOT / "assets").exists():
             shutil.copytree(ROOT / "assets", site_dir / "assets")
         print(f"Built GitHub Pages site bundle in {site_dir}")
