@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-gentoo-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-gentoo-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-gentoo-penguin">
+      <path d="M 242.4 134.7 C 279.9 133.8 302.4 162.4 306.9 202.1 C 333.8 251.9 342.2 316.3 328.8 373.3 C 319.7 400.5 268.1 406.2 224.5 398.0 C 184.6 389.9 177.2 337.0 187.8 270.0 C 195.8 224.7 206.6 197.5 206.7 168.0 C 208.9 142.0 223.6 132.2 244.5 134.1 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#DF8248" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 319.3 363.6 L 369.7 399.8 L 349.0 417.9 L 303.4 387.8 Z" fill="#29313A" filter="url(#drop-gentoo-penguin)"/>
+  <path d="M 242.4 134.7 C 279.9 133.8 302.4 162.4 306.9 202.1 C 333.8 251.9 342.2 316.3 328.8 373.3 C 319.7 400.5 268.1 406.2 224.5 398.0 C 184.6 389.9 177.2 337.0 187.8 270.0 C 195.8 224.7 206.6 197.5 206.7 168.0 C 208.9 142.0 223.6 132.2 244.5 134.1 Z" fill="#3E4852" filter="url(#drop-gentoo-penguin)"/>
+  <g clip-path="url(#bodyclip-gentoo-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4F0E8" filter="url(#lift-gentoo-penguin)"/></g>
+  <g clip-path="url(#bodyclip-gentoo-penguin)"><path d="M 184.8 121.2 L 318.9 120.6 L 308.4 214.9 C 268.9 233.3 224.6 231.7 191.1 219.2 Z" fill="#262C33" filter="url(#lift-gentoo-penguin)"/></g>
+  <g clip-path="url(#bodyclip-gentoo-penguin)"><ellipse cx="254" cy="178" rx="22" ry="10" fill="#F4F0E8" filter="url(#lift-gentoo-penguin)"/></g>
+  <path d="M 273.4 227.4 C 298.9 230.1 324.7 277.6 336.1 359.9 C 338.6 372.5 327.4 381.6 312.6 370.7 C 288.1 347.2 262.4 298.9 256.6 251.3 C 257.2 236.3 261.6 226.0 274.8 227.6 Z" fill="#29313A" filter="url(#lift-gentoo-penguin)"/>
+  <g filter="url(#lift-gentoo-penguin)"><polygon points="208.6,175.4 149.5,187.7 207.5,198.0" fill="#D45A32"/><polygon points="208.0,175.1 149.5,187.6 207.9,186.4" fill="#E8845A" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>

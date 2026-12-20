@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="prop-ground-coastal-rock" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#prop-ground-coastal-rock)">
+    <ellipse cx="264" cy="444" rx="176" ry="18" fill="#3B6E8C"/>
+    <path d="M 98.9 450.9 L 125.6 414.5 Q 186.7 409.1 264.1 413.0 Q 341.8 404.3 409.6 410.9 L 425.2 450.6 Z" fill="#68727A"/>
+    <path d="M 141.2 442.1 L 155.6 414.0 Q 214.9 407.8 321.2 415.3 L 376.9 418.7 L 400.0 449.2 Z" fill="#7E8890"/>
+    <ellipse cx="264" cy="418" rx="56" ry="6" fill="#4B535A" opacity="0.55"/>
+    <ellipse cx="152" cy="436" rx="16" ry="6" fill="#525B63"/>
+    <ellipse cx="364" cy="438" rx="18" ry="6" fill="#5B656D"/>
+  </g>
+</svg>

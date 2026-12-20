@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-adelie-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-adelie-penguin" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-adelie-penguin">
+      <path d="M 244.4 135.6 C 279.0 133.3 303.1 163.1 307.0 201.6 C 335.3 248.4 345.5 314.8 328.8 373.6 C 318.2 403.9 268.0 409.5 222.3 397.3 C 185.8 386.5 177.5 335.2 186.1 273.7 C 197.0 227.1 204.6 196.0 208.7 166.6 C 209.8 143.3 223.2 133.5 243.4 135.8 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#D8B0A8" stroke-width="11" stroke-linecap="round"><line x1="248" y1="386" x2="244" y2="422"/><line x1="282" y1="386" x2="284" y2="422"/><line x1="228" y1="422" x2="258" y2="422"/><line x1="270" y1="422" x2="300" y2="422"/></g>
+  <path d="M 319.2 363.6 L 369.5 401.0 L 350.1 417.7 L 302.1 387.5 Z" fill="#232930" filter="url(#drop-adelie-penguin)"/>
+  <path d="M 244.4 135.6 C 279.0 133.3 303.1 163.1 307.0 201.6 C 335.3 248.4 345.5 314.8 328.8 373.6 C 318.2 403.9 268.0 409.5 222.3 397.3 C 185.8 386.5 177.5 335.2 186.1 273.7 C 197.0 227.1 204.6 196.0 208.7 166.6 C 209.8 143.3 223.2 133.5 243.4 135.8 Z" fill="#363E47" filter="url(#drop-adelie-penguin)"/>
+  <g clip-path="url(#bodyclip-adelie-penguin)"><ellipse cx="222" cy="316" rx="64" ry="102" fill="#F4F0E8" filter="url(#lift-adelie-penguin)"/></g>
+  <g clip-path="url(#bodyclip-adelie-penguin)"><path d="M 182.4 118.6 L 317.4 120.1 L 309.0 216.2 C 269.1 232.5 222.3 230.3 188.8 217.3 Z" fill="#22272D" filter="url(#lift-adelie-penguin)"/></g>
+  <path d="M 272.6 226.1 C 300.8 233.9 322.5 277.4 337.6 359.0 C 342.0 370.0 328.7 378.5 314.6 370.5 C 288.7 349.3 262.5 301.9 257.8 253.0 C 255.4 234.2 263.0 224.5 274.6 229.9 Z" fill="#232930" filter="url(#lift-adelie-penguin)"/>
+  <g filter="url(#lift-adelie-penguin)"><polygon points="208.3,176.3 149.3,187.2 207.1,198.2" fill="#3B312E"/><polygon points="208.5,175.5 150.2,187.9 207.1,186.1" fill="#8C4C3E" opacity="0.55"/></g>
+  <circle cx="228" cy="178" r="11" fill="#F4F0E8"/>
+  <circle cx="228" cy="178" r="7.5" fill="#141414"/><circle cx="225.5" cy="175.5" r="2.6" fill="#FAF7F0"/>
+</svg>
