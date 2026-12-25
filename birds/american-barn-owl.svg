@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-american-barn-owl" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-american-barn-owl" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-american-barn-owl">
+      <path d="M 257.8 139.8 C 312.3 137.7 344.3 176.4 347.1 236.8 C 353.0 305.9 334.6 378.8 281.6 390.0 C 225.6 402.8 175.1 370.1 172.8 309.7 C 173.6 246.1 188.9 138.8 256.4 139.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#A88B6E" stroke-width="11" stroke-linecap="round"><line x1="234" y1="382" x2="228" y2="424"/><line x1="278" y1="382" x2="284" y2="424"/></g>
+  <path d="M 295.4 351.4 L 359.7 414.3 L 326.3 427.1 L 268.5 372.5 Z" fill="#8D5E2C" filter="url(#drop-american-barn-owl)"/>
+  <path d="M 257.8 139.8 C 312.3 137.7 344.3 176.4 347.1 236.8 C 353.0 305.9 334.6 378.8 281.6 390.0 C 225.6 402.8 175.1 370.1 172.8 309.7 C 173.6 246.1 188.9 138.8 256.4 139.0 Z" fill="#C28643" filter="url(#drop-american-barn-owl)"/>
+  <g clip-path="url(#bodyclip-american-barn-owl)"><ellipse cx="248" cy="330" rx="64" ry="74" fill="#ECD5AE" filter="url(#lift-american-barn-owl)"/><path d="M 208.5 294.5 L 289.7 295.0 M 201.3 325.3 L 295.9 325.6 M 212.1 354.0 L 283.5 350.9" stroke="#C28643" stroke-width="6" stroke-linecap="round" opacity="0.55"/></g>
+  <path d="M 255.0 246.5 C 214.3 244.7 191.0 212.4 199.4 184.1 C 205.1 165.5 235.8 163.2 253.7 187.5 C 271.4 165.7 304.5 164.7 309.8 186.7 C 314.6 215.2 295.9 244.0 252.2 249.4 Z" fill="#F4EFE6" stroke="#B58B5A" stroke-width="6" filter="url(#lift-american-barn-owl)"/>
+  <g clip-path="url(#bodyclip-american-barn-owl)" fill="#6B4824" opacity="0.82"><circle cx="226" cy="294" r="4"/><circle cx="248" cy="312" r="4"/><circle cx="216" cy="326" r="3.5"/><circle cx="238" cy="344" r="4"/><circle cx="264" cy="336" r="3.5"/><circle cx="256" cy="284" r="3.5"/><circle cx="228" cy="364" r="3.5"/></g>
+  <path d="M 285.7 245.0 C 327.8 246.8 359.2 290.0 353.7 353.7 C 351.0 373.7 330.4 383.6 309.9 378.5 C 276.3 374.3 264.0 331.7 267.7 285.9 C 269.0 260.5 272.3 246.8 284.5 247.1 Z" fill="#9C6A33" filter="url(#lift-american-barn-owl)"/>
+  <g fill="#6B4824" opacity="0.78"><circle cx="296" cy="278" r="3.5"/><circle cx="326" cy="296" r="3.5"/><circle cx="308" cy="322" r="3.5"/><circle cx="348" cy="326" r="3.5"/></g>
+  <polygon points="243.4,218.9 263.6,217.3 254.6,243.9" fill="#E6D9C0" filter="url(#lift-american-barn-owl)"/>
+  <circle cx="226" cy="210" r="12" fill="#181512"/><circle cx="222" cy="206" r="3.6" fill="#FAF7F0"/><circle cx="282" cy="210" r="12" fill="#181512"/><circle cx="278" cy="206" r="3.6" fill="#FAF7F0"/>
+</svg>
