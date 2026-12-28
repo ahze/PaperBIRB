@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-northern-goshawk" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-northern-goshawk" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-northern-goshawk">
+      <path d="M 242.9 140.0 C 282.0 138.4 308.0 169.8 317.1 205.1 C 348.4 241.3 366.5 294.8 352.2 342.1 C 340.6 385.2 293.2 399.8 246.5 388.2 C 201.5 381.8 183.8 337.0 191.0 280.3 C 194.2 235.3 202.0 141.9 242.2 141.9 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#EAB308" stroke-width="12" stroke-linecap="round"><line x1="248" y1="362" x2="242" y2="418"/><line x1="286" y1="362" x2="286" y2="418"/></g>
+  <path d="M 316.6 339.2 L 413.5 434.7 L 367.4 445.3 L 287.4 362.4 Z" fill="#556270" filter="url(#drop-northern-goshawk)"/>
+  <path d="M 393.8 413.9 L 412.6 433.8 L 366.5 446.2 L 349.9 422.6 Z" fill="#2F3742"/>
+  <path d="M 242.9 140.0 C 282.0 138.4 308.0 169.8 317.1 205.1 C 348.4 241.3 366.5 294.8 352.2 342.1 C 340.6 385.2 293.2 399.8 246.5 388.2 C 201.5 381.8 183.8 337.0 191.0 280.3 C 194.2 235.3 202.0 141.9 242.2 141.9 Z" fill="#667482" filter="url(#drop-northern-goshawk)"/>
+  <g clip-path="url(#bodyclip-northern-goshawk)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DCE2E8" filter="url(#lift-northern-goshawk)"/></g>
+  <g clip-path="url(#bodyclip-northern-goshawk)"><path d="M 205.7 288.3 L 200.4 342.8 M 224.9 295.7 L 219.7 354.0 M 245.3 297.4 L 240.7 357.9 M 263.1 304.6 L 261.0 350.6" stroke="#73808C" stroke-width="7" stroke-linecap="round" opacity="0.72"/><ellipse cx="228" cy="316" rx="14" ry="11" fill="#73808C" opacity="0.88"/></g>
+  <g clip-path="url(#bodyclip-northern-goshawk)"><path d="M 176.5 114.2 L 330.3 114.3 L 318.2 226.1 C 280.0 240.8 222.7 238.1 176.1 226.3 Z" fill="#2F3742" filter="url(#lift-northern-goshawk)"/></g>
+  <path d="M 218.4 193.5 Q 255.0 178.0 292.4 190.1" stroke="#F5EFE4" stroke-width="11" stroke-linecap="round" fill="none" filter="url(#lift-northern-goshawk)"/>
+  <path d="M 266.2 228.1 C 318.8 229.0 360.1 276.8 373.6 344.4 C 375.6 366.1 358.7 379.9 330.5 374.3 C 290.0 368.8 253.1 329.4 248.3 279.1 C 248.8 250.0 254.1 226.3 269.9 226.3 Z" fill="#45515E" filter="url(#lift-northern-goshawk)"/>
+  <g filter="url(#lift-northern-goshawk)"><path d="M 202.7 194.6 C 177.6 193.9 152.1 207.3 148.9 229.5 C 164.3 221.4 182.9 221.4 203.8 221.6 Z" fill="#272C32"/><path d="M 205.1 196.3 C 181.7 193.4 160.2 205.5 154.0 216.3 C 172.6 212.9 187.6 211.3 205.1 210.0 Z" fill="#EAB308" opacity="0.55"/></g>
+  <circle cx="228" cy="202" r="7.5" fill="#E37D1E"/><circle cx="225.5" cy="199.5" r="2.6" fill="#FAF7F0"/>
+</svg>

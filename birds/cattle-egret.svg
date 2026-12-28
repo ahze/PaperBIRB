@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-cattle-egret" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-cattle-egret" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-cattle-egret">
+      <path d="M 235.8 128.6 C 265.1 129.2 277.7 153.9 271.9 177.9 C 265.4 204.9 284.6 222.2 317.5 243.6 C 362.1 266.6 385.9 305.5 360.6 335.4 C 340.1 364.7 285.1 365.5 243.7 351.3 C 204.7 335.3 202.9 295.7 227.8 257.3 C 245.4 229.9 241.0 201.3 218.1 188.6 C 199.9 174.3 197.2 126.1 235.4 129.0 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#C77D32" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
+  <path d="M 344.2 286.9 L 413.0 329.8 L 391.4 351.5 L 324.6 317.9 Z" fill="#D6CEC0" filter="url(#drop-cattle-egret)"/>
+  <path d="M 245.2 133.9 C 282.1 124.9 325.1 134.4 357.7 154.6 C 320.3 153.8 285.2 152.8 256.6 157.1 Z" fill="#D48D3B" filter="url(#drop-cattle-egret)"/>
+  <path d="M 235.8 128.6 C 265.1 129.2 277.7 153.9 271.9 177.9 C 265.4 204.9 284.6 222.2 317.5 243.6 C 362.1 266.6 385.9 305.5 360.6 335.4 C 340.1 364.7 285.1 365.5 243.7 351.3 C 204.7 335.3 202.9 295.7 227.8 257.3 C 245.4 229.9 241.0 201.3 218.1 188.6 C 199.9 174.3 197.2 126.1 235.4 129.0 Z" fill="#F4EFE6" filter="url(#drop-cattle-egret)"/>
+  <g clip-path="url(#bodyclip-cattle-egret)"><path d="M 193.0 267.7 L 266.6 267.4 L 226.6 337.5 Z" fill="#DF9B4B" filter="url(#lift-cattle-egret)"/></g>
+  <g clip-path="url(#bodyclip-cattle-egret)"><path d="M 186.5 117.2 L 297.9 117.8 L 288.9 158.6 C 254.4 166.4 213.4 164.9 187.4 155.4 Z" fill="#DF9B4B" filter="url(#lift-cattle-egret)"/></g>
+  <path d="M 276.8 245.1 C 325.7 244.8 376.7 266.9 391.4 307.3 C 395.0 322.0 379.3 337.6 355.9 341.0 C 307.2 348.5 267.1 329.5 258.8 294.4 C 252.4 269.1 261.7 249.3 278.0 245.2 Z" fill="#DDD6C8" filter="url(#lift-cattle-egret)"/>
+  <g filter="url(#lift-cattle-egret)"><polygon points="205.2,158.1 107.4,171.9 206.0,180.9" fill="#E89A25"/><polygon points="206.6,157.4 108.9,171.9 206.9,168.2" fill="#F5C24C" opacity="0.55"/></g>
+  <circle cx="222" cy="166" r="11" fill="#F0B429"/>
+  <circle cx="222" cy="166" r="7.5" fill="#141414"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
+</svg>

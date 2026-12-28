@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-lesser-scaup" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-lesser-scaup" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-lesser-scaup">
+      <path d="M 226.6 152.0 C 258.2 151.3 273.4 180.8 265.9 219.4 C 262.3 243.4 288.5 257.7 333.1 266.1 C 380.0 278.0 394.7 317.2 376.9 351.6 C 357.5 383.6 293.4 391.9 238.0 384.2 C 184.6 375.3 164.8 335.4 182.5 292.4 C 195.2 261.8 209.5 243.1 199.4 214.0 C 188.3 184.0 193.2 151.5 226.4 150.9 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#56606B" stroke-width="11" stroke-linecap="round"><line x1="250" y1="364" x2="244" y2="414"/><line x1="284" y1="364" x2="286" y2="414"/><line x1="230" y1="414" x2="256" y2="414"/><line x1="272" y1="414" x2="298" y2="414"/></g>
+  <path d="M 359.2 309.6 L 435.2 290.9 L 421.9 333.0 L 349.3 351.7 Z" fill="#282C36" filter="url(#drop-lesser-scaup)"/>
+  <path d="M 219.0 157.1 C 255.3 137.3 294.7 146.9 317.2 176.1 C 284.9 183.9 258.0 186.1 239.0 188.3 Z" fill="#2E2342" filter="url(#drop-lesser-scaup)"/>
+  <path d="M 226.6 152.0 C 258.2 151.3 273.4 180.8 265.9 219.4 C 262.3 243.4 288.5 257.7 333.1 266.1 C 380.0 278.0 394.7 317.2 376.9 351.6 C 357.5 383.6 293.4 391.9 238.0 384.2 C 184.6 375.3 164.8 335.4 182.5 292.4 C 195.2 261.8 209.5 243.1 199.4 214.0 C 188.3 184.0 193.2 151.5 226.4 150.9 Z" fill="#B2BBC4" filter="url(#drop-lesser-scaup)"/>
+  <g clip-path="url(#bodyclip-lesser-scaup)"><ellipse cx="236" cy="334" rx="84" ry="62" fill="#F2EDE4" filter="url(#lift-lesser-scaup)"/></g>
+  <g clip-path="url(#bodyclip-lesser-scaup)"><path d="M 162.9 126.1 L 297.9 129.8 L 287.1 243.3 C 247.8 255.6 206.8 255.4 173.9 242.3 Z" fill="#3B2E54" filter="url(#lift-lesser-scaup)"/></g>
+  <g clip-path="url(#bodyclip-lesser-scaup)"><path d="M 184.0 294.4 Q 242.1 317.1 306.6 297.1" stroke="#282C36" stroke-width="18" fill="none" stroke-linecap="round"/></g>
+  <path d="M 264.8 274.6 C 314.9 267.9 372.8 280.8 395.6 320.5 C 402.5 337.9 386.9 351.0 360.3 356.8 C 311.6 369.3 260.3 354.3 246.9 325.7 C 238.0 301.4 245.5 281.7 262.4 274.3 Z" fill="#4A535E" filter="url(#lift-lesser-scaup)"/>
+  <path d="M 282.2 326.2 Q 325.4 316.8 363.8 326.5" stroke="#EAE5DC" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.95"/>
+  <g filter="url(#lift-lesser-scaup)"><path d="M 196.6 195.5 L 138.8 202.8 C 126.6 206.7 125.0 219.9 140.1 222.5 L 198.1 219.5 Z" fill="#6E9EC7"/><path d="M 197.7 197.7 L 141.4 201.4 C 132.3 203.5 131.7 210.7 143.8 210.6 L 197.5 210.5 Z" fill="#22252A" opacity="0.55"/></g>
+  <circle cx="212" cy="198" r="7.5" fill="#F2C424"/><circle cx="209.5" cy="195.5" r="2.6" fill="#FAF7F0"/>
+</svg>

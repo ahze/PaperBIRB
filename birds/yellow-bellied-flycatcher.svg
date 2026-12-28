@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-yellow-bellied-flycatcher" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-yellow-bellied-flycatcher" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-yellow-bellied-flycatcher">
+      <path d="M 248.7 168.3 C 287.6 166.1 315.8 191.3 322.6 226.4 C 359.1 249.7 372.2 291.5 365.7 335.1 C 352.8 378.3 307.0 393.8 259.6 390.5 C 211.7 384.2 191.1 349.2 194.6 296.5 C 197.5 250.4 209.0 168.8 248.0 169.2 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#36393D" stroke-width="10" stroke-linecap="round"><line x1="258" y1="364" x2="246" y2="416"/><line x1="292" y1="362" x2="284" y2="416"/></g>
+  <path d="M 331.4 331.1 L 430.0 400.7 L 404.6 426.5 L 308.5 359.9 Z" fill="#303625" filter="url(#drop-yellow-bellied-flycatcher)"/>
+  <path d="M 248.7 168.3 C 287.6 166.1 315.8 191.3 322.6 226.4 C 359.1 249.7 372.2 291.5 365.7 335.1 C 352.8 378.3 307.0 393.8 259.6 390.5 C 211.7 384.2 191.1 349.2 194.6 296.5 C 197.5 250.4 209.0 168.8 248.0 169.2 Z" fill="#6A7844" filter="url(#drop-yellow-bellied-flycatcher)"/>
+  <g clip-path="url(#bodyclip-yellow-bellied-flycatcher)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#DFD55E" filter="url(#lift-yellow-bellied-flycatcher)"/></g>
+  <g clip-path="url(#bodyclip-yellow-bellied-flycatcher)"><ellipse cx="272" cy="340" rx="56" ry="52" fill="#AEB04E" filter="url(#lift-yellow-bellied-flycatcher)"/></g>
+  <g clip-path="url(#bodyclip-yellow-bellied-flycatcher)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#E5DC6E" filter="url(#lift-yellow-bellied-flycatcher)"/></g>
+  <path d="M 279.1 242.0 C 323.4 234.7 377.8 272.4 393.0 333.4 C 398.4 355.8 388.5 367.5 365.8 368.1 C 315.7 370.4 265.5 346.5 252.4 302.7 C 247.8 275.4 254.0 244.2 279.1 240.9 Z" fill="#353C29" filter="url(#lift-yellow-bellied-flycatcher)"/>
+  <path d="M 283.8 294.1 Q 327.1 285.1 365.5 305.4" stroke="#EDE5A6" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.92"/>
+  <g filter="url(#lift-yellow-bellied-flycatcher)"><polygon points="200.5,229.2 157.2,238.8 200.1,247.7" fill="#36332F"/><polygon points="200.6,230.1 158.1,239.9 200.6,237.4" fill="#DEA36A" opacity="0.55"/></g>
+  <circle cx="228" cy="232" r="11" fill="#F0EAB2"/>
+  <circle cx="228" cy="232" r="7.5" fill="#141414"/><circle cx="225.5" cy="229.5" r="2.6" fill="#FAF7F0"/>
+</svg>

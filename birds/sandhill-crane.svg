@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="drop-sandhill-crane" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="4" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.34"/>
+    </filter>
+    <filter id="lift-sandhill-crane" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="bodyclip-sandhill-crane">
+      <path d="M 234.2 128.0 C 267.2 128.9 276.1 153.4 272.4 178.6 C 265.1 206.0 286.2 222.1 319.3 242.3 C 363.0 269.5 384.0 305.1 362.5 334.3 C 339.5 365.7 285.8 365.5 245.2 350.6 C 207.1 334.1 205.7 294.3 226.8 259.8 C 242.0 229.8 241.6 202.0 216.9 189.4 C 199.2 175.3 199.6 126.4 235.5 128.1 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#2E3338" stroke-width="7.5" stroke-linecap="round"><line x1="256" y1="334" x2="248" y2="434"/><line x1="286" y1="334" x2="288" y2="434"/></g>
+  <path d="M 347.4 287.7 L 413.9 329.6 L 391.9 350.0 L 325.1 317.9 Z" fill="#586169" filter="url(#drop-sandhill-crane)"/>
+  <path d="M 234.2 128.0 C 267.2 128.9 276.1 153.4 272.4 178.6 C 265.1 206.0 286.2 222.1 319.3 242.3 C 363.0 269.5 384.0 305.1 362.5 334.3 C 339.5 365.7 285.8 365.5 245.2 350.6 C 207.1 334.1 205.7 294.3 226.8 259.8 C 242.0 229.8 241.6 202.0 216.9 189.4 C 199.2 175.3 199.6 126.4 235.5 128.1 Z" fill="#7E878F" filter="url(#drop-sandhill-crane)"/>
+  <g clip-path="url(#bodyclip-sandhill-crane)"><ellipse cx="236" cy="336" rx="74" ry="76" fill="#AEB6BE" filter="url(#lift-sandhill-crane)"/></g>
+  <g clip-path="url(#bodyclip-sandhill-crane)"><path d="M 184.6 117.0 L 297.5 117.7 L 289.1 158.1 C 252.2 165.8 213.4 164.8 185.2 153.0 Z" fill="#C93228" filter="url(#lift-sandhill-crane)"/></g>
+  <g clip-path="url(#bodyclip-sandhill-crane)"><ellipse cx="218" cy="268" rx="36" ry="26" fill="#DCE0E3" filter="url(#lift-sandhill-crane)"/></g>
+  <g clip-path="url(#bodyclip-sandhill-crane)"><ellipse cx="206" cy="180" rx="34" ry="34" fill="#ECE8DF" filter="url(#lift-sandhill-crane)"/></g>
+  <path d="M 278.5 244.1 C 326.8 243.1 376.0 264.8 390.2 309.5 C 394.2 322.4 380.2 337.1 352.9 342.2 C 309.4 348.5 264.1 326.3 258.2 292.2 C 252.6 268.3 262.0 246.5 276.2 245.0 Z" fill="#766959" filter="url(#lift-sandhill-crane)"/>
+  <g filter="url(#lift-sandhill-crane)"><polygon points="205.4,157.7 107.9,171.2 205.4,179.4" fill="#464D52"/><polygon points="206.7,158.9 107.6,172.6 206.6,168.7" fill="#7A848C" opacity="0.55"/></g>
+  <circle cx="222" cy="166" r="7.5" fill="#E59A1D"/><circle cx="219.5" cy="163.5" r="2.6" fill="#FAF7F0"/>
+</svg>

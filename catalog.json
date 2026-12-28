@@ -8502,7 +8502,7 @@
       "slug": "american-goshawk",
       "common_name": "American Goshawk",
       "scientific_name": "Astur atricapillus",
-      "ebird_code": "norgos",
+      "ebird_code": "amegos",
       "archetype": "hawk",
       "relative_scale": 0.78,
       "zones": [
@@ -8514,8 +8514,7 @@
       ],
       "activity": "diurnal",
       "regions": [
-        "na",
-        "eu"
+        "na"
       ],
       "anchors": {
         "crown": [
@@ -22328,6 +22327,329 @@
         ]
       },
       "file": "birds/greater-roadrunner.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "sandhill-crane",
+      "common_name": "Sandhill Crane",
+      "scientific_name": "Antigone canadensis",
+      "ebird_code": "sancra",
+      "archetype": "heron",
+      "relative_scale": 0.96,
+      "zones": [
+        "shore",
+        "ground",
+        "water"
+      ],
+      "biomes": [
+        "wetland",
+        "meadow"
+      ],
+      "activity": "diurnal",
+      "regions": [
+        "na"
+      ],
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/sandhill-crane.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "philadelphia-vireo",
+      "common_name": "Philadelphia Vireo",
+      "scientific_name": "Vireo philadelphicus",
+      "ebird_code": "phivir",
+      "archetype": "songbird",
+      "relative_scale": 0.45,
+      "zones": [
+        "canopy"
+      ],
+      "biomes": [
+        "forest"
+      ],
+      "activity": "diurnal",
+      "regions": [
+        "na"
+      ],
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/philadelphia-vireo.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "yellow-bellied-flycatcher",
+      "common_name": "Yellow-bellied Flycatcher",
+      "scientific_name": "Empidonax flaviventris",
+      "ebird_code": "yebfly",
+      "archetype": "songbird",
+      "relative_scale": 0.44,
+      "zones": [
+        "canopy"
+      ],
+      "biomes": [
+        "forest"
+      ],
+      "activity": "diurnal",
+      "regions": [
+        "na"
+      ],
+      "anchors": {
+        "crown": [
+          254,
+          168
+        ],
+        "eye": [
+          228,
+          232
+        ],
+        "neck": [
+          246,
+          276
+        ],
+        "feet": [
+          265,
+          416
+        ]
+      },
+      "file": "birds/yellow-bellied-flycatcher.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "lesser-scaup",
+      "common_name": "Lesser Scaup",
+      "scientific_name": "Aythya affinis",
+      "ebird_code": "lessca",
+      "archetype": "duck",
+      "relative_scale": 0.66,
+      "zones": [
+        "water",
+        "shore"
+      ],
+      "biomes": [
+        "wetland",
+        "coastal"
+      ],
+      "activity": "diurnal",
+      "regions": [
+        "na"
+      ],
+      "anchors": {
+        "crown": [
+          228,
+          150
+        ],
+        "eye": [
+          212,
+          198
+        ],
+        "neck": [
+          232,
+          248
+        ],
+        "feet": [
+          264,
+          414
+        ]
+      },
+      "file": "birds/lesser-scaup.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "cattle-egret",
+      "common_name": "Cattle Egret",
+      "scientific_name": "Bubulcus ibis",
+      "ebird_code": "categr",
+      "archetype": "heron",
+      "relative_scale": 0.74,
+      "zones": [
+        "ground",
+        "shore",
+        "water"
+      ],
+      "biomes": [
+        "meadow",
+        "wetland"
+      ],
+      "activity": "diurnal",
+      "regions": [
+        "na",
+        "eu",
+        "af",
+        "sa"
+      ],
+      "anchors": {
+        "crown": [
+          236,
+          128
+        ],
+        "eye": [
+          222,
+          166
+        ],
+        "neck": [
+          252,
+          232
+        ],
+        "feet": [
+          268,
+          434
+        ]
+      },
+      "file": "birds/cattle-egret.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "herring-gull",
+      "common_name": "Herring Gull",
+      "scientific_name": "Larus argentatus",
+      "ebird_code": "hergul",
+      "archetype": "gull",
+      "relative_scale": 0.78,
+      "zones": [
+        "shore",
+        "water",
+        "ground"
+      ],
+      "biomes": [
+        "coastal",
+        "wetland"
+      ],
+      "activity": "diurnal",
+      "regions": [
+        "eu",
+        "na"
+      ],
+      "anchors": {
+        "crown": [
+          236,
+          160
+        ],
+        "eye": [
+          218,
+          200
+        ],
+        "neck": [
+          236,
+          250
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/herring-gull.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "american-barn-owl",
+      "common_name": "American Barn Owl",
+      "scientific_name": "Tyto furcata",
+      "ebird_code": "ambowl1",
+      "archetype": "owl",
+      "relative_scale": 0.78,
+      "zones": [
+        "canopy"
+      ],
+      "biomes": [
+        "forest"
+      ],
+      "activity": "nocturnal",
+      "regions": [
+        "na",
+        "sa"
+      ],
+      "anchors": {
+        "crown": [
+          256,
+          138
+        ],
+        "eye": [
+          226,
+          210
+        ],
+        "neck": [
+          254,
+          272
+        ],
+        "feet": [
+          256,
+          424
+        ]
+      },
+      "file": "birds/american-barn-owl.svg",
+      "license": "MIT"
+    },
+    {
+      "slug": "northern-goshawk",
+      "common_name": "Northern Goshawk",
+      "scientific_name": "Accipiter gentilis",
+      "ebird_code": "norgos",
+      "archetype": "hawk",
+      "relative_scale": 0.8,
+      "zones": [
+        "canopy"
+      ],
+      "biomes": [
+        "forest",
+        "meadow"
+      ],
+      "activity": "diurnal",
+      "regions": [
+        "eu",
+        "na",
+        "as"
+      ],
+      "anchors": {
+        "crown": [
+          246,
+          140
+        ],
+        "eye": [
+          228,
+          202
+        ],
+        "neck": [
+          244,
+          254
+        ],
+        "feet": [
+          264,
+          418
+        ]
+      },
+      "file": "birds/northern-goshawk.svg",
       "license": "MIT"
     }
   ],

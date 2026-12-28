@@ -3571,9 +3571,12 @@
     "slug": "american-goshawk",
     "common_name": "American Goshawk",
     "scientific_name": "Astur atricapillus",
-    "ebird_code": "norgos",
+    "ebird_code": "amegos",
     "archetype": "hawk",
     "relative_scale": 0.78,
+    "regions": [
+      "na"
+    ],
     "body": "#5A6775",
     "cap": "#232930",
     "belly": "#D8DFE6",
@@ -10023,5 +10026,227 @@
     "beak": "#4A433C",
     "beak_hi": "#7D7368",
     "legs": "#7A828A"
+  },
+  {
+    "slug": "sandhill-crane",
+    "common_name": "Sandhill Crane",
+    "scientific_name": "Antigone canadensis",
+    "ebird_code": "sancra",
+    "archetype": "heron",
+    "relative_scale": 0.96,
+    "zones": [
+      "shore",
+      "ground",
+      "water"
+    ],
+    "biomes": [
+      "wetland",
+      "meadow"
+    ],
+    "regions": [
+      "na"
+    ],
+    "body": "#7E878F",
+    "cap": "#C93228",
+    "throat": "#DCE0E3",
+    "belly": "#AEB6BE",
+    "mask": "#ECE8DF",
+    "eye_color": "#E59A1D",
+    "wing": "#766959",
+    "tail": "#586169",
+    "beak": "#464D52",
+    "beak_hi": "#7A848C",
+    "legs": "#2E3338"
+  },
+  {
+    "slug": "philadelphia-vireo",
+    "common_name": "Philadelphia Vireo",
+    "scientific_name": "Vireo philadelphicus",
+    "ebird_code": "phivir",
+    "archetype": "songbird",
+    "beak_style": "slender",
+    "relative_scale": 0.45,
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [
+      "forest"
+    ],
+    "regions": [
+      "na"
+    ],
+    "body": "#74824E",
+    "cap": "#69777D",
+    "throat": "#EDD75A",
+    "belly": "#E8D468",
+    "undertail": "#DFC64D",
+    "mask": "nuthatch_stripe",
+    "wing": "#505C36",
+    "tail": "#475230",
+    "beak": "#3E454C",
+    "beak_hi": "#87939E",
+    "legs": "#56636E"
+  },
+  {
+    "slug": "yellow-bellied-flycatcher",
+    "common_name": "Yellow-bellied Flycatcher",
+    "scientific_name": "Empidonax flaviventris",
+    "ebird_code": "yebfly",
+    "archetype": "songbird",
+    "beak_style": "slender",
+    "relative_scale": 0.44,
+    "zones": [
+      "canopy"
+    ],
+    "biomes": [
+      "forest"
+    ],
+    "regions": [
+      "na"
+    ],
+    "body": "#6A7844",
+    "throat": "#E5DC6E",
+    "belly": "#DFD55E",
+    "flank": "#AEB04E",
+    "eye_ring": "#F0EAB2",
+    "wing": "#353C29",
+    "wing_bar": "#EDE5A6",
+    "tail": "#303625",
+    "beak": "#36332F",
+    "beak_hi": "#DEA36A",
+    "legs": "#36393D"
+  },
+  {
+    "slug": "lesser-scaup",
+    "common_name": "Lesser Scaup",
+    "scientific_name": "Aythya affinis",
+    "ebird_code": "lessca",
+    "archetype": "duck",
+    "relative_scale": 0.66,
+    "zones": [
+      "water",
+      "shore"
+    ],
+    "biomes": [
+      "wetland",
+      "coastal"
+    ],
+    "regions": [
+      "na"
+    ],
+    "body": "#B2BBC4",
+    "hood": "#3B2E54",
+    "crest": "#2E2342",
+    "breast_band": [
+      "#282C36",
+      "single"
+    ],
+    "belly": "#F2EDE4",
+    "eye_color": "#F2C424",
+    "wing": "#4A535E",
+    "wing_bar": "#EAE5DC",
+    "tail": "#282C36",
+    "beak": "#6E9EC7",
+    "beak_hi": "#22252A",
+    "legs": "#56606B"
+  },
+  {
+    "slug": "cattle-egret",
+    "common_name": "Cattle Egret",
+    "scientific_name": "Bubulcus ibis",
+    "ebird_code": "categr",
+    "archetype": "heron",
+    "relative_scale": 0.74,
+    "zones": [
+      "ground",
+      "shore",
+      "water"
+    ],
+    "biomes": [
+      "meadow",
+      "wetland"
+    ],
+    "regions": [
+      "na",
+      "eu",
+      "af",
+      "sa"
+    ],
+    "body": "#F4EFE6",
+    "cap": "#DF9B4B",
+    "crest": "#D48D3B",
+    "breast_patch": "#DF9B4B",
+    "eye_ring": "#F0B429",
+    "wing": "#DDD6C8",
+    "tail": "#D6CEC0",
+    "beak": "#E89A25",
+    "beak_hi": "#F5C24C",
+    "legs": "#C77D32"
+  },
+  {
+    "slug": "herring-gull",
+    "common_name": "Herring Gull",
+    "scientific_name": "Larus argentatus",
+    "ebird_code": "hergul",
+    "archetype": "gull",
+    "relative_scale": 0.78,
+    "regions": [
+      "eu",
+      "na"
+    ],
+    "body": "#F4EFE6",
+    "wing": "#A7B4C2",
+    "wing_bar": "#23272D",
+    "tail": "#E8E4DC",
+    "eye_ring": "#F2CF46",
+    "beak": "#F2BE29",
+    "beak_hi": "#D9382E",
+    "legs": "#E09AA3"
+  },
+  {
+    "slug": "american-barn-owl",
+    "common_name": "American Barn Owl",
+    "scientific_name": "Tyto furcata",
+    "ebird_code": "ambowl1",
+    "archetype": "owl",
+    "relative_scale": 0.78,
+    "regions": [
+      "na",
+      "sa"
+    ],
+    "body": "#C28643",
+    "belly": "#ECD5AE",
+    "speckles": "#6B4824",
+    "mask": "barn_owl_heart",
+    "wing": "#9C6A33",
+    "tail": "#8D5E2C",
+    "beak": "#E6D9C0",
+    "beak_hi": "#FAF7F0",
+    "legs": "#A88B6E"
+  },
+  {
+    "slug": "northern-goshawk",
+    "common_name": "Northern Goshawk",
+    "scientific_name": "Accipiter gentilis",
+    "ebird_code": "norgos",
+    "archetype": "hawk",
+    "relative_scale": 0.8,
+    "regions": [
+      "eu",
+      "na",
+      "as"
+    ],
+    "body": "#667482",
+    "cap": "#2F3742",
+    "belly": "#DCE2E8",
+    "breast_streaks": "#73808C",
+    "mask": "eyebrow",
+    "eye_color": "#E37D1E",
+    "wing": "#45515E",
+    "tail": "#556270",
+    "tail_tip": "#2F3742",
+    "beak": "#272C32",
+    "beak_hi": "#EAB308",
+    "legs": "#EAB308"
   }
 ]
